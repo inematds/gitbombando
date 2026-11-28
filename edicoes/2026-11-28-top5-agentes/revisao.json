@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e a manchete idêntica à ficha. Todos os números fixos (posições, estrelas totais e pílulas 🔥 +18/+19/+19/+21/+667) batem com o top10.json. O avatar aparece em todos os quadros, e o fecho tem a caixa vermelha de pergunta e a pílula inema.club.",
+ "sugestoes": [
+  "11.11s/18.23s: no gráfico do panorama o #1 achata as demais barras (+21, +19, +18 viram traços), então rótulos de valor maiores ou uma escala que destaque a diferença de '30 vezes' ajudariam a leitura.",
+  "11.11s: 'dsh-video-storybo…' cortado na lista do panorama; um nome abreviado como 'video-storyboard' leria melhor.",
+  "46.69s: na troca do #4 para o #3 sobra um fantasma de 'storyboard' atrás de 'Octopus-SI-OS'; uma transição mais limpa evitaria a sobreposição momentânea.",
+  "0.05s–4.0s: o gancho fala 'mais de 30 vezes o segundo colocado', mas isso não aparece na tela; um selo '30x' na capa reforçaria a estatística para quem assiste sem som.",
+  "89.37s: o banner do INEMA.CLUB entra antes da caixa vermelha de pergunta; antecipar a pergunta com o campo de comentário prenderia mais a chamada para comentar."
+ ]
+}

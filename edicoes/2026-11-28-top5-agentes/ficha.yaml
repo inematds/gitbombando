@@ -1,0 +1,93 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: 7 DIAS, 667 ESTRELAS POR DIA
+  destaque: '667'
+  objeto: um foguete dourado rasgando a tela de um notebook, com faíscas amarelas
+    e estilhaços voando
+  fontes:
+  - nome: github.com/topics
+    trecho: EL4CTEO/fast-anything · created 2026-11-21 · 4,594 stars · 667 stars/day
+abertura:
+  cena: garagem escura de madrugada, só a luz amarela de um monitor no centro
+partes:
+- etapa: gancho
+  fala: Um projeto com uma semana de vida está ganhando seiscentas e sessenta e sete
+    estrelas por dia. É mais de trinta vezes o segundo colocado.
+- etapa: panorama
+  fala: Esse é o Top cinco dos sistemas de agentes de inteligência artificial que
+    mais crescem no GitHub. Juntos, somam setecentas e quarenta e quatro estrelas
+    por dia desde a criação. Vou do quinto ao primeiro.
+  numero: '744'
+- etapa: repo
+  repo: ruc-datalab/EvoOntology
+  desc: Ensina a IA a entender seus dados e vai aprendendo sozinha com o uso.
+  destaque: aprendendo sozinha
+  numero: '18'
+  fala: 'Abrindo a lista, o EvoOntology, de uma universidade da China. Ele ensina
+    a i-á a entender seus dados: o que é cada tabela, o que liga a quê. E vai aprendendo
+    sozinho com o uso. São dezoito estrelas por dia.'
+- etapa: repo
+  repo: SAOS-3624/dsh-video-storyboard
+  desc: Faz a IA assistir um vídeo inteiro, juntando as cenas numa imagem só.
+  destaque: assistir um vídeo
+  numero: '19'
+  fala: 'Em quarto, o video storyboard. Ele faz a i-á assistir um vídeo de verdade:
+    junta as cenas numa imagem só, com horário e falas. Aí você pergunta o que aconteceu
+    em tal minuto. São dezenove estrelas por dia.'
+- etapa: repo
+  repo: miuuyy/Octopus-SI-OS
+  desc: Sistema experimental onde agentes de IA trabalham sozinhos por dias.
+  destaque: sozinhos por dias
+  numero: '19'
+  fala: 'E agora o pódio. Em terceiro, o Octopus. Ele deixa agentes de i-á trabalharem
+    sozinhos por dias, criando as próprias metas. Fala até em superinteligência, mas
+    o autor avisa: é experimental. Também dezenove estrelas por dia.'
+- etapa: repo
+  repo: codepawl/crucible
+  desc: 'Motor de 3D que a IA pilota: monta cena, luz e cenário no navegador.'
+  destaque: a IA pilota
+  numero: '21'
+  fala: Número dois, o Crucible. É um motor de imagens em três dimensões que a i-á
+    pilota. Você pede, e o agente monta a cena, a luz e o cenário direto no navegador.
+    São vinte e uma estrelas por dia.
+- etapa: repo
+  repo: EL4CTEO/fast-anything
+  desc: Acha a parte lenta do seu programa e a IA reescreve só ela, bem mais rápida.
+  destaque: bem mais rápida
+  numero: '667'
+  fala: E o primeiro lugar. Fast Anything. Ele acha a parte lenta do seu programa,
+    e a i-á reescreve só ela. Depois prova que o resultado é o mesmo. Fica até cem
+    vezes mais rápido. São seiscentas e sessenta e sete estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Top cinco: Top 5
+  seiscentas e sessenta e sete: '667'
+  setecentas e quarenta e quatro: '744'
+  trinta: '30'
+  vinte e uma: '21'
+  dezenove: '19'
+  dezoito: '18'
+  cem: '100'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Uma semana de vida e 667 estrelas por dia: o projeto que deixa seu programa
+    voar'
+  contexto: O Top 5 dos sistemas de agentes de IA que mais crescem no GitHub em 28/11/2026,
+    em estrelas por dia desde a criação, explicado sem jargão. O Fast Anything lidera
+    com 667 estrelas por dia, usando a IA para reescrever só a parte lenta do seu
+    programa.
+  telegram: 'Top 5 dos agentes de IA que mais crescem no GitHub: o Fast Anything lidera
+    com 667 estrelas por dia, mais de 30 vezes o segundo. Ele usa a IA para acelerar
+    só a parte lenta do programa. No pódio ainda tem um motor 3D pilotado por IA e
+    um sistema experimental de agentes autônomos.'

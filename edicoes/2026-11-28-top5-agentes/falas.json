@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um projeto com uma semana de vida está ganhando seiscentas e sessenta e sete estrelas por dia. É mais de trinta vezes o segundo colocado.",
+  "legenda": "Um projeto com uma semana de vida está ganhando 667 estrelas por dia. É mais de 30 vezes o segundo colocado."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco dos sistemas de agentes de inteligência artificial que mais crescem no GitHub. Juntos, somam setecentas e quarenta e quatro estrelas por dia desde a criação. Vou do quinto ao primeiro.",
+  "legenda": "Esse é o Top 5 dos sistemas de agentes de inteligência artificial que mais cres100 no GitHub. Juntos, somam 744 estrelas por dia desde a criação. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Abrindo a lista, o EvoOntology, de uma universidade da China. Ele ensina a i-á a entender seus dados: o que é cada tabela, o que liga a quê. E vai aprendendo sozinho com o uso. São dezoito estrelas por dia.",
+  "legenda": "Abrindo a lista, o EvoOntology, de uma universidade da China. Ele ensina a i-á a entender seus dados: o que é cada tabela, o que liga a quê. E vai aprendendo sozinho com o uso. São 18 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Em quarto, o video storyboard. Ele faz a i-á assistir um vídeo de verdade: junta as cenas numa imagem só, com horário e falas. Aí você pergunta o que aconteceu em tal minuto. São dezenove estrelas por dia.",
+  "legenda": "Em quarto, o video storyboard. Ele faz a i-á assistir um vídeo de verdade: junta as cenas numa imagem só, com horário e falas. Aí você pergunta o que aconteceu em tal minuto. São 19 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, o Octopus. Ele deixa agentes de i-á trabalharem sozinhos por dias, criando as próprias metas. Fala até em superinteligência, mas o autor avisa: é experimental. Também dezenove estrelas por dia.",
+  "legenda": "E agora o pódio. Em terceiro, o Octopus. Ele deixa agentes de i-á trabalharem sozinhos por dias, criando as próprias metas. Fala até em superinteligência, mas o autor avisa: é experimental. Também 19 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "Número dois, o Crucible. É um motor de imagens em três dimensões que a i-á pilota. Você pede, e o agente monta a cena, a luz e o cenário direto no navegador. São vinte e uma estrelas por dia.",
+  "legenda": "Número dois, o Crucible. É um motor de imagens em três dimensões que a i-á pilota. Você pede, e o agente monta a cena, a luz e o cenário direto no navegador. São 21 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar. Fast Anything. Ele acha a parte lenta do seu programa, e a i-á reescreve só ela. Depois prova que o resultado é o mesmo. Fica até cem vezes mais rápido. São seiscentas e sessenta e sete estrelas por dia.",
+  "legenda": "E o primeiro lugar. Fast Anything. Ele acha a parte lenta do seu programa, e a i-á reescreve só ela. Depois prova que o resultado é o mesmo. Fica até 100 vezes mais rápido. São 667 estrelas por dia."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
