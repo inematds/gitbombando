@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e a manchete idêntica ao gancho; posições e números das pílulas 🔥 batem com o top10.json; avatar, cartões e fecho com a caixa vermelha e a pílula inema.club estão corretos.",
+ "sugestoes": [
+  "0.05–4.0: a manchete '+5.072 ESTRELAS EM UMA SEMANA' fica espremida entre o título e a arte; um respiro ou uma fonte um pouco maior daria mais impacto no primeiro segundo.",
+  "0.05: o gancho falado ('uma pessoa sozinha deixou Google, Meta e Alibaba para trás') é mais forte que a capa; vale levá-lo para a tela, ex. '1 PESSOA x GOOGLE, META E ALIBABA'.",
+  "24.16–77.94: o gráfico de barras mostra o total acumulado, então as barras ficam quase do mesmo tamanho e os rótulos são minúsculos; barras de ganho diário mostrariam melhor o crescimento.",
+  "57.77–64.49: o logo 'SW' do ffmpeg-skill não diz nada ao público; a foto do dono ou um ícone de vídeo ajudaria a reconhecer o projeto.",
+  "71.21–77.94: o #1 poderia destacar na tela 'feito por 1 pessoa', o grande diferencial da história.",
+  "IMPACTO 7: o gancho é bom, mas faltou um elemento visual de surpresa no #1 (por exemplo, a comparação direta com as big techs) para segurar até o fim."
+ ]
+}

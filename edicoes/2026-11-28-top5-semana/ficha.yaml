@@ -1,0 +1,98 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: +5.072 ESTRELAS EM UMA SEMANA
+  destaque: '+5.072'
+  objeto: um celular gigante rachando ao meio, com ícones de redes sociais e faíscas
+    amarelas explodindo pelas rachaduras
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: mvanhorn/last30days-skill · 5,072 stars this week
+  - nome: github.com/mvanhorn/last30days-skill
+    trecho: AI agent skill that researches any topic across Reddit, X, YouTube, HN,
+      Polymarket, and the web
+abertura:
+  cena: quarto escuro à noite, paredes cobertas de telas de feed rolando, só a luz
+    amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Uma pessoa sozinha deixou Google, Meta e Alibaba para trás nesta semana. O
+    projeto dela lê as redes sociais inteiras por você.
+- etapa: panorama
+  fala: Os cinco projetos que mais cresceram na semana somaram quinze mil quatrocentas
+    e noventa e oito estrelas. Vou do quinto ao primeiro.
+  numero: '15.498'
+- etapa: repo
+  repo: meta/astryx
+  desc: O kit de botões e telas da Meta, usado em mais de 13 mil apps, agora de graça.
+  destaque: 13 mil apps
+  numero: '2.306'
+  fala: Em quinto, a Meta, dona do Instagram e do WhatsApp. O Astryx é o kit de botões
+    e telas que ela usou por oito anos em mais de treze mil aplicativos. Agora aberto
+    e de graça. Duas mil trezentas e seis estrelas.
+- etapa: repo
+  repo: alibaba/open-code-review
+  desc: O revisor de programas com IA da Alibaba, que já achou milhões de defeitos,
+    agora aberto.
+  destaque: milhões de defeitos
+  numero: '2.335'
+  fala: Número quatro vem da China. A Alibaba abriu o Open Code Review, a inteligência
+    artificial que revisa os programas da empresa há dois anos e já achou milhões
+    de defeitos. Duas mil trezentas e trinta e cinco estrelas.
+- etapa: repo
+  repo: google-labs-code/stitch-skills
+  desc: Habilidades do Google para a IA desenhar telas de site e aplicativo pra você.
+  destaque: desenhar telas
+  numero: '2.616'
+  fala: E agora o pódio. Bronze pro Google. Com o Stitch Skills, você descreve a tela
+    de um site ou aplicativo, e a inteligência artificial desenha pra você. Duas mil
+    seiscentas e dezesseis estrelas.
+- etapa: repo
+  repo: kajisho5/ffmpeg-skill
+  desc: 'Você pede e a IA edita seu vídeo no seu computador: corta, legenda, sem nuvem.'
+  destaque: edita seu vídeo
+  numero: '3.169'
+  fala: Em segundo, o ffmpeg skill. Você pede, e a inteligência artificial edita seu
+    vídeo no seu próprio computador. Corta, legenda, ajusta pro celular. Cresceu trinta
+    e cinco por cento. Três mil cento e sessenta e nove estrelas.
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Vasculha Reddit, YouTube, X e TikTok e resume o que as pessoas falam de qualquer
+    assunto.
+  destaque: o que as pessoas falam
+  numero: '5.072'
+  fala: E o primeiro lugar. Last Thirty Days. Você dá um assunto, ele vasculha Reddit,
+    YouTube, X e TikTok e te entrega o que gente de verdade está falando. Cinco mil
+    e setenta e duas estrelas. Feito por uma pessoa só.
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Comenta aqui embaixo. Tá tudo no
+    inema ponto club, e lá você aprende a integrar esses projetos no seu dia a dia,
+    em vez de só copiar. Direto na internet.
+trocas:
+  quinze mil quatrocentas e noventa e oito: '15.498'
+  treze mil: 13 mil
+  Duas mil trezentas e seis: '2.306'
+  Duas mil trezentas e trinta e cinco: '2.335'
+  Duas mil seiscentas e dezesseis: '2.616'
+  trinta e cinco por cento: 35%
+  Três mil cento e sessenta e nove: '3.169'
+  Cinco mil e setenta e duas: '5.072'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Uma pessoa só bateu Google, Meta e Alibaba: IA que lê as redes leva 5.072
+    estrelas'
+  contexto: O Top 5 do GitHub da semana de 28/11/2026, do quinto ao primeiro, explicado
+    sem jargão. O Last30days, que vasculha as redes e resume o que as pessoas falam
+    de qualquer assunto, liderou com 5.072 estrelas, à frente de ffmpeg skill, Google,
+    Alibaba e Meta.
+  telegram: 'O que bombou na semana no GitHub: o Last30days, feito por uma pessoa
+    só, lê Reddit, YouTube, X e TikTok e resume o que as pessoas falam, e levou 5.072
+    estrelas. Google, Meta e Alibaba também entraram no Top 5, e um editor de vídeo
+    comandado por IA cresceu 35%.'

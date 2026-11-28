@@ -1,0 +1,7 @@
+Uma pessoa só bateu Google, Meta e Alibaba: IA que lê as redes leva 5.072 estrelas
+
+#1 mvanhorn/last30days-skill — https://github.com/mvanhorn/last30days-skill
+#2 kajisho5/ffmpeg-skill — https://github.com/kajisho5/ffmpeg-skill
+#3 google-labs-code/stitch-skills — https://github.com/google-labs-code/stitch-skills
+#4 alibaba/open-code-review — https://github.com/alibaba/open-code-review
+#5 meta/astryx — https://github.com/meta/astryx
