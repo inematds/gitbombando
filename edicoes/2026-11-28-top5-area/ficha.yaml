@@ -1,0 +1,91 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: 'VÍDEOS POLÊMICOS: +153 POR DIA'
+  destaque: '+153'
+  objeto: um rolo de filme dourado gigante pegando fogo, com faíscas amarelas e pedaços
+    de fita voando em volta
+  fontes:
+  - nome: github.com/topics
+    trecho: peach-mitao/peach · 15.414 stars · criado em 19/08/2026 · 153 por dia
+abertura:
+  cena: sala de cinema escura à noite, só a luz amarela de uma tela no centro
+partes:
+- etapa: gancho
+  fala: O projeto que mais cresce em desenvolvimento web e apps não é um site nem
+    um aplicativo comum. É um organizador de vídeos polêmico, que ganha cento e cinquenta
+    e três estrelas por dia.
+- etapa: panorama
+  fala: Em desenvolvimento web e apps, os cinco projetos que mais crescem somam quatrocentas
+    e cinquenta e seis estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '456'
+- etapa: repo
+  repo: shaongitbd/doory
+  desc: Alternativa gratuita ao Canva para criar posts, convites e slides no navegador.
+  destaque: gratuita ao Canva
+  numero: '59'
+  fala: Em quinto, o Doory. É uma alternativa gratuita ao Canva. Você cria posts,
+    convites e slides direto no navegador, sem plano pago e sem precisar de conta.
+    Cinquenta e nove estrelas por dia.
+- etapa: repo
+  repo: oil-oil/oil-ui
+  desc: Habilidade que ensina a sua IA a desenhar telas bonitas e comparar estilos.
+  destaque: desenhar telas bonitas
+  numero: '68'
+  fala: 'Número quatro: Oil UI. É uma habilidade que ensina a sua i-á a desenhar telas
+    bonitas. Ela mostra três estilos lado a lado e ajusta olhando o resultado de verdade.
+    Sessenta e oito estrelas por dia.'
+- etapa: repo
+  repo: MengTo/threeui
+  desc: Catálogo gratuito de efeitos 3D e peças animadas para deixar sites incríveis.
+  destaque: efeitos 3D
+  numero: '76'
+  fala: 'E agora o pódio. Bronze pro ThreeUI: um catálogo gratuito de efeitos em três
+    dimensões pra sites, com peças animadas que você vê funcionando antes de usar.
+    Setenta e seis estrelas por dia.'
+- etapa: repo
+  repo: AienTech/dossier
+  desc: Escreve currículo e carta sob medida para cada vaga e acompanha suas candidaturas.
+  destaque: sob medida
+  numero: '100'
+  fala: Prata pro Dossier. Ele lê a vaga de emprego e escreve um currículo e uma carta
+    sob medida, só com fatos do seu perfil. E acompanha cada candidatura até a proposta.
+    Cem estrelas por dia.
+- etapa: repo
+  repo: peach-mitao/peach
+  desc: Organizador de vídeos no seu computador que busca capas e informações sozinho.
+  destaque: busca capas
+  numero: '153'
+  fala: 'E o primeiro lugar é o Peach. Um organizador de vídeos que roda no seu computador
+    e busca capas e informações sozinho. Cento e cinquenta e três estrelas por dia.
+    Isso é polêmico, cuidado: o foco é conteúdo adulto.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  cento e cinquenta e três: '153'
+  Cento e cinquenta e três: '153'
+  quatrocentas e cinquenta e seis: '456'
+  Cinquenta e nove: '59'
+  Sessenta e oito: '68'
+  Setenta e seis: '76'
+  Cem: '100'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Organizador de vídeos polêmico ganha 153 estrelas por dia: Top 5 de dev
+    web e apps'
+  contexto: O Top 5 do GitHub em desenvolvimento web e apps, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação e explicado sem jargão. Lidera o Peach,
+    um organizador de vídeos polêmico, com 153 estrelas por dia.
+  telegram: 'O que mais cresce no GitHub em dev web e apps: o Peach, um organizador
+    de vídeos polêmico, com 153 estrelas por dia. Em segundo, o Dossier, que escreve
+    currículo e carta sob medida para cada vaga. E tem até uma alternativa gratuita
+    ao Canva.'

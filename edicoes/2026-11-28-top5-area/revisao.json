@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB e a manchete certa. Posições, estrelas totais, estrelas por dia e datas de criação dos cinco cartões batem com o top10.json. O avatar aparece em todos os quadros, e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "10.71/17.41: o gráfico 'Crescendo por dia' ocupa só o topo e deixa um grande vazio abaixo das barras; barras e nomes maiores ficariam mais legíveis no celular.",
+  "24.12/30.83: a foto do dono do doory sai quase toda preta; trocar pelo logo do projeto daria mais vida ao cartão #5.",
+  "71.07/77.78: o alerta de polêmica (conteúdo adulto) só aparece na fala; uma tarja vermelha 'POLÊMICO' no cartão do Peach reforçaria o gancho da capa.",
+  "0.05: o gancho é forte pela palavra 'polêmicos', mas a capa não diz o que é o projeto; algo como 'ORGANIZADOR DE VÍDEOS POLÊMICO' daria mais curiosidade concreta.",
+  "84.49: o banner do INEMA.CLUB tem muito texto pequeno e ilegível no celular; uma frase curta e grande funcionaria melhor."
+ ]
+}
