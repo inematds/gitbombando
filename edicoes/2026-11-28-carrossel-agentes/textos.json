@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES QUE DEIXAM PROGRAMAS RÁPIDOS",
+  "destaque": "RÁPIDOS"
+ },
+ "repos": {
+  "EL4CTEO/fast-anything": {
+   "gancho": [
+    "APP LENTO?",
+    "TROQUE SÓ O 5%."
+   ],
+   "o_que_e": "Um programa de terminal que acha as funções mais lentas do seu app e pede ao seu agente de código para reescrevê-las em Rust, uma de cada vez.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha o que pesa",
+     "texto": "Mede o app rodando e lista as funções que mais gastam tempo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Prova que é igual",
+     "texto": "Repete chamadas reais gravadas e confere se o resultado é o mesmo."
+    }
+   ],
+   "fluxo": [
+    "MEDE O APP",
+    "AGENTE REESCREVE",
+    "CONFERE E LIGA"
+   ]
+  },
+  "codepawl/crucible": {
+   "gancho": [
+    "CENAS 3D NA WEB",
+    "FEITAS COM IA?"
+   ],
+   "o_que_e": "Um motor de 3D em tempo real para a web, leve e rápido, que agentes de IA conseguem comandar para montar cenas junto com designers.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "IA faz a parte técnica",
+     "texto": "O agente cuida de geometria, luz, checagens e exportação da cena."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Abre no navegador",
+     "texto": "As cenas rodam ao vivo na web, com limite de tamanho e memória."
+    }
+   ],
+   "fluxo": [
+    "PEDE A CENA",
+    "AGENTE MONTA",
+    "VOCÊ AJUSTA"
+   ]
+  },
+  "miuuyy/Octopus-SI-OS": {
+   "gancho": [
+    "AGENTES QUE",
+    "SE REORGANIZAM?"
+   ],
+   "o_que_e": "Um sistema experimental para agentes de IA trabalharem por longos períodos, criando metas, ferramentas e rotinas que ficam guardadas.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Texto ou voz",
+     "texto": "No app para macOS você conversa por texto ou voz com os agentes."
+    },
+    {
+     "icone": "link",
+     "titulo": "Vários modelos de IA",
+     "texto": "Liga ChatGPT, Claude, Gemini e outros do mesmo jeito."
+    }
+   ],
+   "fluxo": [
+    "DÁ UMA META",
+    "LIBERA TOOLS",
+    "AGENTE EVOLUI"
+   ]
+  },
+  "SAOS-3624/dsh-video-storyboard": {
+   "gancho": [
+    "A IA ASSISTE",
+    "SEU VÍDEO?"
+   ],
+   "o_que_e": "Um complemento que transforma um vídeo em uma única imagem com as cenas e uma lista de falas com horário, para a IA entender o conteúdo.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Vídeo em uma imagem",
+     "texto": "Junta um quadro por cena numa grade só, gastando pouco da IA."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Transcrição local",
+     "texto": "Converte a fala em texto no seu computador, grátis e sem internet."
+    }
+   ],
+   "fluxo": [
+    "MANDA O VÍDEO",
+    "GERA A GRADE",
+    "PERGUNTA À IA"
+   ]
+  },
+  "ruc-datalab/EvoOntology": {
+   "gancho": [
+    "SEUS DADOS",
+    "COM SENTIDO?"
+   ],
+   "o_que_e": "Um complemento que cria um mapa do significado das suas tabelas e arquivos para agentes de IA, e melhora esse mapa conforme o uso.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Lê tabelas e arquivos",
+     "texto": "Monta o mapa direto dos seus dados, tabelas e bancos de dados."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga no Claude Code",
+     "texto": "Funciona como complemento do Claude Code, Codex e outros agentes."
+    }
+   ],
+   "fluxo": [
+    "CONECTA DADOS",
+    "MONTA O MAPA",
+    "MAPA EVOLUI"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos de agentes de IA que mais cresceram no GitHub esta semana vão de apps mais rápidos a IA que assiste vídeo. Passe o carrossel para ver o que cada um faz. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os cinco repositórios de agentes de IA que mais crescem no GitHub. Confira o que cada um faz e como se usa. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

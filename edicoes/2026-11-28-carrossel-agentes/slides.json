@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "28/11/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+744",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES QUE DEIXAM PROGRAMAS RÁPIDOS",
+  "destaque": "RÁPIDOS",
+  "fundo": [
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "EL4CTEO/fast-anything",
+   "repo": "fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "gancho": [
+    "APP LENTO?",
+    "TROQUE SÓ O 5%."
+   ],
+   "o_que_e": "Um programa de terminal que acha as funções mais lentas do seu app e pede ao seu agente de código para reescrevê-las em Rust, uma de cada vez.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha o que pesa",
+     "texto": "Mede o app rodando e lista as funções que mais gastam tempo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Prova que é igual",
+     "texto": "Repete chamadas reais gravadas e confere se o resultado é o mesmo."
+    }
+   ],
+   "fluxo": [
+    "MEDE O APP",
+    "AGENTE REESCREVE",
+    "CONFERE E LIGA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+667",
+   "stat_rotulo": "por dia",
+   "total": "4.594",
+   "info2": "Rust · criado há 7 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "codepawl/crucible",
+   "repo": "crucible",
+   "url": "https://github.com/codepawl/crucible",
+   "gancho": [
+    "CENAS 3D NA WEB",
+    "FEITAS COM IA?"
+   ],
+   "o_que_e": "Um motor de 3D em tempo real para a web, leve e rápido, que agentes de IA conseguem comandar para montar cenas junto com designers.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "IA faz a parte técnica",
+     "texto": "O agente cuida de geometria, luz, checagens e exportação da cena."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Abre no navegador",
+     "texto": "As cenas rodam ao vivo na web, com limite de tamanho e memória."
+    }
+   ],
+   "fluxo": [
+    "PEDE A CENA",
+    "AGENTE MONTA",
+    "VOCÊ AJUSTA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+21",
+   "stat_rotulo": "por dia",
+   "total": "1.057",
+   "info2": "JavaScript · criado há 51 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "miuuyy/Octopus-SI-OS",
+   "repo": "Octopus-SI-OS",
+   "url": "https://github.com/miuuyy/Octopus-SI-OS",
+   "gancho": [
+    "AGENTES QUE",
+    "SE REORGANIZAM?"
+   ],
+   "o_que_e": "Um sistema experimental para agentes de IA trabalharem por longos períodos, criando metas, ferramentas e rotinas que ficam guardadas.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Texto ou voz",
+     "texto": "No app para macOS você conversa por texto ou voz com os agentes."
+    },
+    {
+     "icone": "link",
+     "titulo": "Vários modelos de IA",
+     "texto": "Liga ChatGPT, Claude, Gemini e outros do mesmo jeito."
+    }
+   ],
+   "fluxo": [
+    "DÁ UMA META",
+    "LIBERA TOOLS",
+    "AGENTE EVOLUI"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+19",
+   "stat_rotulo": "por dia",
+   "total": "934",
+   "info2": "Rust · criado há 50 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "SAOS-3624/dsh-video-storyboard",
+   "repo": "dsh-video-storyboard",
+   "url": "https://github.com/SAOS-3624/dsh-video-storyboard",
+   "gancho": [
+    "A IA ASSISTE",
+    "SEU VÍDEO?"
+   ],
+   "o_que_e": "Um complemento que transforma um vídeo em uma única imagem com as cenas e uma lista de falas com horário, para a IA entender o conteúdo.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Vídeo em uma imagem",
+     "texto": "Junta um quadro por cena numa grade só, gastando pouco da IA."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Transcrição local",
+     "texto": "Converte a fala em texto no seu computador, grátis e sem internet."
+    }
+   ],
+   "fluxo": [
+    "MANDA O VÍDEO",
+    "GERA A GRADE",
+    "PERGUNTA À IA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+19",
+   "stat_rotulo": "por dia",
+   "total": "609",
+   "info2": "JavaScript · criado há 33 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "ruc-datalab/EvoOntology",
+   "repo": "EvoOntology",
+   "url": "https://github.com/ruc-datalab/EvoOntology",
+   "gancho": [
+    "SEUS DADOS",
+    "COM SENTIDO?"
+   ],
+   "o_que_e": "Um complemento que cria um mapa do significado das suas tabelas e arquivos para agentes de IA, e melhora esse mapa conforme o uso.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Lê tabelas e arquivos",
+     "texto": "Monta o mapa direto dos seus dados, tabelas e bancos de dados."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga no Claude Code",
+     "texto": "Funciona como complemento do Claude Code, Codex e outros agentes."
+    }
+   ],
+   "fluxo": [
+    "CONECTA DADOS",
+    "MONTA O MAPA",
+    "MAPA EVOLUI"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+18",
+   "stat_rotulo": "por dia",
+   "total": "1.358",
+   "info2": "Python · criado há 74 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

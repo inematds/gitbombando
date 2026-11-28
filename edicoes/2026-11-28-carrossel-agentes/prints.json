@@ -1,0 +1,46 @@
+{
+ "EL4CTEO/fast-anything": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/EL4CTEO/fast-anything",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "codepawl/crucible": {
+  "fonte": "readme",
+  "url": "https://crucible.codepawl.com/brand/crucible-lockup-dark.png",
+  "tam": [
+   1400,
+   467
+  ],
+  "existente": true
+ },
+ "miuuyy/Octopus-SI-OS": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/miuuyy/Octopus-SI-OS/main/assets/octopus-os.gif",
+  "tam": [
+   960,
+   540
+  ],
+  "existente": true
+ },
+ "SAOS-3624/dsh-video-storyboard": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/SAOS-3624/dsh-video-storyboard",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "ruc-datalab/EvoOntology": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/e15f4acd-7161-4ae1-ba41-f2f3ea05488b",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ }
+}
