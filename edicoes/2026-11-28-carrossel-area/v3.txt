@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub · desenvolvimento web e apps · 28/11/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives9 item 4063
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: No dossier, o cartão do GitHub arredonda para 6k estrelas enquanto o rodapé mostra 5.535. Vale preferir print do README ou do app quando o cartão automático arredonda o número de estrelas, para não parecer contradição. No fecho, dá para ocupar o espaço vazio do meio com uma frase de cada projeto.

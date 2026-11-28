@@ -1,0 +1,42 @@
+{
+ "peach-mitao/peach": {
+  "fonte": "readme",
+  "url": "https://peach.video/assets/screenshots/home-wide-20261118-2-en-1280.webp",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "AienTech/dossier": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/AienTech/dossier",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "MengTo/threeui": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/MengTo/threeui/main/assets/preview.jpg",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "oil-oil/oil-ui": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/oil-oil/oil-ui/main/assets/readme/hero.en.webp",
+  "tam": [
+   1400,
+   607
+  ]
+ },
+ "shaongitbd/doory": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/shaongitbd/doory",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

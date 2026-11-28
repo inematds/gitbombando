@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · DEV WEB E APPS",
+ "conta": "@inema.tech",
+ "data_br": "28/11/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DEV WEB E APPS",
+  "numero": "+456",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "VÍDEO, CURRÍCULO E DESIGN ABERTOS",
+  "destaque": "ABERTOS",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/2.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "peach-mitao/peach",
+   "repo": "peach",
+   "url": "https://github.com/peach-mitao/peach",
+   "gancho": [
+    "SUA VIDEOTECA",
+    "ORGANIZADA SOZINHA?"
+   ],
+   "o_que_e": "Um gerenciador de vídeos que roda no seu computador, preenche títulos, elenco e capas sozinho e toca tudo num player próprio.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Capas e títulos sozinhos",
+     "texto": "Reconhece o vídeo e busca título, elenco, estúdio e capa em várias fontes."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Disco, rede e nuvem",
+     "texto": "Junta pastas locais, rede SMB e nuvem montada numa biblioteca só."
+    }
+   ],
+   "fluxo": [
+    "APONTA A PASTA",
+    "ELE IDENTIFICA",
+    "ASSISTE E SEGUE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+153",
+   "stat_rotulo": "por dia",
+   "total": "15.414",
+   "info2": "Python · criado há 101 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "AienTech/dossier",
+   "repo": "dossier",
+   "url": "https://github.com/AienTech/dossier",
+   "gancho": [
+    "UM CURRÍCULO",
+    "PARA CADA VAGA."
+   ],
+   "o_que_e": "Um app que guarda sua carreira num perfil e, para cada vaga, escreve currículo e carta de apresentação sob medida com IA.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Seus dados com você",
+     "texto": "Roda no seu servidor e aceita um modelo de IA local, como o Ollama."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Vagas acompanhadas",
+     "texto": "Segue cada candidatura do rascunho até a proposta e baixa tudo em PDF."
+    }
+   ],
+   "fluxo": [
+    "PREENCHE PERFIL",
+    "COLA A VAGA",
+    "BAIXA O PDF"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+100",
+   "stat_rotulo": "por dia",
+   "total": "5.535",
+   "info2": "TypeScript · criado há 56 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "MengTo/threeui",
+   "repo": "threeui",
+   "url": "https://github.com/MengTo/threeui",
+   "gancho": [
+    "EFEITOS 3D",
+    "PRONTOS PRO SITE."
+   ],
+   "o_que_e": "Um catálogo gratuito de componentes visuais em 3D para sites, que você testa ao vivo no navegador e copia o código-fonte.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Teste antes de usar",
+     "texto": "Cada componente roda ao vivo, com controles e variações para ajustar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código aberto e grátis",
+     "texto": "Versão sem login, com o código de todos os componentes da comunidade."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE EFEITO",
+    "AJUSTA AO VIVO",
+    "COPIA O CÓDIGO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+76",
+   "stat_rotulo": "por dia",
+   "total": "7.519",
+   "info2": "HTML · criado há 99 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "oil-oil/oil-ui",
+   "repo": "oil-ui",
+   "url": "https://github.com/oil-oil/oil-ui",
+   "gancho": [
+    "SUA IA DESENHANDO",
+    "TELAS BONITAS."
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de programação como Claude Code e Cursor que ajuda a IA a criar o visual de sites e apps.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Três estilos lado a lado",
+     "texto": "Quando você pede, a IA cria 3 direções visuais diferentes para comparar."
+    },
+    {
+     "icone": "image",
+     "titulo": "Ajuste com print real",
+     "texto": "Refina o design olhando capturas de tela reais tiradas no navegador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A SKILL",
+    "PEDE A TELA",
+    "IA REFINA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+68",
+   "stat_rotulo": "por dia",
+   "total": "4.054",
+   "info2": "Python · criado há 59 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "shaongitbd/doory",
+   "repo": "doory",
+   "url": "https://github.com/shaongitbd/doory",
+   "gancho": [
+    "UM CANVA",
+    "GRÁTIS E SEU."
+   ],
+   "o_que_e": "Um editor de design no navegador, alternativa aberta ao Canva, para posts, stories, slides e convites, sem plano pago.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Exporta até vídeo",
+     "texto": "Salva em PNG, JPG, SVG, PDF, MP4 ou GIF, com animações e música."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Sem conta nem plano pago",
+     "texto": "Começa sem cadastro e pode rodar no seu próprio servidor com Docker."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE MODELO",
+    "EDITA TUDO",
+    "EXPORTA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+59",
+   "stat_rotulo": "por dia",
+   "total": "2.937",
+   "info2": "TypeScript · criado há 49 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

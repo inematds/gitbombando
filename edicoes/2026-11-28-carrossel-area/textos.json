@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "VÍDEO, CURRÍCULO E DESIGN ABERTOS",
+  "destaque": "ABERTOS"
+ },
+ "repos": {
+  "peach-mitao/peach": {
+   "gancho": [
+    "SUA VIDEOTECA",
+    "ORGANIZADA SOZINHA?"
+   ],
+   "o_que_e": "Um gerenciador de vídeos que roda no seu computador, preenche títulos, elenco e capas sozinho e toca tudo num player próprio.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Capas e títulos sozinhos",
+     "texto": "Reconhece o vídeo e busca título, elenco, estúdio e capa em várias fontes."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Disco, rede e nuvem",
+     "texto": "Junta pastas locais, rede SMB e nuvem montada numa biblioteca só."
+    }
+   ],
+   "fluxo": [
+    "APONTA A PASTA",
+    "ELE IDENTIFICA",
+    "ASSISTE E SEGUE"
+   ]
+  },
+  "AienTech/dossier": {
+   "gancho": [
+    "UM CURRÍCULO",
+    "PARA CADA VAGA."
+   ],
+   "o_que_e": "Um app que guarda sua carreira num perfil e, para cada vaga, escreve currículo e carta de apresentação sob medida com IA.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Seus dados com você",
+     "texto": "Roda no seu servidor e aceita um modelo de IA local, como o Ollama."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Vagas acompanhadas",
+     "texto": "Segue cada candidatura do rascunho até a proposta e baixa tudo em PDF."
+    }
+   ],
+   "fluxo": [
+    "PREENCHE PERFIL",
+    "COLA A VAGA",
+    "BAIXA O PDF"
+   ]
+  },
+  "MengTo/threeui": {
+   "gancho": [
+    "EFEITOS 3D",
+    "PRONTOS PRO SITE."
+   ],
+   "o_que_e": "Um catálogo gratuito de componentes visuais em 3D para sites, que você testa ao vivo no navegador e copia o código-fonte.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Teste antes de usar",
+     "texto": "Cada componente roda ao vivo, com controles e variações para ajustar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código aberto e grátis",
+     "texto": "Versão sem login, com o código de todos os componentes da comunidade."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE EFEITO",
+    "AJUSTA AO VIVO",
+    "COPIA O CÓDIGO"
+   ]
+  },
+  "oil-oil/oil-ui": {
+   "gancho": [
+    "SUA IA DESENHANDO",
+    "TELAS BONITAS."
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de programação como Claude Code e Cursor que ajuda a IA a criar o visual de sites e apps.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Três estilos lado a lado",
+     "texto": "Quando você pede, a IA cria 3 direções visuais diferentes para comparar."
+    },
+    {
+     "icone": "image",
+     "titulo": "Ajuste com print real",
+     "texto": "Refina o design olhando capturas de tela reais tiradas no navegador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A SKILL",
+    "PEDE A TELA",
+    "IA REFINA"
+   ]
+  },
+  "shaongitbd/doory": {
+   "gancho": [
+    "UM CANVA",
+    "GRÁTIS E SEU."
+   ],
+   "o_que_e": "Um editor de design no navegador, alternativa aberta ao Canva, para posts, stories, slides e convites, sem plano pago.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Exporta até vídeo",
+     "texto": "Salva em PNG, JPG, SVG, PDF, MP4 ou GIF, com animações e música."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Sem conta nem plano pago",
+     "texto": "Começa sem cadastro e pode rodar no seu próprio servidor com Docker."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE MODELO",
+    "EDITA TUDO",
+    "EXPORTA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 5 repositórios que mais crescem no GitHub em desenvolvimento web e apps trazem currículo sob medida com IA, um Canva aberto e efeitos 3D prontos para sites. Passe o carrossel para ver cada um. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios que mais crescem no GitHub em desenvolvimento web e apps. Dá uma olhada e escolha qual testar primeiro. No inema.club está tudo, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
