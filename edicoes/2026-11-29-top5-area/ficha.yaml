@@ -1,0 +1,95 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: 'IA GIGANTE SEM PLACA: +152/DIA'
+  destaque: +152/DIA
+  objeto: um processador dourado gigante rachando e soltando faíscas, com raios de
+    luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: opensetlabs/openset-llm · 2.420 stars · criado em 13/11/2026 · 152 por
+      dia
+abertura:
+  cena: escritório escuro à noite, só a luz amarela de um computador comum no centro
+partes:
+- etapa: gancho
+  fala: Uma inteligência artificial gigante rodando sem placa de vídeo, num computador
+    comum com oito gigas de memória. Esse projeto ganha cento e cinquenta e duas estrelas
+    por dia.
+- etapa: panorama
+  fala: Em i-á rodando no seu computador, os cinco projetos que mais crescem somam
+    quatrocentas e dezenove estrelas por dia desde que nasceram. Vou do quinto ao
+    primeiro.
+  numero: '419'
+- etapa: repo
+  repo: simplexai-labs/PolyStrata
+  desc: Roda modelos de IA grandes no seu próprio PC, sem mandar nada pra fora.
+  destaque: no seu próprio PC
+  numero: '32'
+  fala: Em quinto, o PolyStrata. Ele roda modelos de i-á grandes no seu próprio computador,
+    daqueles que normalmente pedem um servidor. Conversa, escreve código, e nada sai
+    da sua máquina. Trinta e duas estrelas por dia.
+- etapa: repo
+  repo: Renakoni/Voicebox
+  desc: App de Android que lê textos em voz alta sem internet e clona vozes.
+  destaque: clona vozes
+  numero: '33'
+  fala: 'Número quatro: Voicebox. Um aplicativo de celular Android que transforma
+    texto em voz sem internet. E clona uma voz com uns poucos segundos de áudio. Isso
+    é polêmico, cuidado: use só com a sua voz ou com permissão. Trinta e três estrelas
+    por dia.'
+- etapa: repo
+  repo: w01fb0ss/PiBot
+  desc: Equipe de assistentes de IA no seu computador que pede aprovação antes de
+    agir.
+  destaque: pede aprovação
+  numero: '89'
+  fala: 'E agora o pódio. Bronze pro PiBot: uma equipe de assistentes de i-á no seu
+    computador. Eles planejam, mexem em arquivos e navegam na internet, mas cada passo
+    arriscado espera a sua aprovação. Oitenta e nove estrelas por dia.'
+- etapa: repo
+  repo: sous-labs/songe
+  desc: Treina a IA do seu computador com as suas correções enquanto ele está parado.
+  destaque: suas correções
+  numero: '113'
+  fala: Prata pro Songe. Ele treina a i-á que você já usa em casa, aprendendo com
+    as suas correções enquanto o computador está parado. E a versão nova só entra
+    se for melhor. Cento e treze estrelas por dia.
+- etapa: repo
+  repo: opensetlabs/openset-llm
+  desc: Roda uma IA enorme só no processador, sem placa de vídeo e com 8 GB de memória.
+  destaque: sem placa de vídeo
+  numero: '152'
+  fala: E o primeiro lugar é o Openset. Uma i-á enorme rodando só no processador,
+    sem placa de vídeo, com oito gigas de memória. Até quatro vezes mais rápido que
+    o concorrente testado. Cento e cinquenta e duas estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  cento e cinquenta e duas: '152'
+  Cento e cinquenta e duas: '152'
+  quatrocentas e dezenove: '419'
+  Trinta e duas: '32'
+  Trinta e três: '33'
+  Oitenta e nove: '89'
+  Cento e treze: '113'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'IA gigante sem placa de vídeo ganha 152 estrelas por dia: Top 5 de IA no
+    seu PC'
+  contexto: O Top 5 do GitHub em IA rodando no seu computador, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação e explicado sem jargão. Lidera o openset-llm,
+    que roda uma IA enorme só no processador, com 152 estrelas por dia.
+  telegram: 'O que mais cresce no GitHub em IA no seu PC: o openset-llm, que roda
+    uma IA enorme sem placa de vídeo, com 152 estrelas por dia. Em segundo, o Songe,
+    que treina a sua IA com as suas correções. E tem até app que clona voz no celular
+    sem internet.'

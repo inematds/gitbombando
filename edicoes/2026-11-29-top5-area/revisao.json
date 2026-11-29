@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz TOP 5 DO GITHUB grande, coerente com os 5 projetos do top10.json, e a manchete 'IA GIGANTE SEM PLACA: +152/DIA' confere com a ficha; os números de posição, estrelas e a pílula 🔥 batem em todos os cartões, o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "11.02–18.03s: o gráfico do panorama ocupa só o topo e deixa um vazio grande antes do painel de baixo; ampliar as barras e os nomes ajudaria a leitura no celular.",
+  "32.07–39.08s: o cartão do Voicebox não tem nenhum alerta visual de polêmica (o aviso está só na fala); uma tag vermelha 'polêmico: use com permissão' reforçaria o cuidado.",
+  "Rodapés (todos os quadros): a linha de fonte 'estrelas por dia desde a criação' é minúscula e ilegível em 9:16; aumentar ou remover.",
+  "88.2s: a caixa vermelha aparece sem a pílula inema.club, que só entra depois; fazer as duas entrarem juntas deixaria o fecho mais firme.",
+  "IMPACTO 8: o gancho do processador rachando com '+152/DIA' para o feed; um contraste numérico explícito na capa (ex.: '27B em 8 GB') deixaria a promessa ainda mais concreta."
+ ]
+}

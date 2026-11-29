@@ -1,0 +1,7 @@
+IA gigante sem placa de vídeo ganha 152 estrelas por dia: Top 5 de IA no seu PC
+
+#1 opensetlabs/openset-llm — https://github.com/opensetlabs/openset-llm
+#2 sous-labs/songe — https://github.com/sous-labs/songe
+#3 w01fb0ss/PiBot — https://github.com/w01fb0ss/PiBot
+#4 Renakoni/Voicebox — https://github.com/Renakoni/Voicebox
+#5 simplexai-labs/PolyStrata — https://github.com/simplexai-labs/PolyStrata
