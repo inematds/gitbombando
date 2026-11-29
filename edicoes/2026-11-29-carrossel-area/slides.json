@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · IA NO SEU PC",
+ "conta": "@inema.tech",
+ "data_br": "29/11/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "IA NO SEU PC",
+  "numero": "+419",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "IA RODANDO SEM PLACA DE VÍDEO",
+  "destaque": "SEM",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/5.png",
+   "prints/3.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "opensetlabs/openset-llm",
+   "repo": "openset-llm",
+   "url": "https://github.com/opensetlabs/openset-llm",
+   "gancho": [
+    "IA GRANDE NO PC",
+    "SEM PLACA DE VÍDEO"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA grandes só no processador do seu computador, com 8 GB de memória e uma página de conversa.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Só o processador",
+     "texto": "Roda sem placa de vídeo, em máquinas com 8 GB de memória RAM."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Um comando instala",
+     "texto": "Baixa o motor pronto e o modelo, sem compilar nada, e abre o chat."
+    }
+   ],
+   "fluxo": [
+    "RODA O COMANDO",
+    "BAIXA O MODELO",
+    "ABRE O CHAT"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+152",
+   "stat_rotulo": "por dia",
+   "total": "2.420",
+   "info2": "Python · criado há 16 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "sous-labs/songe",
+   "repo": "songe",
+   "url": "https://github.com/sous-labs/songe",
+   "gancho": [
+    "SUA IA APRENDE",
+    "ENQUANTO VOCÊ SAI"
+   ],
+   "o_que_e": "Um programa que aprende com suas correções e treina o seu modelo de IA local enquanto o computador está parado.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende com você",
+     "texto": "Suas correções e preferências viram lições para o seu próprio modelo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Seguro e privado",
+     "texto": "Sem conta e sem nuvem; só troca de versão se a nova for melhor."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ TRABALHA",
+    "ELE ANOTA",
+    "TREINA PARADO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+113",
+   "stat_rotulo": "por dia",
+   "total": "1.026",
+   "info2": "Python · criado há 9 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "w01fb0ss/PiBot",
+   "repo": "PiBot",
+   "url": "https://github.com/w01fb0ss/PiBot",
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo de código aberto em que vários robôs de IA conversam em grupo e fazem tarefas no seu computador, pedindo sua aprovação.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Robôs em grupo",
+     "texto": "Eles planejam, editam arquivos, navegam e passam tarefas entre si."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Você aprova",
+     "texto": "Todo passo arriscado espera seu sinal; arquivos e memória ficam locais."
+    }
+   ],
+   "fluxo": [
+    "CRIA O GRUPO",
+    "PEDE A TAREFA",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+89",
+   "stat_rotulo": "por dia",
+   "total": "734",
+   "info2": "TypeScript · criado há 8 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Renakoni/Voicebox",
+   "repo": "Voicebox",
+   "url": "https://github.com/Renakoni/Voicebox",
+   "gancho": [
+    "CLONAR UMA VOZ",
+    "NO CELULAR?"
+   ],
+   "o_que_e": "Um aplicativo de Android que transforma texto em fala e clona vozes com modelos de IA abertos, tudo offline no celular.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Clone em 5 segundos",
+     "texto": "Basta cerca de 5 segundos de áudio e a transcrição para clonar a voz."
+    },
+    {
+     "icone": "download",
+     "titulo": "Sem internet",
+     "texto": "Roda no próprio celular, sem nuvem, e funciona melhor em Snapdragon."
+    }
+   ],
+   "fluxo": [
+    "GRAVA 5 SEGUNDOS",
+    "ESCREVE O TEXTO",
+    "OUVE A VOZ"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+33",
+   "stat_rotulo": "por dia",
+   "total": "499",
+   "info2": "Kotlin · criado há 15 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "simplexai-labs/PolyStrata",
+   "repo": "PolyStrata",
+   "url": "https://github.com/simplexai-labs/PolyStrata",
+   "gancho": [
+    "MODELOS DE SERVIDOR",
+    "NO PC DE CASA"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA grandes, que normalmente pedem servidor, num PC comum, para conversar e escrever código.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Quatorze modelos",
+     "texto": "Qwen, Gemma, DeepSeek, GLM e outros, em placas NVIDIA ou AMD."
+    },
+    {
+     "icone": "code",
+     "titulo": "Liga no Claude Code",
+     "texto": "Instala com um clique no Windows ou Linux e conversa com seus apps."
+    }
+   ],
+   "fluxo": [
+    "INSTALA FÁCIL",
+    "ESCOLHE O MODELO",
+    "USA NO PC"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+32",
+   "stat_rotulo": "por dia",
+   "total": "1.708",
+   "info2": "C++ · criado há 54 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

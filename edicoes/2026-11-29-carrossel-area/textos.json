@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO SEM PLACA DE VÍDEO",
+  "destaque": "SEM"
+ },
+ "repos": {
+  "opensetlabs/openset-llm": {
+   "gancho": [
+    "IA GRANDE NO PC",
+    "SEM PLACA DE VÍDEO"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA grandes só no processador do seu computador, com 8 GB de memória e uma página de conversa.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Só o processador",
+     "texto": "Roda sem placa de vídeo, em máquinas com 8 GB de memória RAM."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Um comando instala",
+     "texto": "Baixa o motor pronto e o modelo, sem compilar nada, e abre o chat."
+    }
+   ],
+   "fluxo": [
+    "RODA O COMANDO",
+    "BAIXA O MODELO",
+    "ABRE O CHAT"
+   ]
+  },
+  "sous-labs/songe": {
+   "gancho": [
+    "SUA IA APRENDE",
+    "ENQUANTO VOCÊ SAI"
+   ],
+   "o_que_e": "Um programa que aprende com suas correções e treina o seu modelo de IA local enquanto o computador está parado.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende com você",
+     "texto": "Suas correções e preferências viram lições para o seu próprio modelo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Seguro e privado",
+     "texto": "Sem conta e sem nuvem; só troca de versão se a nova for melhor."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ TRABALHA",
+    "ELE ANOTA",
+    "TREINA PARADO"
+   ]
+  },
+  "w01fb0ss/PiBot": {
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo de código aberto em que vários robôs de IA conversam em grupo e fazem tarefas no seu computador, pedindo sua aprovação.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Robôs em grupo",
+     "texto": "Eles planejam, editam arquivos, navegam e passam tarefas entre si."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Você aprova",
+     "texto": "Todo passo arriscado espera seu sinal; arquivos e memória ficam locais."
+    }
+   ],
+   "fluxo": [
+    "CRIA O GRUPO",
+    "PEDE A TAREFA",
+    "VOCÊ APROVA"
+   ]
+  },
+  "Renakoni/Voicebox": {
+   "gancho": [
+    "CLONAR UMA VOZ",
+    "NO CELULAR?"
+   ],
+   "o_que_e": "Um aplicativo de Android que transforma texto em fala e clona vozes com modelos de IA abertos, tudo offline no celular.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Clone em 5 segundos",
+     "texto": "Basta cerca de 5 segundos de áudio e a transcrição para clonar a voz."
+    },
+    {
+     "icone": "download",
+     "titulo": "Sem internet",
+     "texto": "Roda no próprio celular, sem nuvem, e funciona melhor em Snapdragon."
+    }
+   ],
+   "fluxo": [
+    "GRAVA 5 SEGUNDOS",
+    "ESCREVE O TEXTO",
+    "OUVE A VOZ"
+   ]
+  },
+  "simplexai-labs/PolyStrata": {
+   "gancho": [
+    "MODELOS DE SERVIDOR",
+    "NO PC DE CASA"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA grandes, que normalmente pedem servidor, num PC comum, para conversar e escrever código.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Quatorze modelos",
+     "texto": "Qwen, Gemma, DeepSeek, GLM e outros, em placas NVIDIA ou AMD."
+    },
+    {
+     "icone": "code",
+     "titulo": "Liga no Claude Code",
+     "texto": "Instala com um clique no Windows ou Linux e conversa com seus apps."
+    }
+   ],
+   "fluxo": [
+    "INSTALA FÁCIL",
+    "ESCOLHE O MODELO",
+    "USA NO PC"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos que mais crescem no GitHub para rodar IA no seu próprio computador, sem depender da nuvem. Passa o carrossel e veja qual serve para você.",
+ "telegram": "Saiu o carrossel com os projetos que mais crescem para rodar IA no seu computador. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

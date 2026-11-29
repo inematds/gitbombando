@@ -1,0 +1,42 @@
+{
+ "opensetlabs/openset-llm": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/opensetlabs/openset-llm/main/docs/race.gif",
+  "tam": [
+   820,
+   461
+  ]
+ },
+ "sous-labs/songe": {
+  "fonte": "readme",
+  "url": "https://souslabs.ai/assets/songe-banner-v1.gif",
+  "tam": [
+   960,
+   480
+  ]
+ },
+ "w01fb0ss/PiBot": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/w01fb0ss/PiBot",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Renakoni/Voicebox": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Renakoni/Voicebox",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "simplexai-labs/PolyStrata": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/simplexai-labs/PolyStrata/main/docs/media/claude-code-demo.gif",
+  "tam": [
+   960,
+   572
+  ]
+ }
+}
