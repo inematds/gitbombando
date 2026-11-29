@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "29/11/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+14.854",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "AGENTES DE IA GANHAM HABILIDADES",
+  "destaque": "HABILIDADES",
+  "fundo": [
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mvanhorn/last30days-skill",
+   "repo": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "gancho": [
+    "PESQUISA EM REDES",
+    "COM RESUMO PRONTO?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que pesquisa qualquer tema no Reddit, X, YouTube e na web e entrega um resumo baseado no que encontrou.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Várias fontes juntas",
+     "texto": "Reddit, X, YouTube, TikTok, Hacker News, Polymarket e mais."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configurar",
+     "texto": "Reddit, Hacker News e GitHub já funcionam assim que você instala."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+5.043",
+   "stat_rotulo": "na semana",
+   "total": "77.089",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "kajisho5/ffmpeg-skill",
+   "repo": "ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "gancho": [
+    "SUA IA EDITA",
+    "SEUS VÍDEOS."
+   ],
+   "o_que_e": "Um editor de vídeo local para agentes de programação como Claude Code e Cursor: você pede o corte, a legenda ou o formato e a IA faz.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Tudo no seu computador",
+     "texto": "Roda na sua máquina, sem nuvem e sem chave de acesso a serviços."
+    },
+    {
+     "icone": "video",
+     "titulo": "Legenda e formato",
+     "texto": "Faz legendas, corta silêncios, ajusta volume e reenquadra para vertical."
+    }
+   ],
+   "fluxo": [
+    "PEDE A EDIÇÃO",
+    "A IA EDITA",
+    "CONFERE O VÍDEO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+3.065",
+   "stat_rotulo": "na semana",
+   "total": "12.450",
+   "info2": "Python · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "google-labs-code/stitch-skills",
+   "repo": "stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "gancho": [
+    "DESIGN COM IA",
+    "DO GOOGLE STITCH."
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google para agentes de IA como Claude Code e Cursor trabalharem com o Google Stitch, uma ferramenta de design.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Três pacotes",
+     "texto": "Design, construção de componentes e utilitários, instalados à parte."
+    },
+    {
+     "icone": "link",
+     "titulo": "Padrão aberto",
+     "texto": "Segue o padrão Agent Skills e funciona com Codex, Cursor e Claude Code."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "PEDE O DESIGN",
+    "A IA MONTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+2.587",
+   "stat_rotulo": "na semana",
+   "total": "14.034",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "alibaba/open-code-review",
+   "repo": "open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "gancho": [
+    "REVISÃO DE CÓDIGO",
+    "FEITA PELA IA."
+   ],
+   "o_que_e": "Um programa de terminal da Alibaba que usa um modelo de IA para revisar mudanças no código e comentar os problemas linha por linha.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Acha falhas comuns",
+     "texto": "Aponta falhas de segurança e erros comuns em várias linguagens."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Testado em escala",
+     "texto": "Atendeu dezenas de milhares de programadores dentro da Alibaba."
+    }
+   ],
+   "fluxo": [
+    "MUDA O CÓDIGO",
+    "A IA REVISA",
+    "VÊ COMENTÁRIOS"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+2.117",
+   "stat_rotulo": "na semana",
+   "total": "57.143",
+   "info2": "Go · desde 05/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "meta/astryx",
+   "repo": "astryx",
+   "url": "https://github.com/meta/astryx",
+   "gancho": [
+    "TELAS PRONTAS",
+    "PARA SUA IA?"
+   ],
+   "o_que_e": "Um sistema de design aberto da Meta, com peças prontas de interface para pessoas e assistentes de IA montarem aplicativos.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 150 peças",
+     "texto": "Componentes acessíveis, temas de marca, modo escuro e modelos prontos."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Usado na Meta",
+     "texto": "Cresceu por oito anos dentro da Meta e roda em mais de 13 mil apps."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "AJUSTA O TEMA",
+    "APP PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+2.042",
+   "stat_rotulo": "na semana",
+   "total": "33.772",
+   "info2": "TypeScript · desde 01/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
