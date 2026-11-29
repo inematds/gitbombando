@@ -1,0 +1,7 @@
+4 projetos empatados em 16 estrelas por dia: o Lody leva o Top 5 dos agentes de IA
+
+#1 LodyAI/Lody — https://github.com/LodyAI/Lody
+#2 ant-research/AntOmniEvo — https://github.com/ant-research/AntOmniEvo
+#3 pullboard-dev/pullboard — https://github.com/pullboard-dev/pullboard
+#4 uclanlp/OpenVLHarness — https://github.com/uclanlp/OpenVLHarness
+#5 dagoSte/squadra — https://github.com/dagoSte/squadra

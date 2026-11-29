@@ -1,0 +1,90 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: '4 EMPATADOS: 16 ESTRELAS POR DIA'
+  destaque: '16'
+  objeto: quatro troféus dourados rachando lado a lado, com faíscas amarelas e estilhaços
+    voando entre eles
+  fontes:
+  - nome: github.com/topics
+    trecho: LodyAI/Lody, ant-research/AntOmniEvo, pullboard-dev/pullboard, uclanlp/OpenVLHarness
+      · 16 stars/day
+abertura:
+  cena: sala escura de servidores de madrugada, só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Quatro projetos de agentes de i-á estão empatados, cravados em dezesseis estrelas
+    por dia. O desempate foi no detalhe.
+- etapa: panorama
+  fala: Esse é o Top cinco dos sistemas de agentes de inteligência artificial que
+    mais crescem no GitHub. Juntos, somam setenta e nove estrelas por dia desde a
+    criação. Vou do quinto ao primeiro.
+  numero: '79'
+- etapa: repo
+  repo: dagoSte/squadra
+  desc: 'Junta vários assistentes de programação num time: um coordena, outro revisa.'
+  destaque: num time
+  numero: '15'
+  fala: Abrindo a lista, o Squadra. Ele junta vários assistentes de programação, como
+    Claude e Cursor, num time só. Um coordena, outros constroem, e um terceiro revisa
+    o trabalho. São quinze estrelas por dia.
+- etapa: repo
+  repo: uclanlp/OpenVLHarness
+  desc: 'Dá olhos e ferramentas pra IA: ela analisa imagens e lembra de tudo na tarefa.'
+  destaque: lembra de tudo
+  numero: '16'
+  fala: 'Em quarto, o OpenVLHarness, da Universidade da Califórnia. Ele dá olhos e
+    ferramentas pra i-á: ela recorta, mede e pesquisa imagens, e lembra de tudo durante
+    a tarefa. São dezesseis estrelas por dia.'
+- etapa: repo
+  repo: pullboard-dev/pullboard
+  desc: Você descreve o produto, vai embora, e dezenas de agentes constroem sozinhos.
+  destaque: constroem sozinhos
+  numero: '16'
+  fala: 'E agora o pódio. Em terceiro, o Pullboard. A promessa assusta: você descreve
+    o produto, vai embora, e dezenas de agentes constroem sozinhos. Um segundo agente
+    confere cada mudança. Também dezesseis estrelas por dia.'
+- etapa: repo
+  repo: ant-research/AntOmniEvo
+  desc: Uma equipe de agentes que nunca dorme e melhora seu sistema sozinha.
+  destaque: nunca dorme
+  fala: 'Número dois, o AntOmniEvo, da área de pesquisa do Ant Group, a gigante chinesa
+    por trás do Alipay. É como uma equipe que nunca dorme: os agentes testam, erram
+    e reescrevem o sistema até ele melhorar sozinho.'
+- etapa: repo
+  repo: LodyAI/Lody
+  desc: Põe os agentes de programação do seu time num lugar só, até no celular.
+  destaque: até no celular
+  numero: '1.880'
+  fala: E o primeiro lugar. Lody. Ele põe os agentes de programação do seu time num
+    lugar só. Você manda trabalho até pelo celular, e todo mundo vê a mesma conversa.
+    Já são mil oitocentas e oitenta estrelas.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Top cinco: Top 5
+  mil oitocentas e oitenta: '1.880'
+  setenta e nove: '79'
+  dezesseis: '16'
+  quinze: '15'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '4 projetos empatados em 16 estrelas por dia: o Lody leva o Top 5 dos agentes
+    de IA'
+  contexto: O Top 5 dos sistemas de agentes de IA que mais crescem no GitHub em 29/11/2026,
+    em estrelas por dia desde a criação, explicado sem jargão. Quatro projetos empatam
+    em 16 estrelas por dia, e o Lody, que junta os agentes de programação do time
+    num lugar só, fica com o primeiro lugar.
+  telegram: 'Empate raro no Top 5 dos agentes de IA: quatro projetos com 16 estrelas
+    por dia. O Lody lidera, colocando os agentes de programação do time num lugar
+    só, até no celular. No pódio ainda tem a gigante chinesa Ant Group e um projeto
+    que constrói software enquanto você dorme.'

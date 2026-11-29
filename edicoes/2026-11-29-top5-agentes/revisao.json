@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e a manchete idêntica ao gancho; posições, estrelas totais e pílulas 🔥 (+15/+16) batem com o top10.json; avatar presente; fecho com caixa vermelha e pílula inema.club; sem marcação crua nem quadro vazio.",
+ "sugestoes": [
+  "0.05–4.0 s: o gancho promete 'o desempate foi no detalhe', mas o vídeo nunca diz qual foi (o total de estrelas: 1.880 > 1.238 > 852 > 724); falar isso no panorama ou em cada cartão fecharia a promessa e seguraria a curiosidade até o fim.",
+  "10.42–16.84 s: no gráfico 'CRESCENDO POR DIA' as barras ficam quase iguais (+16, +16, +16, +16, +15) e não dizem nada visualmente; mostrar ao lado o total de estrelas deixaria o desempate claro.",
+  "29.68 s e 42.51 s: o contador grande aparece em 0 no começo das partes do #4 e do #3, o que pode parecer erro para quem pausa; começar a animação de um valor intermediário evitaria isso.",
+  "74.61 s: o Nei diz 'já são 1.880' enquanto o painel mostra 16 POR DIA; destacar o 1.880 no painel do #1 reforçaria o número falado.",
+  "Impacto 7: o empate quádruplo é um bom gancho contrário, mas sem a explicação explícita do desempate e com um gráfico plano o meio do vídeo perde tensão."
+ ]
+}
