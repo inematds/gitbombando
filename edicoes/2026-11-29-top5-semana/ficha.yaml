@@ -1,0 +1,97 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: '+5.043 ESTRELAS: UM SÓ VENCEU'
+  destaque: '+5.043'
+  objeto: uma lupa gigante rachando ao meio sobre um mar de balões de comentário,
+    com faíscas amarelas escapando pelas rachaduras
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: mvanhorn/last30days-skill · 5,043 stars this week
+  - nome: github.com/mvanhorn/last30days-skill
+    trecho: AI agent skill that researches any topic across Reddit, X, YouTube, HN,
+      Polymarket, and the web
+abertura:
+  cena: redação de jornal abandonada à noite, telas apagadas, só a luz amarela vindo
+    do centro
+partes:
+- etapa: gancho
+  fala: Mais de cinco mil estrelas em sete dias. E quem ganhou não foi o Google nem
+    a Meta. Foi uma pessoa sozinha.
+- etapa: panorama
+  fala: Juntos, os cinco projetos que mais subiram na semana levaram catorze mil oitocentas
+    e cinquenta e quatro estrelas. Bora do quinto ao primeiro.
+  numero: '14.854'
+- etapa: repo
+  repo: meta/astryx
+  desc: O kit de botões e telas da Meta, que roda em mais de 13 mil apps, agora liberado
+    de graça.
+  destaque: 13 mil apps
+  numero: '2.042'
+  fala: Começando pelo quinto. A Meta, dona do WhatsApp, liberou o Astryx. É o kit
+    de botões e telas que roda em mais de treze mil aplicativos dela. Agora qualquer
+    um usa de graça. Duas mil e quarenta e duas estrelas.
+- etapa: repo
+  repo: alibaba/open-code-review
+  desc: A IA da Alibaba que confere programas atrás de erros e já pegou milhões de
+    falhas.
+  destaque: milhões de falhas
+  numero: '2.117'
+  fala: No quarto lugar, a gigante chinesa Alibaba. O Open Code Review é uma inteligência
+    artificial que confere programas atrás de erros. Dentro da empresa, já pegou milhões
+    de falhas. Duas mil cento e dezessete estrelas.
+- etapa: repo
+  repo: google-labs-code/stitch-skills
+  desc: 'Do Google: você descreve, e a IA desenha as telas do seu site ou aplicativo.'
+  destaque: desenha as telas
+  numero: '2.587'
+  fala: Agora o pódio. O terceiro lugar é do Google. O Stitch Skills deixa a inteligência
+    artificial desenhar as telas do seu site ou aplicativo. Você só descreve. Duas
+    mil quinhentas e oitenta e sete estrelas.
+- etapa: repo
+  repo: kajisho5/ffmpeg-skill
+  desc: Você fala o que quer e a IA edita o vídeo no seu computador, sem nuvem e sem
+    pagar.
+  destaque: edita o vídeo
+  numero: '3.065'
+  fala: Medalha de prata pro ffmpeg skill. Você fala o que quer, e a inteligência
+    artificial edita o vídeo no seu computador. Sem nuvem, sem pagar nada. Cresceu
+    quase um terço na semana. Três mil e sessenta e cinco estrelas.
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Lê Reddit, YouTube, X e TikTok e resume o que o povo pensa de qualquer assunto.
+  destaque: o que o povo pensa
+  numero: '5.043'
+  fala: E o campeão. Last Thirty Days. Você pergunta sobre qualquer assunto, ele lê
+    Reddit, YouTube, X e TikTok e resume o que o povo de verdade pensa. Cinco mil
+    e quarenta e três estrelas. Uma pessoa só.
+- etapa: comentario
+  fala: 'Me conta: qual desses você testa primeiro? Deixa nos comentários. Tá tudo
+    no inema ponto club, onde você aprende a integrar esses projetos no seu trabalho,
+    não só copiar. Direto na internet.'
+trocas:
+  catorze mil oitocentas e cinquenta e quatro: '14.854'
+  treze mil: 13 mil
+  Duas mil e quarenta e duas: '2.042'
+  Duas mil cento e dezessete: '2.117'
+  Duas mil quinhentas e oitenta e sete: '2.587'
+  Três mil e sessenta e cinco: '3.065'
+  Cinco mil e quarenta e três: '5.043'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Uma pessoa sozinha venceu Google e Meta: IA que lê as redes leva 5.043
+    estrelas'
+  contexto: O Top 5 do GitHub da semana de 29/11/2026, do quinto ao primeiro, explicado
+    sem jargão. O Last30days, que resume o que o povo fala nas redes sobre qualquer
+    assunto, liderou com 5.043 estrelas.
+  telegram: 'Na semana do GitHub, quem liderou foi o Last30days, feito por uma pessoa
+    só: ele lê Reddit, YouTube, X e TikTok e resume o que o povo pensa. Levou 5.043
+    estrelas e deixou Google, Alibaba e Meta para trás. Um editor de vídeo comandado
+    por IA ficou em segundo.'

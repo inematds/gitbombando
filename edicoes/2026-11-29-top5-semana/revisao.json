@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e a manchete igual à ficha; posições, estrelas e totais dos cartões batem com o top10.json; avatar presente; fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "10.53s: o panorama deixa um grande vazio escuro entre o ranking e o painel de 14.854; dá para subir o painel ou aumentar as barras.",
+  "17.07s–75.87s: os rótulos e valores diários dos gráficos de barras são minúsculos e ilegíveis no celular; melhor mostrar só 2 ou 3 rótulos maiores ou só a barra.",
+  "69.33s/75.87s: o cartão do #1 poderia destacar 'feito por UMA pessoa' para fechar visualmente o gancho do Davi contra Google e Meta.",
+  "IMPACTO 7: o gancho estatístico funciona, mas a capa fica quase 4 s parada no mesmo quadro; um corte ou movimento logo no primeiro segundo seguraria mais quem está rolando o feed."
+ ]
+}
