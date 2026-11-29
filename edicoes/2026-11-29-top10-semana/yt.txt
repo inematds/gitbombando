@@ -1,0 +1,12 @@
+5.043 estrelas em 7 dias: a IA que lê o Reddit e o YouTube por você lidera o GitHub
+
+#1 mvanhorn/last30days-skill — https://github.com/mvanhorn/last30days-skill
+#2 kajisho5/ffmpeg-skill — https://github.com/kajisho5/ffmpeg-skill
+#3 google-labs-code/stitch-skills — https://github.com/google-labs-code/stitch-skills
+#4 alibaba/open-code-review — https://github.com/alibaba/open-code-review
+#5 meta/astryx — https://github.com/meta/astryx
+#6 GoogleChrome/modern-web-guidance-src — https://github.com/GoogleChrome/modern-web-guidance-src
+#7 n8n-io/nod — https://github.com/n8n-io/nod
+#8 backnotprop/plannotator — https://github.com/backnotprop/plannotator
+#9 we-promise/sure — https://github.com/we-promise/sure
+#10 tradermonty/claude-trading-skills — https://github.com/tradermonty/claude-trading-skills

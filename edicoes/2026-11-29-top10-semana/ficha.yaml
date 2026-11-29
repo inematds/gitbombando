@@ -1,0 +1,140 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: '+5.043 ESTRELAS: A IA FOFOQUEIRA'
+  destaque: '+5.043'
+  objeto: um megafone dourado gigante rachando, com raios de luz amarela e balões
+    de conversa explodindo pelas rachaduras
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: mvanhorn/last30days-skill · 5,043 stars this week
+abertura:
+  cena: sala escura cheia de telas de celular apagadas à noite, só a luz amarela vindo
+    do centro
+partes:
+- etapa: gancho
+  fala: Uma inteligência artificial que lê o Reddit, o YouTube e as redes no seu lugar.
+    Em sete dias, ela ganhou cinco mil e quarenta e três estrelas.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram na semana somaram vinte e duas mil quatrocentas
+    e sessenta e seis estrelas. Vou do décimo ao primeiro.
+  numero: '22.466'
+- etapa: repo
+  repo: tradermonty/claude-trading-skills
+  desc: Receitas para a IA analisar ações e organizar seus investimentos.
+  destaque: analisar ações
+  numero: '1.279'
+  fala: 'Em décimo, Claude Trading Skills. São receitas pra inteligência artificial
+    analisar ações e organizar seus investimentos. Cuidado: não é conselho financeiro.
+    Ganhou mil duzentas e setenta e nove estrelas.'
+- etapa: repo
+  repo: we-promise/sure
+  desc: Aplicativo grátis de finanças pessoais que você roda no seu computador.
+  destaque: grátis
+  numero: '1.285'
+  fala: Número nove, Sure. Um aplicativo de finanças pessoais, de graça, que você
+    roda em casa. Ele nasceu de um projeto que gastou quase um milhão de dólares e
+    foi abandonado. Somou mil duzentas e oitenta e cinco estrelas.
+- etapa: repo
+  repo: backnotprop/plannotator
+  desc: Painel para você ler e corrigir o plano da IA antes dela agir.
+  destaque: corrigir
+  numero: '1.487'
+  fala: Em oitavo, Plannotator. É um painel onde você lê, comenta e corrige o plano
+    da inteligência artificial antes dela agir. Foram mil quatrocentas e oitenta e
+    sete estrelas.
+- etapa: repo
+  repo: n8n-io/nod
+  desc: 'Assistente com computador próprio: cobra faturas, cancela testes e pede licença.'
+  destaque: pede licença
+  numero: '1.695'
+  fala: 'Sétimo lugar, Nod, de uma empresa famosa de automação. É um assistente com
+    computador próprio: cobra fatura, cancela teste grátis e pede licença antes de
+    agir. Cresceu cinquenta por cento, com mil seiscentas e noventa e cinco estrelas.'
+- etapa: repo
+  repo: GoogleChrome/modern-web-guidance-src
+  desc: Guia do Google que ensina a IA a fazer sites do jeito moderno.
+  destaque: jeito moderno
+  numero: '1.866'
+  fala: Em sexto, Modern Web Guidance, do Google. Ele ensina a inteligência artificial
+    a fazer sites do jeito moderno, e não do jeito antigo. Mais mil oitocentas e sessenta
+    e seis estrelas.
+- etapa: repo
+  repo: meta/astryx
+  desc: O kit de design da Meta, usado em mais de 13 mil apps, aberto e pronto para
+    IA.
+  destaque: aberto
+  numero: '2.042'
+  fala: Número cinco, Astryx, da Meta. Esse não sai do Top dez. É o kit de design
+    por trás de mais de treze mil aplicativos da empresa, e agora ele é aberto. Ganhou
+    duas mil e quarenta e duas estrelas.
+- etapa: repo
+  repo: alibaba/open-code-review
+  desc: A IA do Alibaba que revisa código e caça defeitos, agora aberta para todos.
+  destaque: caça defeitos
+  numero: '2.117'
+  fala: Em quarto, Open Code Review, do Alibaba. A inteligência artificial que caçou
+    milhões de defeitos no código da empresa agora é de todo mundo. Foram duas mil
+    cento e dezessete estrelas.
+- etapa: repo
+  repo: google-labs-code/stitch-skills
+  desc: 'Do Google: você descreve a tela do aplicativo e a IA desenha e monta.'
+  destaque: desenha e monta
+  numero: '2.587'
+  fala: E agora o pódio. Em terceiro, Stitch Skills, do Google. Você descreve a tela
+    de um aplicativo, e a inteligência artificial desenha e monta pra você. Somou
+    duas mil quinhentas e oitenta e sete estrelas.
+- etapa: repo
+  repo: kajisho5/ffmpeg-skill
+  desc: 'Editor de vídeo para a IA: corta, legenda e ajusta pro celular, sem nuvem.'
+  destaque: sem nuvem
+  numero: '3.065'
+  fala: 'Em segundo, ffmpeg-skill. É um editor de vídeo pra inteligência artificial:
+    corta, legenda e ajusta pro celular, tudo no seu computador e sem pagar nada.
+    Ganhou três mil e sessenta e cinco estrelas.'
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Você dá um assunto e a IA vasculha Reddit, YouTube e redes e faz um resumo.
+  destaque: vasculha
+  numero: '5.043'
+  fala: E o número um. Last Thirty Days. Você dá um assunto, e ele vasculha o Reddit,
+    o YouTube, o TikTok e o X do último mês. Depois te entrega um resumo. Foram cinco
+    mil e quarenta e três estrelas.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  cinco mil e quarenta e três: '5.043'
+  vinte e duas mil quatrocentas e sessenta e seis: '22.466'
+  mil duzentas e setenta e nove: '1.279'
+  mil duzentas e oitenta e cinco: '1.285'
+  mil quatrocentas e oitenta e sete: '1.487'
+  mil seiscentas e noventa e cinco: '1.695'
+  mil oitocentas e sessenta e seis: '1.866'
+  duas mil e quarenta e duas: '2.042'
+  duas mil cento e dezessete: '2.117'
+  duas mil quinhentas e oitenta e sete: '2.587'
+  três mil e sessenta e cinco: '3.065'
+  cinquenta por cento: 50%
+  treze mil aplicativos: 13 mil aplicativos
+  sete dias: 7 dias
+  Top dez: Top 10
+  Last Thirty Days: last30days
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: '5.043 estrelas em 7 dias: a IA que lê o Reddit e o YouTube por você lidera
+    o GitHub'
+  contexto: 'Top 10 da semana no GitHub, do décimo ao primeiro, explicado em português
+    simples. Destaque: o last30days, que vasculha redes e faz um resumo de qualquer
+    assunto, ganhou 5.043 estrelas.'
+  telegram: O Top 10 da semana no GitHub somou 22.466 estrelas. No topo está o last30days,
+    uma IA que pesquisa Reddit, YouTube e redes e resume tudo pra você, com 5.043
+    estrelas. Google, Meta e Alibaba também estão na lista.

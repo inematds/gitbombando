@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma inteligência artificial que lê o Reddit, o YouTube e as redes no seu lugar. Em sete dias, ela ganhou cinco mil e quarenta e três estrelas.",
+  "legenda": "Uma inteligência artificial que lê o Reddit, o YouTube e as redes no seu lugar. Em 7 dias, ela ganhou 5.043 estrelas."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram na semana somaram vinte e duas mil quatrocentas e sessenta e seis estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram na semana somaram 22.466 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, Claude Trading Skills. São receitas pra inteligência artificial analisar ações e organizar seus investimentos. Cuidado: não é conselho financeiro. Ganhou mil duzentas e setenta e nove estrelas.",
+  "legenda": "Em décimo, Claude Trading Skills. São receitas pra inteligência artificial analisar ações e organizar seus investimentos. Cuidado: não é conselho financeiro. Ganhou 1.279 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Sure. Um aplicativo de finanças pessoais, de graça, que você roda em casa. Ele nasceu de um projeto que gastou quase um milhão de dólares e foi abandonado. Somou mil duzentas e oitenta e cinco estrelas.",
+  "legenda": "Número nove, Sure. Um aplicativo de finanças pessoais, de graça, que você roda em casa. Ele nasceu de um projeto que gastou quase um milhão de dólares e foi abandonado. Somou 1.285 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, Plannotator. É um painel onde você lê, comenta e corrige o plano da inteligência artificial antes dela agir. Foram mil quatrocentas e oitenta e sete estrelas.",
+  "legenda": "Em oitavo, Plannotator. É um painel onde você lê, comenta e corrige o plano da inteligência artificial antes dela agir. Foram 1.487 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo lugar, Nod, de uma empresa famosa de automação. É um assistente com computador próprio: cobra fatura, cancela teste grátis e pede licença antes de agir. Cresceu cinquenta por cento, com mil seiscentas e noventa e cinco estrelas.",
+  "legenda": "Sétimo lugar, Nod, de uma empresa famosa de automação. É um assistente com computador próprio: cobra fatura, cancela teste grátis e pede licença antes de agir. Cresceu 50%, com 1.695 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Em sexto, Modern Web Guidance, do Google. Ele ensina a inteligência artificial a fazer sites do jeito moderno, e não do jeito antigo. Mais mil oitocentas e sessenta e seis estrelas.",
+  "legenda": "Em sexto, Modern Web Guidance, do Google. Ele ensina a inteligência artificial a fazer sites do jeito moderno, e não do jeito antigo. Mais 1.866 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Astryx, da Meta. Esse não sai do Top dez. É o kit de design por trás de mais de treze mil aplicativos da empresa, e agora ele é aberto. Ganhou duas mil e quarenta e duas estrelas.",
+  "legenda": "Número cinco, Astryx, da Meta. Esse não sai do Top 10. É o kit de design por trás de mais de 13 mil aplicativos da empresa, e agora ele é aberto. Ganhou 2.042 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, Open Code Review, do Alibaba. A inteligência artificial que caçou milhões de defeitos no código da empresa agora é de todo mundo. Foram duas mil cento e dezessete estrelas.",
+  "legenda": "Em quarto, Open Code Review, do Alibaba. A inteligência artificial que caçou milhões de defeitos no código da empresa agora é de todo mundo. Foram 2.117 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Em terceiro, Stitch Skills, do Google. Você descreve a tela de um aplicativo, e a inteligência artificial desenha e monta pra você. Somou duas mil quinhentas e oitenta e sete estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, Stitch Skills, do Google. Você descreve a tela de um aplicativo, e a inteligência artificial desenha e monta pra você. Somou 2.587 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, ffmpeg-skill. É um editor de vídeo pra inteligência artificial: corta, legenda e ajusta pro celular, tudo no seu computador e sem pagar nada. Ganhou três mil e sessenta e cinco estrelas.",
+  "legenda": "Em segundo, ffmpeg-skill. É um editor de vídeo pra inteligência artificial: corta, legenda e ajusta pro celular, tudo no seu computador e sem pagar nada. Ganhou 3.065 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. Last Thirty Days. Você dá um assunto, e ele vasculha o Reddit, o YouTube, o TikTok e o X do último mês. Depois te entrega um resumo. Foram cinco mil e quarenta e três estrelas.",
+  "legenda": "E o número um. last30days. Você dá um assunto, e ele vasculha o Reddit, o YouTube, o TikTok e o X do último mês. Depois te entrega um resumo. Foram 5.043 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

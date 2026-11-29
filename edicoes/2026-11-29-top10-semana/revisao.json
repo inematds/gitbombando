@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Todos os números conferem com o top10.json, e a capa, os cartões, o avatar e o fecho estão completos e legíveis.",
+ "sugestoes": [
+  "0.05–4.0: a capa e o megafone estão fortes, mas a legenda 'UMA INTELIGÊNCIA...' fica sobre o megafone; dá para subir o contraste ou mostrar logo o '5.043' em movimento para prender nos primeiros 2 s.",
+  "24.65–127.89: os rótulos de valores e datas nas barras do painel de baixo são minúsculos e ilegíveis no celular; deixe só o número grande ou aumente a fonte.",
+  "45.3–127.89: o meio do vídeo repete o mesmo layout por cerca de 80 s; uma variação visual (zoom no ícone, print do projeto) nas posições 7 a 4 ajudaria a reter quem rola o feed.",
+  "65.94: o nome 'modern-web-guidance-src' quebra em duas linhas; poderia aparecer como 'Modern Web Guidance', como na fala.",
+  "IMPACTO 7: o gancho 'IA fofoqueira' com +5.043 é forte; para passar de 7 faltou mostrar cedo um exemplo concreto do #1 em ação (um resumo gerado) que crie curiosidade para ficar até o fim."
+ ]
+}

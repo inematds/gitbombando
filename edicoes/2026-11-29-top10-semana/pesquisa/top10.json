@@ -1,0 +1,697 @@
+{
+ "modo": "semana",
+ "periodo": "this week",
+ "coletado_em": "2026-11-29T12:00:02.458556+00:00",
+ "dia": "2026-11-29",
+ "fonte": "https://github.com/trending?since=weekly",
+ "top10": [
+  {
+   "pos": 1,
+   "nome": "mvanhorn/last30days-skill",
+   "dono": "mvanhorn",
+   "repo": "last30days-skill",
+   "descricao_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "linguagem": "Python",
+   "estrelas_total_trending": 77128,
+   "forks_trending": 6910,
+   "estrelas_periodo": 5043,
+   "pos_trending": 6,
+   "estrelas_total": 77128,
+   "forks": 6910,
+   "criado_em": "2026-01-23T20:37:37Z",
+   "atualizado_em": "2026-11-29T06:28:26Z",
+   "topicos": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science",
+    "dsh",
+    "dsh-plugin",
+    "golang",
+    "instagram",
+    "llms",
+    "nlp",
+    "osint",
+    "polymarket",
+    "python3",
+    "reddit",
+    "terminal",
+    "tiktok",
+    "twitter",
+    "youtube"
+   ],
+   "site": null,
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/455140?v=4",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "readme": "# /last30days\nEnglish | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md)\n**An AI agent-led search engine scored by upvotes, likes, and real money - not editors.**\nThis README tracks the current v4 pipeline. The runtime skill spec lives in [skills/last30days/SKILL.md](skills/last30days/SKILL.md), which is the source of truth for the latest command and setup behavior.\n**Claude Code (recommended — auto-updates via marketplace):**\n```\n/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days\n```\n**Codex, Cursor, Copilot, Gemini CLI, or any of 50+ [Agent Skills](https://agentskills.io) hosts:**\n```\nnpx skills add mvanhorn/last30days-skill -g\n```\n(`-g` installs globally for your user, available across all projects. Drop it to scope per-project.)\nMore install options (claude.ai web, OpenClaw, manual) in the [Install](#install) section below.\nZero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.\n---\nReddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day. /last30days searches all of it in parallel, scores it by what real people actually engage with, and an AI agent judge synthesizes it into one brief.\nGoogle aggregates editors. /last30days searches people.\nYou can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch Reddit comments or X posts. ChatGPT has a deal with Reddit but can't search X or TikTok. Gemini has YouTube but not Reddit. Claude has none of them natively. Each platform is a walled garden with its own API, its own tokens, its own auth. But you can bring your own keys and browser sessions, and suddenly an AI agent can search all of them at once, score them against each other, and tell you what actually matters.\nThat's the unlock. Not one better search engine. A dozen disconnected platforms, bridged by an agent.\n```\n/last30days Peter Steinberger\n```\nYou have a meeting tomorrow. You Google them. You get the",
+   "crescimento": {
+    "antes": 72085,
+    "agora": 77128,
+    "ganho": 5043,
+    "pct": 7.0
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     72780,
+     73471,
+     74262,
+     75141,
+     75790,
+     76389,
+     76892,
+     77099
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-22",
+     "pos": 3,
+     "estrelas_total": 72343
+    }
+   ]
+  },
+  {
+   "pos": 2,
+   "nome": "kajisho5/ffmpeg-skill",
+   "dono": "kajisho5",
+   "repo": "ffmpeg-skill",
+   "descricao_en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 12463,
+   "forks_trending": 1026,
+   "estrelas_periodo": 3065,
+   "pos_trending": 15,
+   "estrelas_total": 12463,
+   "forks": 1026,
+   "criado_em": "2026-09-03T14:33:38Z",
+   "atualizado_em": "2026-11-29T11:09:44Z",
+   "topicos": [
+    "agent-skills",
+    "ai-agents",
+    "audio-processing",
+    "captions",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "ffmpeg",
+    "gemini-cli-extension",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "subtitles",
+    "transcoding",
+    "video",
+    "video-editing",
+    "whisper"
+   ],
+   "site": "https://www.npmjs.com/package/ffmpeg-skill",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/20648875?v=4",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "readme": "Give your coding agent a video editor.  \nClaude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. \nNo cloud · No API keys · Python standard library \n What you install and what it touches  \n    Website   ·\n    Quick start   ·\n    Use cases   ·\n   Demos  ·\n   Tools  ·\n   MCP  ·\n   npm \n  &nbsp;\n  &nbsp;\n  English  ·  日本語  ·  日本語（サイト）  \n  Use cases, end to end:   a vertical short with captions  ·  a podcast as an audiogram  ·  cleaning a phone clip  ·  a cut-down of a long recording  ·  one master, several platforms  ·  a talk from two cameras  \n```bash\nnpx ffmpeg-skill\n```\n         caption.py --animate pop --karaoke   \n         fit.py --aspect 9:16 --fit crop   \n         silence.py --threshold -35   \n         loudness.py -I -14 --tp -1   \n   Twelve clips edited by asking: colour, slow motion and reframing, a talk laid out with its slides and cut into a captioned short, a pause removed, a green-screen composite, a levelled horizon, and three phone clips (stabilised, a night shot lifted and denoised, 60 fps slowed down).  Watch them  (English and Japanese) ·  the request and the exact commands . Nine clips are AI-generated with Google Veo; three are shot on a phone. \n### Review page\nAfter an edit, ask your agent for the review page (\"show me the review page\"), or run `npx ffmpeg-skill review project.json --result run.json` yourself (`python3 scripts/_review.py` from a checkout). It writes one local HTML file. It shows the sources, every step with its checks, the result in a phone frame with the platform's safe area, and a timeline. Press the number of a clip or a caption, write what should change, and copy the instruction it builds back to your agent. Nothing is uploaded; the page speaks English, Japanese, Korean and Chinese.\n   The talk above as a vertical short, on the review page (AI-generated footage). \nLeft half is the input, right half is what the command produced. **[Every before/after demo, with the exact command under each one →](docs/demos.md)** — all of it built by `python3 demos/build.py`, so you can rebuild every frame of it yourself. The pictures come from [demos/footage/](demos/footage/README.md): clips AI-generated with Google Veo (the people and places do not exist) and a few shot on a phone. The sound is synthetic, and a few demos (HDR10, a panorama) use a synthetic picture.\n`ffmpeg-skill` is an [Agent Skill](https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills) for Claude Code",
+   "crescimento": {
+    "antes": 9398,
+    "agora": 12463,
+    "ganho": 3065,
+    "pct": 32.6
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     9761,
+     10249,
+     10708,
+     11130,
+     11549,
+     11919,
+     12313,
+     12453
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-22",
+     "pos": 7,
+     "estrelas_total": 9473
+    }
+   ]
+  },
+  {
+   "pos": 3,
+   "nome": "google-labs-code/stitch-skills",
+   "dono": "google-labs-code",
+   "repo": "stitch-skills",
+   "descricao_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 14054,
+   "forks_trending": 1733,
+   "estrelas_periodo": 2587,
+   "pos_trending": 2,
+   "estrelas_total": 14054,
+   "forks": 1733,
+   "criado_em": "2026-01-16T17:17:17Z",
+   "atualizado_em": "2026-11-28T19:39:59Z",
+   "topicos": [],
+   "site": "https://stitch.withgoogle.com/docs/mcp/setup",
+   "licenca": "Apache-2.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/161364575?v=4",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "readme": "# Stitch Design Skills\nA collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install).\n## Quick Start\n### 1. Install Plugins (Recommended)\nThe fastest way to set up the full Stitch plugin suite globally.\n#### Codex\nAdd the Stitch Skills marketplace, then install the plugins you need.\n  Via CLI  (recommended) \n```bash\ncodex plugin marketplace add google-labs-code/stitch-skills --ref main \\\n  --sparse .agents/plugins \\\n  --sparse plugins/stitch-design \\\n  --sparse plugins/stitch-build \\\n  --sparse plugins/stitch-utilities\n```\n> [!TIP]\n> The `--sparse` flags are optional — they limit the checkout to only the\n> listed paths for a faster clone. Omit them to pull the entire repository.\n  Via the Codex UI  \nNavigate to **Settings → Plugin Marketplaces → Add** and fill in:\n| Field | Value |\n|---|---|\n| **Source** | `https://github.com/google-labs-code/stitch-skills` |\n| **Git ref** | `main` |\n| **Sparse paths** | *(optional)* `.agents/plugins`, `plugins/stitch-design`, `plugins/stitch-build`, `plugins/stitch-utilities` |\nOnce the marketplace is registered, install any combination of:\n- **`stitch-design`** — design-focused skills\n- **`stitch-build`** — build and component skills\n- **`stitch-utilities`** — utility and helper skills\n#### Claude Code & Cursor\n```bash\n# Claude Code — installs into the current project\nnpx plugins add google-labs-code/stitch-skills --scope project --target claude-code\n```\n```bash\n# Cursor — installs into the current workspace\nnpx plugins add google-labs-code/stitch-skills --scope workspace --target cursor\n```\n#### OpenCode\nOpenCode does **not** use `npx plugins` / `npx skills` or the Codex/Claude marketplace layout.\nInstall skills and the Stitch MCP server manually:\n**1. Skills** — copy the skill folders you need into a discoverable path:\n```bash\n# Project-local (recommended)\nmkdir -p .opencode/skills\ncp -R plugins/stitch-design/skills/generate-design .opencode/skills/generate-design\n# repeat for other skills under plugins/*/skills/\n```\nOpenCode also discovers `.claude/skills/` and `.agents/skills/` (see [OpenCode skills docs](https://opencode.ai/docs/skills/)).\n> **Naming:** OpenCode requires skill `name` frontmatter to be lowercase kebab-case and match the directory name. Skills that use `stitch::…` names (or other non-k",
+   "crescimento": {
+    "antes": 11467,
+    "agora": 14054,
+    "ganho": 2587,
+    "pct": 22.6
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     11945,
+     12324,
+     12679,
+     12995,
+     13314,
+     13605,
+     13927,
+     14035
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 0,
+   "historico": []
+  },
+  {
+   "pos": 4,
+   "nome": "alibaba/open-code-review",
+   "dono": "alibaba",
+   "repo": "open-code-review",
+   "descricao_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "linguagem": "Go",
+   "estrelas_total_trending": 57150,
+   "forks_trending": 4729,
+   "estrelas_periodo": 2117,
+   "pos_trending": 5,
+   "estrelas_total": 57150,
+   "forks": 4729,
+   "criado_em": "2026-05-18T02:16:36Z",
+   "atualizado_em": "2026-11-26T02:19:51Z",
+   "topicos": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "site": "https://open-codereview.ai",
+   "licenca": "Apache-2.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/1961952?v=4",
+   "url": "https://github.com/alibaba/open-code-review",
+   "readme": "OpenCodeReview \n  English |  简体中文  |  日本語  |  한국어  |  Русский  |  Türkçe  |  Français  |  Tiếng Việt \n---\n## What is Open Code Review?\nOpen Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started.\nIt reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, `ocr scan` reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff.\nVisit the [official website](https://open-codereview.ai) for more details.\n## Benchmark\n> Compared to general-purpose agents (Claude Code), Open Code Review achieves significantly higher **Precision** and **F1** with the same underlying model, while consuming only **~1/9 of the tokens** and completing reviews faster. Note that its Recall is lower than general-purpose agents — a deliberate trade-off favoring precision over noise.\nA real-world code review benchmark built from **50** popular open-source repositories, **200** real Pull Requests, and **10** programming languages — cross-validated by 80+ senior engineers (**1,505** annotated ground-truth issues).\n   Explore the AACR-Bench dataset on Hugging Face .\n| Metric | What it measures | Why it matters |\n|--------|-----------------|----------------|\n| **F1** | Harmonic mean of precision and recall | Best single number for overall review quality |\n| **Precision** | Proportion of reported issues that are real defects | Higher = fewer false alarms to triage |\n| **Recall** | Proportion of real defects that are found | Higher = fewer issues slip through review |\n| **Avg Time** | Wall-clock time per review | Matters for CI pipeline latency |\n| **Avg Token** | Total tokens consumed per review | Directly impacts API cost |\n## Why Open Code Review?\n### The Problem with General-Purpose Agents\nIf you've used general-purpose agents like Claude Code with Skills for code review, you've likely encountered these pain points:\n- **Incomp",
+   "crescimento": {
+    "antes": 55033,
+    "agora": 57150,
+    "ganho": 2117,
+    "pct": 3.8
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     55433,
+     55706,
+     56066,
+     56383,
+     56661,
+     56906,
+     57089,
+     57143
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-22",
+     "pos": 4,
+     "estrelas_total": 55249
+    }
+   ]
+  },
+  {
+   "pos": 5,
+   "nome": "meta/astryx",
+   "dono": "meta",
+   "repo": "astryx",
+   "descricao_en": "An open source design system that's fully customizable and agent ready",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 33780,
+   "forks_trending": 2638,
+   "estrelas_periodo": 2042,
+   "pos_trending": 10,
+   "estrelas_total": 33780,
+   "forks": 2638,
+   "criado_em": "2026-01-09T16:20:32Z",
+   "atualizado_em": "2026-11-29T11:56:52Z",
+   "topicos": [],
+   "site": "http://astryx.atmeta.com",
+   "licenca": "MIT",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/69631?v=4",
+   "url": "https://github.com/meta/astryx",
+   "readme": "# Astryx\nAn open source design system that's fully customizable and built for how we build now:   by people and the agents working alongside them.\n**Currently in Beta** · Built on [React 19+](https://react.dev) and [StyleX](https://stylexjs.com)\n[ ](https://www.npmjs.com/package/@astryxdesign/core)\n[ ](LICENSE)\n[ ](https://github.com/meta/astryx/wiki/Contributing)\n[ ](https://astryx.atmeta.com)\n[ ](https://astryx.atmeta.com/storybook/)\n[ ](https://astryx.atmeta.com/sandbox/)\n**[Docs](https://astryx.atmeta.com)** · **[Storybook](https://astryx.atmeta.com/storybook/)** · **[Sandbox](https://astryx.atmeta.com/sandbox/)** · **[Contributing](https://github.com/meta/astryx/wiki/Contributing)** · **[Discord](https://discord.com/invite/XnsUcFykEP)**\n## Overview\nAstryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.\nIt ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and use typed React components — no build plugin, no styling library to adopt — and both people and AI assistants build with the same tooling.\n**What makes Astryx different:**\n- **Open internals.** Components are built to be composed at any level, not locked behind a closed top-level API. The building blocks you'd reach for are exported directly, and when you need to go deeper, swizzle ejects a component's full source into your project to own.\n- **No styling lock-in.** Astryx authors its styles with StyleX, but that's invisible to consumers. Override with `className` using Tailwind, CSS modules, or plain CSS — whatever your project already uses.\n- **Customize without wrapping.** A theme is a set of CSS custom property overrides, so a designer can make Astryx unmistakably theirs without forking or wrapping component source.\n- **Built for people and agents.** The API, docs, and CLI are designed together so a person and an AI assistant build the same way, from the same reference.\n## Getting Started\nAstryx requires **React 19** or later (`react` and `react-dom` are peer dependencies of `@astryxdesign/core`).\nInstall Astryx, a theme, and its peer dependencies:\n```bash\n# npm\nnpm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli\n# pnpm\npnpm add @",
+   "crescimento": {
+    "antes": 31738,
+    "agora": 33780,
+    "ganho": 2042,
+    "pct": 6.4
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     32252,
+     32580,
+     32890,
+     33149,
+     33368,
+     33543,
+     33709,
+     33772
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 2,
+   "historico": [
+    {
+     "dia": "2026-11-15",
+     "pos": 1,
+     "estrelas_total": 28535
+    },
+    {
+     "dia": "2026-11-22",
+     "pos": 5,
+     "estrelas_total": 32007
+    }
+   ]
+  },
+  {
+   "pos": 6,
+   "nome": "GoogleChrome/modern-web-guidance-src",
+   "dono": "GoogleChrome",
+   "repo": "modern-web-guidance-src",
+   "descricao_en": "Keep your coding agent up to date with the latest web best practices",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 11690,
+   "forks_trending": 856,
+   "estrelas_periodo": 1866,
+   "pos_trending": 3,
+   "estrelas_total": 11690,
+   "forks": 856,
+   "criado_em": "2026-01-27T20:22:24Z",
+   "atualizado_em": "2026-11-28T18:05:24Z",
+   "topicos": [],
+   "site": "https://goo.gle/modern-web-guidance",
+   "licenca": "Apache-2.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/1778935?v=4",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+   "readme": "#   Modern Web Guidance (Source)\nThis repo is the source repository for [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) and includes the code and documentation for authoring, calibrating, and evaluating its contents.\n[**Modern Web Guidance**](https://developer.chrome.com/docs/modern-web-guidance) is a set of skills that embed web platform expertise, best practices, and browser compatibility data directly into your coding agents. It helps to steer your coding agents away from legacy patterns, and instead toward solutions that harness the power and capabilities of the modern web platform.\nSee [CONTRIBUTING.md](./CONTRIBUTING.md) and [GOVERNANCE.md](./GOVERNANCE.md) for how we work on the project and orientation of the codebase.\n---\n*Stewarded by the Google Chrome, Microsoft Edge, Mozilla Firefox, and MDN teams, alongside the web development community.*\n[Documentation](https://developer.chrome.com/docs/modern-web-guidance) · [Eval Dashboard](https://googlechrome.github.io/modern-web-guidance-src/) · [Source Code](https://github.com/GoogleChrome/modern-web-guidance-src) · [Report an Issue](https://github.com/GoogleChrome/modern-web-guidance-src/issues)\n##   Quickstart\n```shell\nnpx modern-web-guidance@latest install\n```\nThis command runs an interactive wizard to install Modern Web Guidance. See [Alternative Installation Methods](#-alternative-installation-methods) below. Requires Node.js 22 or later.\n#### Try it out (without installing)\n```shell\n# Search for relevant guides\nnpx modern-web-guidance@latest search \"animate a dialog modal backdrop\"\n# Retrieve a guide by ID\nnpx modern-web-guidance@latest retrieve \"animate-to-from-top-layer\"\n# Scan a codebase for legacy patterns to modernize\nnpx modern-web-guidance@latest legacy-scan .\n```\n##   Why?\nCoding agents often default to older patterns because LLM training data contains vast amounts of legacy code. This often leads them to generate bloated JavaScript for tasks that now have native, high-performance web platform solutions.\nEven if a model knows an API exists, it often lacks the density of real-world, modern implementation patterns required for production-ready code.\n**Modern Web Guidance bridges this gap.** Our skill's CLI returns targeted, expert-curated guidelines directly into your agent's context window, focusing on:\n* **Modern Browser APIs**: Helping models correctly structure APIs they frequently misuse.\n* **Performance & Accessibility**: Preferring platform-level",
+   "crescimento": {
+    "antes": 9824,
+    "agora": 11690,
+    "ganho": 1866,
+    "pct": 19.0
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     10229,
+     10526,
+     10830,
+     11060,
+     11267,
+     11469,
+     11628,
+     11685
+    ],
+    "tipo": "total",
+    "pontos": 168
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-22",
+     "pos": 2,
+     "estrelas_total": 10039
+    }
+   ]
+  },
+  {
+   "pos": 7,
+   "nome": "n8n-io/nod",
+   "dono": "n8n-io",
+   "repo": "nod",
+   "descricao_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 5061,
+   "forks_trending": 740,
+   "estrelas_periodo": 1695,
+   "pos_trending": 4,
+   "estrelas_total": 5061,
+   "forks": 740,
+   "criado_em": "2026-09-25T13:46:42Z",
+   "atualizado_em": "2026-11-28T15:06:25Z",
+   "topicos": [
+    "agents",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "automation",
+    "browser-automation",
+    "computer-use",
+    "electron",
+    "llm",
+    "local-first",
+    "mcp",
+    "n8n",
+    "openai",
+    "personal-agent",
+    "personal-assistant",
+    "privacy",
+    "self-hosted",
+    "telegram-bot",
+    "typescript",
+    "whatsapp-bot"
+   ],
+   "site": "https://nod.n8n.io/",
+   "licenca": "Apache-2.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/45487711?v=4",
+   "url": "https://github.com/n8n-io/nod",
+   "readme": "It chases invoices, preps your calls and cancels trials, on real websites.  \n  It runs on your machine with the model you choose, and asks before it acts for you.\n   macOS 14+ (Apple silicon or  Intel ) · Windows 11 preview ·  Linux x64 preview  · Free and open source · ChatGPT Plus or Pro, or an AI key \n    On your machine  ·  The hard ones  ·  Memory  ·  Your rules  ·  Measured  ·  Under the hood  ·  Next  ·  Answers  ·  Get Nod  ·  Build with us  \n It gets on with the work across Gmail, Calendar, Slack, Notion, and the web, and asks before it speaks for you. \n[ ](https://nod.n8n.io/docs/use/workspace/)\n Every morning, Nod reads your threads, your calendar, and the client's latest news, then writes a one-page brief for each call. \n[ ](https://nod.n8n.io/docs/trust/approvals/)\n It drafts the reply you owe from your own pricing sheet, and sends it only after you say yes. \n[ ](https://nod.n8n.io/docs/use/schedules/)\n It checks a page on your schedule and tells you only when something changes. \n Jobs that eat an afternoon of tabs, logins, and forms. Nod has its own computer and browser, so it finishes them. \n Say once that Anna, not Bob, handles invoices. It remembers. \n      Every note, visible.  See, edit, or forget each one, with the message it came from. \n      Drafts that sound like you.  Learns your style from sent emails, with no names or numbers. \n      Tell it once.  Say something changed, and it uses the new fact from then on. \n      It learns how to do a task.  Reuses the steps, and fixes them when a site changes. \n  It learns about you only from your own messages, never from the pages or emails it reads. \n   How memory works \n- **Runs on your computer or server.** Files, memory, and saved logins stay there. Your model provider gets what each task needs.\n- **Uses the model you choose.** OpenAI, Anthropic, Gemini, OpenRouter, Bedrock, Vertex AI, Azure, 20+ more, or your own server. Or sign in with ChatGPT Plus or Pro.\n- **Follows your rules.** The server checks each app action, and each website step that can change something, against your request and rules. Anything they don't cover waits for your yes.\n- **Keeps secrets out of the model.** Vault enters passwords, codes, and cards privately on the website.\n- **Shows what it did.** Every action and sign-in is in Usage, with costs and a monthly limit on API models.\n   How trust works  ·  Where your data goes  ·  Security model \n We give Nod real errands in test apps and websites, then check what actua",
+   "crescimento": {
+    "antes": 3366,
+    "agora": 5061,
+    "ganho": 1695,
+    "pct": 50.4
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     3590,
+     4022,
+     4357,
+     4888,
+     5047
+    ],
+    "tipo": "total",
+    "pontos": 94
+   },
+   "vezes_antes": 0,
+   "historico": []
+  },
+  {
+   "pos": 8,
+   "nome": "backnotprop/plannotator",
+   "dono": "backnotprop",
+   "repo": "plannotator",
+   "descricao_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 15625,
+   "forks_trending": 1491,
+   "estrelas_periodo": 1487,
+   "pos_trending": 1,
+   "estrelas_total": 15625,
+   "forks": 1491,
+   "criado_em": "2025-12-28T02:09:40Z",
+   "atualizado_em": "2026-11-29T11:28:47Z",
+   "topicos": [
+    "agents",
+    "claude-code",
+    "code-review",
+    "codex",
+    "obsidian",
+    "opencode",
+    "pi-mono",
+    "plan-mode",
+    "skills"
+   ],
+   "site": "https://plannotator.ai",
+   "licenca": "Apache-2.0",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/7244317?v=4",
+   "url": "https://github.com/backnotprop/plannotator",
+   "readme": "Everything you need to annotate and stay in the loop with your agents  \n   Inbox Surface • Artifacts • Code Review  \n   Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agent. \n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   &nbsp;&nbsp;\n   Plannotator Inbox  ·  Official site  ·  Code Review  ·  Visual HTML Skills  ·  Herdr Annotate  ·  (Legacy) Plan Mode \n# Plannotator\n**⭐️ NEW:** [Plannotator Inbox](https://plannotator.ai/inbox/) is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay in the loop. Works with all coding agents and personal assistants.\nPlannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw).\n**It plugs directly into your agent** through plugins, hooks and commands. When the agent proposes a decision, plan, html, or finishes working, the app opens in your browser and you mark it up, comment, and send feedback directly to the agent for it to act on it.\n### Review documents, plans, and agent messages\nAnnotate plans, specs, messages, html, then send the feedback to your agent. \n### Code Review\nReview local changes or remote PRs. Comment on diffs, suggest code. Your comments go back to the agent. Works with Git, GitButler, Jujutsu (`jj`), Perforce (`p4`), GitHub, and GitLab.\nFor a big change, start a [guided review](https://plannotator.ai/code-review#guided-review): an agent sorts the diff into chapters, the most important first.\n## Plannotator Inbox\n    Watch the demo   ·  More on the Inbox  ·  Docs \nThe Plannotator Inbox is one local window where your agents leave you messages, questions, files, and guided reviews while they keep working. Answer a question with a click, annotate a file, and press Send when you can. Nothing holds an agent session open while you do, and your reply goes back to the session that asked.\n```\nplannotator inbox\n```\nClaude Code, Pi, and OpenCode connect through Plannotator's plugins, and your replies arrive as their next turn. Any other agent reaches it over MCP with `plannotator inbox mcp`, and `plannotator inbox --help` is the guide an agent reads.\n## Herdr Annotate: Plannotator in the Termi",
+   "crescimento": {
+    "antes": 14138,
+    "agora": 15625,
+    "ganho": 1487,
+    "pct": 10.5
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     14452,
+     14674,
+     14902,
+     15094,
+     15267,
+     15434,
+     15572,
+     15618
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-22",
+     "pos": 8,
+     "estrelas_total": 14276
+    }
+   ]
+  },
+  {
+   "pos": 9,
+   "nome": "we-promise/sure",
+   "dono": "we-promise",
+   "repo": "sure",
+   "descricao_en": "The personal finance app for everyone (by everyone)",
+   "linguagem": "Ruby",
+   "estrelas_total_trending": 18395,
+   "forks_trending": 1617,
+   "estrelas_periodo": 1285,
+   "pos_trending": 12,
+   "estrelas_total": 18395,
+   "forks": 1617,
+   "criado_em": "2025-07-23T04:13:55Z",
+   "atualizado_em": "2026-11-29T11:34:23Z",
+   "topicos": [],
+   "site": "https://sure.am",
+   "licenca": "AGPL-3.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/222344567?v=4",
+   "url": "https://github.com/we-promise/sure",
+   "readme": "[ ](https://deepwiki.com/we-promise/sure)\n[ ](https://oss.skylight.io/app/applications/s6PEZSKwcklL)\n[ ](https://app.dosu.dev/a72bdcfd-15f5-4edc-bd85-ea0daa6c3adc/ask)\n[ ](https://github.com/we-promise/sure/actions/workflows/pipelock.yml)\n   Deutsch  | \n   Español  | \n   Français  | \n   日本語  | \n   한국어  | \n   Português  | \n   Русский  | \n   中文 \n# Sure: The personal finance app for everyone\n Get\ninvolved: [Discord](https://discord.gg/36ZGBsxYEK) • [Website](https://sure.am) • [Issues](https://github.com/we-promise/sure/issues) \n> [!IMPORTANT]\n> This repository is a community fork of the now-abandoned Maybe Finance project.  \n> Learn more in their [final release](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) doc.\n## Backstory\nThe [Maybe Finance](https://github.com/maybe-finance/maybe) (archived/abandoned repo) team spent most of 2021–2022 building a full-featured personal finance and wealth management app. It even included an “Ask an Advisor” feature that connected users with a real CFP/CFA — all included with your subscription.\nThe business end of things didn't work out, and so they stopped developing the app in mid-2023.\nAfter spending nearly $1 million on development (employees, contractors, data providers, infra, etc.), the team open-sourced the app. Their goal was to let users self-host it for free — and eventually launch a hosted version for a small fee.\nThey actually did launch that hosted version … briefly.\nThat also didn’t work out — at least not as a sustainable B2C business — so now here we are: hosting a community-maintained fork to keep the codebase alive and see where this can go next.\nJoin us!\n## Hosting Sure\nSure is a fully working personal finance app that can be [self hosted with Docker](docs/hosting/docker.md).\nSure can be accessed from a browser, the macOS desktop app, the mobile app, API\nclients, and LLM agents. See [Sure Clients](docs/clients.md) for an overview.\n## Forking and Attribution\nThis repo is a community fork of the archived Maybe Finance repo.\nYou’re free to fork it under the AGPLv3 license — but we’d love it if you stuck around and contributed here instead.\nTo stay compliant and avoid trademark issues:\n- Be sure to include the original [AGPLv3 license](https://github.com/maybe-finance/maybe/blob/main/LICENSE) and clearly state in your README that your fork is based on Maybe Finance but is **not affiliated with or endorsed by** Maybe Finance Inc.\n- \"Maybe\" is a trademark of Maybe Finance Inc. and therefore, use o",
+   "crescimento": {
+    "antes": 17110,
+    "agora": 18395,
+    "ganho": 1285,
+    "pct": 7.5
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     17355,
+     17583,
+     17783,
+     17946,
+     18105,
+     18227,
+     18345,
+     18387
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-15",
+     "pos": 8,
+     "estrelas_total": 15555
+    }
+   ]
+  },
+  {
+   "pos": 10,
+   "nome": "tradermonty/claude-trading-skills",
+   "dono": "tradermonty",
+   "repo": "claude-trading-skills",
+   "descricao_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 8902,
+   "forks_trending": 1581,
+   "estrelas_periodo": 1279,
+   "pos_trending": 8,
+   "estrelas_total": 8902,
+   "forks": 1581,
+   "criado_em": "2025-10-19T16:37:29Z",
+   "atualizado_em": "2026-11-29T07:42:11Z",
+   "topicos": [],
+   "site": "https://tradermonty.github.io/claude-trading-skills/",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/205491838?v=4",
+   "url": "https://github.com/tradermonty/claude-trading-skills",
+   "readme": "# Claude Trading Skills\n**Data handling:** [Privacy policy](docs/en/privacy.md) · [Security policy](SECURITY.md)\nClaude Trading Skills started as a personal project to use AI to improve my own trading process.\nClaude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors.\nIt is designed for investors who use long-term investing, ETFs, and dividend stocks as their core, while using disciplined swing trading as a satellite strategy when market conditions are favorable.\nThe goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the workflows, checklists, and review habits behind better trading decisions can improve through shared practice.\nThis is not a signal service or a promise of profitability. It is a toolkit for traders who want to build a better decision process.\nThe project follows a **first for self, open for others** stance: it is built first as a practical workflow the author uses, then shared openly for others who face similar constraints.\n📖 **Documentation site:**  \n**Project vision:** [`PROJECT_VISION.md`](PROJECT_VISION.md)\n日本語版READMEは[`README.ja.md`](README.ja.md)をご覧ください。\n## Disclaimer\nThis repository is for educational, research, and process-improvement purposes only. It is not financial advice, investment advisory service, tax advice, legal advice, a signal service, or a broker execution platform. Trading and investing involve risk, including loss of principal. Past performance, backtests, screens, reports, and AI-generated analysis do not guarantee future results. All trading decisions, position sizing, tax/regulatory compliance, and broker usage are the user's responsibility.\nThe project is provided under the MIT License, **AS IS, WITHOUT WARRANTY**.\n## Who This Is For\nThis repository is designed for:\n- Time-constrained individual investors\n- Long-term investors who also want disciplined swing-trading upside\n- Dividend and ETF investors who want structured portfolio review\n- Traders who want to manage risk before finding trade candidates\n- Investors who want to journal and improve their decision process\nIt is not designed for fully automated trading, signal outsourcing, or short-term scalping.\n## Recommended Starting Path\nNew users should start with one of these operational workflows. Each link points to a machine-readable manifest under [`workflows/`](wor",
+   "crescimento": {
+    "antes": 7623,
+    "agora": 8902,
+    "ganho": 1279,
+    "pct": 16.8
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "22/11",
+     "23/11",
+     "24/11",
+     "25/11",
+     "26/11",
+     "27/11",
+     "28/11",
+     "29/11"
+    ],
+    "v": [
+     7802,
+     8070,
+     8310,
+     8463,
+     8609,
+     8733,
+     8851,
+     8893
+    ],
+    "tipo": "total",
+    "pontos": 169
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-11-22",
+     "pos": 9,
+     "estrelas_total": 7707
+    }
+   ]
+  }
+ ],
+ "soma_periodo": 22466
+}
