@@ -1,0 +1,12 @@
+IA caçadora de falhas domina o GitHub pelo 9º dia seguido: +1.367 estrelas
+
+#1 elementalsouls/Claude-BugHunter — https://github.com/elementalsouls/Claude-BugHunter
+#2 mjmirza/app-store-compliance — https://github.com/mjmirza/app-store-compliance
+#3 obra/superpowers — https://github.com/obra/superpowers
+#4 firecrawl/firecrawl — https://github.com/firecrawl/firecrawl
+#5 XiaoYouChR/Ghost-Downloader-3 — https://github.com/XiaoYouChR/Ghost-Downloader-3
+#6 HKUDS/CLI-Anything — https://github.com/HKUDS/CLI-Anything
+#7 mvanhorn/last30days-skill — https://github.com/mvanhorn/last30days-skill
+#8 zhouxiaoka/autoclip — https://github.com/zhouxiaoka/autoclip
+#9 toeverything/AFFiNE — https://github.com/toeverything/AFFiNE
+#10 cathrynlavery/diagram-design — https://github.com/cathrynlavery/diagram-design

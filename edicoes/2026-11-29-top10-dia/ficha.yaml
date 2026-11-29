@@ -1,0 +1,139 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: 'IA HACKER: 9 DIAS INVICTA'
+  destaque: '9'
+  objeto: uma coroa dourada pegando fogo em cima de um cadeado gigante estilhaçado,
+    com faíscas vermelhas voando
+  fontes:
+  - nome: github.com/trending
+    trecho: elementalsouls/Claude-BugHunter · 1,367 stars today
+  - nome: github.com/trending
+    trecho: mjmirza/app-store-compliance · 908 stars today
+abertura:
+  cena: sala de servidores escura de madrugada, telas piscando código vermelho e um
+    facho de luz amarela no centro
+partes:
+- etapa: gancho
+  fala: Uma inteligência artificial que caça falhas de segurança está em primeiro
+    no GitHub pelo nono dia seguido. E ninguém consegue tirar ela de lá.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram sete mil e quarenta e cinco
+    estrelas. Vou do décimo ao primeiro.
+  numero: '7.045'
+- etapa: repo
+  repo: cathrynlavery/diagram-design
+  desc: Você descreve em palavras e a IA desenha um diagrama com a cara da sua marca.
+  destaque: cara da sua marca
+  numero: '495'
+  fala: Em décimo, o diagram design. Você explica em palavras simples e a i-á desenha
+    um diagrama bonito, com as cores da sua empresa. Ganhou quatrocentas e noventa
+    e cinco estrelas.
+- etapa: repo
+  repo: toeverything/AFFiNE
+  desc: Caderno digital gratuito que junta notas, quadro branco e planilhas num lugar
+    só.
+  destaque: num lugar só
+  numero: '498'
+  fala: Nono lugar, o AFFiNE. É um caderno digital de graça que junta anotações, quadro
+    branco e tabelas num lugar só. Um rival do Notion, e os seus dados ficam com você.
+    Foram quatrocentas e noventa e oito estrelas.
+- etapa: repo
+  repo: zhouxiaoka/autoclip
+  desc: Corta vídeos longos em vídeos curtos, com legenda e capa, sem mensalidade.
+  destaque: sem mensalidade
+  numero: '513'
+  fala: Em oitavo, o AutoClip. Você joga um vídeo longo ou uma live e ele corta sozinho
+    em vídeos curtos, com legenda e capa. De graça, sem mensalidade. Somou quinhentas
+    e treze estrelas.
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Pesquisa Reddit, YouTube e X sobre qualquer assunto e entrega um resumo.
+  destaque: um resumo
+  numero: '513'
+  fala: Sétimo, o last thirty days, que não sai do Top dez. Você dá um assunto e ele
+    vasculha Reddit, YouTube e X pra contar o que as pessoas dizem de verdade. Também
+    quinhentas e treze estrelas.
+- etapa: repo
+  repo: HKUDS/CLI-Anything
+  desc: Deixa os programas do seu computador prontos pra receber ordens de uma IA.
+  destaque: receber ordens
+  numero: '561'
+  fala: Número seis, o CLI-Anything, outro veterano. Ele faz qualquer programa do
+    computador obedecer a i-á. Você pede, ela opera. São quinhentas e sessenta e uma
+    estrelas.
+- etapa: repo
+  repo: XiaoYouChR/Ghost-Downloader-3
+  desc: Um só programa que baixa vídeo, arquivo e torrent, até em internet ruim.
+  destaque: Um só programa
+  numero: '654'
+  fala: Em quinto, o Ghost Downloader. Um programa só que baixa vídeo, arquivo e torrent,
+    mesmo com internet ruim, e promete aposentar cinco aplicativos. Foram seiscentas
+    e cinquenta e quatro estrelas.
+- etapa: repo
+  repo: firecrawl/firecrawl
+  desc: Transforma qualquer site em texto limpo pra sua IA ler e entender.
+  destaque: qualquer site
+  numero: '717'
+  fala: Quarto lugar, o Firecrawl, presença fixa no Top dez. Ele lê qualquer site
+    e entrega o conteúdo limpinho pra i-á. São os olhos dela na internet. Ganhou setecentas
+    e dezessete estrelas.
+- etapa: repo
+  repo: obra/superpowers
+  desc: Faz a IA perguntar e planejar antes de sair programando.
+  destaque: planejar antes
+  numero: '819'
+  fala: E agora o pódio. Terceiro, o superpowers, que não sai do Top dez. Ele obriga
+    a i-á a parar, entender o que você quer e planejar antes de programar. São oitocentas
+    e dezenove estrelas.
+- etapa: repo
+  repo: mjmirza/app-store-compliance
+  desc: Revisa o seu aplicativo antes da Apple e do Google pra ele não ser recusado.
+  destaque: não ser recusado
+  numero: '908'
+  fala: Em segundo, o guia de quem tem aplicativo. Ele confere o seu app antes da
+    Apple e do Google e avisa o que daria recusa. Cresceu mais de onze por cento num
+    dia. Foram novecentas e oito estrelas.
+- etapa: repo
+  repo: elementalsouls/Claude-BugHunter
+  desc: Transforma a IA num caçador de falhas de segurança em sites e sistemas.
+  destaque: caçador de falhas
+  numero: '1.367'
+  fala: E o número um. Ele de novo. O Claude BugHunter transforma a i-á num caçador
+    de falhas em sites e sistemas. Serve pra proteger, mas pode atacar. Isso é polêmico,
+    cuidado. Foram mil trezentas e sessenta e sete estrelas.
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  sete mil e quarenta e cinco: '7.045'
+  quatrocentas e noventa e cinco: '495'
+  quatrocentas e noventa e oito: '498'
+  quinhentas e treze: '513'
+  quinhentas e sessenta e uma: '561'
+  seiscentas e cinquenta e quatro: '654'
+  setecentas e dezessete: '717'
+  oitocentas e dezenove: '819'
+  onze por cento: 11%
+  novecentas e oito: '908'
+  mil trezentas e sessenta e sete: '1.367'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  atacar: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'IA caçadora de falhas domina o GitHub pelo 9º dia seguido: +1.367 estrelas'
+  contexto: Top 10 do GitHub de 29/11/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O polêmico Claude BugHunter segue no topo pelo
+    nono dia seguido, com 1.367 estrelas.
+  telegram: 'O polêmico Claude BugHunter, que transforma a IA em caçadora de falhas
+    de segurança, está em primeiro no GitHub pelo nono dia seguido: 1.367 estrelas
+    hoje. Em segundo, o guia que evita recusa de app na Apple e no Google, que cresceu
+    11% em um dia.'

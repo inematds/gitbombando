@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Sem defeitos. A capa traz TOP 10 DO GITHUB e a manchete correta, e as posições, estrelas e pílulas 🔥 de todos os cartões batem com o top10.json. O avatar está correto, e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "13.95s: no ranking do panorama, os nomes e números das barras ficam pequenos no celular; vale aumentar a fonte ou destacar só o top 3.",
+  "103.48s/113.42s: o cartão do #2 fica cerca de 20 s na tela, e o Nei chama o projeto de 'guia de quem tem aplicativo' sem dizer o nome; um selo '+11% em 1 dia' no cartão reforçaria o dado.",
+  "123.37s: o #1 poderia ter um selo '9º dia em 1º' ou 'POLÊMICO' fixo no cartão, para fechar o gancho visualmente.",
+  "33.84s–83.58s: os cartões do meio (#9 a #4) seguem o mesmo layout; alternar a cor de destaque ou trazer um elemento visual do projeto ajudaria a manter a retenção."
+ ]
+}

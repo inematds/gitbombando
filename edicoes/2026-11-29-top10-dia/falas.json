@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma inteligência artificial que caça falhas de segurança está em primeiro no GitHub pelo nono dia seguido. E ninguém consegue tirar ela de lá.",
+  "legenda": "Uma inteligência artificial que caça falhas de segurança está em primeiro no GitHub pelo nono dia seguido. E ninguém consegue tirar ela de lá."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram sete mil e quarenta e cinco estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 7.045 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o diagram design. Você explica em palavras simples e a i-á desenha um diagrama bonito, com as cores da sua empresa. Ganhou quatrocentas e noventa e cinco estrelas.",
+  "legenda": "Em décimo, o diagram design. Você explica em palavras simples e a i-á desenha um diagrama bonito, com as cores da sua empresa. Ganhou 495 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o AFFiNE. É um caderno digital de graça que junta anotações, quadro branco e tabelas num lugar só. Um rival do Notion, e os seus dados ficam com você. Foram quatrocentas e noventa e oito estrelas.",
+  "legenda": "Nono lugar, o AFFiNE. É um caderno digital de graça que junta anotações, quadro branco e tabelas num lugar só. Um rival do Notion, e os seus dados ficam com você. Foram 498 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, o AutoClip. Você joga um vídeo longo ou uma live e ele corta sozinho em vídeos curtos, com legenda e capa. De graça, sem mensalidade. Somou quinhentas e treze estrelas.",
+  "legenda": "Em oitavo, o AutoClip. Você joga um vídeo longo ou uma live e ele corta sozinho em vídeos curtos, com legenda e capa. De graça, sem mensalidade. Somou 513 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo, o last thirty days, que não sai do Top dez. Você dá um assunto e ele vasculha Reddit, YouTube e X pra contar o que as pessoas dizem de verdade. Também quinhentas e treze estrelas.",
+  "legenda": "Sétimo, o last thirty days, que não sai do Top dez. Você dá um assunto e ele vasculha Reddit, YouTube e X pra contar o que as pessoas dizem de verdade. Também 513 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Número seis, o CLI-Anything, outro veterano. Ele faz qualquer programa do computador obedecer a i-á. Você pede, ela opera. São quinhentas e sessenta e uma estrelas.",
+  "legenda": "Número seis, o CLI-Anything, outro veterano. Ele faz qualquer programa do computador obedecer a i-á. Você pede, ela opera. São 561 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o Ghost Downloader. Um programa só que baixa vídeo, arquivo e torrent, mesmo com internet ruim, e promete aposentar cinco aplicativos. Foram seiscentas e cinquenta e quatro estrelas.",
+  "legenda": "Em quinto, o Ghost Downloader. Um programa só que baixa vídeo, arquivo e torrent, mesmo com internet ruim, e promete aposentar cinco aplicativos. Foram 654 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, o Firecrawl, presença fixa no Top dez. Ele lê qualquer site e entrega o conteúdo limpinho pra i-á. São os olhos dela na internet. Ganhou setecentas e dezessete estrelas.",
+  "legenda": "Quarto lugar, o Firecrawl, presença fixa no Top dez. Ele lê qualquer site e entrega o conteúdo limpinho pra i-á. São os olhos dela na internet. Ganhou 717 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, o superpowers, que não sai do Top dez. Ele obriga a i-á a parar, entender o que você quer e planejar antes de programar. São oitocentas e dezenove estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o superpowers, que não sai do Top dez. Ele obriga a i-á a parar, entender o que você quer e planejar antes de programar. São 819 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o guia de quem tem aplicativo. Ele confere o seu app antes da Apple e do Google e avisa o que daria recusa. Cresceu mais de onze por cento num dia. Foram novecentas e oito estrelas.",
+  "legenda": "Em segundo, o guia de quem tem aplicativo. Ele confere o seu app antes da Apple e do Google e avisa o que daria recusa. Cresceu mais de 11% num dia. Foram 908 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. Ele de novo. O Claude BugHunter transforma a i-á num caçador de falhas em sites e sistemas. Serve pra proteger, mas pode atacar. Isso é polêmico, cuidado. Foram mil trezentas e sessenta e sete estrelas.",
+  "legenda": "E o número um. Ele de novo. O Claude BugHunter transforma a i-á num caçador de falhas em sites e sistemas. Serve pra proteger, mas pode atacar. Isso é polêmico, cuidado. Foram 1.367 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
