@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete idêntica ao gancho; posições, estrelas totais, ganhos do dia e datas de criação dos dez cartões batem com o top10.json; avatar presente em todos os quadros; fecho com caixa vermelha de pergunta e pílula inema.club; nenhum defeito visível.",
+ "sugestoes": [
+  "14.02s: o total 6.750 do painel aparece quase apagado ao lado do ranking; ele podia acender mais cedo para o número da soma pesar.",
+  "104.19s: o painel do superpowers fica com 0 e gráfico vazio por vários segundos; o contador podia começar a subir antes para não parecer um painel quebrado.",
+  "124.23s: no cartão do #1, um selo vermelho de 'polêmico/cuidado' no próprio cartão (além da legenda) reforçaria o aviso e o gancho.",
+  "24.04–124.23s: os cartões seguem um ritmo igual de cerca de 10 s cada; um corte mais curto nos lugares do meio (#7 a #5) daria mais pressa rumo ao pódio.",
+  "0.05s: a capa é forte; mostrar o '+1.221 hoje' já na capa daria um segundo número de impacto logo no primeiro segundo."
+ ]
+}
