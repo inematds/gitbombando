@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz 'TOP 5 DO GITHUB' e a manchete idêntica ao gancho; todos os números fixos dos cartões (posições, estrelas totais, pílulas 🔥 e datas de criação) batem com o top10.json; o avatar está na meia tela no começo e em quadro pequeno depois; o fecho tem a caixa vermelha e a pílula inema.club; não há marcação crua nem texto ilegível.",
+ "sugestoes": [
+  "10.96: o panorama deixa um grande vazio entre a lista e o painel de baixo; dá para aumentar as barras ou a fonte da lista e ocupar melhor a tela.",
+  "17.91–80.53: os rótulos de datas e valores dos mini-gráficos no painel de baixo ficam pequenos demais para ler no celular; vale mostrar menos rótulos e em fonte maior.",
+  "87.49–101.4: o subtítulo 'comenta o número aqui embaixo' na caixa vermelha está muito pequeno; poderia ser maior para reforçar a chamada para comentar.",
+  "0.05–4.0: a legenda karaokê sobre a imagem dourada perde contraste em algumas palavras ('INTELIGÊNCIA', 'COBRA'); uma sombra ou tarja mais escura ajudaria."
+ ]
+}
