@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete correta; posições e pílulas 🔥 batem com o top10.json (Lody, AntOmniEvo, pullboard e OpenVLHarness com +16, squadra com +15); o 76 do painel em 10.65 s é o contador ainda subindo para 79; o avatar e o fecho com a caixa vermelha e inema.club estão ok.",
+ "sugestoes": [
+  "2.2 s: a legenda mostra 'I-Á QUE PROMETE', a grafia fonética da fala; trocar 'i-á' por 'IA' nas trocas de legenda.",
+  "10.65 s: o gráfico 'Crescendo por dia' ocupa só o topo e deixa um vazio grande abaixo das barras; ampliar barras e nomes para preencher o quadro.",
+  "77.15 s: o Nei diz 'já são 1.886 estrelas', mas o painel mostra '16 por dia'; alinhar o número do painel com a fala ou citar o total no painel.",
+  "70.5–77.15 s: com o empate em 16/dia, falta dizer na tela por que o Lody fica em #1 (desempate pelo total de estrelas); isso fortaleceria o gancho 'nem ele ficou com o primeiro lugar'.",
+  "IMPACTO 7: o empate quádruplo é um gancho curioso, mas cartões quase idênticos (16, 16, 16, 16) deixam o meio repetitivo; um contraste visual entre os projetos seguraria mais a atenção."
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Tem agente de i-á que promete construir seu aplicativo enquanto você dorme. E nem ele ficou com o primeiro lugar.",
+  "legenda": "Tem agente de i-á que promete construir seu aplicativo enquanto você dorme. E nem ele ficou com o primeiro lugar."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco dos sistemas de agentes de inteligência artificial que mais crescem no GitHub. Juntos, eles somam setenta e nove estrelas por dia desde a criação. Vou do quinto ao primeiro.",
+  "legenda": "Esse é o Top 5 dos sistemas de agentes de inteligência artificial que mais crescem no GitHub. Juntos, eles somam 79 estrelas por dia desde a criação. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Abrindo a lista, o Squadra. Ele junta assistentes de programação, como Claude e Cursor, num time só. Um coordena, outros constroem, e quem não escreveu o código é quem revisa. São quinze estrelas por dia.",
+  "legenda": "Abrindo a lista, o Squadra. Ele junta assistentes de programação, como Claude e Cursor, num time só. Um coordena, outros constroem, e quem não escreveu o código é quem revisa. São 15 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Em quarto, o OpenVLHarness, da Universidade da Califórnia. Ele dá olhos pra i-á: ela analisa fotos, mede distâncias, pesquisa na internet e lembra de tudo durante a tarefa. São dezesseis estrelas por dia.",
+  "legenda": "Em quarto, o OpenVLHarness, da Universidade da Califórnia. Ele dá olhos pra i-á: ela analisa fotos, mede distâncias, pesquisa na internet e lembra de tudo durante a tarefa. São 16 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, o Pullboard. A promessa assusta: você aprova o plano, vai embora, e dezenas de agentes trabalham a noite inteira. Outro agente confere cada mudança. Também são dezesseis estrelas por dia.",
+  "legenda": "E agora o pódio. Em terceiro, o Pullboard. A promessa assusta: você aprova o plano, vai embora, e dezenas de agentes trabalham a noite inteira. Outro agente confere cada mudança. Também são 16 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "Número dois, o AntOmniEvo, da pesquisa do Ant Group, a gigante chinesa por trás do Alipay. É como uma equipe que nunca dorme: testa, erra e reescreve seu sistema até ele melhorar. Mais uma vez, dezesseis estrelas por dia.",
+  "legenda": "Número dois, o AntOmniEvo, da pesquisa do Ant Group, a gigante chinesa por trás do Alipay. É como uma equipe que nunca dorme: testa, erra e reescreve seu sistema até ele melhorar. Mais uma vez, 16 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar. Lody. Ele põe os agentes de programação do seu time num lugar só. Você manda trabalho até pelo celular, e todo mundo vê a mesma conversa. Já são mil oitocentas e oitenta e seis estrelas.",
+  "legenda": "E o primeiro lugar. Lody. Ele põe os agentes de programação do seu time num lugar só. Você manda trabalho até pelo celular, e todo mundo vê a mesma conversa. Já são 1.886 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
