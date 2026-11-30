@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB e a manchete igual ao gancho; as cinco posições e as pílulas 🔥 (+152, +212, +219, +285, +617) conferem com o top10.json; o fecho tem a caixa vermelha e a pílula inema.club; o avatar aparece certo em todo o vídeo.",
+ "sugestoes": [
+  "10.89s: o painel do ranking deixa um grande vazio entre as barras e o rodapé; dá para aumentar as barras e os nomes e preencher a área.",
+  "31.54s/38.43s: o Steam Game Idler é polêmico, mas o cartão não tem nenhum selo visual de alerta (ex.: tarja vermelha 'POLÊMICO', na cor polemico #ff2a1f); o aviso fica só na fala.",
+  "72.86s/79.74s: o alerta 'baixe com cautela' do #1, projeto novo e sem histórico, também não aparece no cartão; um selo discreto reforçaria a mensagem.",
+  "45.31s: o nome clipboard-history-manager-windows quebra em duas linhas e fica menor que os outros; pode valer abreviar ou ajustar a fonte.",
+  "86.63s: a caixa vermelha de pergunta surge antes da pílula inema.club; mostrar os dois juntos deixaria a chamada final mais forte.",
+  "Impacto: o gancho de +617/DIA com o teclado rachando prende bem; para passar de 7, falta mostrar o produto em uso (print ou demo) em algum cartão em vez de só o avatar do dono."
+ ]
+}

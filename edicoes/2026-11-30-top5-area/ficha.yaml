@@ -1,0 +1,95 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+617/DIA: TECLADO REPROGRAMADO'
+  destaque: +617/DIA
+  objeto: um teclado de computador gigante rachando ao meio, com teclas voando e raios
+    de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: hollow-445/windows-keyboard-manager · 1.766 stars · criado em 27/11/2026
+      · 617 por dia
+abertura:
+  cena: escritório escuro à noite, só a luz amarela de um teclado iluminado no centro
+    da mesa
+partes:
+- etapa: gancho
+  fala: Seiscentas e dezessete estrelas por dia. É o que ganha um programa que reprograma
+    o teclado do seu computador. E ele nasceu há só três dias.
+- etapa: panorama
+  fala: Em automação e produtividade, os cinco projetos que mais crescem somam mil
+    quatrocentas e oitenta e cinco estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '1.485'
+- etapa: repo
+  repo: CzzzzzzJ/mdldm-maitian
+  desc: Central que prepara o mesmo vídeo pra sete redes e traz os números de cada
+    uma.
+  destaque: sete redes
+  numero: '152'
+  fala: Em quinto, o Maitian, um projeto chinês. Você pede pra i-á, e ela prepara
+    o mesmo vídeo pra sete redes sociais, como YouTube e Instagram. Depois traz os
+    números de cada uma. Cento e cinquenta e duas estrelas por dia.
+- etapa: repo
+  repo: Basil0879/steam-game-idler
+  desc: Deixa seus jogos da Steam rodando sozinhos pra juntar cartas e horas de jogo.
+  destaque: rodando sozinhos
+  numero: '212'
+  fala: 'Número quatro: Steam Game Idler. Ele deixa os seus jogos da Steam rodando
+    sozinhos pra juntar cartas e horas de jogo, até em várias contas. Isso é polêmico,
+    cuidado: pode ir contra as regras da Steam. Duzentas e doze estrelas por dia.'
+- etapa: repo
+  repo: Umbra9179/clipboard-history-manager-windows
+  desc: Guarda tudo que você copia no Windows, com busca, imagens e etiquetas.
+  destaque: tudo que você copia
+  numero: '219'
+  fala: E agora o pódio. Bronze pro Clipboard History Manager. Ele guarda tudo que
+    você copia no Windows, texto, imagem e link, com busca. Nunca mais você perde
+    aquele trecho. Duzentas e dezenove estrelas por dia.
+- etapa: repo
+  repo: mdiri-ai/SoduWork
+  desc: 'Kit pra equipes trabalharem com assistentes de IA: um faz, outro revisa.'
+  destaque: um faz, outro revisa
+  numero: '285'
+  fala: Prata pro SoduWork. Um kit pra equipes trabalharem junto com assistentes de
+    i-á. Um assistente faz a tarefa, outro revisa, e uma pessoa dá o sim final. Duzentas
+    e oitenta e cinco estrelas por dia.
+- etapa: repo
+  repo: hollow-445/windows-keyboard-manager
+  desc: 'Reprograma o teclado do Windows: atalhos, camadas e teclas com duas funções.'
+  destaque: Reprograma o teclado
+  numero: '617'
+  fala: 'E o primeiro lugar é o Windows Keyboard Manager. Ele reprograma o teclado
+    do seu computador: atalhos, camadas, teclas com duas funções. Mas atenção: é novo
+    e sem histórico, então baixe com cautela. Seiscentas e dezessete estrelas por
+    dia.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Seiscentas e dezessete: '617'
+  seiscentas e dezessete: '617'
+  mil quatrocentas e oitenta e cinco: '1.485'
+  Cento e cinquenta e duas: '152'
+  Duzentas e doze: '212'
+  Duzentas e dezenove: '219'
+  Duzentas e oitenta e cinco: '285'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Programa que reprograma seu teclado ganha 617 estrelas por dia: Top 5 de
+    automação'
+  contexto: O Top 5 do GitHub em automação e produtividade, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação e explicado sem jargão. Lidera o windows-keyboard-manager,
+    que reprograma o teclado, com 617 estrelas por dia.
+  telegram: 'O que mais cresce no GitHub em automação: um programa que reprograma
+    o teclado do Windows, com 617 estrelas por dia. Em segundo, o SoduWork, kit de
+    assistentes de IA pra equipes. Cuidado com programas novos sem histórico: baixe
+    com cautela.'

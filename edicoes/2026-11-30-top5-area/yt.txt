@@ -1,0 +1,7 @@
+Programa que reprograma seu teclado ganha 617 estrelas por dia: Top 5 de automação
+
+#1 hollow-445/windows-keyboard-manager — https://github.com/hollow-445/windows-keyboard-manager
+#2 mdiri-ai/SoduWork — https://github.com/mdiri-ai/SoduWork
+#3 Umbra9179/clipboard-history-manager-windows — https://github.com/Umbra9179/clipboard-history-manager-windows
+#4 Basil0879/steam-game-idler — https://github.com/Basil0879/steam-game-idler
+#5 CzzzzzzJ/mdldm-maitian — https://github.com/CzzzzzzJ/mdldm-maitian
