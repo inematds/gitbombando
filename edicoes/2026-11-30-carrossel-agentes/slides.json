@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "30/11/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+79",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEUS AGENTES DE IA VIRAM EQUIPE",
+  "destaque": "EQUIPE",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/2.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "LodyAI/Lody",
+   "repo": "Lody",
+   "url": "https://github.com/LodyAI/Lody",
+   "gancho": [
+    "AGENTES DE CÓDIGO",
+    "NO SEU CELULAR?"
+   ],
+   "o_que_e": "Um espaço compartilhado onde sua equipe acompanha e manda tarefas para os agentes de programação que já usa, do computador ou do celular.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Conversa compartilhada",
+     "texto": "A equipe vê a mesma conversa, os arquivos e as mudanças no código."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Use seus agentes",
+     "texto": "Liga Claude Code, Codex, Kimi e OpenCode com as contas que você já tem."
+    }
+   ],
+   "fluxo": [
+    "LIGA A MÁQUINA",
+    "MANDA A TAREFA",
+    "EQUIPE VÊ TUDO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+16",
+   "stat_rotulo": "por dia",
+   "total": "1.886",
+   "info2": "TypeScript · criado há 115 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "ant-research/AntOmniEvo",
+   "repo": "AntOmniEvo",
+   "url": "https://github.com/ant-research/AntOmniEvo",
+   "gancho": [
+    "A IA AJUSTA",
+    "SEU SISTEMA SOZINHA"
+   ],
+   "o_que_e": "Um sistema em que agentes de IA testam, leem as falhas e reescrevem os arquivos do seu projeto em ciclos, até ele ficar melhor.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Melhora em ciclos",
+     "texto": "Um agente lê onde o sistema falhou e reescreve os arquivos, como faria uma pessoa."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Serve para muita coisa",
+     "texto": "Otimiza habilidades de agentes, instruções, fluxos de trabalho e algoritmos."
+    }
+   ],
+   "fluxo": [
+    "DIGA O QUE É BOM",
+    "IA TESTA E MUDA",
+    "VERSÃO MELHOR"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "cartao-inema",
+   "stat": "+16",
+   "stat_rotulo": "por dia",
+   "total": "1.240",
+   "info2": "Python · criado há 76 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "pullboard-dev/pullboard",
+   "repo": "pullboard",
+   "url": "https://github.com/pullboard-dev/pullboard",
+   "gancho": [
+    "VOCÊ DESCREVE.",
+    "OS AGENTES CRIAM."
+   ],
+   "o_que_e": "Uma fila de trabalho em que vários agentes de IA constroem seu produto a partir de uma especificação que você aprovou, e outro agente confere tudo.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Segundo agente revisa",
+     "texto": "Nada fica pronto até outro agente checar contra o que você combinou."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Mora no seu projeto",
+     "texto": "Fica dentro do seu repositório git, sem dependências para instalar."
+    }
+   ],
+   "fluxo": [
+    "DIGA O QUE QUER",
+    "AGENTES CRIAM",
+    "OUTRO CONFERE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+16",
+   "stat_rotulo": "por dia",
+   "total": "853",
+   "info2": "JavaScript · criado há 54 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "uclanlp/OpenVLHarness",
+   "repo": "OpenVLHarness",
+   "url": "https://github.com/uclanlp/OpenVLHarness",
+   "gancho": [
+    "IA QUE ENXERGA",
+    "E USA FERRAMENTAS"
+   ],
+   "o_que_e": "Um projeto de pesquisa que dá a modelos de IA que entendem imagens ferramentas e memória visual para resolver tarefas do mundo real.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Modelos acertam mais",
+     "texto": "Sete modelos de IA melhoraram em 22 testes ao usar as ferramentas."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos",
+     "texto": "Com esforço baixo, supera rivais gastando bem menos com o modelo de IA."
+    }
+   ],
+   "fluxo": [
+    "ENVIA A IMAGEM",
+    "IA USA AJUDAS",
+    "RESPOSTA PRONTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+16",
+   "stat_rotulo": "por dia",
+   "total": "734",
+   "info2": "Python · criado há 46 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "dagoSte/squadra",
+   "repo": "squadra",
+   "url": "https://github.com/dagoSte/squadra",
+   "gancho": [
+    "CLAUDE, CODEX",
+    "E CURSOR JUNTOS?"
+   ],
+   "o_que_e": "Um coordenador gratuito que faz várias janelas de agentes de programação trabalharem como equipe, com tarefas divididas e revisão independente.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Roda no seu computador",
+     "texto": "Grátis, código aberto, sem conta: tudo fica na sua máquina."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Painel de progresso",
+     "texto": "Mostra tarefas, decisões e provas num painel local em dois idiomas."
+    }
+   ],
+   "fluxo": [
+    "ABRE AS JANELAS",
+    "DIVIDE TAREFAS",
+    "OUTRA REVISA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+15",
+   "stat_rotulo": "por dia",
+   "total": "951",
+   "info2": "Python · criado há 63 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

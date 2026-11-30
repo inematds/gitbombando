@@ -1,0 +1,37 @@
+{
+ "LodyAI/Lody": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/LodyAI/Lody/main/site-docs/public/_docs-assets/lody-readme-hero.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "ant-research/AntOmniEvo": {
+  "fonte": "cartao-inema"
+ },
+ "pullboard-dev/pullboard": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/pullboard-dev/pullboard/main/docs/img/live-floor-dark.png",
+  "tam": [
+   1400,
+   1010
+  ]
+ },
+ "uclanlp/OpenVLHarness": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/uclanlp/OpenVLHarness/main/assets/teaser-dark.png",
+  "tam": [
+   1400,
+   511
+  ]
+ },
+ "dagoSte/squadra": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/dagoSte/squadra/main/docs/images/dashboard-overview-en.png",
+  "tam": [
+   1400,
+   1458
+  ]
+ }
+}
