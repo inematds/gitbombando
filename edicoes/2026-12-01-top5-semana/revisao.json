@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; todas as posições e números fixos (estrelas totais e pílulas 🔥) batem com o top10.json; o avatar aparece em todos os quadros e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "24.98–80.92: os rótulos de valor e data sobre as barras do mini-gráfico são minúsculos e ilegíveis no celular; mostrar só o primeiro e o último valor, maiores.",
+  "10.99: sobra um vazio grande entre a lista do panorama e o painel 'QUE MAIS SUBIRAM'; aproximar os dois ou aumentar a lista.",
+  "45.96/52.95: o rótulo 'GOOGLE-LABS-CODE/STITCH-SKILLS' quebra em duas linhas no painel; abreviar para 'STITCH-SKILLS'.",
+  "0.05: a imagem dos boletos em chamas fica pequena e escura sob a manchete; dar mais brilho e tamanho ao objeto para parar o scroll.",
+  "31.97: o ícone genérico do nod pouco identifica o projeto; vale usar o logo do n8n.",
+  "Impacto: o gancho dos +64% é bom, mas o vídeo de ~110 s é longo para o feed; encurtar as falas de cada projeto ajudaria a reter até o #1."
+ ]
+}

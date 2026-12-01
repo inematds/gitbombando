@@ -1,0 +1,98 @@
+modo: semana
+gancho:
+  tipo: perda
+  manchete: 'IA COBRA SUAS FATURAS: +64%'
+  destaque: +64%
+  objeto: uma pilha de boletos dourados pegando fogo, com um braço robótico segurando
+    uma caneta sobre ela
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: n8n-io/nod · 2,264 stars this week
+  - nome: github.com/n8n-io/nod
+    trecho: It chases invoices, preps your calls and cancels trials on real websites,
+      and asks before it acts.
+abertura:
+  cena: home office escuro de madrugada, notebook aberto e papéis espalhados, só a
+    luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Tem um assistente de inteligência artificial que cobra faturas e cancela seus
+    testes grátis por você. Ele cresceu sessenta e quatro por cento em sete dias.
+    E nem chegou ao primeiro lugar.
+- etapa: panorama
+  fala: Somados, os cinco projetos que mais subiram na semana ganharam catorze mil
+    quatrocentas e noventa e nove estrelas. Bora do quinto ao primeiro.
+  numero: '14.499'
+- etapa: repo
+  repo: alibaba/open-code-review
+  desc: O revisor de programas com IA que a Alibaba usava por dentro, agora liberado
+    para todos.
+  destaque: liberado para todos
+  numero: '1.889'
+  fala: Abrindo a lista, em quinto, a gigante chinesa Alibaba. O Open Code Review
+    é o revisor com inteligência artificial que ela usava por dentro para achar erros
+    nos programas. Agora é de graça. Foram mil oitocentas e oitenta e nove estrelas.
+- etapa: repo
+  repo: n8n-io/nod
+  desc: Assistente com computador próprio que cobra faturas e cancela testes grátis,
+    pedindo licença antes.
+  destaque: cancela testes grátis
+  numero: '2.264'
+  fala: 'Número quatro: o Nod, de uma empresa famosa de automação. Ele tem computador
+    próprio, entra nos sites, cobra faturas e prepara suas reuniões. Mas pergunta
+    antes de agir. Ganhou duas mil duzentas e sessenta e quatro estrelas.'
+- etapa: repo
+  repo: google-labs-code/stitch-skills
+  desc: 'Do Google: você descreve o aplicativo e a IA desenha as telas para você.'
+  destaque: desenha as telas
+  numero: '2.555'
+  fala: Agora o pódio. Terceiro lugar é do Google. Com o Stitch Skills, você explica
+    o aplicativo que quer e a inteligência artificial desenha as telas. Sem saber
+    design. Levou duas mil quinhentas e cinquenta e cinco estrelas.
+- etapa: repo
+  repo: kajisho5/ffmpeg-skill
+  desc: Você pede e a IA corta, legenda e ajusta seu vídeo no seu computador, sem
+    nuvem.
+  destaque: sem nuvem
+  numero: '2.904'
+  fala: 'Medalha de prata: ffmpeg skill. É um editor de vídeo que obedece a inteligência
+    artificial. Você pede, ela corta, põe legenda e deixa no formato do celular. Tudo
+    no seu computador. Somou duas mil novecentas e quatro estrelas.'
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Vasculha Reddit, YouTube, X e TikTok e resume o que as pessoas pensam de qualquer
+    assunto.
+  destaque: o que as pessoas pensam
+  numero: '4.887'
+  fala: E o campeão da semana. Last Thirty Days. Você digita um assunto, ele varre
+    Reddit, YouTube, X e TikTok, e conta o que o povo realmente está dizendo. Quatro
+    mil oitocentas e oitenta e sete estrelas.
+- etapa: comentario
+  fala: Qual desses você testaria primeiro? Me conta nos comentários. Tá tudo no inema
+    ponto club, e lá você aprende a integrar esses projetos no seu trabalho, em vez
+    de só copiar. Direto na internet.
+trocas:
+  sessenta e quatro por cento: 64%
+  catorze mil quatrocentas e noventa e nove: '14.499'
+  mil oitocentas e oitenta e nove: '1.889'
+  duas mil duzentas e sessenta e quatro: '2.264'
+  duas mil quinhentas e cinquenta e cinco: '2.555'
+  duas mil novecentas e quatro: '2.904'
+  Quatro mil oitocentas e oitenta e sete: '4.887'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: IA que lê as redes por você leva 4.887 estrelas e bate Google e Alibaba
+  contexto: O Top 5 do GitHub da semana de 01/12/2026, do quinto ao primeiro, sem
+    jargão. O Last30days liderou com 4.887 estrelas e o Nod, que cancela testes grátis
+    por você, cresceu 64%.
+  telegram: O Last30days liderou a semana no GitHub com 4.887 estrelas, resumindo
+    o que o povo fala no Reddit, YouTube, X e TikTok. O Nod, assistente que cobra
+    faturas e cancela testes grátis, cresceu 64%. Google e Alibaba também estão no
+    Top 5.
