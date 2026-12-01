@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 5 (04), a URL do repositório sai cortada com reticências e o print é só um gráfico de tokens que diz pouco do projeto; vale reduzir a fonte da URL e preferir um print que mostre a skill em uso. No fecho sobra muito espaço vazio no meio, que poderia mostrar o +por dia de cada repositório.",
+ "prints_ruins": []
+}

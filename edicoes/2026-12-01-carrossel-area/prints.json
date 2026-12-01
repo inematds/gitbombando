@@ -1,0 +1,42 @@
+{
+ "erkamyaman/rust-anything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/erkamyaman/rust-anything/main/docs/assets/logo.png",
+  "tam": [
+   512,
+   512
+  ]
+ },
+ "nexu-io/opengame": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-hero.webp",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "EL4CTEO/fast-anything": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/EL4CTEO/fast-anything",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/proof/tokens-30-days.jpg",
+  "tam": [
+   946,
+   865
+  ]
+ },
+ "mdiri-ai/SoduWork": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mdiri-ai/SoduWork/main/docs/assets/soduwork-demo.gif",
+  "tam": [
+   1200,
+   675
+  ]
+ }
+}

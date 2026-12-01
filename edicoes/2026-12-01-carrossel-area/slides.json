@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · CLAUDE CODE E MCP",
+ "conta": "@inema.tech",
+ "data_br": "01/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "CLAUDE CODE E MCP",
+  "numero": "+2.745",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEU CÓDIGO REESCRITO EM RUST",
+  "destaque": "RUST",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "erkamyaman/rust-anything",
+   "repo": "rust-anything",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "gancho": [
+    "SEU APP EM RUST",
+    "SEM QUEBRAR NADA"
+   ],
+   "o_que_e": "Um programa que ajuda seu agente de IA a reescrever seu app em Rust, parte por parte, conferindo a cada passo se ele segue igual ao original.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Várias linguagens",
+     "texto": "Converte apps em TypeScript, Python, Go, Ruby, Java, PHP e outras."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga no seu agente",
+     "texto": "Um comando o adiciona ao Claude Code, Codex, Cursor e Gemini CLI."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "A IA REESCREVE",
+    "CONFERE TUDO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+824",
+   "stat_rotulo": "por dia",
+   "total": "12.361",
+   "info2": "Rust · criado há 15 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "nexu-io/opengame",
+   "repo": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "gancho": [
+    "CRIAR UM JOGO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Um agente de código aberto que transforma Claude Code, Codex ou DeepSeek num estúdio de jogos em Unity e Unreal, da ideia à publicação.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos para remixar",
+     "texto": "Começa de 25 jogos prontos e troca personagens, mundos e estilo."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Publica em 8 plataformas",
+     "texto": "Envia para TapTap, Telegram, itch.io e minijogos do WeChat e Douyin."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE O JOGO",
+    "A IA CONSTRÓI",
+    "PUBLICA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+724",
+   "stat_rotulo": "por dia",
+   "total": "4.389",
+   "info2": "TypeScript · criado há 6 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "EL4CTEO/fast-anything",
+   "repo": "fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "gancho": [
+    "SÓ O QUE É LENTO",
+    "REESCRITO EM RUST"
+   ],
+   "o_que_e": "Um programa que acha as partes mais lentas do seu app e pede ao seu agente de IA para reescrever só elas em Rust, provando que o resultado é igual.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha o gargalo",
+     "texto": "Mede o app rodando e ordena as funções pelo tempo que gastam."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Dá para desfazer",
+     "texto": "Troca uma função por vez e liga ou desliga a versão em Rust."
+    }
+   ],
+   "fluxo": [
+    "MEDE O APP",
+    "A IA REESCREVE",
+    "TESTA E TROCA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+529",
+   "stat_rotulo": "por dia",
+   "total": "5.233",
+   "info2": "Rust · criado há 10 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "DeadInternetStudios/100x-engineer-skill",
+   "repo": "100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "gancho": [
+    "CÓDIGO DA IA",
+    "PRONTO DE VERDADE"
+   ],
+   "o_que_e": "Uma skill para agentes de código que divide o trabalho em blocos pequenos, verifica cada um com rigor matemático e confere se funcionam juntos.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Para vários agentes",
+     "texto": "Feita para Claude Code, Codex e Cursor, os assistentes de código."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Blocos verificados",
+     "texto": "Quebra a tarefa em partes e checa cada uma antes de juntar tudo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "FAZ EM BLOCOS",
+    "VERIFICA TUDO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+386",
+   "stat_rotulo": "por dia",
+   "total": "3.101",
+   "info2": "JavaScript · criado há 8 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "mdiri-ai/SoduWork",
+   "repo": "SoduWork",
+   "url": "https://github.com/mdiri-ai/SoduWork",
+   "gancho": [
+    "IA NO TIME",
+    "COM SEU AVAL"
+   ],
+   "o_que_e": "Uma plataforma que você instala no seu próprio servidor para equipes trabalharem com vários agentes de IA, em que um faz a tarefa e outro revisa.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Um faz, outro revisa",
+     "texto": "Um agente executa o trabalho e um segundo agente confere o resultado."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Roda no seu servidor",
+     "texto": "Fica hospedado por você, com app de desktop para Windows."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "IA EXECUTA",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+282",
+   "stat_rotulo": "por dia",
+   "total": "9.427",
+   "info2": "JavaScript · criado há 33 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

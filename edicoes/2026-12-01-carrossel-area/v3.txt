@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub · Claude Code, MCP e skills · 01/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives9 item 4202
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: No slide 5 (04), a URL do repositório sai cortada com reticências e o print é só um gráfico de tokens que diz pouco do projeto; vale reduzir a fonte da URL e preferir um print que mostre a skill em uso. No fecho sobra muito espaço vazio no meio, que poderia mostrar o +por dia de cada repositório.

@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEU CÓDIGO REESCRITO EM RUST",
+  "destaque": "RUST"
+ },
+ "repos": {
+  "erkamyaman/rust-anything": {
+   "gancho": [
+    "SEU APP EM RUST",
+    "SEM QUEBRAR NADA"
+   ],
+   "o_que_e": "Um programa que ajuda seu agente de IA a reescrever seu app em Rust, parte por parte, conferindo a cada passo se ele segue igual ao original.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Várias linguagens",
+     "texto": "Converte apps em TypeScript, Python, Go, Ruby, Java, PHP e outras."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga no seu agente",
+     "texto": "Um comando o adiciona ao Claude Code, Codex, Cursor e Gemini CLI."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "A IA REESCREVE",
+    "CONFERE TUDO"
+   ]
+  },
+  "nexu-io/opengame": {
+   "gancho": [
+    "CRIAR UM JOGO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Um agente de código aberto que transforma Claude Code, Codex ou DeepSeek num estúdio de jogos em Unity e Unreal, da ideia à publicação.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos para remixar",
+     "texto": "Começa de 25 jogos prontos e troca personagens, mundos e estilo."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Publica em 8 plataformas",
+     "texto": "Envia para TapTap, Telegram, itch.io e minijogos do WeChat e Douyin."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE O JOGO",
+    "A IA CONSTRÓI",
+    "PUBLICA"
+   ]
+  },
+  "EL4CTEO/fast-anything": {
+   "gancho": [
+    "SÓ O QUE É LENTO",
+    "REESCRITO EM RUST"
+   ],
+   "o_que_e": "Um programa que acha as partes mais lentas do seu app e pede ao seu agente de IA para reescrever só elas em Rust, provando que o resultado é igual.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha o gargalo",
+     "texto": "Mede o app rodando e ordena as funções pelo tempo que gastam."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Dá para desfazer",
+     "texto": "Troca uma função por vez e liga ou desliga a versão em Rust."
+    }
+   ],
+   "fluxo": [
+    "MEDE O APP",
+    "A IA REESCREVE",
+    "TESTA E TROCA"
+   ]
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+   "gancho": [
+    "CÓDIGO DA IA",
+    "PRONTO DE VERDADE"
+   ],
+   "o_que_e": "Uma skill para agentes de código que divide o trabalho em blocos pequenos, verifica cada um com rigor matemático e confere se funcionam juntos.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Para vários agentes",
+     "texto": "Feita para Claude Code, Codex e Cursor, os assistentes de código."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Blocos verificados",
+     "texto": "Quebra a tarefa em partes e checa cada uma antes de juntar tudo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "FAZ EM BLOCOS",
+    "VERIFICA TUDO"
+   ]
+  },
+  "mdiri-ai/SoduWork": {
+   "gancho": [
+    "IA NO TIME",
+    "COM SEU AVAL"
+   ],
+   "o_que_e": "Uma plataforma que você instala no seu próprio servidor para equipes trabalharem com vários agentes de IA, em que um faz a tarefa e outro revisa.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Um faz, outro revisa",
+     "texto": "Um agente executa o trabalho e um segundo agente confere o resultado."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Roda no seu servidor",
+     "texto": "Fica hospedado por você, com app de desktop para Windows."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "IA EXECUTA",
+    "VOCÊ APROVA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 5 repositórios que mais crescem no GitHub em Claude Code, MCP e skills, de apps reescritos em Rust a jogos criados por agentes de IA. Passe o carrossel para ver o que cada um faz. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios que mais crescem em Claude Code, MCP e skills. Dá uma olhada e veja qual serve para você. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
