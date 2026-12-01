@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA GANHAM HABILIDADES",
+  "destaque": "HABILIDADES"
+ },
+ "repos": {
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "PESQUISAR UM TEMA",
+    "EM TODA A INTERNET?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que pesquisa qualquer tema no Reddit, X, YouTube e na web e entrega um resumo baseado no que encontrou.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Várias fontes juntas",
+     "texto": "Reddit, X, YouTube, Hacker News, Polymarket e a web numa só busca."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Funciona sem configurar",
+     "texto": "Reddit, Hacker News e GitHub já funcionam assim que você instala."
+    }
+   ],
+   "fluxo": [
+    "DIGA O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ]
+  },
+  "kajisho5/ffmpeg-skill": {
+   "gancho": [
+    "EDITAR VÍDEO",
+    "PEDINDO À IA?"
+   ],
+   "o_que_e": "Um editor de vídeo para assistentes de programação como o Claude Code: você pede corte, legenda ou formato e ele edita no seu computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem",
+     "texto": "Roda com o FFmpeg no seu computador, sem nuvem e sem chave paga."
+    },
+    {
+     "icone": "video",
+     "titulo": "Legenda e formato",
+     "texto": "Corta, legenda, ajusta o volume e exporta para cada plataforma."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O VÍDEO",
+    "PEDE A EDIÇÃO",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "google-labs-code/stitch-skills": {
+   "gancho": [
+    "DESIGN DE TELAS",
+    "COM O GOOGLE?"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que liga o Google Stitch, ferramenta de design, a assistentes de IA como Claude Code e Cursor.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Três pacotes",
+     "texto": "Design, construção de componentes e utilitários: instale o que quiser."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona com Codex, Gemini CLI, Claude Code, Cursor e Antigravity."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "PEDE O DESIGN",
+    "IA USA O STITCH"
+   ]
+  },
+  "n8n-io/nod": {
+   "gancho": [
+    "UM ASSISTENTE",
+    "COM PC PRÓPRIO."
+   ],
+   "o_que_e": "Um assistente pessoal de IA de código aberto, feito pela n8n, que cobra faturas, prepara suas reuniões e cancela testes grátis em sites reais.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede antes de agir",
+     "texto": "Só envia uma resposta ou age por você depois que você aprova."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona no Mac, Windows e Linux com o modelo de IA que você escolher."
+    }
+   ],
+   "fluxo": [
+    "NOD PREPARA",
+    "VOCÊ APROVA",
+    "TAREFA FEITA"
+   ]
+  },
+  "alibaba/open-code-review": {
+   "gancho": [
+    "REVISAR CÓDIGO",
+    "COMO O ALIBABA?"
+   ],
+   "o_que_e": "Um programa de terminal do Alibaba que usa IA para revisar código e apontar erros linha por linha, já usado por milhares de programadores.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Comentário por linha",
+     "texto": "Aponta problemas na linha exata, como falhas de segurança e injeção SQL."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Escolha o modelo",
+     "texto": "Funciona com modelos de IA compatíveis com OpenAI e Anthropic."
+    }
+   ],
+   "fluxo": [
+    "MUDA O CÓDIGO",
+    "A IA REVISA",
+    "VÊ OS ERROS"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 5 projetos que mais ganharam estrelas no GitHub nesta semana dão novas habilidades aos agentes de IA: pesquisa, edição de vídeo, design, tarefas do dia a dia e revisão de código. Arraste o carrossel para ver cada um. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: agentes de IA que pesquisam, editam vídeo, desenham telas, cuidam de tarefas e revisam código. Confira o carrossel no @inema.tds. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

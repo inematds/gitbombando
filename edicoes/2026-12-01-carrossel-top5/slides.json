@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "01/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+14.499",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "AGENTES DE IA GANHAM HABILIDADES",
+  "destaque": "HABILIDADES",
+  "fundo": [
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mvanhorn/last30days-skill",
+   "repo": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "gancho": [
+    "PESQUISAR UM TEMA",
+    "EM TODA A INTERNET?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que pesquisa qualquer tema no Reddit, X, YouTube e na web e entrega um resumo baseado no que encontrou.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Várias fontes juntas",
+     "texto": "Reddit, X, YouTube, Hacker News, Polymarket e a web numa só busca."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Funciona sem configurar",
+     "texto": "Reddit, Hacker News e GitHub já funcionam assim que você instala."
+    }
+   ],
+   "fluxo": [
+    "DIGA O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+4.887",
+   "stat_rotulo": "na semana",
+   "total": "78.569",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "kajisho5/ffmpeg-skill",
+   "repo": "ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "gancho": [
+    "EDITAR VÍDEO",
+    "PEDINDO À IA?"
+   ],
+   "o_que_e": "Um editor de vídeo para assistentes de programação como o Claude Code: você pede corte, legenda ou formato e ele edita no seu computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem",
+     "texto": "Roda com o FFmpeg no seu computador, sem nuvem e sem chave paga."
+    },
+    {
+     "icone": "video",
+     "titulo": "Legenda e formato",
+     "texto": "Corta, legenda, ajusta o volume e exporta para cada plataforma."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O VÍDEO",
+    "PEDE A EDIÇÃO",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+2.904",
+   "stat_rotulo": "na semana",
+   "total": "13.219",
+   "info2": "Python · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "google-labs-code/stitch-skills",
+   "repo": "stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "gancho": [
+    "DESIGN DE TELAS",
+    "COM O GOOGLE?"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que liga o Google Stitch, ferramenta de design, a assistentes de IA como Claude Code e Cursor.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Três pacotes",
+     "texto": "Design, construção de componentes e utilitários: instale o que quiser."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona com Codex, Gemini CLI, Claude Code, Cursor e Antigravity."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "PEDE O DESIGN",
+    "IA USA O STITCH"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+2.555",
+   "stat_rotulo": "na semana",
+   "total": "15.057",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "n8n-io/nod",
+   "repo": "nod",
+   "url": "https://github.com/n8n-io/nod",
+   "gancho": [
+    "UM ASSISTENTE",
+    "COM PC PRÓPRIO."
+   ],
+   "o_que_e": "Um assistente pessoal de IA de código aberto, feito pela n8n, que cobra faturas, prepara suas reuniões e cancela testes grátis em sites reais.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede antes de agir",
+     "texto": "Só envia uma resposta ou age por você depois que você aprova."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona no Mac, Windows e Linux com o modelo de IA que você escolher."
+    }
+   ],
+   "fluxo": [
+    "NOD PREPARA",
+    "VOCÊ APROVA",
+    "TAREFA FEITA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+2.264",
+   "stat_rotulo": "na semana",
+   "total": "5.799",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "alibaba/open-code-review",
+   "repo": "open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "gancho": [
+    "REVISAR CÓDIGO",
+    "COMO O ALIBABA?"
+   ],
+   "o_que_e": "Um programa de terminal do Alibaba que usa IA para revisar código e apontar erros linha por linha, já usado por milhares de programadores.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Comentário por linha",
+     "texto": "Aponta problemas na linha exata, como falhas de segurança e injeção SQL."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Escolha o modelo",
+     "texto": "Funciona com modelos de IA compatíveis com OpenAI e Anthropic."
+    }
+   ],
+   "fluxo": [
+    "MUDA O CÓDIGO",
+    "A IA REVISA",
+    "VÊ OS ERROS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+1.889",
+   "stat_rotulo": "na semana",
+   "total": "57.614",
+   "info2": "Go · desde 05/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
