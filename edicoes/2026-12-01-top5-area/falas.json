@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Oitocentas e vinte e quatro estrelas por dia. É o que ganha um programa que pega o seu aplicativo inteiro e reescreve em outra linguagem, com a ajuda da i-á. E ele tem só quinze dias de vida.",
+  "legenda": "824 estrelas por dia. É o que ganha um programa que pega o seu aplicativo inteiro e reescreve em outra linguagem, com a ajuda da i-á. E ele tem só quinze dias de vida."
+ },
+ {
+  "id": "f2",
+  "fala": "No mundo do Claude Code, MCP e skills, os cinco projetos que mais crescem somam duas mil setecentas e quarenta e cinco estrelas por dia desde que nasceram. Vou do quinto ao primeiro.",
+  "legenda": "No mundo do Claude Code, MCP e skills, os cinco projetos que mais crescem somam 2.745 estrelas por dia desde que nasceram. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, o SoduWork. Um kit pra equipes trabalharem junto com assistentes de i-á. Um assistente faz a tarefa, outro revisa, e uma pessoa dá o sim final. Duzentas e oitenta e duas estrelas por dia.",
+  "legenda": "Em quinto, o SoduWork. Um kit pra equipes trabalharem junto com assistentes de i-á. Um assistente faz a tarefa, outro revisa, e uma pessoa dá o sim final. 282 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: o cem xis, criado por um ex-engenheiro do Cursor. Ele faz a i-á terminar o serviço de verdade. Divide o programa em blocos pequenos e confere cada um. Trezentas e oitenta e seis estrelas por dia.",
+  "legenda": "Número quatro: o cem xis, criado por um ex-engenheiro do Cursor. Ele faz a i-á terminar o serviço de verdade. Divide o programa em blocos pequenos e confere cada um. 386 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Bronze pro fast anything. Em vez de refazer tudo, ele acha só a parte lenta do seu programa e troca por uma versão até cem vezes mais rápida. Quinhentas e vinte e nove estrelas por dia.",
+  "legenda": "E agora o pódio. Bronze pro fast anything. Em vez de refazer tudo, ele acha só a parte lenta do seu programa e troca por uma versão até cem vezes mais rápida. 529 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "Prata pro OpenGame. Você dá uma ideia, e a i-á monta um jogo inteiro, com arte, música e voz, pronto pra publicar. A promessa é ousada: seu primeiro jogo de cem mil dólares. Setecentas e vinte e quatro estrelas por dia.",
+  "legenda": "Prata pro OpenGame. Você dá uma ideia, e a i-á monta um jogo inteiro, com arte, música e voz, pronto pra publicar. A promessa é ousada: seu primeiro jogo de cem mil dólares. 724 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar é o Rust Anything. Ele reescreve o seu aplicativo na linguagem Rust, pedaço por pedaço. E confere a cada passo se tudo continua igual. Oitocentas e vinte e quatro estrelas por dia.",
+  "legenda": "E o primeiro lugar é o Rust Anything. Ele reescreve o seu aplicativo na linguagem Rust, pedaço por pedaço. E confere a cada passo se tudo continua igual. 824 estrelas por dia."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

@@ -1,0 +1,7 @@
+Programa que reescreve seu app sozinho ganha 824 estrelas por dia: Top 5 Claude Code
+
+#1 erkamyaman/rust-anything — https://github.com/erkamyaman/rust-anything
+#2 nexu-io/opengame — https://github.com/nexu-io/opengame
+#3 EL4CTEO/fast-anything — https://github.com/EL4CTEO/fast-anything
+#4 DeadInternetStudios/100x-engineer-skill — https://github.com/DeadInternetStudios/100x-engineer-skill
+#5 mdiri-ai/SoduWork — https://github.com/mdiri-ai/SoduWork

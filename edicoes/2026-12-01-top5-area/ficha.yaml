@@ -1,0 +1,96 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+824/DIA: APP REESCRITO SOZINHO'
+  destaque: +824/DIA
+  objeto: um aplicativo de celular gigante rachando ao meio, com engrenagens enferrujadas
+    voando e raios de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: erkamyaman/rust-anything · 12.361 stars · criado em 16/11/2026 · 824 por
+      dia
+abertura:
+  cena: oficina escura à noite, só a luz amarela de uma tela de notebook no centro
+    da bancada
+partes:
+- etapa: gancho
+  fala: Oitocentas e vinte e quatro estrelas por dia. É o que ganha um programa que
+    pega o seu aplicativo inteiro e reescreve em outra linguagem, com a ajuda da i-á.
+    E ele tem só quinze dias de vida.
+- etapa: panorama
+  fala: No mundo do Claude Code, MCP e skills, os cinco projetos que mais crescem
+    somam duas mil setecentas e quarenta e cinco estrelas por dia desde que nasceram.
+    Vou do quinto ao primeiro.
+  numero: '2.745'
+- etapa: repo
+  repo: mdiri-ai/SoduWork
+  desc: 'Kit pra equipes trabalharem com assistentes de IA: um faz, outro revisa.'
+  destaque: um faz, outro revisa
+  numero: '282'
+  fala: Em quinto, o SoduWork. Um kit pra equipes trabalharem junto com assistentes
+    de i-á. Um assistente faz a tarefa, outro revisa, e uma pessoa dá o sim final.
+    Duzentas e oitenta e duas estrelas por dia.
+- etapa: repo
+  repo: DeadInternetStudios/100x-engineer-skill
+  desc: 'Habilidade que faz a IA terminar o serviço: divide o programa em blocos e
+    confere cada um.'
+  destaque: terminar o serviço
+  numero: '386'
+  fala: 'Número quatro: o cem xis, criado por um ex-engenheiro do Cursor. Ele faz
+    a i-á terminar o serviço de verdade. Divide o programa em blocos pequenos e confere
+    cada um. Trezentas e oitenta e seis estrelas por dia.'
+- etapa: repo
+  repo: EL4CTEO/fast-anything
+  desc: Acha só a parte lenta do seu programa e troca por uma versão muito mais rápida.
+  destaque: muito mais rápida
+  numero: '529'
+  fala: E agora o pódio. Bronze pro fast anything. Em vez de refazer tudo, ele acha
+    só a parte lenta do seu programa e troca por uma versão até cem vezes mais rápida.
+    Quinhentas e vinte e nove estrelas por dia.
+- etapa: repo
+  repo: nexu-io/opengame
+  desc: Você dá uma ideia e a IA monta um jogo inteiro, com arte, música e voz, pronto
+    pra publicar.
+  destaque: um jogo inteiro
+  numero: '724'
+  fala: 'Prata pro OpenGame. Você dá uma ideia, e a i-á monta um jogo inteiro, com
+    arte, música e voz, pronto pra publicar. A promessa é ousada: seu primeiro jogo
+    de cem mil dólares. Setecentas e vinte e quatro estrelas por dia.'
+- etapa: repo
+  repo: erkamyaman/rust-anything
+  desc: Reescreve seu aplicativo na linguagem Rust, pedaço por pedaço, conferindo
+    cada passo.
+  destaque: pedaço por pedaço
+  numero: '824'
+  fala: E o primeiro lugar é o Rust Anything. Ele reescreve o seu aplicativo na linguagem
+    Rust, pedaço por pedaço. E confere a cada passo se tudo continua igual. Oitocentas
+    e vinte e quatro estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Oitocentas e vinte e quatro: '824'
+  oitocentas e vinte e quatro: '824'
+  duas mil setecentas e quarenta e cinco: '2.745'
+  Duzentas e oitenta e duas: '282'
+  Trezentas e oitenta e seis: '386'
+  Quinhentas e vinte e nove: '529'
+  Setecentas e vinte e quatro: '724'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Programa que reescreve seu app sozinho ganha 824 estrelas por dia: Top
+    5 Claude Code'
+  contexto: O Top 5 do GitHub em Claude Code, MCP e skills, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação e explicado sem jargão. Lidera o rust-anything,
+    que reescreve aplicativos em Rust passo a passo, com 824 estrelas por dia.
+  telegram: 'O que mais cresce no GitHub em Claude Code e skills: o rust-anything,
+    que reescreve seu aplicativo em Rust conferindo cada passo, com 824 estrelas por
+    dia. Em segundo, o OpenGame, que monta jogos inteiros a partir de uma ideia.'

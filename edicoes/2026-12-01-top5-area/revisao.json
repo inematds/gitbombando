@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e a manchete correta; posições, estrelas totais e pílulas 🔥 batem com o top10.json; avatar presente, sem marcação crua; fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "0.05s: a legenda '824 ESTRELAS POR' fica sobre a arte amarela da capa e some no brilho; um fundo escuro atrás da legenda daria mais contraste.",
+  "11.28–18.56s: há um vazio grande entre o ranking e o painel de baixo; aumentar as barras e os nomes ocuparia melhor a tela e leria melhor no celular.",
+  "25.84s: a chamada do #5 (SoduWork) é a mais fraca; usar 'uma pessoa dá o sim final' como destaque deixaria o cartão mais concreto.",
+  "62.23–69.51s: o cartão do OpenGame poderia trazer a promessa 'jogo de US$ 100 mil', que é o gancho mais forte da fala.",
+  "91.34s: a pílula inema.club só entra por volta de 98s; mostrá-la junto com a caixa vermelha reforça a chamada desde o início do fecho.",
+  "Impacto: o gancho numérico é bom, mas a imagem da capa é genérica; a cara do projeto #1 ou um 'antes/depois' do código prenderia mais quem rola o feed."
+ ]
+}
