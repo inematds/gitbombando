@@ -1,0 +1,12 @@
+Mandar nas IAs pelo celular rendeu 51.651 estrelas: o Top 10 do GitHub no mês
+
+#1 pingdotgg/t3code — https://github.com/pingdotgg/t3code
+#2 Ebony-Vinyl/dsh-our-free-model — https://github.com/Ebony-Vinyl/dsh-our-free-model
+#3 cloudflare/security-audit-skill — https://github.com/cloudflare/security-audit-skill
+#4 sherlock-project/sherlock — https://github.com/sherlock-project/sherlock
+#5 elementalsouls/Claude-BugHunter — https://github.com/elementalsouls/Claude-BugHunter
+#6 pbakaus/impeccable — https://github.com/pbakaus/impeccable
+#7 milind-soni/OpenMausBot — https://github.com/milind-soni/OpenMausBot
+#8 Nutlope/hallmark — https://github.com/Nutlope/hallmark
+#9 anthropics/skills — https://github.com/anthropics/skills
+#10 yetone/magpie — https://github.com/yetone/magpie

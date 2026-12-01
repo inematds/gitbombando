@@ -1,0 +1,140 @@
+modo: mes
+gancho:
+  tipo: estatistica
+  manchete: +51.651 ESTRELAS PRA MANDAR NAS IAS
+  destaque: '+51.651'
+  objeto: um celular dourado rachando de tanta energia, com raios de luz amarela saindo
+    da tela e cabos explodindo em direção a um notebook
+  fontes:
+  - nome: github.com/trending?since=monthly
+    trecho: pingdotgg/t3code · 51,651 stars this month
+abertura:
+  cena: escritório escuro à noite, um notebook aberto na mesa e só a luz amarela de
+    um celular no centro
+partes:
+- etapa: gancho
+  fala: Um programa que deixa você mandar nas inteligências artificiais do seu computador
+    pelo celular ganhou mais de cinquenta mil estrelas em um mês.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram este mês somaram duzentas e sessenta e
+    quatro mil seiscentas e noventa e cinco estrelas. Vou do décimo ao primeiro.
+  numero: '264.695'
+- etapa: repo
+  repo: yetone/magpie
+  desc: 'Junta todas as assinaturas de IA que você paga: quando uma acaba, a próxima
+    assume.'
+  destaque: a próxima assume
+  numero: '17.361'
+  fala: Em décimo, magpie. Junta todas as assinaturas de IA que você paga num lugar
+    só. Quando uma acaba, a próxima assume. Ganhou dezessete mil trezentas e sessenta
+    e uma estrelas.
+- etapa: repo
+  repo: anthropics/skills
+  desc: Habilidades prontas da Anthropic que ensinam a IA a fazer documentos e planilhas.
+  destaque: Habilidades prontas
+  numero: '17.538'
+  fala: Número nove, o pacote oficial da Anthropic, a dona do Claude. Habilidades
+    prontas que ensinam a IA a fazer documento, planilha e apresentação. Somou dezessete
+    mil quinhentas e trinta e oito estrelas.
+- etapa: repo
+  repo: Nutlope/hallmark
+  desc: Kit da Together AI que faz a IA criar sites que não parecem feitos por robô.
+  destaque: não parecem feitos por robô
+  numero: '20.258'
+  fala: Em oitavo, Hallmark, da Together AI. Faz a IA criar sites que não têm cara
+    de feitos por robô. Levou vinte mil duzentas e cinquenta e oito estrelas.
+- etapa: repo
+  repo: milind-soni/OpenMausBot
+  desc: Aplicativo de conversa onde cada contato é um robô de IA trabalhando pra você.
+  destaque: robô de IA
+  numero: '20.304'
+  fala: Sétimo lugar, OpenMausBot. Um aplicativo de conversa onde cada contato é um
+    robô de IA trabalhando pra você, no seu computador. Foram vinte mil trezentas
+    e quatro estrelas.
+- etapa: repo
+  repo: pbakaus/impeccable
+  desc: Ensina a IA a caprichar no visual e a pegar o design com cara de robô.
+  destaque: cara de robô
+  numero: '22.149'
+  fala: Em sexto, de volta ao Top Dez, Impeccable. Ensina a IA a caprichar no design
+    e a dedurar o visual genérico. Subiu vinte e duas mil cento e quarenta e nove
+    estrelas.
+- etapa: repo
+  repo: elementalsouls/Claude-BugHunter
+  desc: Transforma a IA Claude num caçador de falhas de segurança em sites.
+  destaque: caçador de falhas
+  numero: '24.242'
+  fala: 'Número cinco, Claude BugHunter. Transforma a IA num caçador de falhas em
+    sites. Isso é polêmico, cuidado: só vale com autorização. Cresceu mais de trezentos
+    por cento, com vinte e quatro mil duzentas e quarenta e duas estrelas.'
+- etapa: repo
+  repo: sherlock-project/sherlock
+  desc: Procura um apelido em mais de 400 redes sociais e mostra onde ele existe.
+  destaque: 400 redes sociais
+  numero: '24.620'
+  fala: 'Em quarto, o Sherlock. Você digita um apelido e ele procura esse nome em
+    mais de quatrocentas redes sociais. É polêmico: sua vida online pode estar exposta.
+    Ganhou vinte e quatro mil seiscentas e vinte estrelas.'
+- etapa: repo
+  repo: cloudflare/security-audit-skill
+  desc: Receita da Cloudflare que transforma a IA num auditor que caça brechas no
+    código.
+  destaque: caça brechas
+  numero: '26.065'
+  fala: 'E agora o pódio. Bronze pra uma gigante da internet: a Cloudflare liberou
+    a receita que transforma sua IA num auditor de segurança. Foram vinte e seis mil
+    e sessenta e cinco estrelas.'
+- etapa: repo
+  repo: Ebony-Vinyl/dsh-our-free-model
+  desc: Promete IAs de ponta como DeepSeek e Kimi de graça, sem cadastro e sem limite.
+  destaque: de graça
+  numero: '40.507'
+  fala: 'Prata pro Our Free Model. Promete inteligência artificial de ponta, como
+    DeepSeek e Kimi, de graça e sem cadastro. Cuidado: confira de onde vem esse acesso.
+    Levou quarenta mil quinhentas e sete estrelas.'
+- etapa: repo
+  repo: pingdotgg/t3code
+  desc: Controle remoto pelo celular para as IAs que trabalham no seu computador.
+  destaque: pelo celular
+  numero: '51.651'
+  fala: E o primeiro lugar é o T Três Code. Você comanda as inteligências artificiais
+    do seu computador direto pelo celular. Ganhou cinquenta e uma mil seiscentas e
+    cinquenta e uma estrelas. Em um mês.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Tá tudo no inema ponto club, e lá você
+    aprende a integrar esses projetos, não só copiar, direto na internet.
+trocas:
+  duzentas e sessenta e quatro mil seiscentas e noventa e cinco: '264.695'
+  dezessete mil trezentas e sessenta e uma: '17.361'
+  dezessete mil quinhentas e trinta e oito: '17.538'
+  vinte mil duzentas e cinquenta e oito: '20.258'
+  vinte mil trezentas e quatro: '20.304'
+  vinte e duas mil cento e quarenta e nove: '22.149'
+  vinte e quatro mil duzentas e quarenta e duas: '24.242'
+  vinte e quatro mil seiscentas e vinte: '24.620'
+  vinte e seis mil e sessenta e cinco: '26.065'
+  quarenta mil quinhentas e sete: '40.507'
+  cinquenta e uma mil seiscentas e cinquenta e uma: '51.651'
+  trezentos por cento: 300%
+  quatrocentas redes: 400 redes
+  Top Dez: Top 10
+  T Três Code: T3 Code
+  Claude BugHunter: Claude-BugHunter
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Mandar nas IAs pelo celular rendeu 51.651 estrelas: o Top 10 do GitHub
+    no mês'
+  contexto: O Top 10 do GitHub do mês (01/12/2026), do décimo ao primeiro, explicado
+    sem jargão. O T3 Code, que controla as IAs do computador pelo celular, liderou
+    com 51.651 estrelas.
+  telegram: 'O que bombou no GitHub este mês: o T3 Code, que deixa você comandar as
+    IAs do computador pelo celular, ganhou 51.651 estrelas. Logo atrás, um plugin
+    que promete IA de ponta grátis e sem cadastro. E um alerta: ferramentas de caça
+    a falhas e de rastrear apelidos em redes sociais também subiram forte.'

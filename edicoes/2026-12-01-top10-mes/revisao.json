@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 10 DO GITHUB e a manchete exata; as posições, as estrelas totais e as pílulas 🔥 dos 10 cartões e do painel (264.695) batem com o top10.json; o avatar e o fecho com a caixa vermelha e inema.club estão presentes.",
+ "sugestoes": [
+  "0.05–4.0: a legenda karaokê sobre a imagem do celular fica apagada em parte (\"PROGRAMA QUE\", \"GANHOU MAIS\"); um fundo mais escuro sob a legenda ajudaria a ler no feed.",
+  "74.15 / 84.17 / 114.24: BugHunter, Sherlock e Our Free Model são polêmicos, mas o cartão não mostra nenhum selo ou cor vermelha de alerta (#ff2a1f); o aviso só existe na fala.",
+  "94.19: o contador do #3 aparece em 0 com o gráfico vazio no início da parte do pódio; começar a animação já em andamento evitaria a sensação de dado zerado.",
+  "94.19–104.21: o cartão do #3 fica parado por ~20 s, mais que os outros; dava para encurtar ou variar o visual do bronze.",
+  "84.17: a legenda \"VOCÊ DIGITA UM\" e o contador em 1.058 são fracos; puxar \"400 REDES SOCIAIS\" para a chamada daria mais impacto.",
+  "Impacto: o gancho com número e a ideia de controlar as IAs pelo celular seguram bem, mas a sequência de cartões é muito igual do #10 ao #4; um corte visual ou um destaque maior a cada 3 posições ajudaria a reter até o fim."
+ ]
+}
