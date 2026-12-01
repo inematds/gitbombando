@@ -1,0 +1,42 @@
+{
+ "nexu-io/opengame": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-hero.webp",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "miqdadbadjuber/anti-slop": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/miqdadbadjuber/anti-slop/main/assets/compare/ui/without.webp",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "Aenvo/MuseLink": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Aenvo/MuseLink/main/assets/readme/zh-cn/overview.png",
+  "tam": [
+   1120,
+   940
+  ]
+ },
+ "Appllama/appllama-skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Appllama/appllama-skills",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "failsafe-security/artex": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/failsafe-security/artex",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "01/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+974",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES QUE CRIAM JOGOS E APPS",
+  "destaque": "JOGOS",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "nexu-io/opengame",
+   "repo": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "gancho": [
+    "CRIAR UM JOGO",
+    "COM UMA IDEIA?"
+   ],
+   "o_que_e": "Um agente de código aberto que transforma o Claude Code, o Codex ou o DeepSeek num estúdio de jogos, da ideia ao jogo publicado.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos prontos",
+     "texto": "Parte de 25 jogos jogáveis e troca personagens, mundos e estilo de arte."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Publica em lojas",
+     "texto": "Envia para TapTap, Telegram, itch.io e minijogos do WeChat e Douyin."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A IDEIA",
+    "O AGENTE CRIA",
+    "JOGO PUBLICADO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+726",
+   "stat_rotulo": "por dia",
+   "total": "4.400",
+   "info2": "TypeScript · criado há 6 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "miqdadbadjuber/anti-slop",
+   "repo": "anti-slop",
+   "url": "https://github.com/miqdadbadjuber/anti-slop",
+   "gancho": [
+    "SEM CARA DE IA",
+    "NO SEU PROJETO"
+   ],
+   "o_que_e": "Um livro de regras que o agente de IA de programação lê a cada sessão para barrar telas, textos e código genéricos com cara de IA.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "40 regras de filtro",
+     "texto": "Corta o genérico sem impor cores, fontes ou layout: a direção é sua."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Relatório obrigatório",
+     "texto": "O agente entrega um relatório de aprovado ou reprovado em cada tarefa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA REGRAS",
+    "O AGENTE LÊ",
+    "SAI SEM CLICHÊ"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+91",
+   "stat_rotulo": "por dia",
+   "total": "10.567",
+   "info2": "Python · criado há 116 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "Aenvo/MuseLink",
+   "repo": "MuseLink",
+   "url": "https://github.com/Aenvo/MuseLink",
+   "gancho": [
+    "SEUS COMPUTADORES",
+    "NA MÃO DA IA"
+   ],
+   "o_que_e": "Um aplicativo que liga o assistente Muse aos seus computadores Windows, Linux e macOS para buscar, ler e gravar arquivos que você autorizar.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Você escolhe as pastas",
+     "texto": "Libera só as pastas que quiser e protege senhas e arquivos do sistema."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Acesso de qualquer rede",
+     "texto": "Conecta por Tailscale ou Cloudflare, sem IP fixo nem abrir portas."
+    }
+   ],
+   "fluxo": [
+    "AUTORIZA PASTA",
+    "LIGA AO MUSE",
+    "A IA ACESSA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+55",
+   "stat_rotulo": "por dia",
+   "total": "403",
+   "info2": "Rust · criado há 7 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Appllama/appllama-skills",
+   "repo": "appllama-skills",
+   "url": "https://github.com/Appllama/appllama-skills",
+   "gancho": [
+    "TELAS DE APP",
+    "DE NÍVEL TOP?"
+   ],
+   "o_que_e": "Um pacote de habilidades para agentes de IA criarem telas de celular estudando os aplicativos que mais faturam nas lojas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Estuda apps de sucesso",
+     "texto": "Consulta telas e fluxos reais dos apps que mais faturam antes de criar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Telas com cara nativa",
+     "texto": "Gera telas em React Native e Expo testadas no simulador do celular."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TELA",
+    "IA PESQUISA",
+    "TELA PRONTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+52",
+   "stat_rotulo": "por dia",
+   "total": "5.741",
+   "info2": "criado há 110 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "failsafe-security/artex",
+   "repo": "artex",
+   "url": "https://github.com/failsafe-security/artex",
+   "gancho": [
+    "TESTAR SEGURANÇA",
+    "COM VÁRIOS AGENTES"
+   ],
+   "o_que_e": "Um time de agentes de IA que testa a segurança de sistemas que você autoriza, usando ferramentas reais e provando cada falha encontrada.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Agentes especialistas",
+     "texto": "Divide o objetivo e vários agentes exploram o alvo ao mesmo tempo."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda na sua máquina",
+     "texto": "Sobe com Docker e abre um painel em inglês direto no seu navegador."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O ALVO",
+    "AGENTES TESTAM",
+    "FALHA PROVADA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+50",
+   "stat_rotulo": "por dia",
+   "total": "1.049",
+   "info2": "Go · criado há 21 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

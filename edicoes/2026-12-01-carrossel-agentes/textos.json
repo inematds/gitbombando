@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES QUE CRIAM JOGOS E APPS",
+  "destaque": "JOGOS"
+ },
+ "repos": {
+  "nexu-io/opengame": {
+   "gancho": [
+    "CRIAR UM JOGO",
+    "COM UMA IDEIA?"
+   ],
+   "o_que_e": "Um agente de código aberto que transforma o Claude Code, o Codex ou o DeepSeek num estúdio de jogos, da ideia ao jogo publicado.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos prontos",
+     "texto": "Parte de 25 jogos jogáveis e troca personagens, mundos e estilo de arte."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Publica em lojas",
+     "texto": "Envia para TapTap, Telegram, itch.io e minijogos do WeChat e Douyin."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A IDEIA",
+    "O AGENTE CRIA",
+    "JOGO PUBLICADO"
+   ]
+  },
+  "miqdadbadjuber/anti-slop": {
+   "gancho": [
+    "SEM CARA DE IA",
+    "NO SEU PROJETO"
+   ],
+   "o_que_e": "Um livro de regras que o agente de IA de programação lê a cada sessão para barrar telas, textos e código genéricos com cara de IA.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "40 regras de filtro",
+     "texto": "Corta o genérico sem impor cores, fontes ou layout: a direção é sua."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Relatório obrigatório",
+     "texto": "O agente entrega um relatório de aprovado ou reprovado em cada tarefa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA REGRAS",
+    "O AGENTE LÊ",
+    "SAI SEM CLICHÊ"
+   ]
+  },
+  "Aenvo/MuseLink": {
+   "gancho": [
+    "SEUS COMPUTADORES",
+    "NA MÃO DA IA"
+   ],
+   "o_que_e": "Um aplicativo que liga o assistente Muse aos seus computadores Windows, Linux e macOS para buscar, ler e gravar arquivos que você autorizar.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Você escolhe as pastas",
+     "texto": "Libera só as pastas que quiser e protege senhas e arquivos do sistema."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Acesso de qualquer rede",
+     "texto": "Conecta por Tailscale ou Cloudflare, sem IP fixo nem abrir portas."
+    }
+   ],
+   "fluxo": [
+    "AUTORIZA PASTA",
+    "LIGA AO MUSE",
+    "A IA ACESSA"
+   ]
+  },
+  "Appllama/appllama-skills": {
+   "gancho": [
+    "TELAS DE APP",
+    "DE NÍVEL TOP?"
+   ],
+   "o_que_e": "Um pacote de habilidades para agentes de IA criarem telas de celular estudando os aplicativos que mais faturam nas lojas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Estuda apps de sucesso",
+     "texto": "Consulta telas e fluxos reais dos apps que mais faturam antes de criar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Telas com cara nativa",
+     "texto": "Gera telas em React Native e Expo testadas no simulador do celular."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TELA",
+    "IA PESQUISA",
+    "TELA PRONTA"
+   ]
+  },
+  "failsafe-security/artex": {
+   "gancho": [
+    "TESTAR SEGURANÇA",
+    "COM VÁRIOS AGENTES"
+   ],
+   "o_que_e": "Um time de agentes de IA que testa a segurança de sistemas que você autoriza, usando ferramentas reais e provando cada falha encontrada.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Agentes especialistas",
+     "texto": "Divide o objetivo e vários agentes exploram o alvo ao mesmo tempo."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda na sua máquina",
+     "texto": "Sobe com Docker e abre um painel em inglês direto no seu navegador."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O ALVO",
+    "AGENTES TESTAM",
+    "FALHA PROVADA"
+   ]
+  }
+ },
+ "legenda_abertura": "Agentes de IA que criam jogos, desenham apps, testam segurança e acessam seus arquivos: estes são os 5 repositórios que mais crescem em sistemas de agentes. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub, de jogos a testes de segurança. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
