@@ -1,0 +1,99 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: +125 ESTRELAS POR DIA, DE GRAÇA
+  destaque: '+125'
+  objeto: uma claquete de cinema dourada explodindo em faíscas amarelas, com cubos
+    3D e controles de videogame voando pelos estilhaços
+  fontes:
+  - nome: github.com/topics
+    trecho: shinyobjectz/raea · 5,611 stars em 45 dias
+abertura:
+  cena: estúdio de edição escuro à noite, monitores apagados, só a luz amarela vindo
+    de uma tela no centro
+partes:
+- etapa: gancho
+  fala: Agora você pede um vídeo, um jogo ou uma animação em três dê, e a inteligência
+    artificial faz sozinha. De graça. Esse projeto ganha cento e vinte e cinco estrelas
+    por dia.
+- etapa: panorama
+  fala: É o Top cinco dos sistemas de agentes de IA. Juntos, os cinco que mais crescem
+    somam duzentas e setenta e três estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '273'
+- etapa: repo
+  repo: scenario-labs/blender-plugin
+  desc: Coloca a IA dentro do Blender para criar imagens, materiais e objetos 3D na
+    cena.
+  destaque: dentro do Blender
+  numero: '17'
+  fala: Em quinto, Scenario for Blender. Ele coloca a IA dentro do Blender, o programa
+    gratuito de três dê. Você descreve e ela cria imagens, materiais e objetos direto
+    na cena. Dezessete estrelas por dia.
+- etapa: repo
+  repo: scenario-labs/skills
+  desc: Kit que ensina seu agente de IA a criar imagem, vídeo, som e 3D, mostrando
+    o preço antes.
+  destaque: o preço antes
+  numero: '40'
+  fala: 'Número quatro, e é da mesma empresa: Scenario Skills. Um kit que ensina seu
+    agente de IA a criar imagem, vídeo, som e três dê, e que mostra o preço antes
+    de gastar. Quarenta estrelas por dia.'
+- etapa: repo
+  repo: Vincentwei1021/anything2explainer
+  desc: Você dá um tema e a IA devolve um vídeo explicativo pronto, com narração e
+    legenda.
+  destaque: vídeo explicativo pronto
+  numero: '45'
+  fala: E agora o pódio. Bronze pro anything two explainer. Você dá um tema qualquer
+    e a IA devolve um vídeo explicativo pronto, com narração e legenda. Quarenta e
+    cinco estrelas por dia.
+- etapa: repo
+  repo: infinitary-labs/infinitary-apps
+  desc: Estúdio gratuito onde um chefe de IA divide o trabalho entre vários agentes
+    ao mesmo tempo.
+  destaque: vários agentes
+  numero: '46'
+  fala: Prata pro Infinitary. Tem só treze dias de vida. Você fala com um chefe de
+    equipe, e ele divide o trabalho entre vários agentes de IA ao mesmo tempo. Quarenta
+    e seis estrelas por dia.
+- etapa: repo
+  repo: shinyobjectz/raea
+  desc: Você pede e a sua IA faz vídeo, animação, 3D e até jogo no seu computador.
+    Grátis.
+  destaque: até jogo
+  numero: '125'
+  fala: E o primeiro lugar é o raea. Você pede, e a sua IA faz vídeo, animação, três
+    dê e até jogo, no seu próprio computador. Grátis. Cento e vinte e cinco estrelas
+    por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  cento e vinte e cinco: '125'
+  Cento e vinte e cinco: '125'
+  duzentas e setenta e três: '273'
+  Dezessete: '17'
+  Quarenta e cinco: '45'
+  Quarenta e seis: '46'
+  Quarenta: '40'
+  treze: '13'
+  cinco: '5'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Sua IA faz vídeo, 3D e jogo de graça: +125 estrelas por dia no GitHub'
+  contexto: 'O Top 5 do GitHub em sistemas de agentes de IA, do quinto ao primeiro,
+    explicado sem jargão. O raea lidera com 125 estrelas por dia desde a criação:
+    você pede e a sua IA faz vídeo, 3D e jogos.'
+  telegram: 'O que mais cresce no GitHub em agentes de IA: o raea, que faz a sua IA
+    criar vídeo, animação, 3D e jogos no seu computador, com 125 estrelas por dia.
+    Logo atrás, o Infinitary, com só 13 dias de vida, coloca uma equipe de agentes
+    trabalhando ao mesmo tempo.'

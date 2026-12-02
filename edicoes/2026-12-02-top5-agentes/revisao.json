@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; posições, estrelas totais e pílulas 🔥 (+125, +46, +45, +40, +17) batem com o top10.json; avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "57.62s: a transição do #3 para o #2 sobrepõe 'anything2explainer' e 'infinitary-apps' e deixa o painel de baixo vazio; um corte mais rápido ou um fade mais curto evitaria o borrão de texto.",
+  "10.7s/17.4s: o gráfico do panorama ocupa só a metade de cima do cartão e deixa um grande vazio abaixo das barras; barras mais altas ou maiores ficariam mais legíveis no celular.",
+  "84.43s: o fecho começa só com o banner INEMA.CLUB, e a pílula inema.club só aparece depois; mostrá-la junto com a pergunta reforça a chamada.",
+  "0.05s: a capa é forte, mas citar o que o #1 faz ('IA que faz vídeo, 3D e jogo') já na capa prenderia melhor quem não conhece o GitHub."
+ ]
+}
