@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "02/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+8.585",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "SUA IA VIRANDO CAÇADORA DE FALHAS",
+  "destaque": "FALHAS",
+  "fundo": [
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/8.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/1.png",
+   "prints/2.png",
+   "prints/7.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "elementalsouls/Claude-BugHunter",
+   "repo": "Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM O CLAUDE CODE?"
+   ],
+   "o_que_e": "Um pacote de habilidades para o Claude Code que faz a IA agir como um pesquisador de segurança, caçando falhas em sites com autorização.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Base em casos reais",
+     "texto": "Padrões tirados de relatórios de falhas já publicados no HackerOne."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Comandos prontos",
+     "texto": "Traz dezenas de habilidades e atalhos de comando para o Claude Code."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACOTE",
+    "DEFINE O ALVO",
+    "A IA INVESTIGA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.587",
+   "stat_rotulo": "hoje",
+   "total": "32.327",
+   "info2": "Python · desde 05/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "obra/superpowers",
+   "repo": "superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COM MÉTODO"
+   ],
+   "o_que_e": "Um conjunto de habilidades que ensina seu agente de programação a perguntar o que você quer antes de escrever código e a seguir um método.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pergunta antes de agir",
+     "texto": "O agente conversa com você e monta um plano antes de programar."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A IDEIA",
+    "APROVA O PLANO",
+    "A IA CONSTRÓI"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.022",
+   "stat_rotulo": "hoje",
+   "total": "330.923",
+   "info2": "Shell · desde 10/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "cathrynlavery/diagram-design",
+   "repo": "diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "gancho": [
+    "DIAGRAMAS BONITOS",
+    "NUMA FRASE"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que desenha diagramas num único arquivo HTML, com as cores e fontes da sua marca, a partir de um pedido simples.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Dezenas de tipos",
+     "texto": "Arquitetura, quadrantes, sequências e muitos outros formatos de diagrama."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Com a cara da marca",
+     "texto": "Lê seu site e usa a mesma paleta e as fontes em todos os diagramas."
+    }
+   ],
+   "fluxo": [
+    "PEDE O DIAGRAMA",
+    "A IA DESENHA",
+    "ABRE O ARQUIVO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+897",
+   "stat_rotulo": "hoje",
+   "total": "77.466",
+   "info2": "HTML · desde 04/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "XiaoYouChR/Ghost-Downloader-3",
+   "repo": "Ghost-Downloader-3",
+   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+   "gancho": [
+    "BAIXAR TUDO",
+    "NUM SÓ PROGRAMA"
+   ],
+   "o_que_e": "Um gerenciador de downloads gratuito que baixa arquivos por links comuns, FTP, torrent e magnet, e roda em vários sistemas.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Vários tipos de link",
+     "texto": "Aceita HTTP, FTP, BitTorrent e links magnet no mesmo lugar."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em vários sistemas",
+     "texto": "Programa de computador feito em Python que funciona em vários sistemas."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "ESCOLHE A PASTA",
+    "ARQUIVO BAIXADO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+821",
+   "stat_rotulo": "hoje",
+   "total": "23.103",
+   "info2": "Python · desde 08/2023"
+  },
+  {
+   "pos": 5,
+   "nome": "firecrawl/firecrawl",
+   "repo": "firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "gancho": [
+    "SUA IA LENDO",
+    "A INTERNET TODA"
+   ],
+   "o_que_e": "Uma ferramenta que liga agentes de IA à internet: busca, lê qualquer página e entrega o conteúdo limpo em texto para a IA usar.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca e lê páginas",
+     "texto": "Funciona até em sites cheios de JavaScript e páginas dinâmicas."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Tem versão local, versão na nuvem e opção de instalar no seu servidor."
+    }
+   ],
+   "fluxo": [
+    "PASSA O SITE",
+    "A IA LÊ",
+    "TEXTO LIMPO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+814",
+   "stat_rotulo": "hoje",
+   "total": "214.871",
+   "info2": "TypeScript · desde 04/2024"
+  },
+  {
+   "pos": 6,
+   "nome": "zhouxiaoka/autoclip",
+   "repo": "autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "gancho": [
+    "UM VÍDEO LONGO.",
+    "VÁRIOS CORTES."
+   ],
+   "o_que_e": "Um programa de código aberto que corta vídeos longos, como podcasts e aulas, em vídeos curtos com legenda, capa e texto de postagem.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Exporta para editores",
+     "texto": "Manda o projeto para CapCut, Premiere, DaVinci Resolve e Final Cut."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Grátis e local",
+     "texto": "Sem assinatura, e roda até sem internet usando o Ollama."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+799",
+   "stat_rotulo": "hoje",
+   "total": "20.609",
+   "info2": "Python · desde 07/2025"
+  },
+  {
+   "pos": 7,
+   "nome": "mvanhorn/last30days-skill",
+   "repo": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "gancho": [
+    "O QUE ANDAM",
+    "FALANDO DISSO?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que pesquisa um assunto no Reddit, X, YouTube, Polymarket e na web e entrega um resumo com fontes.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Muitas fontes juntas",
+     "texto": "Reúne votos, curtidas, transcrições de vídeo e apostas do Polymarket."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configuração",
+     "texto": "Reddit, Hacker News, Polymarket e GitHub funcionam logo de cara."
+    }
+   ],
+   "fluxo": [
+    "DIGITA O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "opengraph",
+   "stat": "+757",
+   "stat_rotulo": "hoje",
+   "total": "79.209",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "jingyaogong/minimind",
+   "repo": "minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "gancho": [
+    "TREINAR SUA IA",
+    "DO ZERO?"
+   ],
+   "o_que_e": "Um projeto que ensina a treinar do zero um modelo de IA de texto bem pequeno, com custo baixo e em poucas horas numa placa de vídeo comum.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Todas as etapas",
+     "texto": "Mostra o código de cada fase do treino, da limpeza de dados ao ajuste fino."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Cabe numa GPU comum",
+     "texto": "Feito para rodar numa placa de vídeo pessoal, como a NVIDIA 3090."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O CÓDIGO",
+    "TREINA O MODELO",
+    "CONVERSA COM ELE"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+699",
+   "stat_rotulo": "hoje",
+   "total": "74.570",
+   "info2": "Python · desde 07/2024"
+  },
+  {
+   "pos": 9,
+   "nome": "HKUDS/CLI-Anything",
+   "repo": "CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "gancho": [
+    "SUA IA USANDO",
+    "QUALQUER PROGRAMA"
+   ],
+   "o_que_e": "Um projeto que cria comandos de terminal para programas comuns, para que agentes de IA como Claude Code e Cursor consigam operá-los.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Loja de comandos",
+     "texto": "Um catálogo da comunidade para buscar e instalar comandos prontos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Resultados reais",
+     "texto": "Agentes já geram modelos 3D, diagramas, legendas e projetos de CAD."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "INSTALA O ATALHO",
+    "A IA OPERA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+618",
+   "stat_rotulo": "hoje",
+   "total": "69.668",
+   "info2": "Python · desde 03/2026"
+  },
+  {
+   "pos": 10,
+   "nome": "mjmirza/app-store-compliance",
+   "repo": "app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "gancho": [
+    "APP RECUSADO",
+    "NA LOJA?"
+   ],
+   "o_que_e": "Um guia aberto com verificação automática que aponta motivos de recusa na App Store e no Google Play antes de você enviar o app.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Recusas documentadas",
+     "texto": "Mais de cem padrões de recusa conhecidos, cada um com a correção."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Prazos de leis",
+     "texto": "Acompanha prazos de regras como a lei de IA europeia e a COPPA."
+    }
+   ],
+   "fluxo": [
+    "RODA A CHECAGEM",
+    "VÊ OS ALERTAS",
+    "CORRIGE E ENVIA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+571",
+   "stat_rotulo": "hoje",
+   "total": "10.366",
+   "info2": "Shell · desde 06/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

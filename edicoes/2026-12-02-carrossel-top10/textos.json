@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "SUA IA VIRANDO CAÇADORA DE FALHAS",
+  "destaque": "FALHAS"
+ },
+ "repos": {
+  "elementalsouls/Claude-BugHunter": {
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM O CLAUDE CODE?"
+   ],
+   "o_que_e": "Um pacote de habilidades para o Claude Code que faz a IA agir como um pesquisador de segurança, caçando falhas em sites com autorização.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Base em casos reais",
+     "texto": "Padrões tirados de relatórios de falhas já publicados no HackerOne."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Comandos prontos",
+     "texto": "Traz dezenas de habilidades e atalhos de comando para o Claude Code."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACOTE",
+    "DEFINE O ALVO",
+    "A IA INVESTIGA"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COM MÉTODO"
+   ],
+   "o_que_e": "Um conjunto de habilidades que ensina seu agente de programação a perguntar o que você quer antes de escrever código e a seguir um método.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pergunta antes de agir",
+     "texto": "O agente conversa com você e monta um plano antes de programar."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A IDEIA",
+    "APROVA O PLANO",
+    "A IA CONSTRÓI"
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "gancho": [
+    "DIAGRAMAS BONITOS",
+    "NUMA FRASE"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que desenha diagramas num único arquivo HTML, com as cores e fontes da sua marca, a partir de um pedido simples.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Dezenas de tipos",
+     "texto": "Arquitetura, quadrantes, sequências e muitos outros formatos de diagrama."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Com a cara da marca",
+     "texto": "Lê seu site e usa a mesma paleta e as fontes em todos os diagramas."
+    }
+   ],
+   "fluxo": [
+    "PEDE O DIAGRAMA",
+    "A IA DESENHA",
+    "ABRE O ARQUIVO"
+   ]
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+   "gancho": [
+    "BAIXAR TUDO",
+    "NUM SÓ PROGRAMA"
+   ],
+   "o_que_e": "Um gerenciador de downloads gratuito que baixa arquivos por links comuns, FTP, torrent e magnet, e roda em vários sistemas.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Vários tipos de link",
+     "texto": "Aceita HTTP, FTP, BitTorrent e links magnet no mesmo lugar."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em vários sistemas",
+     "texto": "Programa de computador feito em Python que funciona em vários sistemas."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "ESCOLHE A PASTA",
+    "ARQUIVO BAIXADO"
+   ]
+  },
+  "firecrawl/firecrawl": {
+   "gancho": [
+    "SUA IA LENDO",
+    "A INTERNET TODA"
+   ],
+   "o_que_e": "Uma ferramenta que liga agentes de IA à internet: busca, lê qualquer página e entrega o conteúdo limpo em texto para a IA usar.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca e lê páginas",
+     "texto": "Funciona até em sites cheios de JavaScript e páginas dinâmicas."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Tem versão local, versão na nuvem e opção de instalar no seu servidor."
+    }
+   ],
+   "fluxo": [
+    "PASSA O SITE",
+    "A IA LÊ",
+    "TEXTO LIMPO"
+   ]
+  },
+  "zhouxiaoka/autoclip": {
+   "gancho": [
+    "UM VÍDEO LONGO.",
+    "VÁRIOS CORTES."
+   ],
+   "o_que_e": "Um programa de código aberto que corta vídeos longos, como podcasts e aulas, em vídeos curtos com legenda, capa e texto de postagem.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Exporta para editores",
+     "texto": "Manda o projeto para CapCut, Premiere, DaVinci Resolve e Final Cut."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Grátis e local",
+     "texto": "Sem assinatura, e roda até sem internet usando o Ollama."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ]
+  },
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "O QUE ANDAM",
+    "FALANDO DISSO?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que pesquisa um assunto no Reddit, X, YouTube, Polymarket e na web e entrega um resumo com fontes.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Muitas fontes juntas",
+     "texto": "Reúne votos, curtidas, transcrições de vídeo e apostas do Polymarket."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configuração",
+     "texto": "Reddit, Hacker News, Polymarket e GitHub funcionam logo de cara."
+    }
+   ],
+   "fluxo": [
+    "DIGITA O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ]
+  },
+  "jingyaogong/minimind": {
+   "gancho": [
+    "TREINAR SUA IA",
+    "DO ZERO?"
+   ],
+   "o_que_e": "Um projeto que ensina a treinar do zero um modelo de IA de texto bem pequeno, com custo baixo e em poucas horas numa placa de vídeo comum.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Todas as etapas",
+     "texto": "Mostra o código de cada fase do treino, da limpeza de dados ao ajuste fino."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Cabe numa GPU comum",
+     "texto": "Feito para rodar numa placa de vídeo pessoal, como a NVIDIA 3090."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O CÓDIGO",
+    "TREINA O MODELO",
+    "CONVERSA COM ELE"
+   ]
+  },
+  "HKUDS/CLI-Anything": {
+   "gancho": [
+    "SUA IA USANDO",
+    "QUALQUER PROGRAMA"
+   ],
+   "o_que_e": "Um projeto que cria comandos de terminal para programas comuns, para que agentes de IA como Claude Code e Cursor consigam operá-los.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Loja de comandos",
+     "texto": "Um catálogo da comunidade para buscar e instalar comandos prontos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Resultados reais",
+     "texto": "Agentes já geram modelos 3D, diagramas, legendas e projetos de CAD."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "INSTALA O ATALHO",
+    "A IA OPERA"
+   ]
+  },
+  "mjmirza/app-store-compliance": {
+   "gancho": [
+    "APP RECUSADO",
+    "NA LOJA?"
+   ],
+   "o_que_e": "Um guia aberto com verificação automática que aponta motivos de recusa na App Store e no Google Play antes de você enviar o app.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Recusas documentadas",
+     "texto": "Mais de cem padrões de recusa conhecidos, cada um com a correção."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Prazos de leis",
+     "texto": "Acompanha prazos de regras como a lei de IA europeia e a COPPA."
+    }
+   ],
+   "fluxo": [
+    "RODA A CHECAGEM",
+    "VÊ OS ALERTAS",
+    "CORRIGE E ENVIA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos que mais ganharam estrelas hoje no GitHub mostram a IA caçando falhas de segurança, cortando vídeos e lendo a internet por você. Passa o carrossel e vê os dez. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com IA caçando falhas, cortando vídeos e pesquisando por você. Confere o carrossel. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
