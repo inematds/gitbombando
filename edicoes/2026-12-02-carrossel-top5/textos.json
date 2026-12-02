@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SUA IA GANHA NOVAS HABILIDADES",
+  "destaque": "HABILIDADES"
+ },
+ "repos": {
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "PESQUISAR UM TEMA",
+    "NA INTERNET TODA?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que pesquisa qualquer tema no Reddit, X, YouTube, Hacker News e na web e entrega um resumo com base no que achou.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Várias fontes juntas",
+     "texto": "Reddit, X, YouTube, TikTok, Polymarket e GitHub numa só busca."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Funciona na hora",
+     "texto": "Sem configurar nada: Reddit e Hacker News já respondem de cara."
+    }
+   ],
+   "fluxo": [
+    "DIGA O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ]
+  },
+  "kajisho5/ffmpeg-skill": {
+   "gancho": [
+    "EDITAR VÍDEO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Um editor de vídeo para assistentes de IA como Claude Code e Cursor: você pede cortes, legendas e formatos, e tudo roda no seu computador.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Legenda e corte",
+     "texto": "Legendas animadas, vídeo vertical, pausas removidas e áudio nivelado."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem",
+     "texto": "Roda no seu computador com FFmpeg, sem nuvem e sem chave paga."
+    }
+   ],
+   "fluxo": [
+    "MANDA O VÍDEO",
+    "PEDE A EDIÇÃO",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "google-labs-code/stitch-skills": {
+   "gancho": [
+    "DESENHAR TELAS",
+    "COM SUA IA?"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que liga seu assistente de IA ao Google Stitch, a ferramenta de design de telas do Google.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Ligado ao Stitch",
+     "texto": "Seu assistente de IA conversa direto com o Google Stitch."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Copilot e Antigravity."
+    }
+   ],
+   "fluxo": [
+    "CRIA A CHAVE",
+    "LIGA NA IA",
+    "PEDE O DESIGN"
+   ]
+  },
+  "n8n-io/nod": {
+   "gancho": [
+    "UM ASSISTENTE",
+    "COM COMPUTADOR?"
+   ],
+   "o_que_e": "Um assistente pessoal de IA da n8n, gratuito, com seu próprio navegador: cobra faturas, prepara reuniões e pergunta antes de agir.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede sua aprovação",
+     "texto": "Escreve a resposta, mas só envia depois que você disser sim."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua máquina",
+     "texto": "Mac, Windows ou Linux, com o modelo de IA que você escolher."
+    }
+   ],
+   "fluxo": [
+    "DIZ A TAREFA",
+    "ELE EXECUTA",
+    "VOCÊ APROVA"
+   ]
+  },
+  "obsidianmd/obsidian-skills": {
+   "gancho": [
+    "SUA IA NAS",
+    "SUAS NOTAS?"
+   ],
+   "o_que_e": "Um pacote oficial do Obsidian que ensina seu assistente de IA a usar o Obsidian e suas notas em formatos abertos, como Markdown.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Formatos abertos",
+     "texto": "A IA entende Markdown, Bases e JSON Canvas do Obsidian."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Claude e ChatGPT",
+     "texto": "Plugin oficial para Claude, ChatGPT, Cursor e outros assistentes."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "ABRE AS NOTAS",
+    "A IA ORGANIZA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub nesta semana dão novas habilidades ao seu assistente de IA: pesquisar, editar vídeo, desenhar telas e cuidar das suas tarefas. Passe o carrossel para conhecer cada um.",
+ "telegram": "Saiu o Top 5 da semana no GitHub, com projetos que ensinam novas tarefas ao seu assistente de IA. Confira o carrossel e depois passe no inema.club: está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
