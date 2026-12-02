@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete +4.939 ESTRELAS EM 7 DIAS corretas; posições, estrelas totais e pílulas 🔥 batem com o top10.json; avatar e fecho (caixa vermelha e inema.club) presentes.",
+ "sugestoes": [
+  "18.24: o painel do panorama deixa um grande vazio entre a lista e o total de 14.804; dá para aproximar os blocos ou aumentar as barras.",
+  "25.36–82.34: os rótulos de valores e datas nos gráficos de barras são minúsculos e ilegíveis no celular; melhor mostrar só o primeiro e o último valor.",
+  "60.97/68.09: o ícone 'SW' do ffmpeg-skill é genérico e fraco; um ícone de claquete ou vídeo reforçaria a ideia de editor de vídeo.",
+  "0.05–11.12: a legenda karaokê logo abaixo da manchete da capa disputa atenção com ela; separar um pouco mais ou reduzir o tamanho ajudaria.",
+  "Impacto: o gancho com número forte segura, mas faltou um elemento visual que mostre o projeto funcionando (print ou demo) no #1 para prender até o fim."
+ ]
+}
