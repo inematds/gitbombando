@@ -1,0 +1,7 @@
+4 de 5 projetos de vídeo com IA têm cara de armadilha: o #1 ganha 193 estrelas por dia
+
+#1 Graysons504/liveportrait-webui — https://github.com/Graysons504/liveportrait-webui
+#2 catherinehosseini/trellis-3d-cuda — https://github.com/catherinehosseini/trellis-3d-cuda
+#3 elderrampart/automatic1111-local-ai — https://github.com/elderrampart/automatic1111-local-ai
+#4 closure5573/facefusion-fp8 — https://github.com/closure5573/facefusion-fp8
+#5 DozenTwelve/Papermorph — https://github.com/DozenTwelve/Papermorph

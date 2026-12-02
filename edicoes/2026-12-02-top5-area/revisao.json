@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Nenhum defeito: a capa traz TOP 5 DO GITHUB e a manchete exata; os números do painel, dos cartões e as pílulas 🔥 (+193, +177, +139, +134, +42, total 685) batem com o top10.json; o avatar está correto e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0: o objeto da capa (botão rachado com armadilha) ficou pouco reconhecível como 'download'; um ícone de seta de download mais claro reforçaria a manchete.",
+  "11.37/18.74: o gráfico ocupa só o topo e deixa um vazio grande no meio do painel; barras maiores ou um selo de alerta ⚠️ ao lado dos 4 suspeitos dariam mais força.",
+  "40.85–85.06: nos cartões suspeitos, 'criado em 11/2026' poderia virar 'criado há 2 dias' ou ganhar um selo de alerta vermelho, que é o argumento central do vídeo.",
+  "55.58/70.32: as descrições do #3 e do #2 falam de texto copiado e mesmo molde, mas não mostram o risco concreto (download fora do GitHub); uma tag 'link externo' deixaria o perigo mais visível.",
+  "92.43: o primeiro quadro do fecho mostra a caixa vermelha sem a pílula inema.club, que só entra depois; ela poderia aparecer junto.",
+  "topo de todos os quadros: a tag vermelha 'TOP 5 · IA PARA VÍDEO E IMAGE…' encosta na borda direita; vale encurtar."
+ ]
+}

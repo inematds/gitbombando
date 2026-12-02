@@ -1,0 +1,99 @@
+modo: area
+gancho:
+  tipo: perda
+  manchete: 4 DE 5 PODEM SER ARMADILHA
+  destaque: ARMADILHA
+  objeto: um botão gigante de download rachando ao meio, com uma armadilha de metal
+    escondida embaixo e faíscas vermelhas escapando
+  fontes:
+  - nome: github.com/topics
+    trecho: Graysons504/liveportrait-webui · 489 stars · criado em 29/11/2026 · 193
+      por dia · download em wiredevelop.pt
+abertura:
+  cena: estúdio de vídeo escuro à noite, só a luz vermelha e amarela de um monitor
+    no centro
+partes:
+- etapa: gancho
+  fala: Cuidado antes de clicar. Quatro dos cinco projetos que mais crescem em vídeo
+    e imagem com i-á têm cara de armadilha. Nasceram há dois ou três dias e mandam
+    você baixar programa de um site de fora.
+- etapa: panorama
+  fala: No mundo de vídeo e imagem com i-á, os cinco do Top cinco somam seiscentas
+    e oitenta e cinco estrelas por dia desde que nasceram. Vou do quinto ao primeiro,
+    e mostro onde mora o perigo.
+  numero: '685'
+- etapa: repo
+  repo: DozenTwelve/Papermorph
+  desc: Transforma um livro em aula animada, narrada e interativa, e até em filminho
+    com bonecos de papel.
+  destaque: aula animada
+  numero: '42'
+  fala: 'Em quinto, o único que dá pra elogiar sem medo: o Papermorph. Ele pega um
+    livro e transforma em aula animada, narrada e interativa. Até em filminho com
+    bonecos de papel. Quarenta e duas estrelas por dia.'
+- etapa: repo
+  repo: closure5573/facefusion-fp8
+  desc: Pacote que promete trocar rostos em vídeo, mas manda baixar de um site de
+    fora. Suspeito.
+  destaque: Suspeito
+  numero: '134'
+  fala: 'Número quatro: um tal de FaceFusion portátil. Promete trocar rostos em vídeo
+    com um clique. Isso é polêmico, cuidado. Conta nova, texto copiado, e o download
+    fica num site de fora. Cento e trinta e quatro estrelas por dia.'
+- etapa: repo
+  repo: elderrampart/automatic1111-local-ai
+  desc: Pacote que promete gerar imagens com IA no seu computador, com texto copiado
+    de outros. Atenção.
+  destaque: texto copiado
+  numero: '139'
+  fala: E agora o pódio. Bronze pra um Automatic onze onze portátil, que promete gerar
+    imagens com i-á no seu computador. O texto é quase igual ao do quarto lugar, palavra
+    por palavra. Sinal de alerta. Cento e trinta e nove estrelas por dia.
+- etapa: repo
+  repo: catherinehosseini/trellis-3d-cuda
+  desc: Pacote que promete transformar imagem em objeto 3D, feito no mesmo molde dos
+    outros. Desconfie.
+  destaque: mesmo molde
+  numero: '177'
+  fala: Prata pro TRELLIS três dê, que promete transformar imagem em objeto três dê.
+    Mesmo molde, mesma promessa de instalação mágica, criado no mesmo dia que os outros.
+    Cento e setenta e sete estrelas por dia.
+- etapa: repo
+  repo: Graysons504/liveportrait-webui
+  desc: Pacote que promete fazer uma foto falar e mexer o rosto, mas o botão leva
+    a um site de fora.
+  destaque: site de fora
+  numero: '193'
+  fala: 'E o primeiro lugar é o LivePortrait portátil. Promete fazer uma foto falar
+    e mexer o rosto. Cento e noventa e três estrelas por dia. Mas olha bem: o botão
+    leva pra um site de fora. Na dúvida, não baixa.'
+- etapa: comentario
+  fala: Qual desses você teria coragem de testar? Me conta aqui embaixo. No inema
+    ponto club você aprende a integrar esses projetos com segurança, em vez de só
+    copiar, e direto na internet.
+trocas:
+  seiscentas e oitenta e cinco: '685'
+  Quarenta e duas: '42'
+  Cento e trinta e quatro: '134'
+  Cento e trinta e nove: '139'
+  Cento e setenta e sete: '177'
+  Cento e noventa e três: '193'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #5 com segurança 🛡️'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '4 de 5 projetos de vídeo com IA têm cara de armadilha: o #1 ganha 193 estrelas
+    por dia'
+  contexto: O Top 5 do GitHub em vídeo e imagem com IA, do quinto ao primeiro, medido
+    em estrelas por dia desde a criação. Quatro deles são contas novas, com texto
+    copiado e download em site de fora; só o Papermorph, que transforma livros em
+    aulas animadas, passa sem alerta.
+  telegram: 'Alerta no Top 5 de vídeo e imagem com IA: quatro projetos criados há
+    dois ou três dias, com texto idêntico, mandam baixar programa de site de fora.
+    Na dúvida, não baixe. O destaque limpo é o Papermorph, que transforma livros em
+    aulas animadas e narradas.'
