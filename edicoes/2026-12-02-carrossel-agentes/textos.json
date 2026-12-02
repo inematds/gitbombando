@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA QUE FAZEM VÍDEO",
+  "destaque": "VÍDEO"
+ },
+ "repos": {
+  "shinyobjectz/raea": {
+   "gancho": [
+    "PEÇA À SUA IA",
+    "UM VÍDEO EM 3D?"
+   ],
+   "o_que_e": "Um aplicativo em que você pede numa conversa e a sua IA cria vídeos, animações, 3D e jogos, gerados no seu próprio computador.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Tudo começa no chat",
+     "texto": "Você pede o vídeo e a IA (Claude, ChatGPT ou local) escreve e gera."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua placa",
+     "texto": "Gera o vídeo na sua placa de vídeo, no Mac, Windows ou Linux."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO CHAT",
+    "A IA CRIA",
+    "VOCÊ AJUSTA"
+   ]
+  },
+  "infinitary-labs/infinitary-apps": {
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "TRABALHANDO JUNTA"
+   ],
+   "o_que_e": "Um aplicativo gratuito e aberto em que um agente chefe planeja seu pedido e divide as tarefas entre vários agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Peça falando",
+     "texto": "Você digita ou segura uma tecla e fala o que quer que a equipe faça."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Resultado em cartões",
+     "texto": "O trabalho volta em cartões com o que mudou, imagens e testes."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "A EQUIPE FAZ",
+    "VOCÊ DECIDE"
+   ]
+  },
+  "Vincentwei1021/anything2explainer": {
+   "gancho": [
+    "UM TEMA ENTRA.",
+    "SAI UM VÍDEO."
+   ],
+   "o_que_e": "Uma habilidade para o Claude Code e o Codex que transforma qualquer tema num vídeo explicativo animado, com narração e legendas.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Narração e legendas",
+     "texto": "O vídeo sai com voz gerada, legendas e barra de capítulos."
+    },
+    {
+     "icone": "video",
+     "titulo": "Animação feita em código",
+     "texto": "Cada quadro é desenhado em código, sem imagens de banco nem cópias."
+    }
+   ],
+   "fluxo": [
+    "DÁ O TEMA",
+    "A IA ROTEIRIZA",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "scenario-labs/skills": {
+   "gancho": [
+    "SEU AGENTE CRIA",
+    "IMAGEM E 3D"
+   ],
+   "o_que_e": "Um pacote de habilidades que ensina agentes de IA, como o Claude Code, a criar imagens, vídeo, áudio e 3D com a Scenario.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Escolhe e orça",
+     "texto": "Escolhe o modelo certo e mostra o preço antes de gastar créditos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Comanda o Blender",
+     "texto": "Equipes de habilidades operam Blender, Maya, Unreal e Unity na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE AO AGENTE",
+    "ARTE PRONTA"
+   ]
+  },
+  "scenario-labs/blender-plugin": {
+   "gancho": [
+    "IA DENTRO",
+    "DO BLENDER"
+   ],
+   "o_que_e": "Uma extensão para o Blender que gera imagens, vídeo, 3D, materiais e áudio com IA da Scenario, direto na sua cena.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Usa a sua cena",
+     "texto": "Capturas da cena e objetos selecionados viram ponto de partida."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Custo antes de gerar",
+     "texto": "Mostra a estimativa de créditos antes de você clicar em gerar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A CENA",
+    "GERA NO BLENDER"
+   ]
+  }
+ },
+ "legenda_abertura": "Agentes de IA agora fazem vídeo, 3D e trabalham em equipe. Arrasta o carrossel para ver os 5 projetos que mais crescem no GitHub nessa área. E no inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 projetos de agentes de IA que mais crescem no GitHub, de vídeo feito por conversa a equipes de agentes. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

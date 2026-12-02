@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "02/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+273",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA QUE FAZEM VÍDEO",
+  "destaque": "VÍDEO",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/2.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "shinyobjectz/raea",
+   "repo": "raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "gancho": [
+    "PEÇA À SUA IA",
+    "UM VÍDEO EM 3D?"
+   ],
+   "o_que_e": "Um aplicativo em que você pede numa conversa e a sua IA cria vídeos, animações, 3D e jogos, gerados no seu próprio computador.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Tudo começa no chat",
+     "texto": "Você pede o vídeo e a IA (Claude, ChatGPT ou local) escreve e gera."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua placa",
+     "texto": "Gera o vídeo na sua placa de vídeo, no Mac, Windows ou Linux."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO CHAT",
+    "A IA CRIA",
+    "VOCÊ AJUSTA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+125",
+   "stat_rotulo": "por dia",
+   "total": "5.611",
+   "info2": "TypeScript · criado há 45 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "infinitary-labs/infinitary-apps",
+   "repo": "infinitary-apps",
+   "url": "https://github.com/infinitary-labs/infinitary-apps",
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "TRABALHANDO JUNTA"
+   ],
+   "o_que_e": "Um aplicativo gratuito e aberto em que um agente chefe planeja seu pedido e divide as tarefas entre vários agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Peça falando",
+     "texto": "Você digita ou segura uma tecla e fala o que quer que a equipe faça."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Resultado em cartões",
+     "texto": "O trabalho volta em cartões com o que mudou, imagens e testes."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "A EQUIPE FAZ",
+    "VOCÊ DECIDE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+46",
+   "stat_rotulo": "por dia",
+   "total": "586",
+   "info2": "TypeScript · criado há 13 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "Vincentwei1021/anything2explainer",
+   "repo": "anything2explainer",
+   "url": "https://github.com/Vincentwei1021/anything2explainer",
+   "gancho": [
+    "UM TEMA ENTRA.",
+    "SAI UM VÍDEO."
+   ],
+   "o_que_e": "Uma habilidade para o Claude Code e o Codex que transforma qualquer tema num vídeo explicativo animado, com narração e legendas.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Narração e legendas",
+     "texto": "O vídeo sai com voz gerada, legendas e barra de capítulos."
+    },
+    {
+     "icone": "video",
+     "titulo": "Animação feita em código",
+     "texto": "Cada quadro é desenhado em código, sem imagens de banco nem cópias."
+    }
+   ],
+   "fluxo": [
+    "DÁ O TEMA",
+    "A IA ROTEIRIZA",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+45",
+   "stat_rotulo": "por dia",
+   "total": "3.802",
+   "info2": "TypeScript · criado há 85 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "scenario-labs/skills",
+   "repo": "skills",
+   "url": "https://github.com/scenario-labs/skills",
+   "gancho": [
+    "SEU AGENTE CRIA",
+    "IMAGEM E 3D"
+   ],
+   "o_que_e": "Um pacote de habilidades que ensina agentes de IA, como o Claude Code, a criar imagens, vídeo, áudio e 3D com a Scenario.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Escolhe e orça",
+     "texto": "Escolhe o modelo certo e mostra o preço antes de gastar créditos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Comanda o Blender",
+     "texto": "Equipes de habilidades operam Blender, Maya, Unreal e Unity na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE AO AGENTE",
+    "ARTE PRONTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+40",
+   "stat_rotulo": "por dia",
+   "total": "4.497",
+   "info2": "Python · criado há 112 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "scenario-labs/blender-plugin",
+   "repo": "blender-plugin",
+   "url": "https://github.com/scenario-labs/blender-plugin",
+   "gancho": [
+    "IA DENTRO",
+    "DO BLENDER"
+   ],
+   "o_que_e": "Uma extensão para o Blender que gera imagens, vídeo, 3D, materiais e áudio com IA da Scenario, direto na sua cena.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Usa a sua cena",
+     "texto": "Capturas da cena e objetos selecionados viram ponto de partida."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Custo antes de gerar",
+     "texto": "Mostra a estimativa de créditos antes de você clicar em gerar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A CENA",
+    "GERA NO BLENDER"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+17",
+   "stat_rotulo": "por dia",
+   "total": "1.627",
+   "info2": "Python · criado há 94 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

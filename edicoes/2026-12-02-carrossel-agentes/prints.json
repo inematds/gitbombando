@@ -1,0 +1,42 @@
+{
+ "shinyobjectz/raea": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/shinyobjectz/raea/main/docs/readme/goose-learns-raea.jpg",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "infinitary-labs/infinitary-apps": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/infinitary-labs/infinitary-apps",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Vincentwei1021/anything2explainer": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/e2771c68-a28c-4459-ac5a-a5b685181eeb",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "scenario-labs/skills": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/scenario-labs/skills/main/resources/scenario-logo.png",
+  "tam": [
+   1024,
+   1024
+  ]
+ },
+ "scenario-labs/blender-plugin": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/scenario-labs/blender-plugin/main/docs/images/panel-image.png",
+  "tam": [
+   1400,
+   1273
+  ]
+ }
+}
