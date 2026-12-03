@@ -1,0 +1,96 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+99 ESTRELAS: IA COM CARTEIRA'
+  destaque: '+99'
+  objeto: uma carteira de couro dourada explodindo, com moedas digitais brilhantes
+    e faíscas amarelas voando de dentro dela
+  fontes:
+  - nome: github.com/topics
+    trecho: vAPI-Network/vapi-network · 6,139 stars em 62 dias
+abertura:
+  cena: cofre de banco escuro à noite, portas de aço entreabertas, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: A inteligência artificial agora tem carteira própria. Ela paga sozinha pelos
+    serviços que usa. E esse projeto ganha noventa e nove estrelas por dia.
+- etapa: panorama
+  fala: É o Top cinco dos sistemas de agentes de IA. Juntos, os cinco que mais crescem
+    somam cento e cinquenta e três estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '153'
+- etapa: repo
+  repo: y5ez3g/facadecode
+  desc: Coloca vários agentes de IA trabalhando juntos dentro do editor de código.
+  destaque: trabalhando juntos
+  numero: '12'
+  fala: 'Em quinto, o Facade Code. Ele coloca vários agentes de IA trabalhando juntos
+    no editor de código, um dando ordem pro outro. Mas atenção: por padrão eles agem
+    sem pedir sua permissão. Cuidado. Doze estrelas por dia.'
+- etapa: repo
+  repo: agents-universe/agents-universe
+  desc: Funcionários digitais que trabalham em equipe e guardam o que aprendem para
+    todos.
+  destaque: Funcionários digitais
+  numero: '13'
+  fala: 'Número quatro, direto da China: Agents Universe. São funcionários digitais
+    que trabalham em equipe e guardam o que aprendem, pra todo mundo do projeto usar.
+    Ele até cuida do próprio código. Treze estrelas por dia.'
+- etapa: repo
+  repo: eduwxyz/tucano
+  desc: Uma equipe de agentes de IA no seu computador, que só age no mundo real com
+    o seu sim.
+  destaque: com o seu sim
+  numero: '14'
+  fala: E agora o pódio. Bronze pro Tucano. Uma equipe de agentes no seu computador,
+    que conversam, escrevem código e revisam o trabalho um do outro. Tudo que mexe
+    no mundo real espera o seu sim. Catorze estrelas por dia.
+- etapa: repo
+  repo: KenKaiii/Roamies
+  desc: Um bichinho de IA que mora na sua tela, lembra suas tarefas e te avisa na
+    hora.
+  destaque: mora na sua tela
+  numero: '15'
+  fala: Prata pro Roamies. Um bichinho que mora na sua tela. Você fala com ele, ele
+    lembra o que você prometeu fazer, te avisa na hora e até clica nas coisas por
+    você. Quinze estrelas por dia.
+- etapa: repo
+  repo: vAPI-Network/vapi-network
+  desc: Carteira de dinheiro digital para seus agentes de IA pagarem serviços sozinhos,
+    com teto.
+  destaque: pagarem serviços sozinhos
+  numero: '99'
+  fala: E o primeiro lugar é o vAPI Network. Uma carteira de dinheiro digital pros
+    seus agentes de IA pagarem serviços sozinhos, com teto de gasto e recibo de tudo.
+    É dinheiro de verdade, cuidado. Noventa e nove estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  noventa e nove: '99'
+  Noventa e nove: '99'
+  cento e cinquenta e três: '153'
+  Doze: '12'
+  Treze: '13'
+  Catorze: '14'
+  Quinze: '15'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'A IA ganhou carteira e paga as contas sozinha: +99 estrelas por dia no
+    GitHub'
+  contexto: 'O Top 5 do GitHub em sistemas de agentes de IA, do quinto ao primeiro,
+    explicado sem jargão. O vAPI Network lidera com 99 estrelas por dia desde a criação:
+    uma carteira para seus agentes de IA pagarem serviços sozinhos.'
+  telegram: 'O que mais cresce no GitHub em agentes de IA: o vAPI Network, uma carteira
+    para a IA pagar serviços sozinha, com 99 estrelas por dia. Logo atrás, o Roamies,
+    um bichinho que mora na sua tela e lembra suas tarefas. Atenção: dinheiro de verdade,
+    use com cuidado.'

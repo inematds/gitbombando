@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB e a manchete exata, e posições, estrelas totais e pílulas 🔥 (+99, +15, +14, +13, +12) conferem com o top10.json. O avatar aparece em todos os quadros e o fecho tem a caixa vermelha e a pílula inema.club; os números baixos do painel são o contador animado.",
+ "sugestoes": [
+  "10.85–17.7s: o painel tem um grande vazio entre o gráfico e o contador; dá para aumentar as barras e os nomes, porque as de 12 a 15 ficam quase iguais e pequenas perto da de 99.",
+  "24.55–31.4s (#5 facadecode): o Nei alerta que os agentes agem sem permissão, mas o cartão não mostra nada; um selo vermelho de atenção reforçaria o aviso.",
+  "72.5–79.35s (#1 vapi-network): falta no cartão um alerta visual de 'dinheiro de verdade' e a explicação de que é em USDC (cripto); um selo de cuidado ajudaria quem assiste sem som.",
+  "0.05–4.0s (capa): a legenda karaokê fica sobre o brilho da carteira dourada; uma faixa escura atrás da legenda melhoraria a leitura.",
+  "86.2s: a pílula inema.club só entra depois; ela poderia aparecer junto com a caixa vermelha logo no início do fecho.",
+  "IMPACTO 7: o gancho 'IA com carteira' é forte, mas os projetos do #5 ao #2 têm números parecidos (12 a 15), o que deixa o meio do vídeo morno; uma frase-surpresa em cada cartão seguraria mais o espectador até o #1."
+ ]
+}
