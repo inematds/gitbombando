@@ -1,0 +1,42 @@
+{
+ "mvanhorn/last30days-skill": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "n8n-io/nod": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
+  "tam": [
+   1400,
+   526
+  ]
+ },
+ "kajisho5/ffmpeg-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/og.png",
+  "tam": [
+   1280,
+   640
+  ]
+ },
+ "google-labs-code/stitch-skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google-labs-code/stitch-skills",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "obsidianmd/obsidian-skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/obsidianmd/obsidian-skills",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
