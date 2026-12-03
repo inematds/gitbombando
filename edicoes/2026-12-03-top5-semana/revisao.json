@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB, que bate com os 5 projetos do top10.json, e a manchete igual ao gancho; posições, estrelas e ganhos nas pílulas 🔥 batem com os dados; o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "25.44–82.6: os gráficos de barras usam o total acumulado, então as barras ficam quase da mesma altura e o crescimento não aparece; mostrar o ganho por dia daria mais impacto visual.",
+  "25.44–82.6: os rótulos numéricos sobre as barras e as datas no eixo estão minúsculos e ilegíveis no celular; aumentar ou remover.",
+  "11.15: o painel do ranking deixa um grande vazio escuro entre a lista e a fala; dá para aumentar as barras ou os nomes e ocupar a tela.",
+  "0.05–4.0: a capa poderia dizer o que o projeto faz (ex.: 'IA que lê o Reddit por você') junto do número, para segurar quem não liga para estrelas.",
+  "18.29–82.6: os cartões têm uma faixa vazia abaixo de 'criado em'; um selo ou um dado extra (ex.: '+74% na semana' no Nod) reforçaria a história."
+ ]
+}
