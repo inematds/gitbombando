@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "O projeto de segurança que mais cresce no GitHub promete um antivírus pago de graça. E pode ser justamente o golpe que ele diz combater.",
+  "legenda": "O projeto de segurança que mais cresce no GitHub promete um antivírus pago de graça. E pode ser justamente o golpe que ele diz combater."
+ },
+ {
+  "id": "f2",
+  "fala": "Em segurança digital, os cinco do Top cinco somam duzentas e cinco estrelas por dia desde que nasceram. Tem hacker de i-á, ferramenta grátis e um alerta sério. Vou do quinto ao primeiro.",
+  "legenda": "Em segurança digital, os cinco do Top cinco somam 205 estrelas por dia desde que nasceram. Tem hacker de i-á, ferramenta grátis e um alerta sério. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, o NukeRat. É um kit de controle remoto que equipes de ataque usam depois de entrar num computador, pra testar as defesas de empresas. Isso é polêmico, cuidado: só vale com autorização. Vinte e três estrelas por dia.",
+  "legenda": "Em quinto, o NukeRat. É um kit de controle remoto que equipes de ataque usam depois de entrar num computador, pra testar as defesas de empresas. Isso é polêmico, cuidado: só vale com autorização. 23 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: o Open Suite. Faz de graça o que uma ferramenta paga famosa cobra caro. Ele vigia o tráfego de um site pra achar falhas antes dos criminosos. Vinte e oito estrelas por dia.",
+  "legenda": "Número quatro: o Open Suite. Faz de graça o que uma ferramenta paga famosa cobra caro. Ele vigia o tráfego de um site pra achar falhas antes dos criminosos. 28 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Bronze pro ARTEX-CC. Ele transforma o Claude, a i-á que você talvez já assine, num testador de invasão. Você dá o cérebro, ele dá as mãos. Trinta e seis estrelas por dia.",
+  "legenda": "E agora o pódio. Bronze pro ARTEX-CC. Ele transforma o Claude, a i-á que você talvez já assine, num testador de invasão. Você dá o cérebro, ele dá as mãos. 36 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "Prata pro ARTEX da FailSafe. Um time de agentes de i-á que ataca um sistema sozinho, como um hacker, e prova cada falha real que encontra. Isso pode mudar o trabalho de quem testa segurança. Quarenta e nove estrelas por dia.",
+  "legenda": "Prata pro ARTEX da FailSafe. Um time de agentes de i-á que ataca um sistema sozinho, como um hacker, e prova cada falha real que encontra. Isso pode mudar o trabalho de quem testa segurança. 49 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar é um suposto Acronis grátis, antivírus e backup que normalmente é pago. Conta criada há cinco dias, ninguém copiou o projeto. Sessenta e nove estrelas por dia. Na dúvida, não baixa.",
+  "legenda": "E o primeiro lugar é um suposto Acronis grátis, antivírus e backup que normalmente é pago. Conta criada há cinco dias, ninguém copiou o projeto. 69 estrelas por dia. Na dúvida, não baixa."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você teria coragem de testar primeiro? Me conta aqui embaixo. No inema ponto club você aprende a integrar esses projetos com segurança, em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você teria coragem de testar primeiro? Me conta aqui embaixo. No inema.club você aprende a integrar esses projetos com segurança, em vez de só copiar, e direto na internet."
+ }
+]
