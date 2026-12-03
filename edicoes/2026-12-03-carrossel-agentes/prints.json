@@ -1,0 +1,42 @@
+{
+ "vAPI-Network/vapi-network": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/vAPI-Network/vapi-network",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "KenKaiii/Roamies": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/KenKaiii/Roamies/main/docs/art/hero.gif",
+  "tam": [
+   1320,
+   630
+  ]
+ },
+ "eduwxyz/tucano": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/eduwxyz/tucano/main/docs/images/conversation.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "agents-universe/agents-universe": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/agents-universe/agents-universe/main/docs/images/system_screenshot.webp",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "y5ez3g/facadecode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/y5ez3g/facadecode/main/docs/assets/readme/demo-poster.jpg",
+  "tam": [
+   1400,
+   875
+  ]
+ }
+}

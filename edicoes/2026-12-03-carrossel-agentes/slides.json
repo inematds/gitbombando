@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "03/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+153",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA EM EQUIPE",
+  "destaque": "EQUIPE",
+  "fundo": [
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/1.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "vAPI-Network/vapi-network",
+   "repo": "vapi-network",
+   "url": "https://github.com/vAPI-Network/vapi-network",
+   "gancho": [
+    "SEU AGENTE PAGA",
+    "COM LIMITE?"
+   ],
+   "o_que_e": "Uma carteira digital de código aberto para você e seus agentes de IA pagarem serviços por uso, em USDC, com limite de gasto e recibo.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Limite de gasto",
+     "texto": "Cada agente ganha a própria conta, com teto de gasto que você define."
+    },
+    {
+     "icone": "search",
+     "titulo": "Busca em catálogos",
+     "texto": "Procura em todos os catálogos de serviços pagos x402 de uma vez."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "COLOCA SALDO",
+    "AGENTE PAGA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+99",
+   "stat_rotulo": "por dia",
+   "total": "6.139",
+   "info2": "TypeScript · criado há 62 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "KenKaiii/Roamies",
+   "repo": "Roamies",
+   "url": "https://github.com/KenKaiii/Roamies",
+   "gancho": [
+    "UM BICHINHO DE IA",
+    "NA SUA TELA?"
+   ],
+   "o_que_e": "Um ajudante de IA que vive na sua tela, conversa por voz, lembra o que você prometeu fazer e avisa na hora certa. Roda no Mac e no Windows.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Fale em vez de digitar",
+     "texto": "Segure um atalho, fale e solte. Ele responde com a própria voz."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Lembretes na hora",
+     "texto": "Guarda tarefas e avisa no horário, inclusive lembretes que se repetem."
+    }
+   ],
+   "fluxo": [
+    "SEGURA O ATALHO",
+    "FALA A TAREFA",
+    "ELE TE LEMBRA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+15",
+   "stat_rotulo": "por dia",
+   "total": "538",
+   "info2": "JavaScript · criado há 36 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "eduwxyz/tucano",
+   "repo": "tucano",
+   "url": "https://github.com/eduwxyz/tucano",
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um programa gratuito que junta vários agentes de IA num chat de equipe: eles escrevem código, revisam o trabalho uns dos outros e pedem seu aval.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Agentes com funções",
+     "texto": "Cada agente tem nome, papel e memória. Um acha o erro, outro corrige."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Você aprova antes",
+     "texto": "Compras, e-mails, posts e exclusões só acontecem com o seu sim."
+    }
+   ],
+   "fluxo": [
+    "MONTA A EQUIPE",
+    "PEDE NO CANAL",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+14",
+   "stat_rotulo": "por dia",
+   "total": "510",
+   "info2": "TypeScript · criado há 36 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "agents-universe/agents-universe",
+   "repo": "agents-universe",
+   "url": "https://github.com/agents-universe/agents-universe",
+   "gancho": [
+    "IA QUE TRABALHA",
+    "COM SEU TIME"
+   ],
+   "o_que_e": "Uma plataforma de código aberto com agentes de IA que trabalham com o time inteiro e guardam o que aprendem num conhecimento compartilhado.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Conhecimento do time",
+     "texto": "Todos compartilham a mesma memória do projeto, que melhora a cada uso."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com ferramentas",
+     "texto": "Conecta com Jira, Confluence e Git e trabalha com as suas permissões."
+    }
+   ],
+   "fluxo": [
+    "SOBE NO DOCKER",
+    "CONECTA TUDO",
+    "IA TRABALHA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+13",
+   "stat_rotulo": "por dia",
+   "total": "1.076",
+   "info2": "Python · criado há 84 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "y5ez3g/facadecode",
+   "repo": "facadecode",
+   "url": "https://github.com/y5ez3g/facadecode",
+   "gancho": [
+    "VÁRIOS AGENTES",
+    "NUMA JANELA SÓ"
+   ],
+   "o_que_e": "Uma extensão do VS Code que roda Claude Code, Codex e outros agentes de programação juntos, conversando entre si em várias janelas e máquinas.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Tudo num só lugar",
+     "texto": "Roda os agentes, edita código e revisa mudanças na mesma janela."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Usa suas contas",
+     "texto": "Aproveita as contas e planos que você já tem, no Mac, Linux e Windows."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ABRE OS AGENTES",
+    "ELES COLABORAM"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+12",
+   "stat_rotulo": "por dia",
+   "total": "643",
+   "info2": "TypeScript · criado há 53 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
