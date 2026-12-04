@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · AUTOMAÇÃO",
+ "conta": "@inema.tech",
+ "data_br": "04/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "AUTOMAÇÃO",
+  "numero": "+949",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "IA QUE TRABALHA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mdiri-ai/SoduWork",
+   "repo": "SoduWork",
+   "url": "https://github.com/mdiri-ai/SoduWork",
+   "gancho": [
+    "UMA IA FAZ,",
+    "OUTRA REVISA."
+   ],
+   "o_que_e": "Uma plataforma de código aberto para equipes e seus agentes de IA. O pedido só termina quando quem pediu aprova o resultado.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Uma faz, outra revisa",
+     "texto": "Escolha um assistente de IA para fazer e outro para revisar o trabalho."
+    },
+    {
+     "icone": "download",
+     "titulo": "Roda na sua máquina",
+     "texto": "Instala no seu computador, com app para Windows e versão para Mac e Linux."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "A IA EXECUTA",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+273",
+   "stat_rotulo": "por dia",
+   "total": "9.935",
+   "info2": "JavaScript · criado há 36 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "simplexai-labs/linger",
+   "repo": "linger",
+   "url": "https://github.com/simplexai-labs/linger",
+   "gancho": [
+    "SUA IA PESSOAL",
+    "SEM NUVEM."
+   ],
+   "o_que_e": "Um assistente pessoal de IA de código aberto que roda inteiro no seu computador, lembra o que importa e guarda seus dados com você.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Modelo grande em casa",
+     "texto": "Roda um modelo de IA grande numa placa de vídeo de 12 GB."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem taxa por uso",
+     "texto": "O modelo roda na sua máquina: sem conta de nuvem e dados no seu PC."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "CONVERSA",
+    "ELE RESOLVE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+249",
+   "stat_rotulo": "por dia",
+   "total": "6.067",
+   "info2": "TypeScript · criado há 24 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "microsoft/TokenEconomizer",
+   "repo": "TokenEconomizer",
+   "url": "https://github.com/microsoft/TokenEconomizer",
+   "gancho": [
+    "AGENTE DE CÓDIGO",
+    "MAIS BARATO."
+   ],
+   "o_que_e": "Uma ferramenta da Microsoft que deixa mais barato usar assistentes de IA que programam, aprendendo com as sessões anteriores no seu projeto.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Lembra do projeto",
+     "texto": "Aprende comandos e passos que funcionam e evita redescobrir tudo."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Corta o custo",
+     "texto": "Nos testes, custou de 18% a 30% menos sem mudar o assistente."
+    }
+   ],
+   "fluxo": [
+    "AGENTE TRABALHA",
+    "ELE APRENDE",
+    "CUSTA MENOS"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+160",
+   "stat_rotulo": "por dia",
+   "total": "8.358",
+   "info2": "Python · criado há 52 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "CopilotKit/OpenBot",
+   "repo": "OpenBot",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "gancho": [
+    "COLEGAS DE IA",
+    "NA SUA EMPRESA."
+   ],
+   "o_que_e": "Um espaço de trabalho de código aberto para colegas de IA, que você instala nos seus próprios servidores e liga a qualquer modelo.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Usa o navegador",
+     "texto": "O robô navega, usa ferramentas e espera sua aprovação antes de enviar."
+    },
+    {
+     "icone": "download",
+     "titulo": "App para Mac e Windows",
+     "texto": "Instalador pronto, sem terminal nem ferramentas de programador."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "DÁ A TAREFA",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+134",
+   "stat_rotulo": "por dia",
+   "total": "14.666",
+   "info2": "TypeScript · criado há 109 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "CzzzzzzJ/mdldm-maitian",
+   "repo": "mdldm-maitian",
+   "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+   "gancho": [
+    "UM VÍDEO,",
+    "SETE REDES."
+   ],
+   "o_que_e": "Uma central para criadores que prepara a publicação de um vídeo em várias redes, como YouTube, X e Instagram, e acompanha os números todo dia.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Várias redes de uma vez",
+     "texto": "Preenche texto, capa e vídeo em cada rede e agenda a publicação."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Painel de resultados",
+     "texto": "Coleta visualizações e seguidores todo dia e mostra num painel."
+    }
+   ],
+   "fluxo": [
+    "MANDA O VÍDEO",
+    "A IA ESCREVE",
+    "PUBLICA E MEDE"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+133",
+   "stat_rotulo": "por dia",
+   "total": "2.698",
+   "info2": "JavaScript · criado há 20 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

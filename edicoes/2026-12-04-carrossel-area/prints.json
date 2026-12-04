@@ -1,0 +1,46 @@
+{
+ "mdiri-ai/SoduWork": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mdiri-ai/SoduWork/main/docs/assets/soduwork-demo.gif",
+  "tam": [
+   1200,
+   675
+  ],
+  "existente": true
+ },
+ "simplexai-labs/linger": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/simplexai-labs/linger/main/assets/linger-story-poster.jpg",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "microsoft/TokenEconomizer": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/microsoft/TokenEconomizer/main/docs/assets/teaser.png",
+  "tam": [
+   1400,
+   750
+  ],
+  "existente": true
+ },
+ "CopilotKit/OpenBot": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/c60f07da-8b6d-46eb-a573-17fc1e65a644",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "CzzzzzzJ/mdldm-maitian": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/CzzzzzzJ/mdldm-maitian",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

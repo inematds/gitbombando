@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA QUE TRABALHA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "mdiri-ai/SoduWork": {
+   "gancho": [
+    "UMA IA FAZ,",
+    "OUTRA REVISA."
+   ],
+   "o_que_e": "Uma plataforma de código aberto para equipes e seus agentes de IA. O pedido só termina quando quem pediu aprova o resultado.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Uma faz, outra revisa",
+     "texto": "Escolha um assistente de IA para fazer e outro para revisar o trabalho."
+    },
+    {
+     "icone": "download",
+     "titulo": "Roda na sua máquina",
+     "texto": "Instala no seu computador, com app para Windows e versão para Mac e Linux."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "A IA EXECUTA",
+    "VOCÊ APROVA"
+   ]
+  },
+  "simplexai-labs/linger": {
+   "gancho": [
+    "SUA IA PESSOAL",
+    "SEM NUVEM."
+   ],
+   "o_que_e": "Um assistente pessoal de IA de código aberto que roda inteiro no seu computador, lembra o que importa e guarda seus dados com você.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Modelo grande em casa",
+     "texto": "Roda um modelo de IA grande numa placa de vídeo de 12 GB."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem taxa por uso",
+     "texto": "O modelo roda na sua máquina: sem conta de nuvem e dados no seu PC."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "CONVERSA",
+    "ELE RESOLVE"
+   ]
+  },
+  "microsoft/TokenEconomizer": {
+   "gancho": [
+    "AGENTE DE CÓDIGO",
+    "MAIS BARATO."
+   ],
+   "o_que_e": "Uma ferramenta da Microsoft que deixa mais barato usar assistentes de IA que programam, aprendendo com as sessões anteriores no seu projeto.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Lembra do projeto",
+     "texto": "Aprende comandos e passos que funcionam e evita redescobrir tudo."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Corta o custo",
+     "texto": "Nos testes, custou de 18% a 30% menos sem mudar o assistente."
+    }
+   ],
+   "fluxo": [
+    "AGENTE TRABALHA",
+    "ELE APRENDE",
+    "CUSTA MENOS"
+   ]
+  },
+  "CopilotKit/OpenBot": {
+   "gancho": [
+    "COLEGAS DE IA",
+    "NA SUA EMPRESA."
+   ],
+   "o_que_e": "Um espaço de trabalho de código aberto para colegas de IA, que você instala nos seus próprios servidores e liga a qualquer modelo.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Usa o navegador",
+     "texto": "O robô navega, usa ferramentas e espera sua aprovação antes de enviar."
+    },
+    {
+     "icone": "download",
+     "titulo": "App para Mac e Windows",
+     "texto": "Instalador pronto, sem terminal nem ferramentas de programador."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "DÁ A TAREFA",
+    "VOCÊ APROVA"
+   ]
+  },
+  "CzzzzzzJ/mdldm-maitian": {
+   "gancho": [
+    "UM VÍDEO,",
+    "SETE REDES."
+   ],
+   "o_que_e": "Uma central para criadores que prepara a publicação de um vídeo em várias redes, como YouTube, X e Instagram, e acompanha os números todo dia.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Várias redes de uma vez",
+     "texto": "Preenche texto, capa e vídeo em cada rede e agenda a publicação."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Painel de resultados",
+     "texto": "Coleta visualizações e seguidores todo dia e mostra num painel."
+    }
+   ],
+   "fluxo": [
+    "MANDA O VÍDEO",
+    "A IA ESCREVE",
+    "PUBLICA E MEDE"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos de automação que mais crescem no GitHub colocam a IA para trabalhar no seu próprio computador. Passe o carrossel e veja os cinco. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os cinco repositórios de automação e produtividade que mais crescem no GitHub. Confira no perfil @inema.tech. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
