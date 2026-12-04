@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma inteligência artificial que caça falhas de segurança está há mais de dez dias seguidos em primeiro no GitHub. E hoje, de novo, ninguém chegou perto.",
+  "legenda": "Uma inteligência artificial que caça falhas de segurança está há mais de dez dias seguidos em primeiro no GitHub. E hoje, de novo, ninguém chegou perto."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram sete mil oitocentas e cinquenta e cinco estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 7.855 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, um projeto do Google. O Stitch Skills ensina a sua i-á a desenhar telas de sites e aplicativos, bonitas e prontas pra usar. Ganhou quatrocentas e noventa estrelas.",
+  "legenda": "Em décimo, um projeto do Google. O Stitch Skills ensina a sua i-á a desenhar telas de sites e aplicativos, bonitas e prontas pra usar. Ganhou 490 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o MiniMind. Ele mostra como treinar a sua própria i-á do zero, em umas duas horas, gastando quase nada. Somou quinhentas e treze estrelas.",
+  "legenda": "Nono lugar, o MiniMind. Ele mostra como treinar a sua própria i-á do zero, em umas duas horas, gastando quase nada. Somou 513 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, o CLI-Anything, que não sai do Top dez. Ele faz qualquer programa do seu computador obedecer à i-á. Você pede e ela opera por você. Foram quinhentas e oitenta e cinco estrelas.",
+  "legenda": "Em oitavo, o CLI-Anything, que não sai do Top dez. Ele faz qualquer programa do seu computador obedecer à i-á. Você pede e ela opera por você. Foram 585 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo, o last thirty days. Você dá um assunto e ele vasculha Reddit, YouTube e TikTok pra descobrir o que o povo pensa de verdade. São seiscentas e oitenta e nove estrelas.",
+  "legenda": "Sétimo, o last thirty days. Você dá um assunto e ele vasculha Reddit, YouTube e TikTok pra descobrir o que o povo pensa de verdade. São 689 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Número seis, o AutoClip. Você joga um vídeo longo e ele corta sozinho os melhores trechos, com legenda e capa. De graça, o que muita gente paga todo mês. Ganhou seiscentas e noventa e quatro estrelas.",
+  "legenda": "Número seis, o AutoClip. Você joga um vídeo longo e ele corta sozinho os melhores trechos, com legenda e capa. De graça, o que muita gente paga todo mês. Ganhou 694 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o diagram design, figurinha fixa no ranking. Você descreve em palavras simples e a i-á desenha um diagrama caprichado, com a cara da sua marca. Somou setecentas e cinquenta e nove estrelas.",
+  "legenda": "Em quinto, o diagram design, figurinha fixa no ranking. Você descreve em palavras simples e a i-á desenha um diagrama caprichado, com a cara da sua marca. Somou 759 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, o Ghost Downloader. Um programa só que baixa vídeo, arquivo e torrent, mesmo com internet fraca. Promete aposentar cinco aplicativos. Foram oitocentas e trinta e três estrelas.",
+  "legenda": "Quarto lugar, o Ghost Downloader. Um programa só que baixa vídeo, arquivo e torrent, mesmo com internet fraca. Promete aposentar cinco aplicativos. Foram 833 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Em terceiro, o superpowers, que não sai do Top dez. Ele faz a i-á parar, perguntar o que você quer e planejar antes de programar. Foram novecentas e quatro estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, o superpowers, que não sai do Top dez. Ele faz a i-á parar, perguntar o que você quer e planejar antes de programar. Foram 904 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o Firecrawl, outro que não sai do ranking. Ele lê qualquer site e entrega tudo limpinho pra i-á. São os olhos dela na internet. Quase bateu mil: novecentas e sessenta e seis estrelas.",
+  "legenda": "Em segundo, o Firecrawl, outro que não sai do ranking. Ele lê qualquer site e entrega tudo limpinho pra i-á. São os olhos dela na internet. Quase bateu mil: 966 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. De novo ele. O Claude BugHunter transforma a i-á num caçador de falhas em sites e sistemas. Serve pra proteger, mas pode atacar. Isso é polêmico, cuidado. Foram mil quatrocentas e vinte e duas estrelas.",
+  "legenda": "E o número um. De novo ele. O Claude BugHunter transforma a i-á num caçador de falhas em sites e sistemas. Serve pra proteger, mas pode atacar. Isso é polêmico, cuidado. Foram 1.422 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

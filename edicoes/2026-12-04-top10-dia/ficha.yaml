@@ -1,0 +1,138 @@
+modo: dia
+gancho:
+  tipo: perda
+  manchete: 'IA HACKER REINA: +1.422 ESTRELAS'
+  destaque: '+1.422'
+  objeto: um cadeado dourado gigante estourando ao meio, com faíscas vermelhas e luz
+    amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: elementalsouls/Claude-BugHunter · 1,422 stars today
+  - nome: github.com/trending
+    trecho: firecrawl/firecrawl · 966 stars today
+abertura:
+  cena: central de segurança escura de madrugada, telas piscando alertas vermelhos
+    e um facho de luz amarela no centro
+partes:
+- etapa: gancho
+  fala: Uma inteligência artificial que caça falhas de segurança está há mais de dez
+    dias seguidos em primeiro no GitHub. E hoje, de novo, ninguém chegou perto.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram sete mil oitocentas e cinquenta
+    e cinco estrelas. Vou do décimo ao primeiro.
+  numero: '7.855'
+- etapa: repo
+  repo: google-labs-code/stitch-skills
+  desc: Kit do Google que ensina a IA a desenhar telas de sites e aplicativos.
+  destaque: do Google
+  numero: '490'
+  fala: Em décimo, um projeto do Google. O Stitch Skills ensina a sua i-á a desenhar
+    telas de sites e aplicativos, bonitas e prontas pra usar. Ganhou quatrocentas
+    e noventa estrelas.
+- etapa: repo
+  repo: jingyaogong/minimind
+  desc: Ensina a treinar a sua própria IA do zero, em cerca de duas horas e quase
+    sem gastar.
+  destaque: do zero
+  numero: '513'
+  fala: Nono lugar, o MiniMind. Ele mostra como treinar a sua própria i-á do zero,
+    em umas duas horas, gastando quase nada. Somou quinhentas e treze estrelas.
+- etapa: repo
+  repo: HKUDS/CLI-Anything
+  desc: Deixa qualquer programa do computador pronto pra receber ordens de uma IA.
+  destaque: receber ordens
+  numero: '585'
+  fala: Em oitavo, o CLI-Anything, que não sai do Top dez. Ele faz qualquer programa
+    do seu computador obedecer à i-á. Você pede e ela opera por você. Foram quinhentas
+    e oitenta e cinco estrelas.
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Pesquisa Reddit, YouTube, TikTok e X sobre qualquer assunto e entrega um resumo.
+  destaque: um resumo
+  numero: '689'
+  fala: Sétimo, o last thirty days. Você dá um assunto e ele vasculha Reddit, YouTube
+    e TikTok pra descobrir o que o povo pensa de verdade. São seiscentas e oitenta
+    e nove estrelas.
+- etapa: repo
+  repo: zhouxiaoka/autoclip
+  desc: Corta vídeos longos em vídeos curtos, com legenda e capa, sem mensalidade.
+  destaque: sem mensalidade
+  numero: '694'
+  fala: Número seis, o AutoClip. Você joga um vídeo longo e ele corta sozinho os melhores
+    trechos, com legenda e capa. De graça, o que muita gente paga todo mês. Ganhou
+    seiscentas e noventa e quatro estrelas.
+- etapa: repo
+  repo: cathrynlavery/diagram-design
+  desc: Você descreve em palavras e a IA desenha um diagrama com a cara da sua marca.
+  destaque: cara da sua marca
+  numero: '759'
+  fala: Em quinto, o diagram design, figurinha fixa no ranking. Você descreve em palavras
+    simples e a i-á desenha um diagrama caprichado, com a cara da sua marca. Somou
+    setecentas e cinquenta e nove estrelas.
+- etapa: repo
+  repo: XiaoYouChR/Ghost-Downloader-3
+  desc: Um só programa que baixa vídeo, arquivo e torrent, até com internet ruim.
+  destaque: Um só programa
+  numero: '833'
+  fala: Quarto lugar, o Ghost Downloader. Um programa só que baixa vídeo, arquivo
+    e torrent, mesmo com internet fraca. Promete aposentar cinco aplicativos. Foram
+    oitocentas e trinta e três estrelas.
+- etapa: repo
+  repo: obra/superpowers
+  desc: Faz a IA perguntar e planejar antes de sair programando.
+  destaque: planejar antes
+  numero: '904'
+  fala: E agora o pódio. Em terceiro, o superpowers, que não sai do Top dez. Ele faz
+    a i-á parar, perguntar o que você quer e planejar antes de programar. Foram novecentas
+    e quatro estrelas.
+- etapa: repo
+  repo: firecrawl/firecrawl
+  desc: Transforma qualquer site em texto limpo pra sua IA ler e entender.
+  destaque: qualquer site
+  numero: '966'
+  fala: 'Em segundo, o Firecrawl, outro que não sai do ranking. Ele lê qualquer site
+    e entrega tudo limpinho pra i-á. São os olhos dela na internet. Quase bateu mil:
+    novecentas e sessenta e seis estrelas.'
+- etapa: repo
+  repo: elementalsouls/Claude-BugHunter
+  desc: Transforma a IA num caçador de falhas de segurança em sites e sistemas.
+  destaque: caçador de falhas
+  numero: '1.422'
+  fala: E o número um. De novo ele. O Claude BugHunter transforma a i-á num caçador
+    de falhas em sites e sistemas. Serve pra proteger, mas pode atacar. Isso é polêmico,
+    cuidado. Foram mil quatrocentas e vinte e duas estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  sete mil oitocentas e cinquenta e cinco: '7.855'
+  quatrocentas e noventa: '490'
+  quinhentas e treze: '513'
+  quinhentas e oitenta e cinco: '585'
+  seiscentas e oitenta e nove: '689'
+  seiscentas e noventa e quatro: '694'
+  setecentas e cinquenta e nove: '759'
+  oitocentas e trinta e três: '833'
+  novecentas e quatro: '904'
+  novecentas e sessenta e seis: '966'
+  mil quatrocentas e vinte e duas: '1.422'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  atacar: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'IA caçadora de falhas não larga o topo do GitHub: +1.422 estrelas hoje'
+  contexto: Top 10 do GitHub de 04/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O polêmico Claude BugHunter segue em primeiro,
+    com 1.422 estrelas, e o Google aparece no ranking.
+  telegram: 'O polêmico Claude BugHunter, que transforma a IA em caçadora de falhas
+    de segurança, segue em primeiro no GitHub: 1.422 estrelas hoje. Logo atrás, o
+    Firecrawl, que deixa a IA ler qualquer site, quase bateu mil estrelas. E o Google
+    entrou no Top 10 com um kit para desenhar telas.'
