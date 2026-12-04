@@ -1,0 +1,95 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: BIG TECH PERDENDO PRA IA GRÁTIS
+  destaque: GRÁTIS
+  objeto: um cofre dourado de nuvem explodindo, com um notebook brilhando no centro
+    e faíscas amarelas escapando
+  fontes:
+  - nome: github.com/topics
+    trecho: mdiri-ai/SoduWork · 9.935 stars · criado em 29/10/2026 · 273 por dia
+abertura:
+  cena: escritório escuro à noite, mesas vazias e só uma luz amarela vindo de um notebook
+    no centro
+partes:
+- etapa: gancho
+  fala: As big techs querem que você pague para usar inteligência artificial. Mas
+    os projetos que mais crescem agora fazem isso de graça, no seu próprio computador.
+- etapa: panorama
+  fala: Em automação e produtividade, os cinco do Top cinco somam novecentas e quarenta
+    e nove estrelas por dia desde que nasceram. Tem até a Microsoft no meio. Vou do
+    quinto ao primeiro.
+  numero: '949'
+- etapa: repo
+  repo: CzzzzzzJ/mdldm-maitian
+  desc: Publica o mesmo vídeo em sete redes sociais de uma vez e mostra os números
+    num painel.
+  destaque: sete redes sociais
+  numero: '133'
+  fala: Em quinto, o Maitian. Você grava um vídeo e ele prepara a publicação em sete
+    redes de uma vez, do YouTube ao Instagram. Depois mostra quem assistiu. Cento
+    e trinta e três estrelas por dia.
+- etapa: repo
+  repo: CopilotKit/OpenBot
+  desc: Colegas de trabalho de IA que você instala na sua empresa, sem depender de
+    robô fechado.
+  destaque: sem depender
+  numero: '134'
+  fala: 'Número quatro: o OpenBot. São colegas de trabalho de i-á que navegam, usam
+    ferramentas e esperam sua aprovação antes de agir. E rodam na sua empresa. Cento
+    e trinta e quatro estrelas por dia.'
+- etapa: repo
+  repo: microsoft/TokenEconomizer
+  desc: Da Microsoft, faz os assistentes de IA que programam gastarem até trinta por
+    cento menos.
+  destaque: menos
+  numero: '160'
+  fala: E agora o pódio. Bronze pra Microsoft, com o TokenEconomizer. Ele ensina a
+    i-á que programa a não repetir erro, e a conta cai até trinta por cento. Cento
+    e sessenta estrelas por dia.
+- etapa: repo
+  repo: simplexai-labs/linger
+  desc: Assistente pessoal de IA que roda inteiro no seu computador, sem pagar mensalidade.
+  destaque: sem pagar
+  numero: '249'
+  fala: Prata pro Linger. Um assistente pessoal de i-á que roda inteiro no seu computador.
+    Lembra do que importa, faz tarefas sozinho e seus dados não saem de casa. Duzentas
+    e quarenta e nove estrelas por dia.
+- etapa: repo
+  repo: mdiri-ai/SoduWork
+  desc: Central onde a equipe e seus agentes de IA trabalham juntos, e uma pessoa
+    aprova o resultado.
+  destaque: aprova
+  numero: '273'
+  fala: E o primeiro lugar é o SoduWork. Uma i-á faz o trabalho, outra revisa, e você
+    só assina embaixo. A equipe inteira trabalhando com robôs. Duzentas e setenta
+    e três estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  novecentas e quarenta e nove: '949'
+  Cento e trinta e três: '133'
+  Cento e trinta e quatro: '134'
+  Cento e sessenta: '160'
+  Duzentas e quarenta e nove: '249'
+  Duzentas e setenta e três: '273'
+  trinta por cento: 30%
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 no meu PC 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'IA que trabalha em equipe lidera o GitHub em automação: 273 estrelas por
+    dia'
+  contexto: O Top 5 do GitHub em automação e produtividade, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação. O líder põe uma IA para fazer e outra
+    para revisar, e a Microsoft aparece no pódio.
+  telegram: 'Top 5 de automação no GitHub: o SoduWork lidera com 273 estrelas por
+    dia, juntando equipe e agentes de IA. Logo atrás, um assistente que roda inteiro
+    no seu PC e uma ferramenta da Microsoft que corta o custo da IA.'

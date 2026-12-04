@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas; ranking, estrelas, pílulas 🔥, datas e totais batem com o top10.json; avatar presente; fecho com caixa vermelha e pílula inema.club; nenhum defeito visível.",
+ "sugestoes": [
+  "0.05–4.0s: a legenda karaokê ('AS BIG TECHS', 'PAGUE PARA USAR') fica sobre o cofre dourado e perde contraste; uma faixa escura atrás dela ajudaria.",
+  "10.52–17.05s: o gráfico do panorama ocupa só o topo, os nomes e números estão pequenos e sobra um vazio grande antes do painel; dá para aumentar as barras e a fonte para preencher a área.",
+  "23.57–75.76s: o número grande do painel começa baixo em cada parte; vale fazer o contador chegar ao valor final um pouco antes para o número certo ficar mais tempo na tela.",
+  "Impacto: o gancho 'big tech perdendo pra IA grátis' funciona, mas a capa poderia mostrar já no primeiro segundo um dado concreto, como '273 estrelas/dia', para segurar quem rola o feed."
+ ]
+}
