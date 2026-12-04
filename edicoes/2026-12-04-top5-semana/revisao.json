@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; posições, estrelas totais e pílulas 🔥 de todos os cartões batem com o top10.json; avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0s: a legenda karaokê fica encostada na manchete da capa, logo abaixo; descer a legenda ou dar mais respiro deixaria a capa mais limpa.",
+  "11.24s: o ranking ocupa só a metade de cima e sobra área vazia; aumentar as barras e os nomes deixaria o panorama mais legível no celular.",
+  "32.96s e 47.44s: o painel de baixo aparece com 0 e gráfico vazio por alguns segundos; começar o contador já subindo evitaria a impressão de dado zerado.",
+  "76.4s: o #1 poderia ganhar um destaque visual extra (cor, brilho ou 'DISPARADO') para reforçar o clímax prometido no gancho.",
+  "90.89s: o fecho pode vir mais cedo ou ser mais curto para segurar a retenção até o fim."
+ ]
+}
