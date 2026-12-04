@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz 'TOP 5 DO GITHUB' e a manchete idêntica à ficha. Posições, estrelas totais, pílulas 🔥 por dia (11, 12, 13, 16, 3.852) e a soma 3.904 batem com o top10.json. O avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club; os números menores no painel são o contador animado.",
+ "sugestoes": [
+  "11.06s/18.12s: no gráfico do panorama, a barra do forma (+3.852) esmaga as outras quatro, que ficam quase vazias; vale um rótulo como 'nasceu há 2 dias' ou uma escala que mostre as demais.",
+  "0.05s–4.0s: a legenda karaokê logo abaixo da manchete da capa compete com ela; um respiro maior entre as duas deixaria a chamada mais limpa.",
+  "74.6s/81.65s: a foto do dono do forma parece um ícone pixelado sem identidade; o logo do projeto ou um cubo 3D renderia mais no cartão do #1.",
+  "25.18s–60.48s: os cartões do #5 ao #3 têm números de 11 a 13 por dia, pouco impressionantes perto do gancho de 3.852; destacar o total de estrelas ou a idade do projeto ajudaria a manter a atenção até o #1.",
+  "88.71s: o primeiro quadro do fecho mostra o banner do INEMA.CLUB sem a pílula 'inema.club', que só entra depois; antecipar a pílula reforçaria a chamada.",
+  "IMPACTO 7: o gancho do 'Blender ameaçado' com +3.852 por dia é forte, mas o miolo com projetos de 11 a 16 estrelas por dia esfria o ritmo antes do primeiro lugar."
+ ]
+}

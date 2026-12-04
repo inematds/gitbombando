@@ -1,0 +1,95 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+3.852 POR DIA: BLENDER AMEAÇADO'
+  destaque: '+3.852'
+  objeto: um cubo 3D dourado gigante rachando ao meio, com raios de luz amarela e
+    faíscas escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: wrong-nebula/forma · 6,717 stars em 2 dias
+abertura:
+  cena: estúdio de modelagem 3D escuro à noite, telas apagadas, só a luz amarela vindo
+    do centro
+partes:
+- etapa: gancho
+  fala: Um programa de objetos em três dê, feito pra inteligência artificial, que
+    quer aposentar o Blender. Nasceu há dois dias. E já ganha três mil oitocentas
+    e cinquenta e duas estrelas por dia.
+- etapa: panorama
+  fala: É o Top cinco dos sistemas de agentes de IA. Juntos, os cinco que mais crescem
+    somam três mil novecentas e quatro estrelas por dia desde que nasceram. Vou do
+    quinto ao primeiro.
+  numero: '3.904'
+- etapa: repo
+  repo: sit-in/awesome-grokbot-playbooks
+  desc: Caderno de receitas prontas, em chinês, para usar o robô de equipe Grok Bot.
+  destaque: receitas prontas
+  numero: '11'
+  fala: Em quinto, o Awesome Grok Bot Playbooks. É um caderno de receitas prontas,
+    em chinês, pro Grok Bot, o robô de equipe da empresa de inteligência artificial
+    do Elon Musk. É só copiar e usar. Onze estrelas por dia.
+- etapa: repo
+  repo: flyhero/antumi
+  desc: Mesa de trabalho que junta seus agentes de programação e não para quando a
+    cota acaba.
+  destaque: não para
+  numero: '12'
+  fala: Número quatro, vindo da China, o Antumi. Uma mesa de trabalho que junta seus
+    agentes de programação, tipo Claude Code e Codex. Quando a cota acaba, ele troca
+    de conta e continua o serviço. Doze estrelas por dia.
+- etapa: repo
+  repo: Burns1028/moa-plus
+  desc: Põe até vinte agentes de IA trabalhando juntos, com um revisor independente
+    conferindo.
+  destaque: revisor independente
+  numero: '13'
+  fala: E agora o pódio. Bronze pro MoA Plus. Ele coloca até vinte agentes do DeepSeek
+    trabalhando ao mesmo tempo, conversando entre si. E um revisor independente confere
+    tudo antes de entregar. Treze estrelas por dia.
+- etapa: repo
+  repo: BoardUI/boardui
+  desc: Kit de peças prontas para montar telas de aplicativos com IA, com chat já
+    funcionando.
+  destaque: chat já funcionando
+  numero: '16'
+  fala: Prata pro BoardUI. Um kit de peças prontas pra montar a cara de aplicativos
+    com inteligência artificial. Você cola sua chave e já sai com um chat funcionando.
+    Dezesseis estrelas por dia.
+- etapa: repo
+  repo: wrong-nebula/forma
+  desc: Programa minúsculo que cria objetos 3D para a IA, no lugar do pesado Blender.
+  destaque: no lugar do pesado Blender
+  numero: '3.852'
+  fala: E o primeiro lugar é o Forma. Ele deixa a inteligência artificial criar objetos
+    em três dê sem o Blender. Cabe em menos de dois megas e é até oitenta vezes mais
+    rápido. Três mil oitocentas e cinquenta e duas estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  três mil oitocentas e cinquenta e duas: '3.852'
+  Três mil oitocentas e cinquenta e duas: '3.852'
+  três mil novecentas e quatro: '3.904'
+  Onze: '11'
+  Doze: '12'
+  Treze: '13'
+  Dezesseis: '16'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: O "Blender da IA" nasceu há 2 dias e ganha +3.852 estrelas por dia no GitHub
+  contexto: 'O Top 5 do GitHub em sistemas de agentes de IA, do quinto ao primeiro,
+    explicado sem jargão. O Forma lidera com 3.852 estrelas por dia desde a criação:
+    um programa minúsculo que deixa a IA criar objetos 3D sem o Blender.'
+  telegram: 'O que mais cresce no GitHub em agentes de IA: o Forma, que deixa a IA
+    criar objetos 3D sem o Blender, com 3.852 estrelas por dia. Nasceu há só dois
+    dias e é até 80 vezes mais rápido. Logo atrás, o BoardUI, um kit pra montar apps
+    de IA.'
