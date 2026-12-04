@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "04/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+14.879",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "SUA IA GANHA NOVAS HABILIDADES",
+  "destaque": "HABILIDADES",
+  "fundo": [
+   "prints/3.png",
+   "prints/4.png",
+   "prints/1.png",
+   "prints/2.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mvanhorn/last30days-skill",
+   "repo": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "gancho": [
+    "PESQUISAR UM TEMA",
+    "EM 15 REDES?"
+   ],
+   "o_que_e": "Uma habilidade para o seu assistente de IA que pesquisa qualquer assunto no Reddit, X, YouTube, TikTok e outras fontes e organiza o que achou.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Mais de 15 fontes",
+     "texto": "Busca no Reddit, X, YouTube, TikTok, Hacker News e Polymarket."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Ranking pelo público",
+     "texto": "Ordena por votos, curtidas, visualizações e apostas com dinheiro."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A SKILL",
+    "DIZ O TEMA",
+    "LÊ O RESUMO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+4.623",
+   "stat_rotulo": "na semana",
+   "total": "80.491",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "google-labs-code/stitch-skills",
+   "repo": "stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "gancho": [
+    "DESENHAR TELAS",
+    "COM SUA IA?"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que liga seu assistente de programação ao Google Stitch, a ferramenta de design de telas com IA.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Feito pelo Google",
+     "texto": "Conecta seu assistente ao Google Stitch com uma chave de acesso."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Copilot e Antigravity."
+    }
+   ],
+   "fluxo": [
+    "CRIA A CHAVE",
+    "LIGA O STITCH",
+    "PEDE O DESIGN"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+2.852",
+   "stat_rotulo": "na semana",
+   "total": "16.349",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "n8n-io/nod",
+   "repo": "nod",
+   "url": "https://github.com/n8n-io/nod",
+   "gancho": [
+    "UM ASSISTENTE",
+    "COM COMPUTADOR?"
+   ],
+   "o_que_e": "Um assistente pessoal de código aberto, da n8n, que usa o próprio navegador para cobrar faturas, preparar reuniões e cancelar testes grátis.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede antes de agir",
+     "texto": "Só envia respostas e faz ações depois que você aprova."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua máquina",
+     "texto": "Mac, Windows ou Linux, com o modelo de IA que você escolher."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O NOD",
+    "PEDE A TAREFA",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+2.652",
+   "stat_rotulo": "na semana",
+   "total": "6.671",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "kajisho5/ffmpeg-skill",
+   "repo": "ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "gancho": [
+    "EDITAR VÍDEO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Um editor de vídeo para assistentes de IA como Claude Code e Cursor: corta, legenda, reenquadra e ajusta o som no seu computador.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "41 ferramentas",
+     "texto": "Cortes, legendas animadas, formato vertical e volume ajustado."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem",
+     "texto": "Roda no seu computador, sem enviar vídeo e sem chave paga."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A EDIÇÃO",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+2.577",
+   "stat_rotulo": "na semana",
+   "total": "14.147",
+   "info2": "Python · desde 09/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "obsidianmd/obsidian-skills",
+   "repo": "obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "gancho": [
+    "SUA IA NAS",
+    "SUAS NOTAS?"
+   ],
+   "o_que_e": "Um pacote oficial do Obsidian que ensina seu assistente de IA a usar o app de notas e seus formatos abertos, como Markdown e Canvas.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Notas organizadas",
+     "texto": "A IA lê e escreve notas, bases e quadros do Obsidian."
+    },
+    {
+     "icone": "link",
+     "titulo": "Plugin oficial",
+     "texto": "Disponível para Claude, ChatGPT, Cursor, Codex e outros."
+    }
+   ],
+   "fluxo": [
+    "ADICIONA PLUGIN",
+    "ABRE AS NOTAS",
+    "PEDE À IA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+2.175",
+   "stat_rotulo": "na semana",
+   "total": "56.200",
+   "info2": "Shell · desde 01/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

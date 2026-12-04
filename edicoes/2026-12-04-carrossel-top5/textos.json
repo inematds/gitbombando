@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SUA IA GANHA NOVAS HABILIDADES",
+  "destaque": "HABILIDADES"
+ },
+ "repos": {
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "PESQUISAR UM TEMA",
+    "EM 15 REDES?"
+   ],
+   "o_que_e": "Uma habilidade para o seu assistente de IA que pesquisa qualquer assunto no Reddit, X, YouTube, TikTok e outras fontes e organiza o que achou.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Mais de 15 fontes",
+     "texto": "Busca no Reddit, X, YouTube, TikTok, Hacker News e Polymarket."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Ranking pelo público",
+     "texto": "Ordena por votos, curtidas, visualizações e apostas com dinheiro."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A SKILL",
+    "DIZ O TEMA",
+    "LÊ O RESUMO"
+   ]
+  },
+  "google-labs-code/stitch-skills": {
+   "gancho": [
+    "DESENHAR TELAS",
+    "COM SUA IA?"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que liga seu assistente de programação ao Google Stitch, a ferramenta de design de telas com IA.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Feito pelo Google",
+     "texto": "Conecta seu assistente ao Google Stitch com uma chave de acesso."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Copilot e Antigravity."
+    }
+   ],
+   "fluxo": [
+    "CRIA A CHAVE",
+    "LIGA O STITCH",
+    "PEDE O DESIGN"
+   ]
+  },
+  "n8n-io/nod": {
+   "gancho": [
+    "UM ASSISTENTE",
+    "COM COMPUTADOR?"
+   ],
+   "o_que_e": "Um assistente pessoal de código aberto, da n8n, que usa o próprio navegador para cobrar faturas, preparar reuniões e cancelar testes grátis.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede antes de agir",
+     "texto": "Só envia respostas e faz ações depois que você aprova."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua máquina",
+     "texto": "Mac, Windows ou Linux, com o modelo de IA que você escolher."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O NOD",
+    "PEDE A TAREFA",
+    "VOCÊ APROVA"
+   ]
+  },
+  "kajisho5/ffmpeg-skill": {
+   "gancho": [
+    "EDITAR VÍDEO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Um editor de vídeo para assistentes de IA como Claude Code e Cursor: corta, legenda, reenquadra e ajusta o som no seu computador.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "41 ferramentas",
+     "texto": "Cortes, legendas animadas, formato vertical e volume ajustado."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem",
+     "texto": "Roda no seu computador, sem enviar vídeo e sem chave paga."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A EDIÇÃO",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "obsidianmd/obsidian-skills": {
+   "gancho": [
+    "SUA IA NAS",
+    "SUAS NOTAS?"
+   ],
+   "o_que_e": "Um pacote oficial do Obsidian que ensina seu assistente de IA a usar o app de notas e seus formatos abertos, como Markdown e Canvas.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Notas organizadas",
+     "texto": "A IA lê e escreve notas, bases e quadros do Obsidian."
+    },
+    {
+     "icone": "link",
+     "titulo": "Plugin oficial",
+     "texto": "Disponível para Claude, ChatGPT, Cursor, Codex e outros."
+    }
+   ],
+   "fluxo": [
+    "ADICIONA PLUGIN",
+    "ABRE AS NOTAS",
+    "PEDE À IA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub nesta semana dão novas habilidades ao seu assistente de IA: pesquisar redes, desenhar telas, editar vídeo e mais. Passe o carrossel para ver cada um. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub, e quase todos ensinam novas tarefas ao seu assistente de IA. Veja o carrossel com o resumo de cada projeto. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
