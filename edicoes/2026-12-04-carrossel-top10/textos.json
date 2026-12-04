@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "HABILIDADES PRONTAS PARA SUA IA",
+  "destaque": "HABILIDADES"
+ },
+ "repos": {
+  "elementalsouls/Claude-BugHunter": {
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM O CLAUDE?"
+   ],
+   "o_que_e": "Um pacote de habilidades para o Claude Code que faz a IA agir como pesquisadora de segurança na caça autorizada a falhas em sites e sistemas.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Relatórios reais",
+     "texto": "Padrões tirados de relatórios públicos de falhas do HackerOne."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Comandos prontos",
+     "texto": "Traz comandos de barra e pastas organizadas para cada trabalho."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACOTE",
+    "DEFINE O ALVO",
+    "IA INVESTIGA"
+   ]
+  },
+  "firecrawl/firecrawl": {
+   "gancho": [
+    "SUA IA LENDO",
+    "A INTERNET TODA"
+   ],
+   "o_que_e": "Uma ferramenta que conecta agentes de IA à internet: pesquisa, lê qualquer página e entrega o conteúdo limpo em texto organizado.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Lê páginas difíceis",
+     "texto": "Funciona até em sites cheios de JavaScript e páginas dinâmicas."
+    },
+    {
+     "icone": "download",
+     "titulo": "Roda no seu PC",
+     "texto": "Versão local em um único programa, ou na nuvem sem instalar nada."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "ELE LÊ A PÁGINA",
+    "TEXTO LIMPO"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "IA QUE PERGUNTA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método completo de desenvolvimento para agentes de programação, feito de habilidades que fazem a IA planejar antes de escrever código.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Entende o pedido",
+     "texto": "A IA pergunta o que você quer e mostra o plano em partes curtas."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "IA PLANEJA",
+    "CÓDIGO FEITO"
+   ]
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+   "gancho": [
+    "UM SÓ PROGRAMA",
+    "PARA BAIXAR TUDO"
+   ],
+   "o_que_e": "Um gerenciador de downloads gratuito, com janela visual, que baixa arquivos por links comuns, FTP, torrent e links magnéticos.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Vários tipos de link",
+     "texto": "Aceita HTTP, FTP, BitTorrent e links magnet no mesmo lugar."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em todo sistema",
+     "texto": "Programa multiplataforma feito em Python com visual moderno."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "ESCOLHE A PASTA",
+    "ARQUIVO BAIXADO"
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "gancho": [
+    "DIAGRAMAS LINDOS",
+    "SÓ PEDINDO"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que desenha diagramas num único arquivo HTML, com 54 tipos e as cores e fontes da sua marca.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Pedido em português",
+     "texto": "Você descreve o diagrama em palavras e a IA escolhe o formato."
+    },
+    {
+     "icone": "image",
+     "titulo": "Com a sua marca",
+     "texto": "Puxa cores e fontes do seu site e exporta em PNG ou SVG."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "IA DESENHA",
+    "ABRE NO NAVEGAR"
+   ]
+  },
+  "zhouxiaoka/autoclip": {
+   "gancho": [
+    "UM VÍDEO LONGO.",
+    "VÁRIOS CORTES."
+   ],
+   "o_que_e": "Um programa gratuito que transforma vídeos longos, como podcasts e entrevistas, em cortes curtos com legenda, capa e título.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Acha os melhores",
+     "texto": "Encontra os melhores momentos e segue quem está falando."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem assinatura",
+     "texto": "Tudo é cortado e renderizado no seu computador, de graça."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ]
+  },
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "O QUE FALAM",
+    "DO SEU TEMA?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que pesquisa qualquer assunto no Reddit, X, YouTube, TikTok e mais de 15 fontes.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Muitas fontes",
+     "texto": "Junta curtidas, votos, vídeos e apostas do Polymarket num lugar."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configurar",
+     "texto": "Reddit, HN e GitHub funcionam logo após instalar a habilidade."
+    }
+   ],
+   "fluxo": [
+    "DIGITA O TEMA",
+    "IA PESQUISA",
+    "RESUMO PRONTO"
+   ]
+  },
+  "HKUDS/CLI-Anything": {
+   "gancho": [
+    "SUA IA USANDO",
+    "QUALQUER PROGRAMA"
+   ],
+   "o_que_e": "Um projeto que cria programas de terminal para softwares comuns, para que agentes de IA consigam usá-los e produzir trabalhos reais.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Loja da comunidade",
+     "texto": "Um catálogo para buscar e instalar ferramentas feitas por outros."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, OpenClaw e outros agentes."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "INSTALA",
+    "IA USA O APP"
+   ]
+  },
+  "jingyaogong/minimind": {
+   "gancho": [
+    "TREINE SUA IA",
+    "EM DUAS HORAS"
+   ],
+   "o_que_e": "Um projeto que ensina a treinar do zero um modelo de IA de texto bem pequeno, em cerca de duas horas numa única placa de vídeo.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Todas as etapas",
+     "texto": "Código de cada fase do treino, da limpeza de dados ao ajuste fino."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Placa comum",
+     "texto": "Pensado para treinar numa placa de vídeo de uso pessoal."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O CÓDIGO",
+    "TREINA",
+    "IA PRÓPRIA"
+   ]
+  },
+  "google-labs-code/stitch-skills": {
+   "gancho": [
+    "TELAS DE APP",
+    "COM O GOOGLE"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que liga agentes de IA ao Google Stitch, ferramenta que cria o design de telas.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com o Stitch",
+     "texto": "Conecta seu agente ao Stitch usando uma chave de acesso dele."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Padrão aberto",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Copilot e Antigravity."
+    }
+   ],
+   "fluxo": [
+    "CRIA A CHAVE",
+    "LIGA O AGENTE",
+    "PEDE A TELA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos que mais cresceram hoje no GitHub mostram agentes de IA ganhando habilidades novas: caçar falhas, ler a internet, cortar vídeos e desenhar diagramas. Arrasta o carrossel para ver os dez. E no inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com habilidades prontas para sua IA, cortes de vídeo automáticos e até um modelo de IA treinado em duas horas. Veja o carrossel no @inema.tech. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

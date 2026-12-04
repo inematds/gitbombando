@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 6 (diagram-design), o 'Como usa' traz 'ABRE NO NAVEGAR'; o certo é 'ABRE NO NAVEGADOR'. Revisar os passos do fluxo para não cortar palavras ao caber no espaço. Vale também trocar 'Pedido em português' por 'Pedido em palavras', porque o repositório não diz que aceita português.",
+ "prints_ruins": []
+}

@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 10 do GitHub · 04/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives9 item 4320
+12 slides · revisor: aprovado
+🟥 SUGESTÃO: No slide 6 (diagram-design), o 'Como usa' traz 'ABRE NO NAVEGAR'; o certo é 'ABRE NO NAVEGADOR'. Revisar os passos do fluxo para não cortar palavras ao caber no espaço. Vale também trocar 'Pedido em português' por 'Pedido em palavras', porque o repositório não diz que aceita português.
