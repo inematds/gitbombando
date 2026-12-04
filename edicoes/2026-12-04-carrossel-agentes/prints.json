@@ -1,0 +1,42 @@
+{
+ "wrong-nebula/forma": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "BoardUI/boardui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/BoardUI/boardui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Burns1028/moa-plus": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Burns1028/moa-plus/main/docs/media/moa-plus-workflow.gif",
+  "tam": [
+   960,
+   508
+  ]
+ },
+ "flyhero/antumi": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/flyhero/antumi/main/docs/assets/showcase.png",
+  "tam": [
+   1400,
+   972
+  ]
+ },
+ "sit-in/awesome-grokbot-playbooks": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/sit-in/awesome-grokbot-playbooks/main/assets/social-preview.png",
+  "tam": [
+   1280,
+   640
+  ]
+ }
+}

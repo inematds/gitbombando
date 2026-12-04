@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 3, o cartão automático do GitHub mostra '1k Stars' e o rodapé diz 1.456 estrelas; quando o cartão estiver desatualizado, prefira um print do README para não parecer contradição. O fecho (7/7) também tem muito espaço vazio no meio e poderia trazer as estrelas por dia de cada projeto.",
+ "prints_ruins": []
+}

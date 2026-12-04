@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA AGORA MODELAM PEÇAS",
+  "destaque": "AGENTES"
+ },
+ "repos": {
+  "wrong-nebula/forma": {
+   "gancho": [
+    "MODELAR EM 3D",
+    "SEM O BLENDER?"
+   ],
+   "o_que_e": "Um motor de modelagem 3D feito para agentes de IA, que substitui o Blender sem tela por um único programa leve escrito em Rust.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Bem mais rápido",
+     "texto": "Abre e exporta o modelo dezenas de vezes mais rápido que o Blender."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Cabe em poucos MB",
+     "texto": "Um programa de cerca de 2 MB, contra quase 1 GB do Blender."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A PEÇA",
+    "O AGENTE MONTA",
+    "MODELO PRONTO"
+   ]
+  },
+  "BoardUI/boardui": {
+   "gancho": [
+    "TELA DE CHAT",
+    "PARA SEU AGENTE"
+   ],
+   "o_que_e": "Uma coleção de peças de tela em React para produtos com IA, como chat e registro do agente, que já vem com um app de chat pronto.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Chat pronto",
+     "texto": "Publica um chat com IA colando só a chave do seu modelo de IA."
+    },
+    {
+     "icone": "code",
+     "titulo": "O código é seu",
+     "texto": "Os arquivos vão para o seu projeto e você muda o que quiser."
+    }
+   ],
+   "fluxo": [
+    "CLICA NO BOTÃO",
+    "COLA A CHAVE",
+    "CHAT NO AR"
+   ]
+  },
+  "Burns1028/moa-plus": {
+   "gancho": [
+    "VÁRIOS AGENTES",
+    "NUM SÓ TIME"
+   ],
+   "o_que_e": "Um complemento para o DeepSeek Harness que põe vários agentes de IA trabalhando juntos, trocando mensagens e revisando o trabalho.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Trabalho em paralelo",
+     "texto": "Divide a tarefa entre agentes especialistas que rodam ao mesmo tempo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Revisão independente",
+     "texto": "Um verificador separado confere o resultado sem o viés de quem fez."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "AGENTES DIVIDEM",
+    "REVISÃO FINAL"
+   ]
+  },
+  "flyhero/antumi": {
+   "gancho": [
+    "SEU AGENTE",
+    "DE PLANTÃO"
+   ],
+   "o_que_e": "Um aplicativo de computador que organiza Claude Code, Codex e outros agentes, divide tarefas entre eles e segue quando sua cota acaba.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Não para na cota",
+     "texto": "Quando a cota acaba, troca de conta e continua a tarefa."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Responde no Slack",
+     "texto": "Colegas perguntam no Slack ou Lark e ele lê o código para responder."
+    }
+   ],
+   "fluxo": [
+    "CHEGA A TAREFA",
+    "AGENTE ASSUME",
+    "VOCÊ APROVA"
+   ]
+  },
+  "sit-in/awesome-grokbot-playbooks": {
+   "gancho": [
+    "RECEITAS PRONTAS",
+    "PARA O GROK BOT"
+   ],
+   "o_que_e": "Uma coleção em chinês de receitas prontas para o Grok Bot, assistente de IA da xAI e da Cursor, com lista de projetos conferidos.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Receitas para copiar",
+     "texto": "Cada receita traz cenário, passos, prompt, resultado e armadilhas."
+    },
+    {
+     "icone": "search",
+     "titulo": "Lista conferida",
+     "texto": "Projetos checados um a um: existem, estão ativos e são do Grok Bot."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE RECEITA",
+    "COLA NO BOT",
+    "BOT TRABALHA"
+   ]
+  }
+ },
+ "legenda_abertura": "Agentes de IA que modelam peças em 3D, trabalham em equipe e seguem de plantão quando a cota acaba: esses são os projetos de agentes que mais crescem no GitHub. Passe o carrossel para ver cada um. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os projetos de sistemas de agentes de IA que mais crescem no GitHub, de modelagem 3D a times de agentes. Dá uma olhada no post. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
