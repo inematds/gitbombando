@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com 'TOP 5 DO GITHUB' e a manchete correta; posições e pílulas 🔥 (+4.550, +4.676, +4.880, +6.175, +14.211) e os totais conferem com o top10.json; avatar presente em todos os quadros; fecho com a caixa vermelha e a pílula inema.club; nenhum defeito visível.",
+ "sugestoes": [
+  "10.86: há um vão vazio grande entre a lista do ranking e o painel de baixo; dá para subir o painel ou aumentar as barras.",
+  "17.72–65.76: os rótulos e valores dos gráficos de barras são minúsculos e ilegíveis no celular; deixe só as datas e o valor final.",
+  "72.62/79.48: o gráfico do #1 Orca tem só 2 barras (04/12 e 05/12) e parece fraco para o campeão; troque por uma comparação visual com o #2 (mais que o dobro).",
+  "0.05: o gancho poderia ter o '+14.211' ainda maior e num destaque de cor diferente para parar o scroll.",
+  "86.34–100.07: o fecho é longo e quase parado; um elemento de movimento (seta, número do #1 piscando) seguraria melhor quem chegou até ali.",
+  "IMPACTO 7: o número forte e a contagem regressiva seguram a atenção, mas falta um visual do que cada projeto faz na prática (prints ou demo) para quem não é técnico."
+ ]
+}

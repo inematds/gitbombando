@@ -1,0 +1,7 @@
+Frota de robôs de IA no seu celular: Orca explode com 14.211 estrelas na semana
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 obra/superpowers — https://github.com/obra/superpowers
+#3 cathrynlavery/diagram-design — https://github.com/cathrynlavery/diagram-design
+#4 zhouxiaoka/autoclip — https://github.com/zhouxiaoka/autoclip
+#5 mvanhorn/last30days-skill — https://github.com/mvanhorn/last30days-skill

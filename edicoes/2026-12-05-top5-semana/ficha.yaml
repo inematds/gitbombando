@@ -1,0 +1,97 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: '+14.211 ESTRELAS: EXÉRCITO DE ROBÔS'
+  destaque: '+14.211'
+  objeto: um enxame de pequenos robôs dourados saindo de um celular rachado, com faíscas
+    amarelas voando
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 14,211 stars this week
+  - nome: github.com/trending?since=weekly
+    trecho: obra/superpowers · 6,175 stars this week
+abertura:
+  cena: sala de controle escura de madrugada, dezenas de monitores apagados, só um
+    brilho amarelo pulsando no centro
+partes:
+- etapa: gancho
+  fala: Um programa que comanda uma frota inteira de robôs de inteligência artificial
+    ganhou catorze mil duzentas e onze estrelas numa semana. Mais que o dobro do segundo
+    lugar.
+- etapa: panorama
+  fala: Juntos, os projetos do Top cinco da semana somaram trinta e quatro mil quatrocentas
+    e noventa e duas estrelas. Vou do quinto ao primeiro.
+  numero: '34.492'
+- etapa: repo
+  repo: mvanhorn/last30days-skill
+  desc: Vasculha Reddit, X, YouTube e TikTok e resume o que as pessoas pensam de qualquer
+    assunto.
+  destaque: o que as pessoas pensam
+  numero: '4.550'
+  fala: Abrindo a contagem, em quinto, o Last Thirty Days. Você joga um assunto, e
+    ele vasculha Reddit, X, YouTube e TikTok ao mesmo tempo pra contar o que as pessoas
+    pensam de verdade. Foram quatro mil quinhentas e cinquenta estrelas.
+- etapa: repo
+  repo: zhouxiaoka/autoclip
+  desc: Corta vídeos longos em vídeos curtos com legenda, de graça e no seu computador.
+  destaque: de graça
+  numero: '4.676'
+  fala: 'Número quatro: o AutoClip. Você cola um vídeo longo, um podcast, uma aula,
+    e ele corta sozinho em vídeos curtos com legenda. De graça, sem assinatura. Cresceu
+    quase vinte e sete por cento: quatro mil seiscentas e setenta e seis estrelas.'
+- etapa: repo
+  repo: cathrynlavery/diagram-design
+  desc: Você pede em palavras simples e a IA desenha diagramas bonitos com as cores
+    da sua marca.
+  destaque: diagramas bonitos
+  numero: '4.880'
+  fala: E agora o pódio. Em terceiro, o Diagram Design. Você pede em palavras simples,
+    e a inteligência artificial desenha diagramas bonitos, com as cores da sua marca.
+    São cinquenta e quatro tipos. Foram quatro mil oitocentas e oitenta estrelas.
+- etapa: repo
+  repo: obra/superpowers
+  desc: Ensina a IA que programa a perguntar, planejar e trabalhar horas sozinha sem
+    se perder.
+  destaque: trabalhar horas sozinha
+  numero: '6.175'
+  fala: 'Em segundo, o superpowers. Ele ensina a inteligência artificial que programa
+    a pensar antes de agir: pergunta o que você quer, monta um plano e trabalha horas
+    sozinha. Foram seis mil cento e setenta e cinco estrelas.'
+- etapa: repo
+  repo: stablyai/orca
+  desc: Comanda uma frota de robôs de IA pelo celular, mesmo com o notebook dormindo.
+  destaque: frota de robôs
+  numero: '14.211'
+  fala: E o primeiro lugar. Orca. Com ele, você comanda uma frota de robôs de inteligência
+    artificial pelo celular, mesmo com o notebook dormindo. Foram catorze mil duzentas
+    e onze estrelas. Disparado.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Conta aqui nos comentários. Tá tudo
+    no inema ponto club, e lá você aprende a integrar esses projetos no seu dia a
+    dia, em vez de só copiar. Direto na internet.
+trocas:
+  catorze mil duzentas e onze: '14.211'
+  trinta e quatro mil quatrocentas e noventa e duas: '34.492'
+  quatro mil quinhentas e cinquenta: '4.550'
+  quatro mil seiscentas e setenta e seis: '4.676'
+  quatro mil oitocentas e oitenta: '4.880'
+  seis mil cento e setenta e cinco: '6.175'
+  vinte e sete por cento: 27%
+  cinquenta e quatro tipos: 54 tipos
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Frota de robôs de IA no seu celular: Orca explode com 14.211 estrelas na
+    semana'
+  contexto: O Top 5 do GitHub da semana de 05/12/2026, do quinto ao primeiro, sem
+    jargão. O Orca liderou com 14.211 estrelas, mais que o dobro do superpowers em
+    segundo.
+  telegram: 'O Orca dominou a semana no GitHub com 14.211 estrelas: ele deixa você
+    comandar vários robôs de IA pelo celular. O superpowers ficou em segundo, e o
+    AutoClip, que corta vídeos longos em curtos de graça, cresceu quase 27%.'
