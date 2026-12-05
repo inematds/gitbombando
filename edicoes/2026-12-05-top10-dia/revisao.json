@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e a manchete exata, avatar presente em todos os quadros, pílulas 🔥 de #10 a #1 batendo com o top10.json (49 a 694) e fecho com caixa vermelha e inema.club; nenhum defeito visível.",
+ "sugestoes": [
+  "0.05–4.0s: a legenda karaokê sobre o troféu tem palavras em cinza-claro sobre fundo dourado claro e fica difícil de ler; vale uma tarja escura atrás dela.",
+  "0.05s: o troféu da capa não aparece rachando com raios saindo das rachaduras, como pede a ficha; esse efeito deixaria o gancho visual mais forte para parar o feed.",
+  "4.0–13.8s: o panorama com a soma de 2.183 estrelas não aparece em destaque na amostra; um número grande nesse trecho reforçaria a escala do dia.",
+  "62.96s (#6): o rótulo do gráfico 'CHROMEDEVTOOLS/CHROME-DEVTOOLS-MCP' quebra em duas linhas e aperta o painel; dá para abreviar ou mostrar só o nome do repo.",
+  "112.09–121.91s (#1): o cartão do campeão é igual aos outros; um selo de 'mais que o dobro do #2' ou um destaque dourado daria o clímax que o gancho prometeu.",
+  "IMPACTO 7: o gancho estatístico é bom, mas a capa fica parada nos primeiros 4s e os cartões #9 a #2 seguem o mesmo ritmo; um corte mais rápido no meio seguraria melhor quem chegou pelo feed."
+ ]
+}

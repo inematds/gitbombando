@@ -1,0 +1,137 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+694 ESTRELAS: O DOBRO DO VICE'
+  destaque: '+694'
+  objeto: um troféu dourado gigante rachando ao meio, com raios de luz amarela explodindo
+    pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: mattpocock/skills · 694 stars today
+  - nome: github.com/trending
+    trecho: andrewyng/openworker · 297 stars today
+abertura:
+  cena: escritório escuro de madrugada, telas de código apagadas e um facho de luz
+    amarela no centro
+partes:
+- etapa: gancho
+  fala: Um kit que faz a i-á programar como um engenheiro de verdade disparou hoje
+    no GitHub. Ganhou mais que o dobro de estrelas do segundo lugar.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram duas mil cento e oitenta e
+    três estrelas. Vou do décimo ao primeiro.
+  numero: '2.183'
+- etapa: repo
+  repo: bitcoin/bitcoin
+  desc: O programa oficial que faz o Bitcoin funcionar e guarda a sua carteira.
+  destaque: oficial
+  numero: '49'
+  fala: 'Em décimo, um veterano: o Bitcoin. É o programa oficial que faz a moeda digital
+    funcionar no mundo todo. Ainda atrai gente nova. Ganhou quarenta e nove estrelas.'
+- etapa: repo
+  repo: Universidade-Livre/ciencia-da-computacao
+  desc: Faculdade de computação completa, de graça e em português, com cursos abertos.
+  destaque: de graça
+  numero: '59'
+  fala: Nono lugar, e é brasileiro! A Universidade Livre monta um curso inteiro de
+    ciência da computação, de graça e em português. Uma faculdade sem mensalidade.
+    Somou cinquenta e nove estrelas.
+- etapa: repo
+  repo: Infisical/infisical
+  desc: Cofre que guarda senhas e chaves da empresa, inclusive as usadas pela IA.
+  destaque: Cofre
+  numero: '66'
+  fala: Em oitavo, o Infisical. É um cofre pra guardar senhas e chaves de acesso da
+    empresa, até as que a i-á usa. Senha vazada custa caro. Foram sessenta e seis
+    estrelas.
+- etapa: repo
+  repo: ravindu644/Droidspaces-OSS
+  desc: Roda um computador Linux completo dentro do celular Android, sem perder velocidade.
+  destaque: dentro do celular
+  numero: '135'
+  fala: Sétimo, o Droidspaces. Ele roda um Linux inteiro dentro do celular Android,
+    na velocidade total. Foi quem mais cresceu hoje. Mas exige mexer fundo no aparelho,
+    cuidado. Foram cento e trinta e cinco estrelas.
+- etapa: repo
+  repo: ChromeDevTools/chrome-devtools-mcp
+  desc: Kit do Google que deixa a IA usar e examinar o navegador Chrome sozinha.
+  destaque: do Google
+  numero: '158'
+  fala: Número seis, um projeto do Google que não sai do Top dez. Ele deixa a i-á
+    mexer no Chrome sozinha, testar sites e achar defeitos. Ganhou cento e cinquenta
+    e oito estrelas.
+- etapa: repo
+  repo: TauricResearch/TradingAgents
+  desc: Time de agentes de IA que pesquisa ações e mercado financeiro pra você.
+  destaque: mercado financeiro
+  numero: '215'
+  fala: 'Em quinto, o Trading Agents. Uma equipe de i-á que pesquisa ações e balanços,
+    com a fonte de cada número. Só lembre: não é conselho de investimento. Somou duzentas
+    e quinze estrelas.'
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com telas, gráficos e botões, e não só com texto.
+  destaque: não só com texto
+  numero: '231'
+  fala: Quarto lugar, o OpenUI. Em vez de só escrever, a i-á passa a responder com
+    gráficos, tabelas e botões na tela. O chat vira aplicativo. Foram duzentas e trinta
+    e uma estrelas.
+- etapa: repo
+  repo: cursor/plugins
+  desc: Coleção oficial de extensões que dão novos poderes ao editor Cursor.
+  destaque: novos poderes
+  numero: '279'
+  fala: E agora o pódio. Em terceiro, os plugins do Cursor, que não saem do Top dez.
+    São extensões oficiais que dão novos poderes a esse editor com i-á. Foram duzentas
+    e setenta e nove estrelas.
+- etapa: repo
+  repo: andrewyng/openworker
+  desc: 'Colega de trabalho de IA no seu computador: pesquisa, escreve e organiza.'
+  destaque: Colega de trabalho
+  numero: '297'
+  fala: Em segundo, o OpenWorker, do Andrew Ng, um dos professores de i-á mais famosos
+    do mundo. É um colega de trabalho no seu computador que pesquisa, escreve e organiza.
+    Somou duzentas e noventa e sete estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Truques de engenheiro experiente que fazem a IA programar com método.
+  destaque: com método
+  numero: '694'
+  fala: E o número um. Disparado. O skills, do Matt Pocock, ensina a i-á a programar
+    com método de engenheiro, não no chute. Ele não sai do Top dez. Foram seiscentas
+    e noventa e quatro estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  duas mil cento e oitenta e três: '2.183'
+  quarenta e nove: '49'
+  cinquenta e nove: '59'
+  sessenta e seis: '66'
+  cento e trinta e cinco: '135'
+  cento e cinquenta e oito: '158'
+  duzentas e quinze: '215'
+  duzentas e trinta e uma: '231'
+  duzentas e setenta e nove: '279'
+  duzentas e noventa e sete: '297'
+  seiscentas e noventa e quatro: '694'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  Disparado: '#FACC15'
+  cuidado: '#ff2a1f'
+  vazada: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Kit que faz a IA programar como engenheiro dispara no GitHub: +694 estrelas'
+  contexto: Top 10 do GitHub de 05/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O skills, do Matt Pocock, lidera com 694 estrelas,
+    mais que o dobro do OpenWorker, de Andrew Ng.
+  telegram: 'O skills, do Matt Pocock, que ensina a IA a programar com método de engenheiro,
+    disparou no GitHub: 694 estrelas hoje. Em segundo, o OpenWorker, colega de trabalho
+    de IA criado por Andrew Ng. E tem projeto brasileiro no Top 10: uma faculdade
+    de computação gratuita em português.'

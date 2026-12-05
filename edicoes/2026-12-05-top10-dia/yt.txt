@@ -1,0 +1,12 @@
+Kit que faz a IA programar como engenheiro dispara no GitHub: +694 estrelas
+
+#1 mattpocock/skills — https://github.com/mattpocock/skills
+#2 andrewyng/openworker — https://github.com/andrewyng/openworker
+#3 cursor/plugins — https://github.com/cursor/plugins
+#4 thesysdev/openui — https://github.com/thesysdev/openui
+#5 TauricResearch/TradingAgents — https://github.com/TauricResearch/TradingAgents
+#6 ChromeDevTools/chrome-devtools-mcp — https://github.com/ChromeDevTools/chrome-devtools-mcp
+#7 ravindu644/Droidspaces-OSS — https://github.com/ravindu644/Droidspaces-OSS
+#8 Infisical/infisical — https://github.com/Infisical/infisical
+#9 Universidade-Livre/ciencia-da-computacao — https://github.com/Universidade-Livre/ciencia-da-computacao
+#10 bitcoin/bitcoin — https://github.com/bitcoin/bitcoin
