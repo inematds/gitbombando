@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA DOMINAM O GITHUB",
+  "destaque": "AGENTES"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "VÁRIOS ROBÔS DE IA",
+    "NO SEU COMANDO"
+   ],
+   "o_que_e": "Um programa de código aberto que põe vários robôs de IA para trabalhar com a sua assinatura do Claude Code ou Codex, no computador ou no celular.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba o trabalho já testado."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Avisa no celular",
+     "texto": "O app avisa quando um robô precisa de você, e você responde no chat."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "SUA IA PERGUNTA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um conjunto de habilidades e instruções que ensina sua IA de programação a planejar com você antes de sair escrevendo código.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Entende o que você quer",
+     "texto": "A IA pergunta o que você quer fazer antes de escrever qualquer linha."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Funciona em várias IAs",
+     "texto": "Instala no Claude Code, Codex, Cursor, Gemini CLI e outras ferramentas."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "IA FAZ O PLANO",
+    "VOCÊ APROVA"
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "gancho": [
+    "DIAGRAMA BONITO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Uma habilidade para sua IA que desenha diagramas com a cara da sua marca, num único arquivo que abre com dois cliques.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Muitos tipos de diagrama",
+     "texto": "Arquitetura, quadrantes, sequências e dezenas de outros formatos."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Com as cores do seu site",
+     "texto": "Passe o endereço do site e ela copia a paleta e as fontes da marca."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "A IA DESENHA",
+    "ABRE O ARQUIVO"
+   ]
+  },
+  "zhouxiaoka/autoclip": {
+   "gancho": [
+    "UM LINK.",
+    "CORTES PRONTOS."
+   ],
+   "o_que_e": "Um programa gratuito que transforma vídeos longos, como podcasts e entrevistas, em cortes curtos com legenda, capa e título.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Corta e gera tudo na sua máquina, de graça e sem assinatura."
+    },
+    {
+     "icone": "video",
+     "titulo": "Legenda e capa prontas",
+     "texto": "Acha os melhores momentos, segue quem fala e coloca a legenda."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ]
+  },
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "O QUE FALAM DE",
+    "QUALQUER ASSUNTO?"
+   ],
+   "o_que_e": "Uma habilidade para sua IA que pesquisa qualquer assunto no Reddit, X, YouTube, TikTok e outras fontes e mostra o que o público mais engajou.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Mais de 15 fontes",
+     "texto": "Junta Reddit, X, YouTube, TikTok, Polymarket e mais numa pesquisa só."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Ranking pelo público",
+     "texto": "Ordena por curtidas, votos e visualizações, não pela escolha de editores."
+    }
+   ],
+   "fluxo": [
+    "DIZ O ASSUNTO",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ]
+  }
+ },
+ "legenda_abertura": "Estes são os cinco projetos que mais cresceram no GitHub nesta semana, e quase todos colocam agentes de IA para trabalhar por você. Arraste o carrossel para ver o que cada um faz. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: robôs de IA que programam, desenham diagramas, cortam vídeos e pesquisam redes sociais. Veja o carrossel no @inema.tds. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
