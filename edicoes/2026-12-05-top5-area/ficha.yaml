@@ -1,0 +1,96 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: APP GRÁTIS DE INGLÊS LIDERA GITHUB
+  destaque: GRÁTIS
+  objeto: um dicionário dourado gigante explodindo em luz, com palavras em inglês
+    voando como faíscas amarelas
+  fontes:
+  - nome: github.com/topics
+    trecho: designfuchen/word-atlas · 5.660 stars · criado em 25/10/2026 · 138 por
+      dia
+abertura:
+  cena: quarto escuro à noite, uma escrivaninha vazia e só uma luz amarela vindo de
+    um celular no centro
+partes:
+- etapa: gancho
+  fala: O projeto que mais cresce em desenvolvimento web não é de big tech. É um app
+    grátis que ensina inglês com desenhos. E ele está passando na frente das ferramentas
+    de inteligência artificial.
+- etapa: panorama
+  fala: Em desenvolvimento web e apps, os cinco do Top cinco somam quatrocentas e
+    sessenta e sete estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '467'
+- etapa: repo
+  repo: HelixDB/helix-foundry
+  desc: Junta os dados da sua empresa num mapa só e responde perguntas mostrando a
+    fonte.
+  destaque: mostrando a fonte
+  numero: '40'
+  fala: Em quinto, o Helix Foundry. Ele junta planilhas, sistemas e documentos da
+    sua empresa num mapa só. Aí você pergunta pra i-á e ela mostra de onde veio cada
+    resposta. Quarenta estrelas por dia.
+- etapa: repo
+  repo: scrolltide/ai-studio-skill
+  desc: Complemento grátis pro Claude que cria sites que se mexem quando você rola
+    a tela.
+  destaque: se mexem
+  numero: '52'
+  fala: 'Número quatro: o Scrolltide AI Studio. Um complemento grátis pro Claude que
+    cria sites que se mexem quando você rola a tela, como se fosse um filme. Cinquenta
+    e duas estrelas por dia.'
+- etapa: repo
+  repo: erkamyaman/unslop-anything
+  desc: Acha e conserta sozinho aquele visual de app com cara de feito por IA.
+  destaque: cara de feito por IA
+  numero: '115'
+  fala: E agora o pódio. Bronze pro unslop-anything. Sabe aquele app com cara de feito
+    por i-á, tudo igual? Ele acha o problema e conserta sozinho. O autor leu cinco
+    milhões de avaliações de apps. Cento e quinze estrelas por dia.
+- etapa: repo
+  repo: linjiejim/ohmwork
+  desc: Curso grátis de eletrônica com experimentos que você mexe direto na tela.
+  destaque: você mexe
+  numero: '122'
+  fala: Prata pro Ohmwork. Um curso de eletrônica no navegador, com cinquenta e sete
+    aulas em que você mexe no circuito e vê tudo mudar na hora. Grátis, até no celular.
+    Cento e vinte e duas estrelas por dia.
+- etapa: repo
+  repo: designfuchen/word-atlas
+  desc: App grátis com milhares de palavras em inglês, cada uma com desenho e pronúncia.
+  destaque: desenho e pronúncia
+  numero: '138'
+  fala: E o primeiro lugar é o Word Atlas. Um app grátis com sete mil duzentas e noventa
+    e oito palavras em inglês, cada uma com desenho e pronúncia. E ele avisa a hora
+    certa de revisar. Cento e trinta e oito estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  quatrocentas e sessenta e sete: '467'
+  Quarenta: '40'
+  Cinquenta e duas: '52'
+  Cento e quinze: '115'
+  cinquenta e sete: '57'
+  Cento e vinte e duas: '122'
+  sete mil duzentas e noventa e oito: '7.298'
+  Cento e trinta e oito: '138'
+  cinco milhões: 5 milhões
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 pra aprender inglês 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'App grátis de inglês lidera o GitHub em desenvolvimento web: 138 estrelas
+    por dia'
+  contexto: O Top 5 do GitHub em desenvolvimento web e apps, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação. O líder é um app grátis que ensina
+    inglês com desenhos e pronúncia.
+  telegram: 'Top 5 de desenvolvimento web no GitHub: o Word Atlas lidera com 138 estrelas
+    por dia, um app grátis de inglês com desenhos. Logo atrás, um curso de eletrônica
+    interativo e uma ferramenta que tira a cara de IA dos apps.'

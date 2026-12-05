@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; ranking, estrelas e por dia de todos os cartões batem com o top10.json; o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "Quadros 0–3 (0,05–4,0 s): a legenda karaokê sobre o livro dourado fica com pouco contraste (ex.: 'NÃO É DE'); uma faixa escura atrás dela melhoraria a leitura.",
+  "Quadros 4–5 (10,81–17,62 s): o gráfico ocupa só o topo e deixa um grande vazio abaixo; barras maiores ou um destaque visual no #1 dariam mais impacto.",
+  "Quadro 0 (0,05 s): a capa poderia trazer o número 138/dia ou o nome Word Atlas para reforçar a curiosidade logo no primeiro segundo.",
+  "IMPACTO 7: o gancho 'app grátis de inglês passa IA' é bom, mas os primeiros 10 s são só capa estática com o rosto; um corte mais rápido para o ranking seguraria melhor quem está rolando o feed."
+ ]
+}
