@@ -1,0 +1,42 @@
+{
+ "designfuchen/word-atlas": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/designfuchen/word-atlas/main/docs/assets/cover-v2.jpg",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "linjiejim/ohmwork": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/linjiejim/ohmwork/main/docs/images/cover-zh-dark.png",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "erkamyaman/unslop-anything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/erkamyaman/unslop-anything/main/docs/before-after.png",
+  "tam": [
+   1400,
+   1484
+  ]
+ },
+ "scrolltide/ai-studio-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/scrolltide/ai-studio-skill/main/docs/free-shelf.jpg",
+  "tam": [
+   1400,
+   879
+  ]
+ },
+ "HelixDB/helix-foundry": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/HelixDB/helix-foundry",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

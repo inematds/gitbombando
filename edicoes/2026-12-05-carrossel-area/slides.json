@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · DEV WEB E APPS",
+ "conta": "@inema.tech",
+ "data_br": "05/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DEV WEB E APPS",
+  "numero": "+467",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "APPS PARA APRENDER LIDERAM A SEMANA",
+  "destaque": "APRENDER",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "designfuchen/word-atlas",
+   "repo": "word-atlas",
+   "url": "https://github.com/designfuchen/word-atlas",
+   "gancho": [
+    "VOCABULÁRIO",
+    "EM IMAGENS?"
+   ],
+   "o_que_e": "Um aplicativo aberto para estudar vocabulário de inglês do exame IELTS com ilustrações, áudio britânico e americano e revisão espaçada.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Pronúncia UK e US",
+     "texto": "Você alterna entre sotaque britânico e americano e ouve frases de exemplo."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem criar conta",
+     "texto": "O progresso fica salvo no seu aparelho e você pode exportar um backup."
+    }
+   ],
+   "fluxo": [
+    "VÊ A IMAGEM",
+    "OUVE A PALAVRA",
+    "REVISA NA HORA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+138",
+   "stat_rotulo": "por dia",
+   "total": "5.660",
+   "info2": "TypeScript · criado há 41 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "linjiejim/ohmwork",
+   "repo": "ohmwork",
+   "url": "https://github.com/linjiejim/ohmwork",
+   "gancho": [
+    "ELETRÔNICA",
+    "MEXENDO NA TELA"
+   ],
+   "o_que_e": "Um curso interativo de circuitos eletrônicos em que cada conceito vem com um experimento que você arrasta e ajusta na tela.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "57 aulas em 5 etapas",
+     "texto": "Vai da lei de Ohm até radiofrequência e desenho de placas de circuito."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Grátis e no celular",
+     "texto": "Roda no navegador, sem cadastro, e funciona também no telefone."
+    }
+   ],
+   "fluxo": [
+    "ABRE A AULA",
+    "MEXE NO VALOR",
+    "VÊ A ONDA MUDAR"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+122",
+   "stat_rotulo": "por dia",
+   "total": "1.373",
+   "info2": "TypeScript · criado há 11 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "erkamyaman/unslop-anything",
+   "repo": "unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "gancho": [
+    "SEU APP PARECE",
+    "FEITO POR IA?"
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de código com IA que encontra e corrige telas com cara de geradas por IA em apps e sites.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "37 regras de detecção",
+     "texto": "Baseadas em milhões de avaliações reais de usuários de aplicativos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona no Claude Code, Codex, Cursor, Gemini CLI e GitHub Copilot."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE REVISÃO",
+    "IA CORRIGE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+115",
+   "stat_rotulo": "por dia",
+   "total": "2.960",
+   "info2": "JavaScript · criado há 26 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "scrolltide/ai-studio-skill",
+   "repo": "ai-studio-skill",
+   "url": "https://github.com/scrolltide/ai-studio-skill",
+   "gancho": [
+    "SITES QUE SE",
+    "MEXEM NO SCROLL"
+   ],
+   "o_que_e": "Uma habilidade gratuita para o Claude que cria sites com animações ao rolar a página, partindo do código de nove projetos reais.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Nove modelos grátis",
+     "texto": "Parte do código completo de sites prontos e troca textos, cores e mídias."
+    },
+    {
+     "icone": "image",
+     "titulo": "Confere no celular",
+     "texto": "Tira prints em vários pontos da rolagem no computador e no telefone."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE O SITE",
+    "ESCOLHE MODELO",
+    "SITE PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+52",
+   "stat_rotulo": "por dia",
+   "total": "615",
+   "info2": "JavaScript · criado há 12 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "HelixDB/helix-foundry",
+   "repo": "helix-foundry",
+   "url": "https://github.com/HelixDB/helix-foundry",
+   "gancho": [
+    "PERGUNTE AOS",
+    "DADOS DA EMPRESA"
+   ],
+   "o_que_e": "Uma ferramenta aberta que junta bancos de dados, ferramentas e documentos da empresa num só mapa conectado que você consulta com IA.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Respostas com fonte",
+     "texto": "Cada resposta mostra a linha ou o trecho de onde a informação saiu."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Com Docker e um modelo de IA local, como Ollama ou LM Studio."
+    }
+   ],
+   "fluxo": [
+    "CONECTA DADOS",
+    "IA ORGANIZA",
+    "VOCÊ PERGUNTA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+40",
+   "stat_rotulo": "por dia",
+   "total": "2.350",
+   "info2": "Go · criado há 59 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
