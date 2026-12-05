@@ -1,0 +1,90 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+94 POR DIA: IA NO BLENDER'
+  destaque: '+94'
+  objeto: um cubo 3D dourado gigante rachando ao meio, com braços robóticos saindo
+    das rachaduras e faíscas amarelas voando
+  fontes:
+  - nome: github.com/topics
+    trecho: EL4CTEO/blender-skills · 4,861 stars · 94 por dia desde a criação
+abertura:
+  cena: ateliê de animação 3D escuro à noite, monitores apagados, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: A inteligência artificial agora mexe no Blender sozinha. Modela, pinta, anima
+    e entrega pronto. E esse projeto ganha noventa e quatro estrelas por dia.
+- etapa: panorama
+  fala: É o Top cinco dos sistemas de agentes de IA. Juntos, os cinco somam cento
+    e quarenta estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '140'
+- etapa: repo
+  repo: Kai-Jungsthoefel/SOMA
+  desc: Você descreve a peça e a IA desenha o objeto 3D pronto para imprimir.
+  destaque: pronto para imprimir
+  numero: '11'
+  fala: Em quinto, o SOMA. Você descreve a peça, até por voz ou com a foto de um rascunho,
+    e a IA desenha o objeto em três dê pra você imprimir. O programa é gratuito. Onze
+    estrelas por dia.
+- etapa: repo
+  repo: strands-agents/box
+  desc: Caixa fechada onde o agente de IA trabalha sem tocar nos seus arquivos e senhas.
+  destaque: sem tocar
+  numero: '11'
+  fala: Número quatro, o Box. Ele prende o agente de programação numa caixa fechada.
+    A IA trabalha no seu projeto, mas não encosta nos seus outros arquivos nem nas
+    suas senhas. Também com onze estrelas por dia.
+- etapa: repo
+  repo: nealbridges/VulnHunter
+  desc: Caçador de falhas de segurança que pensa como invasor e prova cada brecha.
+  destaque: pensa como invasor
+  numero: '11'
+  fala: E agora o pódio. Bronze pro VulnHunter, que nasceu dentro do banco Capital
+    One. Ele caça falhas de segurança como um invasor e prova que elas existem. Isso
+    é polêmico, cuidado, use só no que é seu. Onze estrelas por dia.
+- etapa: repo
+  repo: alchaincyf/deepseek-harness-orange-book
+  desc: Livro grátis, em chinês, que abre por dentro o kit de agentes do DeepSeek.
+  destaque: Livro grátis
+  numero: '13'
+  fala: Prata, vindo da China, o Livro Laranja do DeepSeek Harness. Um livro grátis
+    que abre por dentro o kit de agentes do DeepSeek, testado na prática e explicado
+    pra quem não programa. Treze estrelas por dia.
+- etapa: repo
+  repo: EL4CTEO/blender-skills
+  desc: Habilidades testadas que ensinam a IA a modelar, texturizar e animar no Blender.
+  destaque: modelar, texturizar e animar
+  numero: '94'
+  fala: E o primeiro lugar é o Blender Skills. Vinte e oito habilidades testadas que
+    ensinam a IA a modelar, texturizar e animar no Blender. O três dê inteiro na mão
+    do agente. Noventa e quatro estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  noventa e quatro: '94'
+  Noventa e quatro: '94'
+  cento e quarenta: '140'
+  onze: '11'
+  Onze: '11'
+  Treze: '13'
+  Vinte e oito: '28'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: A IA agora domina o Blender sozinha, e o projeto ganha +94 estrelas por
+    dia no GitHub
+  contexto: 'O Top 5 do GitHub em sistemas de agentes de IA, do quinto ao primeiro,
+    explicado sem jargão. O Blender Skills lidera com 94 estrelas por dia desde a
+    criação: 28 habilidades que ensinam a IA a modelar e animar no Blender.'
+  telegram: 'O que mais cresce no GitHub em agentes de IA: o Blender Skills, que põe
+    a IA para modelar, texturizar e animar no Blender, com 94 estrelas por dia. Logo
+    atrás, um livro grátis que abre por dentro o kit de agentes do DeepSeek.'

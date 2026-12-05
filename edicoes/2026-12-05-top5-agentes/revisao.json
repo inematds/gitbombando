@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Nenhum defeito visível: a capa traz TOP 5 DO GITHUB e a manchete exata, os números fixos dos cartões batem com o top10.json, o avatar aparece em todos os quadros e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "10.79s e 17.57s: o gráfico do panorama deixa um grande vazio preto abaixo das barras, e as barras de +11/+13 ficam quase invisíveis perto da de +94; vale aproximar o gráfico do painel ou usar escala que mostre a diferença entre os de baixo.",
+  "44.71s e 51.5s: o cartão do VulnHunter não mostra nenhum alerta visual de projeto polêmico (a cor vermelha da ficha não aparece); um selo 'use só no que é seu' reforçaria o aviso que está só na fala.",
+  "58.29s e 65.07s: no cartão #2, a descrição poderia dizer o que o leitor ganha ('entenda como agentes funcionam por dentro') em vez de só 'livro grátis em chinês', que pode afastar o público brasileiro.",
+  "0.05s: a capa é forte (cubo dourado e +94), mas a manchete fica pequena perto do TOP 5; dar mais peso ao '+94 POR DIA' seguraria melhor quem rola o feed.",
+  "IMPACTO 7: o gancho com IA no Blender funciona, mas o miolo (#5 a #3, todos com +11) é repetitivo; um contraste mais visual ou um exemplo concreto do resultado de cada projeto ajudaria a reter até o #1."
+ ]
+}

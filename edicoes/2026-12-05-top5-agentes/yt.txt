@@ -1,0 +1,7 @@
+A IA agora domina o Blender sozinha, e o projeto ganha +94 estrelas por dia no GitHub
+
+#1 EL4CTEO/blender-skills — https://github.com/EL4CTEO/blender-skills
+#2 alchaincyf/deepseek-harness-orange-book — https://github.com/alchaincyf/deepseek-harness-orange-book
+#3 nealbridges/VulnHunter — https://github.com/nealbridges/VulnHunter
+#4 strands-agents/box — https://github.com/strands-agents/box
+#5 Kai-Jungsthoefel/SOMA — https://github.com/Kai-Jungsthoefel/SOMA
