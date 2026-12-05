@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "05/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+2.183",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "IA GANHA PLUGINS E COLEGA",
+  "destaque": "PLUGINS",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/9.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/10.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SUA IA?"
+   ],
+   "o_que_e": "Uma coleção de habilidades para assistentes de programação com IA, pequenas e fáceis de adaptar, que o autor usa todo dia.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Liga em vários agentes",
+     "texto": "Instala no Claude Code, no Codex ou no GitHub Copilot."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Você ajusta do seu jeito",
+     "texto": "Arquivos pequenos e editáveis, que funcionam com qualquer modelo de IA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "ESCOLHE A SKILL",
+    "A IA SEGUE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+694",
+   "stat_rotulo": "hoje",
+   "total": "339.923",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "andrewyng/openworker",
+   "repo": "openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "gancho": [
+    "UM COLEGA DE IA",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um aplicativo de computador que pesquisa, escreve, revisa código e faz tarefas nas ferramentas que você já usa, com IA.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua máquina",
+     "texto": "Use sua chave de modelo de IA ou rode modelos locais com o Ollama."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Você aprova as ações",
+     "texto": "Defina permissões e quais ações precisam do seu aval antes."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "PÕE O MODELO",
+    "PEDE A TAREFA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+297",
+   "stat_rotulo": "hoje",
+   "total": "20.594",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "cursor/plugins",
+   "repo": "plugins",
+   "url": "https://github.com/cursor/plugins",
+   "gancho": [
+    "PLUGINS OFICIAIS",
+    "PARA O CURSOR"
+   ],
+   "o_que_e": "Uma coleção de plugins oficiais do Cursor, o editor de código com IA, para revisar código, ensinar e automatizar tarefas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Revisão a fundo",
+     "texto": "O plugin Thermos audita segurança e qualidade do código."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Plano de estudo",
+     "texto": "O plugin Teaching monta planos de prática e revisões do aprendizado."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE PLUGIN",
+    "INSTALA",
+    "A IA USA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+279",
+   "stat_rotulo": "hoje",
+   "total": "21.758",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "thesysdev/openui",
+   "repo": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS?"
+   ],
+   "o_que_e": "Uma linguagem e um kit de código aberto para a IA gerar telas prontas, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Componentes prontos",
+     "texto": "Gráficos, formulários, tabelas e telas de chat já incluídos."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos",
+     "texto": "A linguagem OpenUI usa bem menos texto da IA do que o formato JSON."
+    }
+   ],
+   "fluxo": [
+    "DEFINE PEÇAS",
+    "A IA GERA",
+    "A TELA APARECE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+231",
+   "stat_rotulo": "hoje",
+   "total": "17.587",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 5,
+   "nome": "TauricResearch/TradingAgents",
+   "repo": "TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "gancho": [
+    "PESQUISA FINANCEIRA",
+    "COM AGENTES DE IA"
+   ],
+   "o_que_e": "Um programa de terminal em que você faz perguntas sobre finanças e agentes de IA respondem com as fontes de cada número.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Cada número com fonte",
+     "texto": "A resposta marca a origem de cada dado e lista as fontes no fim."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Vários modelos de IA",
+     "texto": "Funciona com OpenAI, Anthropic, Google, DeepSeek ou Ollama local."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "FAZ A PERGUNTA",
+    "LÊ AS FONTES"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+215",
+   "stat_rotulo": "hoje",
+   "total": "125.379",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 6,
+   "nome": "ChromeDevTools/chrome-devtools-mcp",
+   "repo": "chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "gancho": [
+    "A IA MEXE",
+    "NO SEU CHROME"
+   ],
+   "o_que_e": "Uma ferramenta oficial do Chrome que deixa assistentes de programação com IA controlar e inspecionar um navegador aberto.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Liga no seu assistente",
+     "texto": "Funciona com Claude, Cursor, Copilot e Antigravity."
+    },
+    {
+     "icone": "image",
+     "titulo": "Vê o que acontece",
+     "texto": "Tira prints, lê o console e analisa a velocidade da página."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ABRE O CHROME",
+    "A IA TESTA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "opengraph",
+   "stat": "+158",
+   "stat_rotulo": "hoje",
+   "total": "60.752",
+   "info2": "TypeScript · desde 09/2025"
+  },
+  {
+   "pos": 7,
+   "nome": "ravindu644/Droidspaces-OSS",
+   "repo": "Droidspaces-OSS",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "gancho": [
+    "LINUX COMPLETO",
+    "NO SEU CELULAR?"
+   ],
+   "o_que_e": "Um programa que roda sistemas Linux completos, como Ubuntu e Debian, num Android com root ou num PC, sem emulação.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Velocidade nativa",
+     "texto": "Sem máquina virtual: os programas rodam na velocidade do aparelho."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Desktop e Docker",
+     "texto": "Dá para ter área de trabalho com som e rodar Docker dentro."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "ESCOLHE O LINUX",
+    "LIGA O SISTEMA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+135",
+   "stat_rotulo": "hoje",
+   "total": "3.235",
+   "info2": "Kotlin · desde 02/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "Infisical/infisical",
+   "repo": "infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "gancho": [
+    "SENHAS DO SISTEMA",
+    "NUM SÓ LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas e chaves de sistemas, certificados e o acesso de agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Painel central",
+     "texto": "Gerencia segredos de cada projeto e ambiente numa tela simples."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza sozinho",
+     "texto": "Envia os segredos para GitHub, Vercel e AWS, entre outros."
+    }
+   ],
+   "fluxo": [
+    "CRIA O PROJETO",
+    "GUARDA CHAVES",
+    "SINCRONIZA"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+66",
+   "stat_rotulo": "hoje",
+   "total": "31.554",
+   "info2": "TypeScript · desde 08/2022"
+  },
+  {
+   "pos": 9,
+   "nome": "Universidade-Livre/ciencia-da-computacao",
+   "repo": "ciencia-da-computacao",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "gancho": [
+    "FACULDADE GRÁTIS",
+    "EM PORTUGUÊS"
+   ],
+   "o_que_e": "Um currículo completo de Ciência da Computação montado com cursos abertos de universidades brasileiras, para estudar sozinho.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Grade organizada",
+     "texto": "Matérias de um curso de computação em ordem, com material online."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Comunidade de alunos",
+     "texto": "Estudantes do Brasil todo se apoiam enquanto avançam no curso."
+    }
+   ],
+   "fluxo": [
+    "ABRE A GRADE",
+    "ESTUDA",
+    "AVANÇA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+59",
+   "stat_rotulo": "hoje",
+   "total": "21.377",
+   "info2": "desde 06/2021"
+  },
+  {
+   "pos": 10,
+   "nome": "bitcoin/bitcoin",
+   "repo": "bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "gancho": [
+    "O CÓDIGO",
+    "DO BITCOIN"
+   ],
+   "o_que_e": "Um programa oficial do Bitcoin que se conecta à rede, baixa e confere todas as transações e traz uma carteira opcional.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Confere tudo sozinho",
+     "texto": "Valida cada bloco e transação da rede, sem confiar em terceiros."
+    },
+    {
+     "icone": "download",
+     "titulo": "Versão pronta",
+     "texto": "Tem programa pronto para baixar no site bitcoincore.org."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "SINCRONIZA",
+    "VALIDA A REDE"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "opengraph",
+   "stat": "+49",
+   "stat_rotulo": "hoje",
+   "total": "91.150",
+   "info2": "C++ · desde 12/2010"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

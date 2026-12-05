@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA GANHA PLUGINS E COLEGA",
+  "destaque": "PLUGINS"
+ },
+ "repos": {
+  "mattpocock/skills": {
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SUA IA?"
+   ],
+   "o_que_e": "Uma coleção de habilidades para assistentes de programação com IA, pequenas e fáceis de adaptar, que o autor usa todo dia.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Liga em vários agentes",
+     "texto": "Instala no Claude Code, no Codex ou no GitHub Copilot."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Você ajusta do seu jeito",
+     "texto": "Arquivos pequenos e editáveis, que funcionam com qualquer modelo de IA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "ESCOLHE A SKILL",
+    "A IA SEGUE"
+   ]
+  },
+  "andrewyng/openworker": {
+   "gancho": [
+    "UM COLEGA DE IA",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um aplicativo de computador que pesquisa, escreve, revisa código e faz tarefas nas ferramentas que você já usa, com IA.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda na sua máquina",
+     "texto": "Use sua chave de modelo de IA ou rode modelos locais com o Ollama."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Você aprova as ações",
+     "texto": "Defina permissões e quais ações precisam do seu aval antes."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "PÕE O MODELO",
+    "PEDE A TAREFA"
+   ]
+  },
+  "cursor/plugins": {
+   "gancho": [
+    "PLUGINS OFICIAIS",
+    "PARA O CURSOR"
+   ],
+   "o_que_e": "Uma coleção de plugins oficiais do Cursor, o editor de código com IA, para revisar código, ensinar e automatizar tarefas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Revisão a fundo",
+     "texto": "O plugin Thermos audita segurança e qualidade do código."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Plano de estudo",
+     "texto": "O plugin Teaching monta planos de prática e revisões do aprendizado."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE PLUGIN",
+    "INSTALA",
+    "A IA USA"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS?"
+   ],
+   "o_que_e": "Uma linguagem e um kit de código aberto para a IA gerar telas prontas, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Componentes prontos",
+     "texto": "Gráficos, formulários, tabelas e telas de chat já incluídos."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos",
+     "texto": "A linguagem OpenUI usa bem menos texto da IA do que o formato JSON."
+    }
+   ],
+   "fluxo": [
+    "DEFINE PEÇAS",
+    "A IA GERA",
+    "A TELA APARECE"
+   ]
+  },
+  "TauricResearch/TradingAgents": {
+   "gancho": [
+    "PESQUISA FINANCEIRA",
+    "COM AGENTES DE IA"
+   ],
+   "o_que_e": "Um programa de terminal em que você faz perguntas sobre finanças e agentes de IA respondem com as fontes de cada número.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Cada número com fonte",
+     "texto": "A resposta marca a origem de cada dado e lista as fontes no fim."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Vários modelos de IA",
+     "texto": "Funciona com OpenAI, Anthropic, Google, DeepSeek ou Ollama local."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "FAZ A PERGUNTA",
+    "LÊ AS FONTES"
+   ]
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "gancho": [
+    "A IA MEXE",
+    "NO SEU CHROME"
+   ],
+   "o_que_e": "Uma ferramenta oficial do Chrome que deixa assistentes de programação com IA controlar e inspecionar um navegador aberto.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Liga no seu assistente",
+     "texto": "Funciona com Claude, Cursor, Copilot e Antigravity."
+    },
+    {
+     "icone": "image",
+     "titulo": "Vê o que acontece",
+     "texto": "Tira prints, lê o console e analisa a velocidade da página."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ABRE O CHROME",
+    "A IA TESTA"
+   ]
+  },
+  "ravindu644/Droidspaces-OSS": {
+   "gancho": [
+    "LINUX COMPLETO",
+    "NO SEU CELULAR?"
+   ],
+   "o_que_e": "Um programa que roda sistemas Linux completos, como Ubuntu e Debian, num Android com root ou num PC, sem emulação.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Velocidade nativa",
+     "texto": "Sem máquina virtual: os programas rodam na velocidade do aparelho."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Desktop e Docker",
+     "texto": "Dá para ter área de trabalho com som e rodar Docker dentro."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "ESCOLHE O LINUX",
+    "LIGA O SISTEMA"
+   ]
+  },
+  "Infisical/infisical": {
+   "gancho": [
+    "SENHAS DO SISTEMA",
+    "NUM SÓ LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas e chaves de sistemas, certificados e o acesso de agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Painel central",
+     "texto": "Gerencia segredos de cada projeto e ambiente numa tela simples."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza sozinho",
+     "texto": "Envia os segredos para GitHub, Vercel e AWS, entre outros."
+    }
+   ],
+   "fluxo": [
+    "CRIA O PROJETO",
+    "GUARDA CHAVES",
+    "SINCRONIZA"
+   ]
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+   "gancho": [
+    "FACULDADE GRÁTIS",
+    "EM PORTUGUÊS"
+   ],
+   "o_que_e": "Um currículo completo de Ciência da Computação montado com cursos abertos de universidades brasileiras, para estudar sozinho.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Grade organizada",
+     "texto": "Matérias de um curso de computação em ordem, com material online."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Comunidade de alunos",
+     "texto": "Estudantes do Brasil todo se apoiam enquanto avançam no curso."
+    }
+   ],
+   "fluxo": [
+    "ABRE A GRADE",
+    "ESTUDA",
+    "AVANÇA"
+   ]
+  },
+  "bitcoin/bitcoin": {
+   "gancho": [
+    "O CÓDIGO",
+    "DO BITCOIN"
+   ],
+   "o_que_e": "Um programa oficial do Bitcoin que se conecta à rede, baixa e confere todas as transações e traz uma carteira opcional.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Confere tudo sozinho",
+     "texto": "Valida cada bloco e transação da rede, sem confiar em terceiros."
+    },
+    {
+     "icone": "download",
+     "titulo": "Versão pronta",
+     "texto": "Tem programa pronto para baixar no site bitcoincore.org."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "SINCRONIZA",
+    "VALIDA A REDE"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 10 projetos que mais ganharam estrelas hoje no GitHub estão no carrossel: plugins para assistentes de IA, um colega de IA no seu computador e até Linux no celular. Arrasta para ver cada um. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com assistentes de IA, plugins e Linux rodando no celular. Confere o carrossel no @inema.tech. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

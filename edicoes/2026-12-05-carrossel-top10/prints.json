@@ -1,0 +1,91 @@
+{
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ],
+  "existente": true
+ },
+ "andrewyng/openworker": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+  "tam": [
+   1400,
+   593
+  ],
+  "existente": true
+ },
+ "cursor/plugins": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/cursor/plugins",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "thesysdev/openui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/thesysdev/openui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "TauricResearch/TradingAgents": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/TauricResearch/TradingAgents",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "ravindu644/Droidspaces-OSS": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/Documentation/resources/readme/hero.png",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "Infisical/infisical": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Infisical/infisical/main/img/infisical_github_repo4.png",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ },
+ "Universidade-Livre/ciencia-da-computacao": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Universidade-Livre/imagens/refs/heads/main/outras/placeholder.png",
+  "tam": [
+   785,
+   480
+  ],
+  "existente": true
+ },
+ "bitcoin/bitcoin": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ }
+}
