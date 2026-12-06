@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz TOP 10 DO GITHUB e a manchete correta, os números das pílulas batem com o top10.json, o avatar está presente em todo o vídeo e o fecho tem a caixa vermelha e a pílula inema.club; não há defeito visível ao público.",
+ "sugestoes": [
+  "43.69s (#8 bitcoin): o logo do Bitcoin fica escuro sobre fundo escuro e quase some; vale um contorno ou fundo claro no ícone.",
+  "123.06s (#1 awesome-design-md): o nome quebra em 'awesome-design-' / 'md'; reduzir um pouco a fonte deixaria o campeão numa linha só.",
+  "0.05–4.0s (capa): a legenda karaokê fica sobre a ilustração do notebook e disputa atenção com ela; subir a legenda ou escurecer a faixa ajudaria a leitura.",
+  "23.84–123.06s (painel de baixo): os mini-gráficos por hora têm rótulos muito pequenos para celular; dá para ampliar ou tirar os rótulos dos eixos.",
+  "93.29s (#3 openui): a fala diz que foi quem mais cresceu (+5,5%), mas o cartão não mostra isso; um selo '+5,5% hoje' reforçaria a chamada.",
+  "132.98s (fecho): a pergunta poderia citar o #1 ('Vai testar o Awesome Design MD?') para puxar mais comentários."
+ ]
+}

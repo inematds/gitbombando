@@ -1,0 +1,141 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+1.600 ESTRELAS: VISUAL DAS GIGANTES'
+  destaque: '+1.600'
+  objeto: uma tela de notebook rachando ao meio, com logotipos coloridos e raios de
+    luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: VoltAgent/awesome-design-md · 1,600 stars today
+  - nome: github.com/trending
+    trecho: mattpocock/skills · 1,125 stars today
+abertura:
+  cena: estúdio de design escuro à noite, pranchetas apagadas e só um facho de luz
+    amarela no centro
+partes:
+- etapa: gancho
+  fala: Um simples arquivo de texto ensina a i-á a copiar o visual de marcas gigantes.
+    E ele ganhou mil e seiscentas estrelas hoje no GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram seis mil quatrocentas e noventa
+    e seis estrelas. Vou do décimo ao primeiro.
+  numero: '6.496'
+- etapa: repo
+  repo: unslothai/unsloth
+  desc: Aplicativo pra rodar e treinar inteligência artificial no seu próprio computador.
+  destaque: no seu próprio computador
+  numero: '181'
+  fala: Em décimo, o Unsloth. É um aplicativo pra rodar e até treinar sua própria
+    i-á no computador de casa, sem mandar nada pra nuvem. Ganhou cento e oitenta e
+    uma estrelas.
+- etapa: repo
+  repo: cursor/plugins
+  desc: Coleção oficial de extensões que dão novos poderes ao editor Cursor.
+  destaque: novos poderes
+  numero: '274'
+  fala: Nono lugar, os plugins do Cursor, que não saem do Top dez. São extensões oficiais
+    que dão novos poderes a esse editor com i-á. Foram duzentas e setenta e quatro
+    estrelas.
+- etapa: repo
+  repo: bitcoin/bitcoin
+  desc: O programa oficial que faz o Bitcoin funcionar e guarda a sua carteira.
+  destaque: oficial
+  numero: '307'
+  fala: Em oitavo, o veterano Bitcoin. É o programa oficial que mantém a moeda digital
+    rodando no mundo todo. Tem mais de quinze anos e segue atraindo gente. Somou trezentas
+    e sete estrelas.
+- etapa: repo
+  repo: ChromeDevTools/chrome-devtools-mcp
+  desc: Kit do Google que deixa a IA usar e examinar o navegador Chrome sozinha.
+  destaque: do Google
+  numero: '345'
+  fala: Número sete, um projeto do Google que não sai do Top dez. Ele deixa a i-á
+    mexer no Chrome sozinha, testar sites e achar defeitos. Ganhou trezentas e quarenta
+    e cinco estrelas.
+- etapa: repo
+  repo: Alishahryar1/free-claude-code
+  desc: Liga ferramentas pagas de programar com IA a modelos gratuitos, de graça.
+  destaque: de graça
+  numero: '397'
+  fala: Sexto, o Free Claude Code. Ele promete usar ferramentas de programar com i-á
+    sem pagar, trocando o cérebro por modelos gratuitos. Isso é polêmico, cuidado
+    com as regras. Foram trezentas e noventa e sete estrelas.
+- etapa: repo
+  repo: Infisical/infisical
+  desc: Cofre que guarda senhas e chaves da empresa, inclusive as usadas pela IA.
+  destaque: Cofre
+  numero: '499'
+  fala: Em quinto, o Infisical. É um cofre pra guardar senhas e chaves da empresa,
+    até as que a i-á usa. Senha vazada custa caro. Somou quatrocentas e noventa e
+    nove estrelas.
+- etapa: repo
+  repo: Niko1221/Strata
+  desc: Roda inteligências artificiais grandes em computador comum, com instalação
+    de um clique.
+  destaque: computador comum
+  numero: '804'
+  fala: Quarto lugar, o Strata. Ele roda i-á grande em computador comum, com instalação
+    de um clique, de graça e sem conta. Nem três meses de vida. Foram oitocentas e
+    quatro estrelas.
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com telas, gráficos e botões, e não só com texto.
+  destaque: não só com texto
+  numero: '964'
+  fala: E agora o pódio. Em terceiro, o OpenUI. A i-á para de só escrever e passa
+    a responder com gráficos, tabelas e botões. Foi quem mais cresceu hoje. Foram
+    novecentas e sessenta e quatro estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Truques de engenheiro experiente que fazem a IA programar com método.
+  destaque: com método
+  numero: '1.125'
+  fala: 'Em segundo, o líder de ontem: o skills, do Matt Pocock. Ensina a i-á a programar
+    com método de engenheiro, não no chute. Ele não sai do Top dez. Foram mil cento
+    e vinte e cinco estrelas.'
+- etapa: repo
+  repo: VoltAgent/awesome-design-md
+  desc: Arquivos prontos que ensinam a IA a criar telas no estilo de marcas famosas.
+  destaque: marcas famosas
+  numero: '1.600'
+  fala: E o número um. Disparado. O Awesome Design MD. Você põe um arquivo no projeto
+    e a i-á cria telas com a cara de marcas famosas. Designer, fique de olho. São
+    mil e seiscentas estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  seis mil quatrocentas e noventa e seis: '6.496'
+  cento e oitenta e uma: '181'
+  duzentas e setenta e quatro: '274'
+  trezentas e sete: '307'
+  trezentas e quarenta e cinco: '345'
+  trezentas e noventa e sete: '397'
+  quatrocentas e noventa e nove: '499'
+  oitocentas e quatro: '804'
+  novecentas e sessenta e quatro: '964'
+  mil cento e vinte e cinco: '1.125'
+  mil e seiscentas: '1.600'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  Disparado: '#FACC15'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  vazada: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Arquivo que faz a IA copiar o visual de marcas gigantes dispara: +1.600
+    estrelas'
+  contexto: Top 10 do GitHub de 06/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Awesome Design MD lidera com 1.600 estrelas
+    e tira o skills, do Matt Pocock, do topo.
+  telegram: 'O Awesome Design MD, que ensina a IA a criar telas no estilo de marcas
+    famosas, disparou no GitHub: 1.600 estrelas hoje. O skills, do Matt Pocock, caiu
+    para segundo. E o OpenUI, que faz a IA responder com gráficos e botões, foi quem
+    mais cresceu.'

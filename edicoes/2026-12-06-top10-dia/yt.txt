@@ -1,0 +1,12 @@
+Arquivo que faz a IA copiar o visual de marcas gigantes dispara: +1.600 estrelas
+
+#1 VoltAgent/awesome-design-md — https://github.com/VoltAgent/awesome-design-md
+#2 mattpocock/skills — https://github.com/mattpocock/skills
+#3 thesysdev/openui — https://github.com/thesysdev/openui
+#4 Niko1221/Strata — https://github.com/Niko1221/Strata
+#5 Infisical/infisical — https://github.com/Infisical/infisical
+#6 Alishahryar1/free-claude-code — https://github.com/Alishahryar1/free-claude-code
+#7 ChromeDevTools/chrome-devtools-mcp — https://github.com/ChromeDevTools/chrome-devtools-mcp
+#8 bitcoin/bitcoin — https://github.com/bitcoin/bitcoin
+#9 cursor/plugins — https://github.com/cursor/plugins
+#10 unslothai/unsloth — https://github.com/unslothai/unsloth
