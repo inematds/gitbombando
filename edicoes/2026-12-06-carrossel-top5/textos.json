@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEUS AGENTES DE IA GANHAM REFORÇO",
+  "destaque": "AGENTES"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "VÁRIOS ROBÔS",
+    "TRABALHANDO POR VOCÊ"
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários robôs de IA para trabalhar com a sua própria assinatura, como Claude Code ou Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Você pede a correção de um erro no Slack e recebe a mudança já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "No computador, no celular ou num servidor remoto, mesmo com o notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "RESULTADO VOLTA"
+   ]
+  },
+  "elementalsouls/Claude-BugHunter": {
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM O CLAUDE?"
+   ],
+   "o_que_e": "Um pacote de habilidades para o Claude Code agir como um pesquisador de segurança que procura falhas em sites, com autorização.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Base de casos reais",
+     "texto": "Usa padrões tirados de relatórios de falhas já divulgados publicamente."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Comandos prontos",
+     "texto": "Traz atalhos de comando dentro do Claude Code para cada etapa da busca."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACOTE",
+    "DEFINE O ALVO",
+    "CLAUDE INVESTIGA"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "SUA IA PLANEJA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método de trabalho para agentes de IA que programam: antes de escrever código, eles perguntam o que você quer e mostram o plano.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Entende o pedido",
+     "texto": "O agente faz perguntas e monta uma especificação com você antes de agir."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários agentes aceitos",
+     "texto": "Funciona com Claude Code, Cursor, Gemini, Codex, Copilot e outros."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "IA PERGUNTA",
+    "PLANO EM PARTES"
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "gancho": [
+    "DIAGRAMAS BONITOS",
+    "SÓ PEDINDO"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que desenha diagramas num único arquivo de página web, com as cores e fontes da sua marca.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Muitos tipos",
+     "texto": "Faz diagramas de sistema, quadrantes, sequências e dezenas de outros formatos."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Com a cara da marca",
+     "texto": "Lê seu site, pega a paleta e as fontes e aplica em todos os diagramas."
+    }
+   ],
+   "fluxo": [
+    "PEDE EM TEXTO",
+    "IA ESCOLHE TIPO",
+    "ABRE O ARQUIVO"
+   ]
+  },
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "SEU SITE COM",
+    "VISUAL DE MARCA"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos, para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Cada arquivo foi tirado de um site real, com cores, padrões e regras."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem ferramenta extra",
+     "texto": "É só texto: você coloca na pasta do projeto e qualquer agente lê."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "TELA NO ESTILO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub nesta semana deixam seus agentes de IA mais organizados, mais seguros e com visual melhor. Passe o carrossel e veja o que cada um faz. No inema.club está tudo isso, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub, com robôs que trabalham por você, caça a falhas e diagramas feitos pela IA. Confira o carrossel no @inema.tds. E no inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
