@@ -1,0 +1,91 @@
+{
+ "VoltAgent/awesome-design-md": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ],
+  "existente": true
+ },
+ "thesysdev/openui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/thesysdev/openui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Niko1221/Strata": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/app-chat.png",
+  "tam": [
+   1400,
+   836
+  ],
+  "existente": true
+ },
+ "Infisical/infisical": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Infisical/infisical/main/img/infisical_github_repo4.png",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ },
+ "Alishahryar1/free-claude-code": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/pic.png",
+  "tam": [
+   1400,
+   744
+  ],
+  "existente": true
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "bitcoin/bitcoin": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "cursor/plugins": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/cursor/plugins",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "unslothai/unsloth": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ }
+}

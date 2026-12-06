@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA DOMINAM O DIA",
+  "destaque": "AGENTES"
+ },
+ "repos": {
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "SEU SITE COM A CARA",
+    "DE MARCA FAMOSA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos DESIGN.md tirados de sites reais. Você coloca um no projeto e a IA cria telas no mesmo estilo visual.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Guias de estilo extraídos de sites reais, prontos para copiar."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Texto simples",
+     "texto": "É só um arquivo de texto, sem Figma e sem ferramenta especial."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ESTILO",
+    "COPIA O ARQUIVO",
+    "A IA CRIA A UI"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COMO ENGENHEIRO"
+   ],
+   "o_que_e": "Uma coleção de habilidades para assistentes de programação com IA, pequenas e fáceis de adaptar, usadas no dia a dia pelo autor.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Instala no Claude Code, Codex e GitHub Copilot em segundos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Peças combináveis",
+     "texto": "Habilidades pequenas que você ajusta e junta do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "ESCOLHE A SKILL",
+    "A IA EXECUTA"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma linguagem aberta para a IA montar telas, como gráficos, formulários e tabelas, que aparecem enquanto o modelo de IA responde.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Componentes prontos",
+     "texto": "Gráficos, formulários, tabelas e telas de chat já incluídos."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Menos gasto",
+     "texto": "Usa até 67% menos tokens que JSON para descrever a tela."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA GERA",
+    "A TELA APARECE"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA GRANDE NO",
+    "SEU COMPUTADOR?"
+   ],
+   "o_que_e": "Um programa gratuito que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Funciona no Windows, Linux e Mac, sem precisar de conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Começa com placa de vídeo de 6 GB ou Mac com 16 GB de memória."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "BAIXA O MODELO",
+    "USA OFFLINE"
+   ]
+  },
+  "Infisical/infisical": {
+   "gancho": [
+    "SENHAS DO SISTEMA",
+    "NUM SÓ LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas, chaves e certificados de sistemas, e controlar quem e quais agentes de IA acessam.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Painel central",
+     "texto": "Gerencia segredos de vários projetos e ambientes num só painel."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza fácil",
+     "texto": "Envia os segredos para GitHub, Vercel, AWS e outras plataformas."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA",
+    "DEFINE ACESSOS",
+    "SINCRONIZA"
+   ]
+  },
+  "Alishahryar1/free-claude-code": {
+   "gancho": [
+    "CLAUDE CODE",
+    "SEM PAGAR?"
+   ],
+   "o_que_e": "Um programa que liga o Claude Code e outros assistentes de programação a modelos de IA de vários provedores, inclusive opções grátis.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Doze assistentes",
+     "texto": "Funciona com Claude Code, Codex, Aider, Cline e VS Code Chat."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Use de onde quiser",
+     "texto": "Pelo terminal, editor, navegador ou até pelo celular."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O MODELO",
+    "PROGRAMA"
+   ]
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "gancho": [
+    "SUA IA MEXE",
+    "NO CHROME"
+   ],
+   "o_que_e": "Uma ferramenta oficial do Chrome que deixa seu assistente de programação controlar e examinar um navegador aberto de verdade.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha erros",
+     "texto": "Analisa a rede, tira prints e lê as mensagens do console."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Mede velocidade",
+     "texto": "Grava o desempenho da página e sugere o que melhorar."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ABRE O CHROME",
+    "A IA TESTA"
+   ]
+  },
+  "bitcoin/bitcoin": {
+   "gancho": [
+    "O CÓDIGO ORIGINAL",
+    "DO BITCOIN"
+   ],
+   "o_que_e": "Um programa que conecta seu computador à rede Bitcoin e confere cada bloco e transação. Também traz carteira e janela gráfica.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Confere tudo",
+     "texto": "Baixa e valida sozinho todos os blocos e transações da rede."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Licença livre",
+     "texto": "Código aberto sob licença MIT, com versões estáveis no site."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "SINCRONIZA",
+    "VALIDA A REDE"
+   ]
+  },
+  "cursor/plugins": {
+   "gancho": [
+    "MAIS PODER",
+    "PARA O CURSOR"
+   ],
+   "o_que_e": "Uma coleção de plugins oficiais do editor Cursor, com extras para revisar código, ensinar, guardar memória e criar novos plugins.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Revisão pesada",
+     "texto": "O plugin Thermos faz auditoria de segurança e qualidade."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Memória contínua",
+     "texto": "Atualiza as anotações do projeto a partir das conversas."
+    }
+   ],
+   "fluxo": [
+    "ABRE O CURSOR",
+    "ADICIONA PLUGIN",
+    "USA NO PROJETO"
+   ]
+  },
+  "unslothai/unsloth": {
+   "gancho": [
+    "TREINE SUA IA",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um aplicativo para rodar e treinar modelos de IA de texto e de imagem no seu computador, como Qwen, DeepSeek, Gemma e FLUX.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "App para desktop",
+     "texto": "Baixa para Windows, macOS e Linux, ou instala pelo Docker."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Várias placas",
+     "texto": "Roda em placas NVIDIA, AMD, Intel e até só no processador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "ESCOLHE MODELO",
+    "RODA OU TREINA"
+   ]
+  }
+ },
+ "legenda_abertura": "Hoje o GitHub foi dos agentes de IA: guias de estilo para a IA criar telas, habilidades para assistentes de programação e modelos grandes rodando no seu computador. Passe o carrossel e veja o que faz cada projeto. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje, com muita ferramenta para agentes de IA e IA rodando no seu computador. Confira o carrossel no @inema.tech. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

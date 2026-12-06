@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "06/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+6.496",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "AGENTES DE IA DOMINAM O DIA",
+  "destaque": "AGENTES",
+  "fundo": [
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/10.png",
+   "prints/1.png",
+   "prints/3.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/9.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "VoltAgent/awesome-design-md",
+   "repo": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "gancho": [
+    "SEU SITE COM A CARA",
+    "DE MARCA FAMOSA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos DESIGN.md tirados de sites reais. Você coloca um no projeto e a IA cria telas no mesmo estilo visual.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Guias de estilo extraídos de sites reais, prontos para copiar."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Texto simples",
+     "texto": "É só um arquivo de texto, sem Figma e sem ferramenta especial."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ESTILO",
+    "COPIA O ARQUIVO",
+    "A IA CRIA A UI"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.600",
+   "stat_rotulo": "hoje",
+   "total": "135.294",
+   "info2": "desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COMO ENGENHEIRO"
+   ],
+   "o_que_e": "Uma coleção de habilidades para assistentes de programação com IA, pequenas e fáceis de adaptar, usadas no dia a dia pelo autor.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Instala no Claude Code, Codex e GitHub Copilot em segundos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Peças combináveis",
+     "texto": "Habilidades pequenas que você ajusta e junta do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "ESCOLHE A SKILL",
+    "A IA EXECUTA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.125",
+   "stat_rotulo": "hoje",
+   "total": "340.809",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "thesysdev/openui",
+   "repo": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma linguagem aberta para a IA montar telas, como gráficos, formulários e tabelas, que aparecem enquanto o modelo de IA responde.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Componentes prontos",
+     "texto": "Gráficos, formulários, tabelas e telas de chat já incluídos."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Menos gasto",
+     "texto": "Usa até 67% menos tokens que JSON para descrever a tela."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA GERA",
+    "A TELA APARECE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+964",
+   "stat_rotulo": "hoje",
+   "total": "18.626",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA GRANDE NO",
+    "SEU COMPUTADOR?"
+   ],
+   "o_que_e": "Um programa gratuito que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Funciona no Windows, Linux e Mac, sem precisar de conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Começa com placa de vídeo de 6 GB ou Mac com 16 GB de memória."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "BAIXA O MODELO",
+    "USA OFFLINE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+804",
+   "stat_rotulo": "hoje",
+   "total": "52.467",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "Infisical/infisical",
+   "repo": "infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "gancho": [
+    "SENHAS DO SISTEMA",
+    "NUM SÓ LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas, chaves e certificados de sistemas, e controlar quem e quais agentes de IA acessam.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Painel central",
+     "texto": "Gerencia segredos de vários projetos e ambientes num só painel."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza fácil",
+     "texto": "Envia os segredos para GitHub, Vercel, AWS e outras plataformas."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA",
+    "DEFINE ACESSOS",
+    "SINCRONIZA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+499",
+   "stat_rotulo": "hoje",
+   "total": "32.217",
+   "info2": "TypeScript · desde 08/2022"
+  },
+  {
+   "pos": 6,
+   "nome": "Alishahryar1/free-claude-code",
+   "repo": "free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "gancho": [
+    "CLAUDE CODE",
+    "SEM PAGAR?"
+   ],
+   "o_que_e": "Um programa que liga o Claude Code e outros assistentes de programação a modelos de IA de vários provedores, inclusive opções grátis.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Doze assistentes",
+     "texto": "Funciona com Claude Code, Codex, Aider, Cline e VS Code Chat."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Use de onde quiser",
+     "texto": "Pelo terminal, editor, navegador ou até pelo celular."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O MODELO",
+    "PROGRAMA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+397",
+   "stat_rotulo": "hoje",
+   "total": "77.584",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "ChromeDevTools/chrome-devtools-mcp",
+   "repo": "chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "gancho": [
+    "SUA IA MEXE",
+    "NO CHROME"
+   ],
+   "o_que_e": "Uma ferramenta oficial do Chrome que deixa seu assistente de programação controlar e examinar um navegador aberto de verdade.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha erros",
+     "texto": "Analisa a rede, tira prints e lê as mensagens do console."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Mede velocidade",
+     "texto": "Grava o desempenho da página e sugere o que melhorar."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ABRE O CHROME",
+    "A IA TESTA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "opengraph",
+   "stat": "+345",
+   "stat_rotulo": "hoje",
+   "total": "61.140",
+   "info2": "TypeScript · desde 09/2025"
+  },
+  {
+   "pos": 8,
+   "nome": "bitcoin/bitcoin",
+   "repo": "bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "gancho": [
+    "O CÓDIGO ORIGINAL",
+    "DO BITCOIN"
+   ],
+   "o_que_e": "Um programa que conecta seu computador à rede Bitcoin e confere cada bloco e transação. Também traz carteira e janela gráfica.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Confere tudo",
+     "texto": "Baixa e valida sozinho todos os blocos e transações da rede."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Licença livre",
+     "texto": "Código aberto sob licença MIT, com versões estáveis no site."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "SINCRONIZA",
+    "VALIDA A REDE"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+307",
+   "stat_rotulo": "hoje",
+   "total": "91.392",
+   "info2": "C++ · desde 12/2010"
+  },
+  {
+   "pos": 9,
+   "nome": "cursor/plugins",
+   "repo": "plugins",
+   "url": "https://github.com/cursor/plugins",
+   "gancho": [
+    "MAIS PODER",
+    "PARA O CURSOR"
+   ],
+   "o_que_e": "Uma coleção de plugins oficiais do editor Cursor, com extras para revisar código, ensinar, guardar memória e criar novos plugins.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Revisão pesada",
+     "texto": "O plugin Thermos faz auditoria de segurança e qualidade."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Memória contínua",
+     "texto": "Atualiza as anotações do projeto a partir das conversas."
+    }
+   ],
+   "fluxo": [
+    "ABRE O CURSOR",
+    "ADICIONA PLUGIN",
+    "USA NO PROJETO"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+274",
+   "stat_rotulo": "hoje",
+   "total": "21.999",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 10,
+   "nome": "unslothai/unsloth",
+   "repo": "unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "gancho": [
+    "TREINE SUA IA",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um aplicativo para rodar e treinar modelos de IA de texto e de imagem no seu computador, como Qwen, DeepSeek, Gemma e FLUX.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "App para desktop",
+     "texto": "Baixa para Windows, macOS e Linux, ou instala pelo Docker."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Várias placas",
+     "texto": "Roda em placas NVIDIA, AMD, Intel e até só no processador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "ESCOLHE MODELO",
+    "RODA OU TREINA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+181",
+   "stat_rotulo": "hoje",
+   "total": "81.388",
+   "info2": "Python · desde 11/2023"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
