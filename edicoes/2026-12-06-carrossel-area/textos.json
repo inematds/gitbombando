@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO EM CASA, SEM NUVEM",
+  "destaque": "CASA"
+ },
+ "repos": {
+  "seeARMS/keystone": {
+   "gancho": [
+    "CÂMERA QUE ENTENDE",
+    "O QUE ACONTECE?"
+   ],
+   "o_que_e": "Um programa grátis que faz o papel do AI Key da Ubiquiti no UniFi Protect: busca em português simples e descrição de eventos com IA local.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Sem nuvem",
+     "texto": "Roda num computador seu, dentro da sua rede, sem assinatura."
+    },
+    {
+     "icone": "video",
+     "titulo": "Câmeras de outras marcas",
+     "texto": "Funciona com câmeras UniFi e com câmeras ONVIF, como Reolink."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "LIGA NO PROTECT",
+    "BUSCA FALANDO"
+   ]
+  },
+  "EricTechPro/jarvis": {
+   "gancho": [
+    "FALE COM SEU PC",
+    "COMO NO JARVIS"
+   ],
+   "o_que_e": "Um assistente de voz para o computador que vê sua tela, aponta, desenha e clica, usando suas próprias notas como memória.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Comando por voz",
+     "texto": "Segure um atalho, fale e ele responde em voz alta."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Suas notas são a memória",
+     "texto": "Lê a sua pasta de anotações antes de responder cada pedido."
+    }
+   ],
+   "fluxo": [
+    "SEGURA O ATALHO",
+    "VOCÊ FALA",
+    "ELE CLICA"
+   ]
+  },
+  "StartLuxLabs/StartLux-Decision": {
+   "gancho": [
+    "A IA ESCOLHE",
+    "E DIZ O QUANTO"
+   ],
+   "o_que_e": "Uma família de modelos de IA abertos que tomam decisões e dão a probabilidade de cada opção, pensando mais só quando têm dúvida.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Chance de cada opção",
+     "texto": "Responde escolha, sim ou não ou nota numa escala, com probabilidade."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Do pequeno ao grande",
+     "texto": "Modelos de 0.8B a 27B que rodam com llama.cpp, vLLM e MLX."
+    }
+   ],
+   "fluxo": [
+    "DÁ A SITUAÇÃO",
+    "LISTA OPÇÕES",
+    "SAI A DECISÃO"
+   ]
+  },
+  "Renakoni/VoiceBag": {
+   "gancho": [
+    "CLONE UMA VOZ",
+    "NO SEU CELULAR"
+   ],
+   "o_que_e": "Um aplicativo Android que transforma texto em fala e clona vozes sem internet, usando modelos de IA abertos no próprio celular.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Clone com 5 segundos",
+     "texto": "Copia uma voz com cerca de 5 segundos de áudio e a transcrição."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Tudo offline",
+     "texto": "Roda no celular, sem nuvem e sem placa de vídeo de computador."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "GRAVA 5 SEG",
+    "VOZ CLONADA"
+   ]
+  },
+  "syv-ai/HyperQwen": {
+   "gancho": [
+    "IA GRANDE E RÁPIDA",
+    "NA SUA PLACA"
+   ],
+   "o_que_e": "Um conjunto de ajustes que faz modelos Qwen grandes rodarem rápido numa placa de vídeo comum, de 24 GB, no seu computador.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Rápido numa só placa",
+     "texto": "Roda o Qwen3.8-27B numa RTX 3090 com respostas em alta velocidade."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Pronto com Docker",
+     "texto": "Dois modos prontos: um para poucas pessoas e outro para muitas."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O REPO",
+    "SOBE O DOCKER",
+    "CONVERSA"
+   ]
+  }
+ },
+ "legenda_abertura": "Câmeras que entendem o que veem, voz clonada no celular e IA grande numa placa de vídeo comum: tudo rodando em casa, sem nuvem. Arraste o carrossel e veja os 5 projetos que mais crescem no GitHub nessa área.",
+ "telegram": "Saiu o carrossel com os 5 projetos de IA rodando no seu computador que mais crescem no GitHub. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

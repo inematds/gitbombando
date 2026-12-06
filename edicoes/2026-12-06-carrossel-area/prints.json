@@ -1,0 +1,42 @@
+{
+ "seeARMS/keystone": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/seeARMS/keystone/main/docs/images/protect-devices.png",
+  "tam": [
+   1400,
+   471
+  ]
+ },
+ "EricTechPro/jarvis": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/EricTechPro/jarvis/main/docs/art/jarvis-shows-you-how.gif",
+  "tam": [
+   1320,
+   743
+  ]
+ },
+ "StartLuxLabs/StartLux-Decision": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/StartLuxLabs/StartLux-Decision/main/docs/assets/score_vs_size.png",
+  "tam": [
+   1400,
+   730
+  ]
+ },
+ "Renakoni/VoiceBag": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Renakoni/VoiceBag",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "syv-ai/HyperQwen": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/syv-ai/HyperQwen/main/docs/media/demo.avif",
+  "tam": [
+   1280,
+   720
+  ]
+ }
+}

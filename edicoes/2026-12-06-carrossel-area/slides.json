@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · IA NO SEU PC",
+ "conta": "@inema.tech",
+ "data_br": "06/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "IA NO SEU PC",
+  "numero": "+355",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "IA RODANDO EM CASA, SEM NUVEM",
+  "destaque": "CASA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "seeARMS/keystone",
+   "repo": "keystone",
+   "url": "https://github.com/seeARMS/keystone",
+   "gancho": [
+    "CÂMERA QUE ENTENDE",
+    "O QUE ACONTECE?"
+   ],
+   "o_que_e": "Um programa grátis que faz o papel do AI Key da Ubiquiti no UniFi Protect: busca em português simples e descrição de eventos com IA local.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Sem nuvem",
+     "texto": "Roda num computador seu, dentro da sua rede, sem assinatura."
+    },
+    {
+     "icone": "video",
+     "titulo": "Câmeras de outras marcas",
+     "texto": "Funciona com câmeras UniFi e com câmeras ONVIF, como Reolink."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "LIGA NO PROTECT",
+    "BUSCA FALANDO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+243",
+   "stat_rotulo": "por dia",
+   "total": "1.137",
+   "info2": "Python · criado há 5 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "EricTechPro/jarvis",
+   "repo": "jarvis",
+   "url": "https://github.com/EricTechPro/jarvis",
+   "gancho": [
+    "FALE COM SEU PC",
+    "COMO NO JARVIS"
+   ],
+   "o_que_e": "Um assistente de voz para o computador que vê sua tela, aponta, desenha e clica, usando suas próprias notas como memória.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Comando por voz",
+     "texto": "Segure um atalho, fale e ele responde em voz alta."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Suas notas são a memória",
+     "texto": "Lê a sua pasta de anotações antes de responder cada pedido."
+    }
+   ],
+   "fluxo": [
+    "SEGURA O ATALHO",
+    "VOCÊ FALA",
+    "ELE CLICA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+33",
+   "stat_rotulo": "por dia",
+   "total": "451",
+   "info2": "JavaScript · criado há 14 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "StartLuxLabs/StartLux-Decision",
+   "repo": "StartLux-Decision",
+   "url": "https://github.com/StartLuxLabs/StartLux-Decision",
+   "gancho": [
+    "A IA ESCOLHE",
+    "E DIZ O QUANTO"
+   ],
+   "o_que_e": "Uma família de modelos de IA abertos que tomam decisões e dão a probabilidade de cada opção, pensando mais só quando têm dúvida.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Chance de cada opção",
+     "texto": "Responde escolha, sim ou não ou nota numa escala, com probabilidade."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Do pequeno ao grande",
+     "texto": "Modelos de 0.8B a 27B que rodam com llama.cpp, vLLM e MLX."
+    }
+   ],
+   "fluxo": [
+    "DÁ A SITUAÇÃO",
+    "LISTA OPÇÕES",
+    "SAI A DECISÃO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+27",
+   "stat_rotulo": "por dia",
+   "total": "1.852",
+   "info2": "Python · criado há 68 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Renakoni/VoiceBag",
+   "repo": "VoiceBag",
+   "url": "https://github.com/Renakoni/VoiceBag",
+   "gancho": [
+    "CLONE UMA VOZ",
+    "NO SEU CELULAR"
+   ],
+   "o_que_e": "Um aplicativo Android que transforma texto em fala e clona vozes sem internet, usando modelos de IA abertos no próprio celular.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Clone com 5 segundos",
+     "texto": "Copia uma voz com cerca de 5 segundos de áudio e a transcrição."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Tudo offline",
+     "texto": "Roda no celular, sem nuvem e sem placa de vídeo de computador."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "GRAVA 5 SEG",
+    "VOZ CLONADA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+27",
+   "stat_rotulo": "por dia",
+   "total": "582",
+   "info2": "Kotlin · criado há 22 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "syv-ai/HyperQwen",
+   "repo": "HyperQwen",
+   "url": "https://github.com/syv-ai/HyperQwen",
+   "gancho": [
+    "IA GRANDE E RÁPIDA",
+    "NA SUA PLACA"
+   ],
+   "o_que_e": "Um conjunto de ajustes que faz modelos Qwen grandes rodarem rápido numa placa de vídeo comum, de 24 GB, no seu computador.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Rápido numa só placa",
+     "texto": "Roda o Qwen3.8-27B numa RTX 3090 com respostas em alta velocidade."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Pronto com Docker",
+     "texto": "Dois modos prontos: um para poucas pessoas e outro para muitas."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O REPO",
+    "SOBE O DOCKER",
+    "CONVERSA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+25",
+   "stat_rotulo": "por dia",
+   "total": "2.851",
+   "info2": "Python · criado há 113 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
