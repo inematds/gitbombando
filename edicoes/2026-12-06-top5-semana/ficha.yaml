@@ -1,0 +1,96 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: '+14.537 ESTRELAS: ROBÔS NO COMANDO'
+  destaque: '+14.537'
+  objeto: um time de pequenos robôs dourados saindo de um notebook rachado, com faíscas
+    amarelas explodindo pela tela
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 14,537 stars this week
+  - nome: github.com/trending?since=weekly
+    trecho: elementalsouls/Claude-BugHunter · 8,163 stars this week
+abertura:
+  cena: escritório escuro de madrugada, mesas vazias e telas apagadas, só uma luz
+    amarela pulsando no centro
+partes:
+- etapa: gancho
+  fala: Tem um programa que coloca um time de robôs de inteligência artificial pra
+    trabalhar por você. Ele ganhou catorze mil quinhentas e trinta e sete estrelas
+    numa semana. Quase o dobro do segundo lugar.
+- etapa: panorama
+  fala: Somados, os cinco projetos do Top cinco da semana juntaram trinta e oito mil
+    e sessenta e três estrelas. Bora do quinto ao primeiro.
+  numero: '38.063'
+- etapa: repo
+  repo: VoltAgent/awesome-design-md
+  desc: Coleção com o visual de sites famosos pra IA montar páginas com a mesma cara.
+  destaque: sites famosos
+  numero: '4.625'
+  fala: Abrindo a contagem, em quinto, o Awesome Design MD. É uma coleção com o estilo
+    visual de sites famosos. Você entrega pra inteligência artificial e ela monta
+    páginas com a mesma cara. Foram quatro mil seiscentas e vinte e cinco estrelas.
+- etapa: repo
+  repo: cathrynlavery/diagram-design
+  desc: Você descreve o que quer e a IA desenha um diagrama caprichado nas cores da
+    sua marca.
+  destaque: diagrama caprichado
+  numero: '4.816'
+  fala: 'Número quatro: o Diagram Design. Você descreve, tipo o fluxo da sua empresa,
+    e a inteligência artificial desenha um diagrama caprichado, já nas cores da sua
+    marca. Mais quatro mil oitocentas e dezesseis estrelas.'
+- etapa: repo
+  repo: obra/superpowers
+  desc: Faz a IA que programa parar, perguntar o que você quer e seguir um plano.
+  destaque: seguir um plano
+  numero: '5.922'
+  fala: E agora o pódio. Em terceiro, o superpowers. Ele faz a inteligência artificial
+    que programa parar, perguntar o que você quer de verdade e seguir um plano, sem
+    sair atropelando. Somou cinco mil novecentas e vinte e duas estrelas.
+- etapa: repo
+  repo: elementalsouls/Claude-BugHunter
+  desc: 'Transforma a IA num caçador de falhas de segurança em sites. Polêmico: só
+    com autorização.'
+  destaque: caçador de falhas
+  numero: '8.163'
+  fala: 'Em segundo, o Claude BugHunter. Ele transforma a inteligência artificial
+    num caçador de falhas de segurança em sites. Isso é polêmico, cuidado: é só pra
+    quem tem autorização. Cresceu quase trinta por cento, oito mil cento e sessenta
+    e três estrelas.'
+- etapa: repo
+  repo: stablyai/orca
+  desc: Você pede pelo celular e um time de robôs de IA trabalha, mesmo com o notebook
+    dormindo.
+  destaque: time de robôs
+  numero: '14.537'
+  fala: E o primeiro lugar. Orca. Você pede pelo celular, e um time de robôs de inteligência
+    artificial conserta e testa o trabalho por você, mesmo com o notebook dormindo.
+    Foram catorze mil quinhentas e trinta e sete estrelas. Ninguém chegou perto.
+- etapa: comentario
+  fala: E aí, qual desses você testaria primeiro? Me conta aqui embaixo. Tá tudo no
+    inema ponto club, e lá você aprende a integrar esses projetos no seu trabalho,
+    em vez de só copiar. Direto na internet.
+trocas:
+  catorze mil quinhentas e trinta e sete: '14.537'
+  trinta e oito mil e sessenta e três: '38.063'
+  quatro mil seiscentas e vinte e cinco: '4.625'
+  quatro mil oitocentas e dezesseis: '4.816'
+  cinco mil novecentas e vinte e duas: '5.922'
+  oito mil cento e sessenta e três: '8.163'
+  trinta por cento: 30%
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Robôs de IA trabalhando por você: Orca dispara com 14.537 estrelas na semana'
+  contexto: O Top 5 do GitHub da semana de 06/12/2026, do quinto ao primeiro, sem
+    jargão. O Orca liderou com 14.537 estrelas, quase o dobro do Claude BugHunter
+    em segundo.
+  telegram: 'O Orca dominou a semana no GitHub com 14.537 estrelas: você pede pelo
+    celular e um time de robôs de IA trabalha por você. Em segundo, o polêmico Claude
+    BugHunter, caçador de falhas de segurança, cresceu quase 30%.'

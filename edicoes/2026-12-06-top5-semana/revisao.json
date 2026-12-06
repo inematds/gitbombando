@@ -1,0 +1,14 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com 'TOP 5 DO GITHUB' grande e manchete idêntica à ficha, os cinco cartões batem com o top10.json em posição, total de estrelas, +semana e data de criação, o avatar fica na meia tela e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0: o gancho é forte, mas a legenda em karaokê sobre a imagem dos robôs fica pequena; uma tarja escura atrás dela ajudaria a leitura no feed.",
+  "11.17: o ranking está claro, mas a metade de baixo do painel ('OS CINCO PROJETOS') fica vazia enquanto o contador sobe; vale mostrar logo o total de 38.063 em destaque.",
+  "25.51–82.86: os gráficos de barras têm rótulos de datas e valores minúsculos e ilegíveis no celular; menos barras ou só o primeiro e o último valor deixariam o gráfico mais claro.",
+  "25.51: o rótulo do painel inferior parece trazer '#0' em vez de '#5' antes do nome VoltAgent/awesome-design-md; vale conferir se é borrão ou erro do gerador.",
+  "75.69–82.86 (orca) e 18.34–25.51 (awesome-design-md): o gráfico com só duas barras (antes/agora) quase não mostra crescimento; uma seta com o +10,1% e o +3,5% em destaque teria mais impacto.",
+  "18.34 e 25.51: o cartão do #5 tem bastante espaço vazio abaixo da descrição; um exemplo concreto (ex.: 'site com a cara da Apple') daria mais força.",
+  "Impacto 7: o número do gancho e a imagem prendem, e o alerta no #2 polêmico gera curiosidade. Faltou um momento visual de virada no #1 (ex.: contraste do 'quase o dobro' lado a lado com o #2) para segurar até o fim."
+ ]
+}
