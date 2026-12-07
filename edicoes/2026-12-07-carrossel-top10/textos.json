@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "RinDig/icm-architect": {
+   "gancho": [
+    "PASTAS QUE VIRAM",
+    "UM AGENTE DE IA"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma um processo ou ideia em pastas numeradas e arquivos de texto que guiam o agente.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Organiza o que já existe",
+     "texto": "Analisa uma pasta sua, propõe um mapa de mudança e reorganiza após você aprovar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Codex, Cursor, GitHub Copilot e outros agentes."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "A IA MONTA",
+    "PASTAS PRONTAS"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA GRANDE",
+    "NO SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa gratuito que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instalação em um clique",
+     "texto": "Instala com um clique no Windows, Linux ou Mac, sem precisar de conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Funciona com Intel, AMD, Nvidia e Apple, a partir de placa de vídeo de 6 GB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "CONVERSA LOCAL"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "IA QUE RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma linguagem aberta para a IA montar telas, como gráficos, formulários e tabelas, que aparecem enquanto o modelo responde.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Componentes prontos",
+     "texto": "Gráficos, formulários, tabelas e telas de chat prontos para usar."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos texto",
+     "texto": "Gasta até 67% menos pedaços de texto (tokens) do que o formato JSON."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PERGUNTA",
+    "A IA DESENHA",
+    "TELA NA HORA"
+   ]
+  },
+  "Infisical/infisical": {
+   "gancho": [
+    "SENHAS E CHAVES",
+    "TRANCADAS NUM LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas, chaves e certificados de sistemas e controlar o acesso de agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Painel único",
+     "texto": "Gerencia segredos de vários projetos e ambientes numa tela simples."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza com nuvens",
+     "texto": "Envia os segredos para GitHub, Vercel, AWS e outras plataformas."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA CHAVES",
+    "DEFINE ACESSOS",
+    "TUDO PROTEGIDO"
+   ]
+  },
+  "unslothai/unsloth": {
+   "gancho": [
+    "RODE E TREINE IA",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo de computador para rodar e treinar modelos de IA de texto e de imagem, como Qwen, DeepSeek, Gemma e FLUX.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "App para todo sistema",
+     "texto": "Tem versão para Windows, macOS e Linux, além de imagem para Docker."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Várias placas de vídeo",
+     "texto": "Funciona com placas NVIDIA, AMD e Intel, e também só no processador."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "RODA OU TREINA"
+   ]
+  },
+  "andrewyng/openworker": {
+   "gancho": [
+    "UM COLEGA DE IA",
+    "PARA O DIA A DIA"
+   ],
+   "o_que_e": "Um aplicativo de computador que pesquisa, escreve, revisa código e faz tarefas nas ferramentas que você já usa.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Você aprova as ações",
+     "texto": "Você define permissões e quais ações do agente precisam do seu aval."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Modelo à sua escolha",
+     "texto": "Use modelos na nuvem com sua chave ou rode local com o Ollama."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "PEDE A TAREFA",
+    "TRABALHO PRONTO"
+   ]
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "gancho": [
+    "A IA USANDO",
+    "O SEU CHROME"
+   ],
+   "o_que_e": "Uma ferramenta que deixa assistentes de programação, como Claude e Cursor, controlar e inspecionar um Chrome aberto.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha erros no site",
+     "texto": "Analisa a rede, tira prints e lê as mensagens do console do navegador."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Mede a velocidade",
+     "texto": "Grava o carregamento da página e aponta o que melhorar no desempenho."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "ABRE O CHROME",
+    "A IA TESTA"
+   ]
+  },
+  "ArnasDon/wacrm": {
+   "gancho": [
+    "SEU CRM PRÓPRIO",
+    "NO WHATSAPP"
+   ],
+   "o_que_e": "Um sistema gratuito de atendimento e vendas pelo WhatsApp, com caixa de entrada da equipe, contatos e funil, que você hospeda.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Caixa compartilhada",
+     "texto": "A equipe atende junto, com envios em massa e automações sem código."
+    },
+    {
+     "icone": "database",
+     "titulo": "Sem taxa por usuário",
+     "texto": "Os dados ficam no seu próprio Supabase, sem mensalidade por pessoa."
+    }
+   ],
+   "fluxo": [
+    "COPIA O PROJETO",
+    "LIGA O WHATSAPP",
+    "EQUIPE ATENDE"
+   ]
+  },
+  "jundot/omlx": {
+   "gancho": [
+    "IA LOCAL NO MAC",
+    "PELA BARRA DE MENU"
+   ],
+   "o_que_e": "Um servidor que roda modelos de IA em Macs com chip Apple, controlado direto pela barra de menu do macOS.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Memória que não se perde",
+     "texto": "Guarda o contexto da conversa na memória e no SSD para reaproveitar depois."
+    },
+    {
+     "icone": "code",
+     "titulo": "Pronto para programar",
+     "texto": "Torna a IA local prática para programar com ferramentas como Claude Code."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O .DMG",
+    "ARRASTA E ABRE",
+    "IA NO MENU"
+   ]
+  },
+  "jesdga95/basalt": {
+   "gancho": [
+    "IA PESADA",
+    "NA SUA NVIDIA"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA no seu computador, feito para placas NVIDIA Blackwell, no Linux e no Windows.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa a memória do PC",
+     "texto": "O que não cabe na placa de vídeo vai para a memória RAM do sistema."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Muitos modelos",
+     "texto": "Roda Qwen, DeepSeek, Gemma, GLM e outros modelos de IA abertos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "IA LOCAL"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 10 projetos que mais ganharam estrelas hoje no GitHub mostram uma tendência clara: IA rodando no seu próprio computador. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com muita IA rodando direto no seu computador. Confira o carrossel no @inema.tech para ver cada projeto. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
