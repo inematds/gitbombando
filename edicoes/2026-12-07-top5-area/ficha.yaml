@@ -1,0 +1,99 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: +142 ESTRELAS CONTRA O WINDOWS
+  destaque: '+142'
+  objeto: uma pasta amarela de arquivos explodindo em cima de uma janela do Windows
+    rachada, com faíscas douradas voando
+  fontes:
+  - nome: github.com/topics
+    trecho: gelenmedya/rustyfiles · 142 estrelas por dia desde a criação · 17 times
+      faster than File Explorer on small files
+abertura:
+  cena: escritório escuro à noite, mesa com vários computadores apagados, só a luz
+    amarela vindo de uma tela no centro
+partes:
+- etapa: gancho
+  fala: Uma pessoa sozinha fez um programa que deixa o explorador de arquivos do Windows
+    no chinelo. Copia arquivo pequeno dezessete vezes mais rápido. E de graça.
+- etapa: panorama
+  fala: No Top cinco de automação e produtividade do GitHub, os cinco projetos somam
+    quinhentas e quarenta e uma estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '541'
+- etapa: repo
+  repo: haziqahmedqasmi/PeakCut
+  desc: Corta vídeos longos e lives em vídeos verticais com legenda, prontos pro Reels.
+  destaque: prontos pro Reels
+  numero: '97'
+  fala: Em quinto, PeakCut. Você cola o link de um vídeo longo ou de uma live, e a
+    inteligência artificial corta os melhores momentos em vídeos verticais com legenda,
+    prontos pro Reels e pro TikTok. Noventa e sete estrelas por dia.
+- etapa: repo
+  repo: elie222/rakazo
+  desc: Robôs de IA com memória, rotina e computador próprio, rodando na sua máquina.
+  destaque: computador próprio
+  numero: '11'
+  fala: 'Número quatro, Rakazo. Aqui você dá um emprego pra cada robô de inteligência
+    artificial: cada um tem memória, rotina e um computador só dele. Tudo na sua máquina.
+    Já passa de onze mil estrelas no total.'
+- etapa: repo
+  repo: n8n-io/nod
+  desc: Assistente que cobra faturas, prepara reuniões e cancela testes grátis por
+    você.
+  destaque: cancela testes grátis
+  numero: '97'
+  fala: E agora o pódio. Bronze pro Nod, dos criadores do ene oito ene, famoso em
+    automação. Ele cobra fatura atrasada, prepara suas reuniões e cancela teste grátis
+    em sites de verdade. E pede licença antes. Noventa e sete estrelas por dia.
+- etapa: repo
+  repo: InukaAsith/TwinDesk
+  desc: 'Junta seu Mac, PC e celular numa mesa só: um mouse, arquivos e até ligações.'
+  destaque: numa mesa só
+  numero: '108'
+  fala: 'Prata pro TwinDesk. Ele junta seu Mac, seu PC e seu celular numa mesa só:
+    um mouse, um teclado, arquivos e até ligações passando de um pro outro. Sem conta
+    e sem nuvem. Cento e oito estrelas por dia.'
+- etapa: repo
+  repo: gelenmedya/rustyfiles
+  desc: Gerenciador de arquivos grátis pra Windows e Mac que nunca trava, feito por
+    uma pessoa.
+  destaque: nunca trava
+  numero: '142'
+  fala: E o primeiro lugar é o rustyfiles. Um gerenciador de arquivos pra Windows
+    e Mac que nunca trava, feito por uma pessoa só. Grátis e sem anúncio. Cento e
+    quarenta e duas estrelas por dia. Todo dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  dezessete: '17'
+  Top cinco: Top 5
+  quinhentas e quarenta e uma: '541'
+  Noventa e sete: '97'
+  noventa e sete: '97'
+  onze mil: 11 mil
+  ene oito ene: n8n
+  Cento e oito: '108'
+  cento e oito: '108'
+  Cento e quarenta e duas: '142'
+  cento e quarenta e duas: '142'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Feito por uma pessoa só, ganha 142 estrelas por dia: Top 5 de automação
+    do GitHub'
+  contexto: O Top 5 de automação e produtividade do GitHub em 07/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O rustyfiles, um gerenciador de arquivos grátis
+    que nunca trava, lidera com 142 estrelas por dia desde a criação.
+  telegram: 'Automação e produtividade no GitHub: o rustyfiles, um gerenciador de
+    arquivos grátis feito por uma pessoa só, lidera com 142 estrelas por dia. Logo
+    atrás, o TwinDesk junta computador e celular numa mesa só, e o Nod, dos criadores
+    do n8n, cancela testes grátis por você.'

@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB e a manchete igual ao gancho; estrelas, posições e totais dos cinco cartões batem com o top10.json; o avatar fica na metade de baixo e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "10.95s: o gráfico CRESCENDO POR DIA ocupa só a faixa de cima e deixa um vazio grande antes do painel; barras e nomes maiores ajudariam a leitura no celular.",
+  "17.9s: na transição ainda aparece o fantasma de 'CRESCENDO POR DIA' atrás do #5; um corte mais limpo deixaria o cartão mais nítido.",
+  "80.42s: o cartão do #1 rustyfiles poderia trazer o '17x mais rápido que o Explorer', que é o melhor argumento do gancho e não volta na tela.",
+  "45.69s: o ícone do nod é um placeholder rosa genérico; o logo do n8n seria mais reconhecível.",
+  "24.84s: a legenda 'ARTIFICIAL CORTA OS' quebra a frase em ponto fraco; quebrar em blocos com sentido próprio prenderia mais.",
+  "Impacto 7: o gancho contra o Windows é bom, mas os 4 primeiros segundos ficam na mesma capa; mostrar já a pasta explodindo ou o número 17x em movimento seguraria mais quem rola o feed."
+ ]
+}
