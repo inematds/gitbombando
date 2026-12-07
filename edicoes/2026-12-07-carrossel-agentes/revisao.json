@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "Corrigir o plural automático no rodapé ('criado há 1 dias' → 'criado há 1 dia'). Fazer a manchete da capa falar da lista toda, não só do 1º lugar. Preferir print do README ao cartão do GitHub, que mostra contagem de estrelas desatualizada (1k no slide 5 contra 1.464).",
+ "prints_ruins": []
+}

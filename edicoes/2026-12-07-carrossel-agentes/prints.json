@@ -1,0 +1,46 @@
+{
+ "HKUDS/Game-Anything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/sorter/store/play.gif",
+  "tam": [
+   640,
+   400
+  ],
+  "existente": true
+ },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/morning-gallery.jpg",
+  "tam": [
+   1400,
+   1193
+  ],
+  "existente": true
+ },
+ "cloveric/tarobird": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/cloveric/tarobird/main/assets/tarobot-cover.png",
+  "tam": [
+   1400,
+   438
+  ],
+  "existente": true
+ },
+ "alchaincyf/deepseek-harness-orange-book": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/alchaincyf/deepseek-harness-orange-book",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Continuum-AI-Corp/Orca-AI-Incident-Archive": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Continuum-AI-Corp/Orca-AI-Incident-Archive",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ }
+}

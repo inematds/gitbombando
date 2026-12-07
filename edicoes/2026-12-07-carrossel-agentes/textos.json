@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "JOGOS QUE ENSINAM QUALQUER ASSUNTO",
+  "destaque": "JOGOS"
+ },
+ "repos": {
+  "HKUDS/Game-Anything": {
+   "gancho": [
+    "APRENDER QUALQUER",
+    "COISA JOGANDO?"
+   ],
+   "o_que_e": "Uma plataforma de código aberto que usa IA para transformar o que você quer aprender em um jogo interativo no navegador.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende decidindo",
+     "texto": "Você aplica o conceito nas regras do jogo, sem questionário."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Retorno na hora",
+     "texto": "Cada escolha mostra o resultado e você pode jogar de novo."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O TEMA",
+    "A IA CRIA O JOGO",
+    "VOCÊ JOGA"
+   ]
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+   "gancho": [
+    "CÓDIGO DA IA",
+    "PRONTO DE VERDADE"
+   ],
+   "o_que_e": "Uma habilidade extra para agentes de programação que divide o trabalho em blocos pequenos e confere cada um antes de entregar.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Verificação formal",
+     "texto": "Cada bloco é checado com prova lógica e depois testado em conjunto."
+    },
+    {
+     "icone": "code",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex e Pi, de graça."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "DIVIDE E CONFERE",
+    "CÓDIGO PRONTO"
+   ]
+  },
+  "cloveric/tarobird": {
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "NO CELULAR"
+   ],
+   "o_que_e": "Um aplicativo que funciona como um chat para conversar com os agentes de IA do seu computador, pelo desktop ou pelo celular.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Jeito de mensageiro",
+     "texto": "Usa Codex, Claude Code e DeepSeek numa conversa, sem curva de aprendizado."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Fica na sua máquina",
+     "texto": "Bots, conversas e arquivos ficam nos seus próprios computadores."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "MANDA PELO CEL",
+    "VÊ O RESULTADO"
+   ]
+  },
+  "alchaincyf/deepseek-harness-orange-book": {
+   "gancho": [
+    "O AGENTE DEEPSEEK",
+    "POR DENTRO"
+   ],
+   "o_que_e": "Um livro gratuito em chinês, escrito por quem não programa, que mostra na prática como instalar e usar o agente de IA da DeepSeek.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Grátis em 3 formatos",
+     "texto": "Baixe em PDF, EPUB ou HTML, ou leia direto no site."
+    },
+    {
+     "icone": "search",
+     "titulo": "Testes de verdade",
+     "texto": "Traz o comando-base completo, custos e registros reais de uso."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O LIVRO",
+    "SEGUE OS TESTES",
+    "ENTENDE O AGENTE"
+   ]
+  },
+  "Continuum-AI-Corp/Orca-AI-Incident-Archive": {
+   "gancho": [
+    "QUANDO O AGENTE",
+    "DÁ ERRADO"
+   ],
+   "o_que_e": "Um arquivo aberto de incidentes de segurança com agentes de IA, organizado por mês e com fonte original em cada registro.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Dano real ou teste",
+     "texto": "Separa o que causou prejuízo do que foi só demonstração de pesquisa."
+    },
+    {
+     "icone": "database",
+     "titulo": "Fonte para clicar",
+     "texto": "Cada caso tem diagrama do ataque e ao menos uma fonte original."
+    }
+   ],
+   "fluxo": [
+    "ABRE O ARQUIVO",
+    "FILTRA O TEMA",
+    "LÊ O CASO"
+   ]
+  }
+ },
+ "legenda_abertura": "Jogos que ensinam qualquer assunto, agentes que você comanda pelo celular e um arquivo de falhas reais de IA: estes são os projetos de agentes que mais crescem no GitHub. Passe o carrossel e veja o que cada um faz. No inema.club está tudo isso, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub, do jogo que ensina ao agente no celular. Confira no perfil @inema.tds. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
