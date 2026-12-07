@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA GANHOU UM COMPUTADOR PRÓPRIO",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "gelenmedya/rustyfiles": {
+   "gancho": [
+    "ARQUIVOS SEM",
+    "TRAVAR O PC?"
+   ],
+   "o_que_e": "Um gerenciador de arquivos gratuito para Windows e macOS, com abas, duas janelas lado a lado e prévia ao apertar Espaço.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Cópia mais rápida",
+     "texto": "Copia arquivos pequenos 17 vezes mais rápido que o Explorer."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta e sem anúncio",
+     "texto": "Nada é enviado para fora e o código é aberto para qualquer um ler."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ABRE A PASTA",
+    "APERTA ESPAÇO"
+   ]
+  },
+  "InukaAsith/TwinDesk": {
+   "gancho": [
+    "UM MOUSE PARA",
+    "TODOS OS APARELHOS"
+   ],
+   "o_que_e": "Um aplicativo gratuito que junta Mac, Windows, Linux, Android e iPhone numa mesa só, com mouse, teclado e arquivos compartilhados.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Copia aqui, cola lá",
+     "texto": "Textos e arquivos passam de um aparelho para o outro sem e-mail."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chamadas no computador",
+     "texto": "Atenda ligações e responda mensagens do celular pelo computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "CONECTA TUDO",
+    "ARRASTA O MOUSE"
+   ]
+  },
+  "n8n-io/nod": {
+   "gancho": [
+    "UM ASSISTENTE",
+    "QUE PEDE LICENÇA"
+   ],
+   "o_que_e": "Um assistente de IA gratuito do n8n, com navegador próprio, que cobra faturas, prepara suas reuniões e cancela testes em sites reais.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pergunta antes de agir",
+     "texto": "Só envia a resposta que escreveu depois que você disser sim."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Lembra o que você diz",
+     "texto": "Guarda notas que você pode ver, editar ou apagar quando quiser."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "ELE FAZ",
+    "VOCÊ APROVA"
+   ]
+  },
+  "elie222/rakazo": {
+   "gancho": [
+    "CADA ROBÔ COM",
+    "UM COMPUTADOR"
+   ],
+   "o_que_e": "Uma alternativa gratuita ao Grok Bot em que cada robô de IA ganha um trabalho, memória, rotinas e um computador próprio.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Robôs em equipe",
+     "texto": "Coloque robôs num grupo de conversa e eles dividem o trabalho."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "Use na web, no computador, no iPhone e no Android."
+    }
+   ],
+   "fluxo": [
+    "DÁ UMA TAREFA",
+    "O ROBÔ TRABALHA",
+    "ELE TE AVISA"
+   ]
+  },
+  "haziqahmedqasmi/PeakCut": {
+   "gancho": [
+    "LIVE LONGA VIRA",
+    "CORTES COM LEGENDA"
+   ],
+   "o_que_e": "Uma ferramenta gratuita que transforma vídeos longos e lives em cortes verticais com legenda, prontos para Shorts, Reels e TikTok.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Corta durante a live",
+     "texto": "Grava a transmissão e separa os melhores momentos ainda ao vivo."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Grátis com sua chave",
+     "texto": "Roda no seu computador usando sua própria chave de um serviço de IA."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ]
+  }
+ },
+ "legenda_abertura": "A IA ganhou computador próprio: agora ela abre sites, preenche formulários e pede sua aprovação antes de agir. Arraste o carrossel e veja os 5 projetos de automação e produtividade que mais crescem no GitHub. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de automação e produtividade que mais crescem no GitHub, de assistentes com computador próprio a cortes automáticos de live. Dá uma olhada no post. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

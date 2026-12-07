@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · AUTOMAÇÃO",
+ "conta": "@inema.tech",
+ "data_br": "07/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "AUTOMAÇÃO",
+  "numero": "+541",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "A IA GANHOU UM COMPUTADOR PRÓPRIO",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/2.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "gelenmedya/rustyfiles",
+   "repo": "rustyfiles",
+   "url": "https://github.com/gelenmedya/rustyfiles",
+   "gancho": [
+    "ARQUIVOS SEM",
+    "TRAVAR O PC?"
+   ],
+   "o_que_e": "Um gerenciador de arquivos gratuito para Windows e macOS, com abas, duas janelas lado a lado e prévia ao apertar Espaço.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Cópia mais rápida",
+     "texto": "Copia arquivos pequenos 17 vezes mais rápido que o Explorer."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta e sem anúncio",
+     "texto": "Nada é enviado para fora e o código é aberto para qualquer um ler."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ABRE A PASTA",
+    "APERTA ESPAÇO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+142",
+   "stat_rotulo": "por dia",
+   "total": "4.207",
+   "info2": "Rust · criado há 30 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "InukaAsith/TwinDesk",
+   "repo": "TwinDesk",
+   "url": "https://github.com/InukaAsith/TwinDesk",
+   "gancho": [
+    "UM MOUSE PARA",
+    "TODOS OS APARELHOS"
+   ],
+   "o_que_e": "Um aplicativo gratuito que junta Mac, Windows, Linux, Android e iPhone numa mesa só, com mouse, teclado e arquivos compartilhados.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Copia aqui, cola lá",
+     "texto": "Textos e arquivos passam de um aparelho para o outro sem e-mail."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chamadas no computador",
+     "texto": "Atenda ligações e responda mensagens do celular pelo computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "CONECTA TUDO",
+    "ARRASTA O MOUSE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "cartao-inema",
+   "stat": "+108",
+   "stat_rotulo": "por dia",
+   "total": "5.894",
+   "info2": "JavaScript · criado há 54 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "n8n-io/nod",
+   "repo": "nod",
+   "url": "https://github.com/n8n-io/nod",
+   "gancho": [
+    "UM ASSISTENTE",
+    "QUE PEDE LICENÇA"
+   ],
+   "o_que_e": "Um assistente de IA gratuito do n8n, com navegador próprio, que cobra faturas, prepara suas reuniões e cancela testes em sites reais.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pergunta antes de agir",
+     "texto": "Só envia a resposta que escreveu depois que você disser sim."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Lembra o que você diz",
+     "texto": "Guarda notas que você pode ver, editar ou apagar quando quiser."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "ELE FAZ",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+97",
+   "stat_rotulo": "por dia",
+   "total": "7.045",
+   "info2": "TypeScript · criado há 73 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "elie222/rakazo",
+   "repo": "rakazo",
+   "url": "https://github.com/elie222/rakazo",
+   "gancho": [
+    "CADA ROBÔ COM",
+    "UM COMPUTADOR"
+   ],
+   "o_que_e": "Uma alternativa gratuita ao Grok Bot em que cada robô de IA ganha um trabalho, memória, rotinas e um computador próprio.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Robôs em equipe",
+     "texto": "Coloque robôs num grupo de conversa e eles dividem o trabalho."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "Use na web, no computador, no iPhone e no Android."
+    }
+   ],
+   "fluxo": [
+    "DÁ UMA TAREFA",
+    "O ROBÔ TRABALHA",
+    "ELE TE AVISA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+97",
+   "stat_rotulo": "por dia",
+   "total": "11.262",
+   "info2": "TypeScript · criado há 116 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "haziqahmedqasmi/PeakCut",
+   "repo": "PeakCut",
+   "url": "https://github.com/haziqahmedqasmi/PeakCut",
+   "gancho": [
+    "LIVE LONGA VIRA",
+    "CORTES COM LEGENDA"
+   ],
+   "o_que_e": "Uma ferramenta gratuita que transforma vídeos longos e lives em cortes verticais com legenda, prontos para Shorts, Reels e TikTok.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Corta durante a live",
+     "texto": "Grava a transmissão e separa os melhores momentos ainda ao vivo."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Grátis com sua chave",
+     "texto": "Roda no seu computador usando sua própria chave de um serviço de IA."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+97",
+   "stat_rotulo": "por dia",
+   "total": "2.254",
+   "info2": "Python · criado há 23 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

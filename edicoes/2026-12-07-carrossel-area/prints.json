@@ -1,0 +1,37 @@
+{
+ "gelenmedya/rustyfiles": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
+  "tam": [
+   1400,
+   459
+  ]
+ },
+ "InukaAsith/TwinDesk": {
+  "fonte": "cartao-inema"
+ },
+ "n8n-io/nod": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
+  "tam": [
+   1400,
+   526
+  ]
+ },
+ "elie222/rakazo": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/elie222/rakazo/main/docs/readme-hero.png",
+  "tam": [
+   1280,
+   640
+  ]
+ },
+ "haziqahmedqasmi/PeakCut": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/haziqahmedqasmi/PeakCut",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
