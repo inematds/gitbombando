@@ -1,0 +1,140 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+2.723 ESTRELAS: PASTAS VIRAM EQUIPE'
+  destaque: '+2.723'
+  objeto: uma pasta de arquivos amarela explodindo, com pequenos robôs saltando para
+    fora entre faíscas de luz
+  fontes:
+  - nome: github.com/trending
+    trecho: RinDig/icm-architect · 2,723 stars today
+  - nome: github.com/trending
+    trecho: Niko1221/Strata · 1,170 stars today
+abertura:
+  cena: escritório escuro à noite, arquivos e gavetas apagados, só um facho de luz
+    amarela no centro
+partes:
+- etapa: gancho
+  fala: Simples pastas no computador fazendo o trabalho de uma equipe inteira de i-ás.
+    Esse projeto ganhou duas mil setecentas e vinte e três estrelas hoje no GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram sete mil novecentas e vinte
+    e seis estrelas. Vou do décimo ao primeiro.
+  numero: '7.926'
+- etapa: repo
+  repo: jesdga95/basalt
+  desc: Motor que roda inteligência artificial grande nas placas de vídeo mais novas
+    da NVIDIA.
+  destaque: mais novas
+  numero: '304'
+  fala: Em décimo, o Basalt. É um motor que roda i-á grande direto no seu computador,
+    aproveitando as placas de vídeo mais novas da NVIDIA. Tem só dois meses de vida.
+    Ganhou trezentas e quatro estrelas.
+- etapa: repo
+  repo: jundot/omlx
+  desc: Roda inteligência artificial no Mac, controlada por um ícone na barra de cima.
+  destaque: no Mac
+  numero: '306'
+  fala: Nono lugar, o oMLX. Quem tem Mac pode rodar i-á em casa, sem nuvem, e controlar
+    tudo por um ícone lá no alto da tela. Foram trezentas e seis estrelas.
+- etapa: repo
+  repo: ArnasDon/wacrm
+  desc: Sistema grátis pra atender e vender pelo WhatsApp, com equipe e automações.
+  destaque: grátis
+  numero: '357'
+  fala: Em oitavo, o wacrm. Um sistema de graça pra sua empresa atender e vender pelo
+    WhatsApp, com vários atendentes no mesmo número e mensagens automáticas. Concorre
+    com serviços pagos. Somou trezentas e cinquenta e sete estrelas.
+- etapa: repo
+  repo: ChromeDevTools/chrome-devtools-mcp
+  desc: Kit do Google que deixa a IA usar e examinar o navegador Chrome sozinha.
+  destaque: do Google
+  numero: '405'
+  fala: Número sete, um projeto do Google que não sai do Top dez. Ele deixa a i-á
+    mexer no Chrome sozinha, testar sites e caçar defeitos. Ganhou quatrocentas e
+    cinco estrelas.
+- etapa: repo
+  repo: andrewyng/openworker
+  desc: Colega de trabalho com IA que pesquisa, escreve e organiza pastas pra você.
+  destaque: Colega de trabalho
+  numero: '427'
+  fala: 'Sexto, o OpenWorker, do Andrew Ng, um dos nomes mais famosos da i-á. É um
+    colega de trabalho digital: pesquisa, escreve e organiza arquivos, mas pede sua
+    aprovação. Foram quatrocentas e vinte e sete estrelas.'
+- etapa: repo
+  repo: unslothai/unsloth
+  desc: Aplicativo pra rodar e treinar inteligência artificial no seu próprio computador.
+  destaque: no seu próprio computador
+  numero: '476'
+  fala: Em quinto, o Unsloth. Um aplicativo pra rodar e até treinar sua própria i-á
+    no computador de casa, sem mandar seus dados pra ninguém. Somou quatrocentas e
+    setenta e seis estrelas.
+- etapa: repo
+  repo: Infisical/infisical
+  desc: Cofre que guarda senhas e chaves da empresa, inclusive as usadas pela IA.
+  destaque: Cofre
+  numero: '702'
+  fala: Quarto lugar, o Infisical, que não sai do Top dez. É um cofre pras senhas
+    e chaves da empresa, até as que a i-á usa. Senha vazada custa caro. Foram setecentas
+    e duas estrelas.
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com telas, gráficos e botões, e não só com texto.
+  destaque: não só com texto
+  numero: '1.056'
+  fala: E agora o pódio. Em terceiro, o OpenUI, que também não sai do Top dez. A i-á
+    para de só escrever e responde com gráficos, tabelas e botões. Foram mil e cinquenta
+    e seis estrelas.
+- etapa: repo
+  repo: Niko1221/Strata
+  desc: Roda inteligências artificiais grandes em computador comum, com instalação
+    de um clique.
+  destaque: computador comum
+  numero: '1.170'
+  fala: Em segundo, o Strata. Ele roda i-á poderosa em computador comum, instalando
+    com um clique, de graça e sem criar conta. Já passa de cinquenta e cinco mil fãs.
+    Hoje somou mil cento e setenta estrelas.
+- etapa: repo
+  repo: RinDig/icm-architect
+  desc: Transforma qualquer tarefa em pastas organizadas que a IA segue sozinha.
+  destaque: pastas organizadas
+  numero: '2.723'
+  fala: E o número um. Disparado. O ICM Architect. Você descreve seu trabalho e ele
+    monta pastas que guiam a i-á passo a passo, como uma equipe inteira. Cresceu mais
+    da metade num dia. São duas mil setecentas e vinte e três estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  sete mil novecentas e vinte e seis: '7.926'
+  trezentas e quatro: '304'
+  trezentas e seis: '306'
+  trezentas e cinquenta e sete: '357'
+  quatrocentas e cinco: '405'
+  quatrocentas e vinte e sete: '427'
+  quatrocentas e setenta e seis: '476'
+  setecentas e duas: '702'
+  mil e cinquenta e seis: '1.056'
+  mil cento e setenta: '1.170'
+  duas mil setecentas e vinte e três: '2.723'
+  cinquenta e cinco mil: '55.000'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  Disparado: '#FACC15'
+  vazada: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Pastas que viram uma equipe de IA explodem no GitHub: +2.723 estrelas em
+    um dia'
+  contexto: Top 10 do GitHub de 07/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O ICM Architect lidera com 2.723 estrelas e
+    cresce mais de 50% em um dia.
+  telegram: 'O ICM Architect, que transforma qualquer tarefa em pastas que a IA segue
+    sozinha, disparou no GitHub: 2.723 estrelas hoje. O Strata, que roda IA grande
+    em computador comum, ficou em segundo. E o Andrew Ng entrou no Top 10 com seu
+    colega de trabalho digital, o OpenWorker.'

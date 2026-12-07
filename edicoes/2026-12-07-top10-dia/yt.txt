@@ -1,0 +1,12 @@
+Pastas que viram uma equipe de IA explodem no GitHub: +2.723 estrelas em um dia
+
+#1 RinDig/icm-architect — https://github.com/RinDig/icm-architect
+#2 Niko1221/Strata — https://github.com/Niko1221/Strata
+#3 thesysdev/openui — https://github.com/thesysdev/openui
+#4 Infisical/infisical — https://github.com/Infisical/infisical
+#5 unslothai/unsloth — https://github.com/unslothai/unsloth
+#6 andrewyng/openworker — https://github.com/andrewyng/openworker
+#7 ChromeDevTools/chrome-devtools-mcp — https://github.com/ChromeDevTools/chrome-devtools-mcp
+#8 ArnasDon/wacrm — https://github.com/ArnasDon/wacrm
+#9 jundot/omlx — https://github.com/jundot/omlx
+#10 jesdga95/basalt — https://github.com/jesdga95/basalt

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 e a manchete idêntica ao gancho; posições, pílulas 🔥, totais e datas de criação batem com o top10.json; avatar presente e o fecho tem a caixa vermelha e a pílula inema.club; sem marcação crua nem quadro vazio.",
+ "sugestoes": [
+  "0.05–4.0 s: a legenda karaokê fica sobre a pasta da capa, logo abaixo da manchete; subir um pouco o objeto ou dar mais respiro à legenda deixaria a capa mais limpa.",
+  "14.43 s: no painel 'BOMBANDO HOJE' os nomes e números da lista são pequenos no celular; dá para aumentar a fonte ou destacar só o top 3.",
+  "24.85–129.11 s: os rótulos das horas nos gráficos de barras do painel de baixo ficam ilegíveis; trocar por início/fim ou tirar.",
+  "129.11 s: o #1 poderia ter um destaque visual extra (ex.: '+53,7% em um dia' no cartão) para marcar o 'disparado' que o Nei fala.",
+  "Impacto 7: o gancho numérico é forte, mas a sequência de 10 cartões com o mesmo layout cansa no meio (#7 a #4); variar o ritmo ou a cor de algum cartão ajudaria a reter até o fim."
+ ]
+}
