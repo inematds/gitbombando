@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "ROBÔS QUE PROGRAMAM POR VOCÊ",
+  "destaque": "ROBÔS"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "VÁRIOS ROBÔS",
+    "TRABALHANDO JUNTOS"
+   ],
+   "o_que_e": "Um programa de código aberto para comandar vários robôs de IA usando sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba a mudança já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os robôs seguem trabalhando mesmo com seu notebook desligado."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "elementalsouls/Claude-BugHunter": {
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM O CLAUDE?"
+   ],
+   "o_que_e": "Um pacote de habilidades que faz o Claude Code agir como um caçador de falhas de segurança em sites, em testes autorizados.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Baseado em casos reais",
+     "texto": "Usa padrões tirados de relatórios públicos de falhas já encontradas."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Comandos prontos",
+     "texto": "Traz atalhos de comando para cada etapa da caça às falhas."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACOTE",
+    "DEFINE O ALVO",
+    "CLAUDE INVESTIGA"
+   ]
+  },
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "SEU SITE COM",
+    "CARA DE MARCA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Só um arquivo de texto",
+     "texto": "Sem Figma nem ferramenta especial: basta colocar o arquivo no projeto."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Visual consistente",
+     "texto": "A IA segue cores, regras e padrões tirados de sites reais."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ESTILO",
+    "COPIA O ARQUIVO",
+    "IA MONTA A TELA"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "A IA PERGUNTA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método de trabalho para robôs de programação: antes de escrever código, a IA pergunta o que você quer de verdade.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Planeja com você",
+     "texto": "Monta um plano na conversa e mostra em partes curtas de ler."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Funciona em vários",
+     "texto": "Roda no Claude Code, Codex, Cursor, Gemini e outros assistentes."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "IA PERGUNTA",
+    "PLANO E CÓDIGO"
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "gancho": [
+    "DIAGRAMAS BONITOS",
+    "PEDINDO EM TEXTO"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que desenha diagramas com a cara da sua marca, num único arquivo que abre no navegador.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Dezenas de tipos",
+     "texto": "Faz diagramas de sistema, quadrantes, sequências e muitos outros."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Copia sua marca",
+     "texto": "Lê seu site e usa as mesmas cores e fontes em todos os diagramas."
+    }
+   ],
+   "fluxo": [
+    "PEDE O DIAGRAMA",
+    "IA ESCOLHE TIPO",
+    "ABRE O ARQUIVO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub nesta semana mostram robôs de IA que programam, testam e desenham por você. Passe o carrossel para ver o que cada um faz. No inema.club está tudo isso, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: robôs de IA em equipe, caça a falhas com Claude e diagramas pedidos em texto. Veja o carrossel completo no perfil. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

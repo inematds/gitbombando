@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "07/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+39.462",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "ROBÔS QUE PROGRAMAM POR VOCÊ",
+  "destaque": "ROBÔS",
+  "fundo": [
+   "prints/1.png",
+   "prints/5.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "VÁRIOS ROBÔS",
+    "TRABALHANDO JUNTOS"
+   ],
+   "o_que_e": "Um programa de código aberto para comandar vários robôs de IA usando sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba a mudança já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os robôs seguem trabalhando mesmo com seu notebook desligado."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+15.240",
+   "stat_rotulo": "na semana",
+   "total": "161.937",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "elementalsouls/Claude-BugHunter",
+   "repo": "Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM O CLAUDE?"
+   ],
+   "o_que_e": "Um pacote de habilidades que faz o Claude Code agir como um caçador de falhas de segurança em sites, em testes autorizados.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Baseado em casos reais",
+     "texto": "Usa padrões tirados de relatórios públicos de falhas já encontradas."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Comandos prontos",
+     "texto": "Traz atalhos de comando para cada etapa da caça às falhas."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACOTE",
+    "DEFINE O ALVO",
+    "CLAUDE INVESTIGA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+7.983",
+   "stat_rotulo": "na semana",
+   "total": "36.101",
+   "info2": "Python · desde 05/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "VoltAgent/awesome-design-md",
+   "repo": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "gancho": [
+    "SEU SITE COM",
+    "CARA DE MARCA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Só um arquivo de texto",
+     "texto": "Sem Figma nem ferramenta especial: basta colocar o arquivo no projeto."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Visual consistente",
+     "texto": "A IA segue cores, regras e padrões tirados de sites reais."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ESTILO",
+    "COPIA O ARQUIVO",
+    "IA MONTA A TELA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+5.939",
+   "stat_rotulo": "na semana",
+   "total": "136.341",
+   "info2": "desde 03/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "obra/superpowers",
+   "repo": "superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "gancho": [
+    "A IA PERGUNTA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método de trabalho para robôs de programação: antes de escrever código, a IA pergunta o que você quer de verdade.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Planeja com você",
+     "texto": "Monta um plano na conversa e mostra em partes curtas de ler."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Funciona em vários",
+     "texto": "Roda no Claude Code, Codex, Cursor, Gemini e outros assistentes."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "IA PERGUNTA",
+    "PLANO E CÓDIGO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+5.642",
+   "stat_rotulo": "na semana",
+   "total": "334.178",
+   "info2": "Shell · desde 10/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "cathrynlavery/diagram-design",
+   "repo": "diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "gancho": [
+    "DIAGRAMAS BONITOS",
+    "PEDINDO EM TEXTO"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que desenha diagramas com a cara da sua marca, num único arquivo que abre no navegador.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Dezenas de tipos",
+     "texto": "Faz diagramas de sistema, quadrantes, sequências e muitos outros."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Copia sua marca",
+     "texto": "Lê seu site e usa as mesmas cores e fontes em todos os diagramas."
+    }
+   ],
+   "fluxo": [
+    "PEDE O DIAGRAMA",
+    "IA ESCOLHE TIPO",
+    "ABRE O ARQUIVO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+4.658",
+   "stat_rotulo": "na semana",
+   "total": "80.129",
+   "info2": "HTML · desde 04/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

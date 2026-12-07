@@ -1,0 +1,42 @@
+{
+ "stablyai/orca": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+  "tam": [
+   1400,
+   876
+  ]
+ },
+ "elementalsouls/Claude-BugHunter": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "VoltAgent/awesome-design-md": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "obra/superpowers": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/obra/superpowers",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "cathrynlavery/diagram-design": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/hero/hero-dark.webp",
+  "tam": [
+   1400,
+   700
+  ]
+ }
+}
