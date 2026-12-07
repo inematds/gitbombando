@@ -1,0 +1,98 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: +1.320 ESTRELAS POR DIA, NASCEU ONTEM
+  destaque: '+1.320'
+  objeto: um controle de videogame dourado explodindo em faíscas amarelas, com livros
+    voando pelos estilhaços
+  fontes:
+  - nome: github.com/HKUDS/Game-Anything
+    trecho: 1,694 stars · created 2026-12-06 · 1,320 stars/day
+abertura:
+  cena: quarto escuro à noite, um fliperama antigo desligado, só a luz amarela vindo
+    de uma tela no centro
+partes:
+- etapa: gancho
+  fala: Um projeto nasceu ontem e já transforma qualquer matéria em jogo de videogame.
+    Mil trezentas e vinte estrelas por dia. Ninguém cresce assim.
+- etapa: panorama
+  fala: No Top cinco de sistemas de agentes de inteligência artificial, os cinco juntos
+    somam mil setecentas e vinte estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '1.720'
+- etapa: repo
+  repo: Continuum-AI-Corp/Orca-AI-Incident-Archive
+  desc: Arquivo aberto com casos reais em que agentes de IA causaram estrago ou quase
+    causaram.
+  destaque: casos reais
+  numero: '12'
+  fala: Em quinto, o Orca. É um arquivo aberto com centenas de casos reais em que
+    agentes de inteligência artificial causaram estrago, ou quase. Leitura obrigatória
+    antes de soltar um robô no seu negócio. Doze estrelas por dia.
+- etapa: repo
+  repo: alchaincyf/deepseek-harness-orange-book
+  desc: Livro gratuito, em chinês, que desmonta o kit de agentes da DeepSeek por dentro.
+  destaque: desmonta
+  fala: Número quatro, o Livro Laranja do DeepSeek Harness. Um guia gratuito, em chinês,
+    de alguém que nem programa e desmontou o kit de agentes da DeepSeek pra mostrar
+    o que ele faz no seu computador. Treze estrelas por dia.
+- etapa: repo
+  repo: cloveric/tarobird
+  desc: App de conversa grátis para mandar tarefas aos agentes do seu computador pelo
+    celular.
+  destaque: pelo celular
+  numero: '14'
+  fala: 'E agora o pódio. Bronze pro TaroBird. Funciona como um aplicativo de conversa:
+    você manda tarefas pros agentes do seu computador direto do celular, de qualquer
+    lugar. E é grátis. Catorze estrelas por dia.'
+- etapa: repo
+  repo: DeadInternetStudios/100x-engineer-skill
+  desc: Kit de um ex-engenheiro do Cursor que obriga a IA a entregar código pronto
+    e conferido.
+  destaque: pronto e conferido
+  numero: '361'
+  fala: Prata pro cem xis. Um ex-engenheiro do Cursor criou um kit que obriga a inteligência
+    artificial a terminar o trabalho de verdade, conferindo cada pedacinho do código.
+    Trezentas e sessenta e uma estrelas por dia.
+- etapa: repo
+  repo: HKUDS/Game-Anything
+  desc: Você diz o que quer aprender e a IA transforma o assunto num jogo para jogar
+    no navegador.
+  destaque: num jogo
+  numero: '1.320'
+  fala: E o primeiro lugar é o Game-Anything. Você diz o que quer aprender, e a inteligência
+    artificial transforma em jogo. Física, música, até tribunal. Mil trezentas e vinte
+    estrelas por dia. Com um dia de vida.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Trezentas e sessenta e uma: '361'
+  trezentas e sessenta e uma: '361'
+  mil trezentas e vinte: '1.320'
+  Mil trezentas e vinte: '1.320'
+  mil setecentas e vinte: '1.720'
+  Top cinco: Top 5
+  Doze: '12'
+  Catorze: '14'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Nasceu ontem e já faz 1.320 estrelas por dia: a IA que vira qualquer matéria
+    em jogo'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA de 07/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O Game-Anything, que transforma qualquer assunto
+    em jogo, lidera com 1.320 estrelas por dia desde que foi criado, com só um dia
+    de vida.
+  telegram: 'Em sistemas de agentes de IA, quem bombou foi o Game-Anything: você diz
+    o que quer aprender e a IA cria um jogo, com 1.320 estrelas por dia logo no primeiro
+    dia. Em segundo, um kit de um ex-engenheiro do Cursor que obriga a IA a entregar
+    código conferido. E no Top 5 ainda tem um arquivo com casos reais de agentes que
+    causaram estrago.'

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB grande e a manchete idêntica ao gancho; posições, estrelas e a pílula 🔥 de cada cartão batem com o top10.json (12, 13, 14, 361, 1.320); o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club; os contadores do painel abaixo do valor são só a animação.",
+ "sugestoes": [
+  "10.59s: no panorama, as barras do 3º ao 5º lugar (+14, +13, +12) quase somem ao lado do +1.320; um rótulo como '77% do total é do #1' tornaria o contraste mais legível e mais forte.",
+  "17.19s/23.78s: o logo genérico 'CONTINUUM' do Orca é fraco; um ícone de alerta ou de arquivo reforçaria o tema 'casos de estrago'.",
+  "69.93s/76.52s: no cartão do #1, trocar 'criado em 12/2026' por um selo '1 DIA DE VIDA' destacaria o gancho principal do vídeo.",
+  "0.05–4.0s: na capa, a legenda karaokê em cinza sobre a imagem dourada perde contraste; um fundo escuro atrás da legenda ajudaria.",
+  "83.11s: a pílula inema.club só aparece por volta de 89s; entrar junto com a caixa vermelha deixaria o fecho completo desde o início."
+ ]
+}
