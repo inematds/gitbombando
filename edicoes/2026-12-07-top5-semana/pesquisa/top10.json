@@ -1,0 +1,330 @@
+{
+ "modo": "semana",
+ "periodo": "this week",
+ "coletado_em": "2026-12-07T11:00:00.141019+00:00",
+ "dia": "2026-12-07",
+ "fonte": "https://github.com/trending?since=weekly",
+ "top10": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "dono": "stablyai",
+   "repo": "orca",
+   "descricao_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 161937,
+   "forks_trending": 10406,
+   "estrelas_periodo": 15240,
+   "pos_trending": 6,
+   "estrelas_total": 161937,
+   "forks": 10406,
+   "criado_em": "2026-03-17T03:28:57Z",
+   "atualizado_em": "2026-12-07T10:59:41Z",
+   "topicos": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty",
+    "grok-bot",
+    "hermes-agent",
+    "mobile-app",
+    "muse",
+    "openclaw",
+    "opencode",
+    "orchestration",
+    "pi",
+    "runtime",
+    "swarm",
+    "terminal",
+    "worktrees",
+    "yc-backed"
+   ],
+   "site": "https://orca.dev",
+   "licenca": "MIT",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/127256420?v=4",
+   "url": "https://github.com/stablyai/orca",
+   "readme": "Orca\n    中文  ·  日本語  ·  한국어  ·  Español  ·  Français  ·  Português  ·  Türkçe  ·  Русский  ·  Українська  \n Bots inside your agent IDE. \n  Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n   Download Orca   &nbsp;·&nbsp;   Explore bots →   \n## Features\n### Orca Bots\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n[Overview](https://orca.dev/bots) · [Security](https://orca.dev/docs/bots/security) · [Docs →](https://orca.dev/docs/bots)\n### Chat or Terminal\nRun any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context.\n[Docs →](https://orca.dev/docs/agents/native-chat)\n### Orchestrate Agents\nHand a big task to one agent. It splits the work, starts worker agents in their own workspaces, and brings their results back to you.\n[Docs →](https://orca.dev/docs/cli/orchestration)\n### Run Anywhere\nPair a Remote Orca Server, work on any SSH host, or give a worktree its own cloud VM. Your agents keep running when your laptop sleeps.\n[Docs →](https://orca.dev/docs/ways-to-run)\n### Mobile App\nPair Orca with the mobile app to get pinged when an agent needs you, reply in chat, and keep work moving on any of your machines when you are away from your desk.\n[iOS App Store](https://apps.apple.com/us/app/orca-ide/id6766130217) · [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) · [Android APK 0.0.73](https://github.com/stablyai/orca/releases/download/android-v0.0.73/app-release.apk) · [Docs →](https://orca.dev/docs/mobile)\n### Review AI Output\nReview diffs, leave notes on exact changed lines, and send focused feedback back to an agent.\n[Docs →](https://orca.dev/docs/review/annotate-ai-diff)\n### Git Integration\nDraft commit messages and pull requests from the diff, then send failing checks or PR review comments back to an agent to fix.\n[Docs →](https://orca.dev/docs/review/commit-push)\n### Parallel Worktrees\nQuickly split tasks into isolated environments, so multiple agents can work side by side without interfering with each other.\n[Docs →](https://orca.dev/docs/model/worktrees)\n### Design Mode\nClick any element in Orca's browser to copy its HTML, styles, and selector, then paste it into your agent's chat.\n[Docs →](https://orca.dev/docs/browser/design-mod",
+   "crescimento": {
+    "antes": 146697,
+    "agora": 161937,
+    "ganho": 15240,
+    "pct": 10.4
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "04/12",
+     "05/12",
+     "06/12",
+     "07/12"
+    ],
+    "v": [
+     156570,
+     158366,
+     160461,
+     161840
+    ],
+    "tipo": "total",
+    "pontos": 71
+   }
+  },
+  {
+   "pos": 2,
+   "nome": "elementalsouls/Claude-BugHunter",
+   "dono": "elementalsouls",
+   "repo": "Claude-BugHunter",
+   "descricao_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 36101,
+   "forks_trending": 3530,
+   "estrelas_periodo": 7983,
+   "pos_trending": 8,
+   "estrelas_total": 36101,
+   "forks": 3530,
+   "criado_em": "2026-05-05T11:22:32Z",
+   "atualizado_em": "2026-12-07T04:31:43Z",
+   "topicos": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "ethical-hacking",
+    "hackerone",
+    "offensive-security",
+    "pentesting",
+    "red-team",
+    "security-tools",
+    "web-security"
+   ],
+   "site": "https://elementalsouls.github.io/Claude-BugHunter/",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/49252733?v=4",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "readme": "# claude-bughunter\n> A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).\nBuilt by **[Sachin Sharma](https://www.linkedin.com/in/sachinsharma8080/)** — Bug Hunting & GenAI Security Research.\n   SPONSORED BY \n  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n---\n## What is this?\n`claude-bughunter` is a drop-in skill bundle for the [Claude Code skills system](https://docs.claude.com/en/docs/claude-code/skills). Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope.\nFour layers stack:\n- **Think** — `bb-methodology` + `redteam-mindset`: the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.\n- **Hunt webapps** — 58 `hunt-*` skills curated from 681 disclosed HackerOne reports: per-class detection patterns, payloads, bypass tables, and chain templates.\n- **Hit the perimeter** — enterprise platform chains (M365/Entra, Okta, vCenter, SSL-VPN appliances, SharePoint, cloud IAM): current 2024–2026 CVE chains + post-credential escalation.\n- **Ship it** — `triage-validation` + reporting + `evidence-hygiene`: the 7-Question Gate, VRT-aware severity, OOS rebuttals, PII redaction, and red-team deliverables.\nAll triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name.\n---\n## Quickstart\n**Option A — install as a Claude Code plugin (recommended).** From inside Claude Code:\n```text\n/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls\n```\nAll 85 skills + 16 commands load namespaced under `claude-bughunter:` and update when you bump the plugin version — no files copied into `~/.claude/`.\n**A HackerOne account is optional.** The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you ",
+   "crescimento": {
+    "antes": 28118,
+    "agora": 36101,
+    "ganho": 7983,
+    "pct": 28.4
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "30/11",
+     "01/12",
+     "02/12",
+     "03/12",
+     "04/12",
+     "05/12",
+     "06/12",
+     "07/12"
+    ],
+    "v": [
+     30279,
+     31829,
+     33238,
+     34520,
+     35323,
+     35587,
+     35933,
+     36090
+    ],
+    "tipo": "total",
+    "pontos": 169
+   }
+  },
+  {
+   "pos": 3,
+   "nome": "VoltAgent/awesome-design-md",
+   "dono": "VoltAgent",
+   "repo": "awesome-design-md",
+   "descricao_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "linguagem": null,
+   "estrelas_total_trending": 136341,
+   "forks_trending": 14950,
+   "estrelas_periodo": 5939,
+   "pos_trending": 2,
+   "estrelas_total": 136341,
+   "forks": 14950,
+   "criado_em": "2026-03-31T16:37:01Z",
+   "atualizado_em": "2026-12-06T17:23:54Z",
+   "topicos": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+   ],
+   "site": "https://getdesign.md/design-md-pro",
+   "licenca": "MIT",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/201282378?v=4",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "readme": "Curated collection of DESIGN.md analysis by developer focused websites. \n[ ](https://awesome.re)\n[ ](https://github.com/VoltAgent/awesome-design-md)\n[ ](https://s.voltagent.dev/discord)\n[ ](https://github.com/VoltAgent/official-mcp-servers)\n# Awesome DESIGN.md\nCopy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.\nBuilt with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs.\n## What is DESIGN.md?\nDESIGN.md is a plain-text design system document that AI agents read to generate consistent UI.\nIt's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands how your UI should look. Markdown is the format LLMs read best, so there's nothing to parse or configure.\n| File | Who reads it | What it defines |\n|------|-------------|-----------------|\n| `AGENTS.md` | Coding agents | How to build the project |\n| `DESIGN.md` | Design agents | How the project should look and feel |\n**This repo provides ready-to-use DESIGN.md files** extracted from real websites. \n## Request a DESIGN.md\nYou can [request a DESIGN.md](https://getdesign.md/request) for specific website, including private requests delivered exclusively to you.\n 👉 Feature your product alongside the developers, designers, and vibecoders shipping UI with AI coding agents and web builders. \n Ranked #150 globally on GitHub. A community resource used by developers, designers, and vibecoders. \n## Collection\n### AI & LLM Platforms\n- [**Anthropic**](https://getdesign.md/anthropic/design-md) - AI safety lab. Warm ivory paper, sans lead-ins running into serif sentences, oat-toned pills\n- [**Character.AI**](https://getdesign.md/character/design-md) - AI companion chat. Quiet zinc-grey shell, single near-black pill CTA, floating sign-up card\n- [**Claude**](https://getdesign.md/claude/design-md) - Anthropic's AI assistant. Warm terracotta accent, clean editorial layout\n- [**Cohere**](https://getdesign.md/cohere/design-md) - Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic\n- [**DeepSeek**](https://getdesign.md/deepseek/design-md) - Open-weight LLM lab. Glass prompt box in a pale blue sky, thin Montserrat headlines\n- [**ElevenLabs**](https://getdesign.md/elevenlabs/design-md) - AI voice platfo",
+   "crescimento": {
+    "antes": 130402,
+    "agora": 136341,
+    "ganho": 5939,
+    "pct": 4.6
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "04/12",
+     "05/12",
+     "06/12",
+     "07/12"
+    ],
+    "v": [
+     133504,
+     134874,
+     135859,
+     136305
+    ],
+    "tipo": "total",
+    "pontos": 71
+   }
+  },
+  {
+   "pos": 4,
+   "nome": "obra/superpowers",
+   "dono": "obra",
+   "repo": "superpowers",
+   "descricao_en": "An agentic skills framework & software development methodology that works.",
+   "linguagem": "Shell",
+   "estrelas_total_trending": 334178,
+   "forks_trending": 29944,
+   "estrelas_periodo": 5642,
+   "pos_trending": 11,
+   "estrelas_total": 334178,
+   "forks": 29944,
+   "criado_em": "2025-10-09T19:45:18Z",
+   "atualizado_em": "2026-11-28T05:13:56Z",
+   "topicos": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "site": null,
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/45416?v=4",
+   "url": "https://github.com/obra/superpowers",
+   "readme": "# Superpowers\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n## Table of Contents\n- [How it works](#how-it-works)\n- [Commercial Services](#commercial-services)\n- [Getting Started](#installation)\n  - [Claude Code](#claude-code)\n  - [Antigravity](#antigravity)\n  - [Codex App](#codex-app)\n  - [Codex CLI](#codex-cli)\n  - [Cursor](#cursor)\n  - [Devin CLI](#devin-cli)\n  - [Factory Droid](#factory-droid)\n  - [Gemini CLI](#gemini-cli)\n  - [GitHub Copilot CLI](#github-copilot-cli)\n  - [Grok Build CLI](#grok-build-cli)\n  - [Kimi Code](#kimi-code)\n  - [OpenCode](#opencode)\n  - [Pi](#pi)\n  - [Qwen Code](#qwen-code)\n  - [Hermes Agent](#hermes-agent)\n  - [Muse](#muse)\n- [The Basic Workflow](#the-basic-workflow)\n- [When Something Goes Wrong](#when-something-goes-wrong)\n- [Community](#community)\n- [What's Inside](#whats-inside)\n- [Philosophy](#philosophy)\n- [Contributing](#contributing)\n- [Updating](#updating)\n- [License](#license)\n- [Visual companion telemetry](#visual-companion-telemetry)\n## How it works\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it *doesn't* just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. \nOnce it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. \nAfter you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. \nNext up, once you say \"go\", it launches a *subagent-driven-development* process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together.\nThere's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers.\n## Commercial Services\nIf you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hesitate to dr",
+   "crescimento": {
+    "antes": 328536,
+    "agora": 334178,
+    "ganho": 5642,
+    "pct": 1.7
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "30/11",
+     "01/12",
+     "02/12",
+     "03/12",
+     "04/12",
+     "05/12",
+     "06/12",
+     "07/12"
+    ],
+    "v": [
+     330878,
+     330628,
+     331490,
+     332296,
+     332862,
+     333358,
+     333943,
+     334162
+    ],
+    "tipo": "total",
+    "pontos": 169
+   }
+  },
+  {
+   "pos": 5,
+   "nome": "cathrynlavery/diagram-design",
+   "dono": "cathrynlavery",
+   "repo": "diagram-design",
+   "descricao_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "linguagem": "HTML",
+   "estrelas_total_trending": 80129,
+   "forks_trending": 5587,
+   "estrelas_periodo": 4658,
+   "pos_trending": 10,
+   "estrelas_total": 80129,
+   "forks": 5587,
+   "criado_em": "2026-04-16T18:01:16Z",
+   "atualizado_em": "2026-12-06T17:35:54Z",
+   "topicos": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio",
+    "mermaid",
+    "svg"
+   ],
+   "site": "https://diagramdesign.dev",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/50469282?v=4",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "readme": "**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop.**\n[ ](https://github.com/cathrynlavery/diagram-design/stargazers)\n[ ](https://skills.sh/cathrynlavery/diagram-design/diagram-design)\n[ ](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml)\n[ ](CHANGELOG.md)\n[ ](LICENSE)\n**[Website](https://diagramdesign.dev) · [Gallery](https://cathrynlavery.github.io/diagram-design/) · [Changelog](CHANGELOG.md)**\n[Install](#install) · [What it makes](#what-it-makes) · [Quickstart](#quickstart) · [Match your brand](#onboarding-make-it-look-like-your-brand) · [Import](#import-from-drawio-mermaid-excalidraw-or-plantuml) · [Export](#export-to-png--svg) · [Contributing](#contributing)\n npx skills add cathrynlavery/diagram-design \nAsk your agent in plain words:\n- *\"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\"*\n- *\"I need a quadrant showing Q2 projects by impact vs effort.\"*\n- *\"Give me a sequence of a bearer call with token refresh on 401.\"*\n- *\"Onboard diagram-design to https://yoursite.com\"* (pulls your palette and fonts so every diagram after this one matches your site)\nThe agent picks the type, states its plan, and writes one `.html` file you can open by double-clicking.\n---\n## Install\nWorks with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:\n```bash\nnpx skills add cathrynlavery/diagram-design\n```\nIn Claude Code, the plugin marketplace gets you updates and the slash commands:\n```text\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n```\nOfficial builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. [PRIVACY.md](PRIVACY.md) lists what the skill sends over the network.\n  Claude Code : turn on auto-update \nAfter installing, run `/plugin`, open **Marketplaces**, select **diagram-design**, and choose **Enable auto-update**. Claude Code disables auto-update by default for third-party marketplaces; after this toggle, it refreshes the marketplace and installed plugin in the background after startup. Run `/reload-plugins` when prompted, or let the next session load the update.\n  Claude Desktop  \nClaude Desktop's skill upload rejects a ZIP with more than 200 files, so the full `skills/dia",
+   "crescimento": {
+    "antes": 75471,
+    "agora": 80129,
+    "ganho": 4658,
+    "pct": 6.2
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "30/11",
+     "01/12",
+     "02/12",
+     "03/12",
+     "04/12",
+     "05/12",
+     "06/12",
+     "07/12"
+    ],
+    "v": [
+     76257,
+     77193,
+     77931,
+     78620,
+     79202,
+     79575,
+     79941,
+     80112
+    ],
+    "tipo": "total",
+    "pontos": 169
+   }
+  }
+ ],
+ "soma_periodo": 39462
+}

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e manchete igual ao gancho; posições, estrelas totais e pílulas 🔥 conferem com o top10.json; os contadores baixos são animação; avatar e fecho estão corretos (caixa vermelha e pílula inema.club).",
+ "sugestoes": [
+  "18.0s: o painel do ranking deixa um vazio grande entre a lista e a legenda; dá para aumentar as barras e os nomes ou subir o 39.462.",
+  "46.01s/53.02s: o nome 'awesome-design-md' quebra em duas linhas ('awesome-design-' / 'md'); uma fonte um pouco menor manteria o nome numa linha só.",
+  "46.01s e 74.02s: o gráfico de só duas barras (antes/agora) quase iguais é pouco legível e não mostra o salto; uma barra de ganho ou um percentual em destaque funcionaria melhor.",
+  "88.03s: a pílula inema.club aparece apagada/vazia sob a caixa vermelha antes de surgir; vale ela entrar já preenchida.",
+  "Impacto 7: o gancho com +15.240 e o robô dourado prende, mas os cartões são muito parecidos entre si; faltou um visual do Orca em ação (celular mandando a tarefa) para segurar até o fim."
+ ]
+}

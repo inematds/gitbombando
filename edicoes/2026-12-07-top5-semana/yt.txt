@@ -1,0 +1,7 @@
+Exército de robôs de IA: Orca explode com 15.240 estrelas na semana
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 elementalsouls/Claude-BugHunter — https://github.com/elementalsouls/Claude-BugHunter
+#3 VoltAgent/awesome-design-md — https://github.com/VoltAgent/awesome-design-md
+#4 obra/superpowers — https://github.com/obra/superpowers
+#5 cathrynlavery/diagram-design — https://github.com/cathrynlavery/diagram-design
