@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um projeto de seis dias ganha mais estrelas por dia que todo o resto do Top cinco junto. E ele quer aposentar um programa gigante de desenho em três dimensões.",
+  "legenda": "Um projeto de 6 dias ganha mais estrelas por dia que todo o resto do Top 5 junto. E ele quer aposentar um programa gigante de desenho em 3D."
+ },
+ {
+  "id": "f2",
+  "fala": "No Top cinco de Claude Code, MCP e skills do GitHub, os cinco projetos somam três mil quatrocentas e vinte e oito estrelas por dia desde que nasceram. Vou do quinto ao primeiro.",
+  "legenda": "No Top 5 de Claude Code, MCP e skills do GitHub, os cinco projetos somam 3.428 estrelas por dia desde que nasceram. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, FFmpeg skill. É um editor de vídeo pro seu assistente de inteligência artificial: ele corta, põe legenda e ajusta pro celular, tudo no seu computador, sem nuvem e sem pagar. Cento e cinquenta e oito estrelas por dia.",
+  "legenda": "Em quinto, FFmpeg skill. É um editor de vídeo pro seu assistente de inteligência artificial: ele corta, põe legenda e ajusta pro celular, tudo no seu computador, sem nuvem e sem pagar. 158 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, rust blender MCP. Ele liga a inteligência artificial ao Blender, um programa de modelagem em três dimensões, e responde até vinte vezes mais rápido. Cada mudança pode ser desfeita. Cento e noventa e duas estrelas por dia.",
+  "legenda": "Número quatro, rust blender MCP. Ele liga a inteligência artificial ao Blender, um programa de modelagem em 3D, e responde até 20 vezes mais rápido. Cada mudança pode ser desfeita. 192 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Bronze pro agy fast, um acessório pro Antigravity, o assistente de programação do Google. Ele corta quase um terço da cota que você gasta com a inteligência artificial. Duzentas e quarenta e nove estrelas por dia.",
+  "legenda": "E agora o pódio. Bronze pro agy fast, um acessório pro Antigravity, o assistente de programação do Google. Ele corta quase 1/3 da cota que você gasta com a inteligência artificial. 249 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "Prata pro Meshmuse, que nasceu ontem. Ele mora dentro do Blender: você descreve a cena com palavras, e a inteligência artificial monta objetos, materiais e luzes pra você. Quatrocentas e noventa e uma estrelas por dia.",
+  "legenda": "Prata pro Meshmuse, que nasceu ontem. Ele mora dentro do Blender: você descreve a cena com palavras, e a inteligência artificial monta objetos, materiais e luzes pra você. 491 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar é o Sculta. Ele troca o Blender, de quase um giga, por um programinha de menos de dois megas, feito pra inteligência artificial criar peças em três dimensões. Duas mil trezentas e trinta e oito estrelas por dia. Em seis dias.",
+  "legenda": "E o primeiro lugar é o Sculta. Ele troca o Blender, de quase 1 GB, por um programinha de menos de 2 MB, feito pra inteligência artificial criar peças em 3D. 2.338 estrelas por dia. Em 6 dias."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

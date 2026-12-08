@@ -1,0 +1,102 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: +2.338 ESTRELAS POR DIA
+  destaque: '+2.338'
+  objeto: um cubo 3D dourado gigante rachando ao meio, com raios de luz amarela escapando
+    pelas rachaduras e faíscas voando
+  fontes:
+  - nome: github.com/topics
+    trecho: wrong-nebula/sculta · 2.338 estrelas por dia desde a criação · ~530× smaller
+      than headless Blender
+abertura:
+  cena: estúdio de modelagem 3D escuro à noite, monitores apagados, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Um projeto de seis dias ganha mais estrelas por dia que todo o resto do Top
+    cinco junto. E ele quer aposentar um programa gigante de desenho em três dimensões.
+- etapa: panorama
+  fala: No Top cinco de Claude Code, MCP e skills do GitHub, os cinco projetos somam
+    três mil quatrocentas e vinte e oito estrelas por dia desde que nasceram. Vou
+    do quinto ao primeiro.
+  numero: '3.428'
+- etapa: repo
+  repo: kajisho5/ffmpeg-skill
+  desc: 'Editor de vídeo pro seu assistente de IA: corta, legenda e ajusta, sem nuvem.'
+  destaque: sem nuvem
+  numero: '158'
+  fala: 'Em quinto, FFmpeg skill. É um editor de vídeo pro seu assistente de inteligência
+    artificial: ele corta, põe legenda e ajusta pro celular, tudo no seu computador,
+    sem nuvem e sem pagar. Cento e cinquenta e oito estrelas por dia.'
+- etapa: repo
+  repo: EL4CTEO/rust-blender-mcp
+  desc: Liga a IA ao Blender, o programa de 3D, com comandos até 20 vezes mais rápidos.
+  destaque: 20 vezes mais rápidos
+  numero: '192'
+  fala: Número quatro, rust blender MCP. Ele liga a inteligência artificial ao Blender,
+    um programa de modelagem em três dimensões, e responde até vinte vezes mais rápido.
+    Cada mudança pode ser desfeita. Cento e noventa e duas estrelas por dia.
+- etapa: repo
+  repo: INK-Q/agy-fast
+  desc: Acessório pro Antigravity, do Google, que corta quase um terço do gasto com
+    IA.
+  destaque: quase um terço
+  numero: '249'
+  fala: E agora o pódio. Bronze pro agy fast, um acessório pro Antigravity, o assistente
+    de programação do Google. Ele corta quase um terço da cota que você gasta com
+    a inteligência artificial. Duzentas e quarenta e nove estrelas por dia.
+- etapa: repo
+  repo: liebridunin1973/meshmuse
+  desc: 'Assistente de IA dentro do Blender: você descreve e ele monta a cena 3D.'
+  destaque: você descreve
+  numero: '491'
+  fala: 'Prata pro Meshmuse, que nasceu ontem. Ele mora dentro do Blender: você descreve
+    a cena com palavras, e a inteligência artificial monta objetos, materiais e luzes
+    pra você. Quatrocentas e noventa e uma estrelas por dia.'
+- etapa: repo
+  repo: wrong-nebula/sculta
+  desc: Troca o Blender de quase 1 GB por um programinha de 2 MB feito pra IA criar
+    em 3D.
+  destaque: programinha de 2 MB
+  numero: '2.338'
+  fala: E o primeiro lugar é o Sculta. Ele troca o Blender, de quase um giga, por
+    um programinha de menos de dois megas, feito pra inteligência artificial criar
+    peças em três dimensões. Duas mil trezentas e trinta e oito estrelas por dia.
+    Em seis dias.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  seis dias: 6 dias
+  Top cinco: Top 5
+  três dimensões: 3D
+  três mil quatrocentas e vinte e oito: '3.428'
+  Cento e cinquenta e oito: '158'
+  vinte vezes: 20 vezes
+  Cento e noventa e duas: '192'
+  um terço: 1/3
+  Duzentas e quarenta e nove: '249'
+  Quatrocentas e noventa e uma: '491'
+  um giga: 1 GB
+  dois megas: 2 MB
+  Duas mil trezentas e trinta e oito: '2.338'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '2.338 estrelas por dia: o projeto que quer aposentar o Blender | Top 5
+    Claude Code'
+  contexto: O Top 5 de Claude Code, MCP e skills do GitHub em 08/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O Sculta, que troca o Blender por um programinha
+    de menos de 2 MB feito pra IA, lidera com 2.338 estrelas por dia desde a criação.
+  telegram: 'Claude Code, MCP e skills no GitHub: o Sculta lidera com 2.338 estrelas
+    por dia em apenas 6 dias, trocando o pesado Blender por um programinha minúsculo
+    feito pra IA criar em 3D. Logo atrás, o Meshmuse põe um assistente de IA dentro
+    do Blender, e o agy-fast corta quase um terço do gasto no Antigravity do Google.'

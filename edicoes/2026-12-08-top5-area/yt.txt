@@ -1,0 +1,7 @@
+2.338 estrelas por dia: o projeto que quer aposentar o Blender | Top 5 Claude Code
+
+#1 wrong-nebula/sculta — https://github.com/wrong-nebula/sculta
+#2 liebridunin1973/meshmuse — https://github.com/liebridunin1973/meshmuse
+#3 INK-Q/agy-fast — https://github.com/INK-Q/agy-fast
+#4 EL4CTEO/rust-blender-mcp — https://github.com/EL4CTEO/rust-blender-mcp
+#5 kajisho5/ffmpeg-skill — https://github.com/kajisho5/ffmpeg-skill
