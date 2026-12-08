@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "08/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+386",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "MICROSOFT DEIXA A IA DECIDIR SOZINHA",
+  "destaque": "SOZINHA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "microsoft/FreeHand",
+   "repo": "FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "gancho": [
+    "DEIXE A IA",
+    "DECIDIR SOZINHA?"
+   ],
+   "o_que_e": "Um programa de terminal da Microsoft que dá a um modelo de IA de ponta só uma ferramenta de comandos e deixa ele decidir como fazer o trabalho.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Mede custo e tempo",
+     "texto": "Mostra quanto contexto, dinheiro e tempo cada tarefa da IA consumiu."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Mais barato e rápido",
+     "texto": "Nos testes, gastou menos que Claude Code, Codex e Gemini CLI."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O MODELO",
+    "DÁ A TAREFA",
+    "A IA DECIDE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+342",
+   "stat_rotulo": "por dia",
+   "total": "7.231",
+   "info2": "Python · criado há 21 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "strands-agents/box",
+   "repo": "box",
+   "url": "https://github.com/strands-agents/box",
+   "gancho": [
+    "SEU AGENTE PRESO",
+    "NUMA CAIXA"
+   ],
+   "o_que_e": "Uma caixa de proteção que roda agentes como o Claude Code no seu computador, limitando o que eles podem ler, executar e acessar na internet.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Senhas fora do alcance",
+     "texto": "Suas chaves e outros arquivos ficam longe do agente de IA."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Mac e Linux",
+     "texto": "Roda em Macs com chip Apple e em computadores com Linux."
+    }
+   ],
+   "fluxo": [
+    "CRIA O PERFIL",
+    "ABRE O PROJETO",
+    "AGENTE ISOLADO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+12",
+   "stat_rotulo": "por dia",
+   "total": "787",
+   "info2": "Rust · criado há 67 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "agentvivekkumar/dontbemichael",
+   "repo": "dontbemichael",
+   "url": "https://github.com/agentvivekkumar/dontbemichael",
+   "gancho": [
+    "UM ESCRITÓRIO",
+    "SÓ DE AGENTES"
+   ],
+   "o_que_e": "Um aplicativo de computador que monta um pequeno escritório de agentes de IA para o seu negócio, cada um com uma função e memória própria.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Michael é o gerente",
+     "texto": "Você fala com ele e ele divide o trabalho entre a equipe de IA."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Roda no seu computador",
+     "texto": "Tudo fica na sua máquina e usa sua assinatura do Claude Code."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O RAMO",
+    "MONTA O TIME",
+    "FALA C/ MICHAEL"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+11",
+   "stat_rotulo": "por dia",
+   "total": "935",
+   "info2": "TypeScript · criado há 84 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "nealbridges/VulnHunter",
+   "repo": "VulnHunter",
+   "url": "https://github.com/nealbridges/VulnHunter",
+   "gancho": [
+    "CAÇA FALHAS",
+    "COMO UM HACKER"
+   ],
+   "o_que_e": "Uma ferramenta de segurança com IA que procura falhas exploráveis no código, prova que elas existem e propõe a correção.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Menos alarme falso",
+     "texto": "Pensa como atacante e aponta só as falhas que dá para explorar."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Sugere a correção",
+     "texto": "Propõe consertos com evidência, começando por um teste."
+    }
+   ],
+   "fluxo": [
+    "LÊ O CÓDIGO",
+    "ACHA A FALHA",
+    "PROPÕE O AJUSTE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+11",
+   "stat_rotulo": "por dia",
+   "total": "830",
+   "info2": "Python · criado há 77 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "Dpro-at/Tel-Agent",
+   "repo": "Tel-Agent",
+   "url": "https://github.com/Dpro-at/Tel-Agent",
+   "gancho": [
+    "A IA ATENDE",
+    "SEU TELEFONE"
+   ],
+   "o_que_e": "Um atendente de telefone com IA, de código aberto, que liga sua linha a qualquer modelo de IA e roda no seu próprio equipamento.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Conversa ao vivo",
+     "texto": "Atende, transfere, anota recado e consulta agenda durante a ligação."
+    },
+    {
+     "icone": "chat",
+     "titulo": "WhatsApp e mais",
+     "texto": "O mesmo agente responde no WhatsApp, Telegram, e-mail e SMS."
+    }
+   ],
+   "fluxo": [
+    "CHEGA A LIGAÇÃO",
+    "A IA ATENDE",
+    "TUDO GRAVADO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+10",
+   "stat_rotulo": "por dia",
+   "total": "1.103",
+   "info2": "Python · criado há 114 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

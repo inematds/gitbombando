@@ -1,0 +1,42 @@
+{
+ "microsoft/FreeHand": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/readme-header-benchmarks.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "strands-agents/box": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/strands-agents/box/main/docs/cli/images/how-box-works.png",
+  "tam": [
+   1400,
+   516
+  ]
+ },
+ "agentvivekkumar/dontbemichael": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/agentvivekkumar/dontbemichael/main/branding/reference/studio/home-dark.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "nealbridges/VulnHunter": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/nealbridges/VulnHunter",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Dpro-at/Tel-Agent": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Dpro-at/Tel-Agent/main/logo.png",
+  "tam": [
+   519,
+   344
+  ]
+ }
+}
