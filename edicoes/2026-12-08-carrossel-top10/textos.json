@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA GRANDE NO SEU PC",
+    "E SEM CRIAR CONTA."
+   ],
+   "o_que_e": "Um programa grátis e de código aberto que roda modelos de IA no seu computador para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Instalação simples no Windows, Linux e Mac, sem precisar criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Os pacotes começam numa placa de vídeo de 6 GB ou num Mac com 16 GB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "CONVERSA COM IA"
+   ]
+  },
+  "lukasz-madon/awesome-remote-job": {
+   "gancho": [
+    "TRABALHO REMOTO",
+    "ONDE ACHAR VAGA?"
+   ],
+   "o_que_e": "Uma lista organizada sobre trabalho remoto: sites de vagas, artigos, livros, podcasts, comunidades e empresas que trabalham a distância.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Sites de vagas",
+     "texto": "Reúne sites de vagas remotas e agregadores que juntam várias delas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Em vários idiomas",
+     "texto": "A lista tem versões em inglês, espanhol, francês, chinês e japonês."
+    }
+   ],
+   "fluxo": [
+    "ABRE A LISTA",
+    "ESCOLHE O SITE",
+    "CANDIDATA-SE"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "IA QUE RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma base de código aberto para a IA responder com telas interativas, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vai para o WhatsApp",
+     "texto": "Mostra as mesmas telas no Slack, Teams, Discord, Telegram e WhatsApp."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos texto",
+     "texto": "Sua linguagem usa até 67% menos texto que o formato JSON para a IA."
+    }
+   ],
+   "fluxo": [
+    "DEFINE TELAS",
+    "A IA GERA",
+    "TELA APARECE"
+   ]
+  },
+  "RinDig/icm-architect": {
+   "gancho": [
+    "SEU PROCESSO",
+    "VIRA PASTAS?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma um processo ou ideia em pastas e arquivos que a IA segue, passo a passo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Organiza pasta antiga",
+     "texto": "Analisa uma pasta existente, propõe um plano e reorganiza após você aprovar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Codex, Cursor, GitHub Copilot e outros."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "MONTA AS PASTAS",
+    "A IA EXECUTA"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "MODELO PESADO",
+    "NO PC QUE VOCÊ TEM"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e disco para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Até sem placa de vídeo",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao agente que você já usa, como OpenCode e Codex."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONECTA",
+    "USA A IA"
+   ]
+  },
+  "tt-a1i/archify": {
+   "gancho": [
+    "SUA IDEIA VIRA",
+    "DIAGRAMA?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma uma ideia, plano ou código em diagrama interativo que você explora e compartilha.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Dez tipos de diagrama",
+     "texto": "Também cria respostas em uma página, em quatro estilos visuais."
+    },
+    {
+     "icone": "video",
+     "titulo": "Exporta em vídeo",
+     "texto": "Gera apresentações guiadas com vídeo em 1080p para compartilhar."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA DESENHA",
+    "COMPARTILHA"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "IA QUE TESTA",
+    "SUA SEGURANÇA?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que simula ataques hackers sozinho, para equipes que testam a segurança de sistemas.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Sobe tudo localmente com Docker e abre um programa de terminal."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Mac, Linux e Windows",
+     "texto": "Funciona nos três sistemas, inclusive no Windows pelo PowerShell."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONFIGURA A IA",
+    "INICIA O TESTE"
+   ]
+  },
+  "Infisical/infisical": {
+   "gancho": [
+    "SENHAS DO SISTEMA",
+    "NUM SÓ LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas, chaves e certificados de sistemas e controlar o acesso de pessoas e agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Painel fácil",
+     "texto": "Gerencie segredos de cada projeto e ambiente num painel simples."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza segredos",
+     "texto": "Envia os segredos para serviços como GitHub, Vercel e AWS."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA CHAVES",
+    "DEFINE ACESSOS",
+    "SINCRONIZA"
+   ]
+  },
+  "bitcoin/bitcoin": {
+   "gancho": [
+    "SEU PRÓPRIO",
+    "NÓ DO BITCOIN"
+   ],
+   "o_que_e": "Um programa, o Bitcoin Core, que se conecta à rede Bitcoin para baixar e conferir blocos e transações, com carteira opcional.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Confere tudo sozinho",
+     "texto": "Baixa e valida por conta própria cada bloco e transação da rede."
+    },
+    {
+     "icone": "code",
+     "titulo": "Livre, licença MIT",
+     "texto": "Código aberto sob licença MIT, com versão pronta para baixar no site."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "SINCRONIZA",
+    "USA A CARTEIRA"
+   ]
+  },
+  "jesdga95/basalt": {
+   "gancho": [
+    "IA LOCAL TURBINADA",
+    "NA NVIDIA BLACKWELL"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA como Qwen, DeepSeek e Gemma no seu computador, feito para placas NVIDIA Blackwell.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa a memória do PC",
+     "texto": "O que não cabe na placa de vídeo fica na memória do sistema."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga em outros apps",
+     "texto": "Responde no mesmo formato da OpenAI e da Anthropic, para ligar outros apps."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CARREGA MODELO",
+    "CONVERSA"
+   ]
+  }
+ },
+ "legenda_abertura": "Hoje o GitHub mostrou um recado claro: rodar IA no seu próprio computador está em alta. Arraste o carrossel e veja os 10 projetos que mais ganharam estrelas no dia. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com três projetos para rodar IA no seu próprio computador. Confira o carrossel no @inema.tech. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

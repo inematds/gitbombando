@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "08/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+11.331",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "IA RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/10.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/9.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA GRANDE NO SEU PC",
+    "E SEM CRIAR CONTA."
+   ],
+   "o_que_e": "Um programa grátis e de código aberto que roda modelos de IA no seu computador para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Instalação simples no Windows, Linux e Mac, sem precisar criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Os pacotes começam numa placa de vídeo de 6 GB ou num Mac com 16 GB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "CONVERSA COM IA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+2.852",
+   "stat_rotulo": "hoje",
+   "total": "57.079",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "lukasz-madon/awesome-remote-job",
+   "repo": "awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "gancho": [
+    "TRABALHO REMOTO",
+    "ONDE ACHAR VAGA?"
+   ],
+   "o_que_e": "Uma lista organizada sobre trabalho remoto: sites de vagas, artigos, livros, podcasts, comunidades e empresas que trabalham a distância.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Sites de vagas",
+     "texto": "Reúne sites de vagas remotas e agregadores que juntam várias delas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Em vários idiomas",
+     "texto": "A lista tem versões em inglês, espanhol, francês, chinês e japonês."
+    }
+   ],
+   "fluxo": [
+    "ABRE A LISTA",
+    "ESCOLHE O SITE",
+    "CANDIDATA-SE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.780",
+   "stat_rotulo": "hoje",
+   "total": "54.880",
+   "info2": "desde 01/2015"
+  },
+  {
+   "pos": 3,
+   "nome": "thesysdev/openui",
+   "repo": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "gancho": [
+    "IA QUE RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma base de código aberto para a IA responder com telas interativas, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vai para o WhatsApp",
+     "texto": "Mostra as mesmas telas no Slack, Teams, Discord, Telegram e WhatsApp."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos texto",
+     "texto": "Sua linguagem usa até 67% menos texto que o formato JSON para a IA."
+    }
+   ],
+   "fluxo": [
+    "DEFINE TELAS",
+    "A IA GERA",
+    "TELA APARECE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.306",
+   "stat_rotulo": "hoje",
+   "total": "21.090",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "RinDig/icm-architect",
+   "repo": "icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "gancho": [
+    "SEU PROCESSO",
+    "VIRA PASTAS?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma um processo ou ideia em pastas e arquivos que a IA segue, passo a passo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Organiza pasta antiga",
+     "texto": "Analisa uma pasta existente, propõe um plano e reorganiza após você aprovar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Codex, Cursor, GitHub Copilot e outros."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ DESCREVE",
+    "MONTA AS PASTAS",
+    "A IA EXECUTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.293",
+   "stat_rotulo": "hoje",
+   "total": "9.485",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "MODELO PESADO",
+    "NO PC QUE VOCÊ TEM"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e disco para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Até sem placa de vídeo",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao agente que você já usa, como OpenCode e Codex."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONECTA",
+    "USA A IA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.026",
+   "stat_rotulo": "hoje",
+   "total": "12.294",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "tt-a1i/archify",
+   "repo": "archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "gancho": [
+    "SUA IDEIA VIRA",
+    "DIAGRAMA?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma uma ideia, plano ou código em diagrama interativo que você explora e compartilha.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Dez tipos de diagrama",
+     "texto": "Também cria respostas em uma página, em quatro estilos visuais."
+    },
+    {
+     "icone": "video",
+     "titulo": "Exporta em vídeo",
+     "texto": "Gera apresentações guiadas com vídeo em 1080p para compartilhar."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA DESENHA",
+    "COMPARTILHA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+712",
+   "stat_rotulo": "hoje",
+   "total": "106.029",
+   "info2": "JavaScript · desde 04/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "IA QUE TESTA",
+    "SUA SEGURANÇA?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que simula ataques hackers sozinho, para equipes que testam a segurança de sistemas.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Sobe tudo localmente com Docker e abre um programa de terminal."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Mac, Linux e Windows",
+     "texto": "Funciona nos três sistemas, inclusive no Windows pelo PowerShell."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONFIGURA A IA",
+    "INICIA O TESTE"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+684",
+   "stat_rotulo": "hoje",
+   "total": "8.835",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 8,
+   "nome": "Infisical/infisical",
+   "repo": "infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "gancho": [
+    "SENHAS DO SISTEMA",
+    "NUM SÓ LUGAR"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para guardar senhas, chaves e certificados de sistemas e controlar o acesso de pessoas e agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Painel fácil",
+     "texto": "Gerencie segredos de cada projeto e ambiente num painel simples."
+    },
+    {
+     "icone": "link",
+     "titulo": "Sincroniza segredos",
+     "texto": "Envia os segredos para serviços como GitHub, Vercel e AWS."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA CHAVES",
+    "DEFINE ACESSOS",
+    "SINCRONIZA"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+582",
+   "stat_rotulo": "hoje",
+   "total": "33.264",
+   "info2": "TypeScript · desde 08/2022"
+  },
+  {
+   "pos": 9,
+   "nome": "bitcoin/bitcoin",
+   "repo": "bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "gancho": [
+    "SEU PRÓPRIO",
+    "NÓ DO BITCOIN"
+   ],
+   "o_que_e": "Um programa, o Bitcoin Core, que se conecta à rede Bitcoin para baixar e conferir blocos e transações, com carteira opcional.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Confere tudo sozinho",
+     "texto": "Baixa e valida por conta própria cada bloco e transação da rede."
+    },
+    {
+     "icone": "code",
+     "titulo": "Livre, licença MIT",
+     "texto": "Código aberto sob licença MIT, com versão pronta para baixar no site."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "SINCRONIZA",
+    "USA A CARTEIRA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+573",
+   "stat_rotulo": "hoje",
+   "total": "92.171",
+   "info2": "C++ · desde 12/2010"
+  },
+  {
+   "pos": 10,
+   "nome": "jesdga95/basalt",
+   "repo": "basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "gancho": [
+    "IA LOCAL TURBINADA",
+    "NA NVIDIA BLACKWELL"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA como Qwen, DeepSeek e Gemma no seu computador, feito para placas NVIDIA Blackwell.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa a memória do PC",
+     "texto": "O que não cabe na placa de vídeo fica na memória do sistema."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga em outros apps",
+     "texto": "Responde no mesmo formato da OpenAI e da Anthropic, para ligar outros apps."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CARREGA MODELO",
+    "CONVERSA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+523",
+   "stat_rotulo": "hoje",
+   "total": "4.308",
+   "info2": "C++ · desde 10/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
