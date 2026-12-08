@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "ROBÔS QUE PROGRAMAM POR VOCÊ",
+  "destaque": "ROBÔS"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "PEDE NO CELULAR.",
+    "O ROBÔ CORRIGE."
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários robôs de IA para trabalhar com a sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Você pede a correção no Slack e recebe a mudança já testada."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Divide a tarefa",
+     "texto": "Um robô reparte o trabalho entre outros e junta os resultados."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS TRABALHAM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "SEU SITE COM CARA",
+    "DE MARCA FAMOSA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Estilos tirados de sites reais, prontos para copiar no projeto."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Só texto simples",
+     "texto": "Sem Figma nem ferramenta extra: a IA lê o arquivo e segue o estilo."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "TELA NO ESTILO"
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "gancho": [
+    "DIAGRAMA BONITO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de IA que desenha diagramas com a sua marca num único arquivo que abre no navegador.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Dezenas de tipos",
+     "texto": "Arquitetura, quadrantes, sequências e muitos outros formatos."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Cores do seu site",
+     "texto": "Você passa o endereço do site e ela copia cores e fontes."
+    }
+   ],
+   "fluxo": [
+    "PEDE EM TEXTO",
+    "A IA DESENHA",
+    "ABRE O ARQUIVO"
+   ]
+  },
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "O QUE FALAM DE",
+    "QUALQUER ASSUNTO?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que pesquisa um tema no Reddit, X, YouTube, TikTok e outras fontes e resume o que está em alta.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Muitas fontes",
+     "texto": "Junta Reddit, X, YouTube, TikTok, Polymarket e outras fontes."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configurar",
+     "texto": "Reddit e GitHub já funcionam na hora; o resto liga em segundos."
+    }
+   ],
+   "fluxo": [
+    "DIZ O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ]
+  },
+  "zhouxiaoka/autoclip": {
+   "gancho": [
+    "UM VÍDEO LONGO.",
+    "VÁRIOS CORTES."
+   ],
+   "o_que_e": "Um programa grátis que transforma podcasts, entrevistas e lives em cortes curtos com legenda, capa e título, rodando no seu computador.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Cortes com legenda",
+     "texto": "Acha os melhores trechos, segue quem fala e coloca a legenda."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem assinatura",
+     "texto": "Gratuito, de código aberto, e tudo é feito na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos que mais cresceram no GitHub esta semana colocam robôs de IA para programar, desenhar, pesquisar e cortar vídeo por você. Passa o carrossel e veja o que cada um faz. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: robôs que corrigem código, diagramas sob pedido e cortes de vídeo automáticos. Confira o carrossel no @inema.tds. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

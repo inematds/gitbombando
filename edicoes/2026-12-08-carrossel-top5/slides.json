@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "08/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+34.770",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "ROBÔS QUE PROGRAMAM POR VOCÊ",
+  "destaque": "ROBÔS",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/2.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "PEDE NO CELULAR.",
+    "O ROBÔ CORRIGE."
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários robôs de IA para trabalhar com a sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Você pede a correção no Slack e recebe a mudança já testada."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Divide a tarefa",
+     "texto": "Um robô reparte o trabalho entre outros e junta os resultados."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS TRABALHAM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+15.894",
+   "stat_rotulo": "na semana",
+   "total": "165.165",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "VoltAgent/awesome-design-md",
+   "repo": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "gancho": [
+    "SEU SITE COM CARA",
+    "DE MARCA FAMOSA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Estilos tirados de sites reais, prontos para copiar no projeto."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Só texto simples",
+     "texto": "Sem Figma nem ferramenta extra: a IA lê o arquivo e segue o estilo."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "TELA NO ESTILO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+6.680",
+   "stat_rotulo": "na semana",
+   "total": "137.150",
+   "info2": "desde 03/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "cathrynlavery/diagram-design",
+   "repo": "diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "gancho": [
+    "DIAGRAMA BONITO",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de IA que desenha diagramas com a sua marca num único arquivo que abre no navegador.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Dezenas de tipos",
+     "texto": "Arquitetura, quadrantes, sequências e muitos outros formatos."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Cores do seu site",
+     "texto": "Você passa o endereço do site e ela copia cores e fontes."
+    }
+   ],
+   "fluxo": [
+    "PEDE EM TEXTO",
+    "A IA DESENHA",
+    "ABRE O ARQUIVO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+4.403",
+   "stat_rotulo": "na semana",
+   "total": "80.608",
+   "info2": "HTML · desde 04/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "mvanhorn/last30days-skill",
+   "repo": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "gancho": [
+    "O QUE FALAM DE",
+    "QUALQUER ASSUNTO?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que pesquisa um tema no Reddit, X, YouTube, TikTok e outras fontes e resume o que está em alta.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Muitas fontes",
+     "texto": "Junta Reddit, X, YouTube, TikTok, Polymarket e outras fontes."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configurar",
+     "texto": "Reddit e GitHub já funcionam na hora; o resto liga em segundos."
+    }
+   ],
+   "fluxo": [
+    "DIZ O TEMA",
+    "A IA PESQUISA",
+    "RESUMO PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+3.959",
+   "stat_rotulo": "na semana",
+   "total": "82.167",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "zhouxiaoka/autoclip",
+   "repo": "autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "gancho": [
+    "UM VÍDEO LONGO.",
+    "VÁRIOS CORTES."
+   ],
+   "o_que_e": "Um programa grátis que transforma podcasts, entrevistas e lives em cortes curtos com legenda, capa e título, rodando no seu computador.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Cortes com legenda",
+     "texto": "Acha os melhores trechos, segue quem fala e coloca a legenda."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem assinatura",
+     "texto": "Gratuito, de código aberto, e tudo é feito na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+3.834",
+   "stat_rotulo": "na semana",
+   "total": "23.202",
+   "info2": "Python · desde 07/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

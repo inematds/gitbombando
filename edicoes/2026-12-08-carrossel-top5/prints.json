@@ -1,0 +1,42 @@
+{
+ "stablyai/orca": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+  "tam": [
+   1400,
+   876
+  ]
+ },
+ "VoltAgent/awesome-design-md": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "cathrynlavery/diagram-design": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/hero/hero-dark.webp",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "mvanhorn/last30days-skill": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "zhouxiaoka/autoclip": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/v1.6/autoclip-v1.6-demo.gif",
+  "tam": [
+   880,
+   612
+  ]
+ }
+}
