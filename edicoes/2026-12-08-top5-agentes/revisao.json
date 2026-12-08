@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB e a manchete correta. Ranking, estrelas, pílulas 🔥, datas e a soma 386 batem com o top10.json. O avatar está correto e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0: a legenda karaokê sobre a imagem do robô tem pouco contraste e as palavras ainda não ditas quase somem; uma faixa escura atrás ajudaria.",
+  "10.73–17.46: o gráfico tem muito espaço vazio e as barras de #2 a #5 ficam quase invisíveis perto da de 342; uma escala que destaque a diferença ou um rótulo 'disparado' no #1 deixaria a mensagem mais forte.",
+  "37.65: o cartão do VulnHunter não tem selo visual de 'polêmico, use só no que é seu' (a cor vermelha de polêmico na ficha não aparece); o alerta fica só na fala.",
+  "71.31–78.04: o cartão do FreeHand poderia trazer um selo 'SEM TRAVA' e 'bateu Claude Code e Codex', que é o gancho mais forte do vídeo.",
+  "IMPACTO 7: o gancho Microsoft + 'sem trava' prende, mas do #5 ao #2 os números (10–12/dia) são fracos perto do 342, e o meio do vídeo pode perder quem rola o feed."
+ ]
+}

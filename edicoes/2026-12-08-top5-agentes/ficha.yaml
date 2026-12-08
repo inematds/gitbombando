@@ -1,0 +1,96 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: 'MICROSOFT: +342 ESTRELAS POR DIA'
+  destaque: '+342'
+  objeto: um robô dourado da Microsoft arrebentando as próprias correntes, com faíscas
+    amarelas voando pelos elos quebrados
+  fontes:
+  - nome: github.com/microsoft/FreeHand
+    trecho: 7,231 stars · created 2026-11-17 · 342 stars/day
+abertura:
+  cena: escritório escuro à noite, mesas vazias e monitores apagados, só a luz amarela
+    vindo de uma tela no centro
+partes:
+- etapa: gancho
+  fala: A Microsoft soltou um agente de inteligência artificial sem trava nenhuma.
+    E nos testes dela, ele bateu o Claude Code e o Codex. Trezentas e quarenta e duas
+    estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de sistemas de agentes de inteligência artificial, os cinco juntos
+    somam trezentas e oitenta e seis estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '386'
+- etapa: repo
+  repo: Dpro-at/Tel-Agent
+  desc: Atendente de telefone com IA, aberto e grátis, que roda no seu próprio computador.
+  destaque: Atendente de telefone
+  numero: '10'
+  fala: Em quinto, o Tel-Agent. Ele liga a linha de telefone da sua empresa a uma
+    inteligência artificial que atende, anota recado e consulta a agenda. Tudo no
+    seu próprio computador. Dez estrelas por dia.
+- etapa: repo
+  repo: nealbridges/VulnHunter
+  desc: Caçador de falhas de segurança que pensa como um invasor e depois corrige
+    o código.
+  destaque: pensa como um invasor
+  numero: '11'
+  fala: 'Número quatro, o VulnHunter. Ele caça falhas de segurança no código pensando
+    como um invasor, e depois conserta. Nasceu dentro de um banco americano. Isso
+    é polêmico, cuidado: use só no que é seu. Onze estrelas por dia.'
+- etapa: repo
+  repo: agentvivekkumar/dontbemichael
+  desc: Escritório inteiro de agentes de IA para pequeno negócio, com um gerente chamado
+    Michael.
+  destaque: Escritório inteiro
+  numero: '11'
+  fala: 'E agora o pódio. Bronze pro Don''t Be Michael. É um escritório inteiro de
+    agentes pro seu pequeno negócio: financeiro, atendimento, vendas. E um gerente
+    chamado Michael manda em todos. Onze estrelas por dia.'
+- etapa: repo
+  repo: strands-agents/box
+  desc: Caixa de segurança que limita o que o agente de IA pode mexer no seu computador.
+  destaque: Caixa de segurança
+  numero: '12'
+  fala: Prata pro Box. Ele prende o agente de inteligência artificial numa caixa.
+    Só mexe nos arquivos e na internet que você liberar. E as suas senhas ficam do
+    lado de fora. Doze estrelas por dia.
+- etapa: repo
+  repo: microsoft/FreeHand
+  desc: Agente da Microsoft que deixa a IA decidir tudo sozinha, mais barato e mais
+    rápido.
+  destaque: decidir tudo sozinha
+  numero: '342'
+  fala: 'E o primeiro lugar é da Microsoft. O FreeHand deixa a inteligência artificial
+    decidir tudo sozinha. Nos testes, ganhou dos famosos e custou menos. Mas atenção:
+    não tem trava. Trezentas e quarenta e duas estrelas por dia.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Trezentas e quarenta e duas: '342'
+  trezentas e quarenta e duas: '342'
+  trezentas e oitenta e seis: '386'
+  Top cinco: Top 5
+  Dez: '10'
+  Onze: '11'
+  Doze: '12'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Microsoft solta agente de IA sem trava: 342 estrelas por dia e bate o Claude
+    Code'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA de 08/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O FreeHand, da Microsoft, que deixa a IA decidir
+    tudo sozinha, lidera com 342 estrelas por dia desde que foi criado.
+  telegram: 'Em sistemas de agentes de IA, quem bombou foi o FreeHand, da Microsoft:
+    um agente que deixa a IA decidir tudo sozinha, com 342 estrelas por dia. Em segundo,
+    o Box, uma caixa de segurança que prende o agente. E no Top 5 ainda tem um escritório
+    inteiro de agentes para pequeno negócio.'

@@ -1,0 +1,7 @@
+Microsoft solta agente de IA sem trava: 342 estrelas por dia e bate o Claude Code
+
+#1 microsoft/FreeHand — https://github.com/microsoft/FreeHand
+#2 strands-agents/box — https://github.com/strands-agents/box
+#3 agentvivekkumar/dontbemichael — https://github.com/agentvivekkumar/dontbemichael
+#4 nealbridges/VulnHunter — https://github.com/nealbridges/VulnHunter
+#5 Dpro-at/Tel-Agent — https://github.com/Dpro-at/Tel-Agent
