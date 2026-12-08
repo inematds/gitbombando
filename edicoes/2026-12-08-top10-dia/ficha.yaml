@@ -1,0 +1,146 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+2.852 ESTRELAS: IA GIGANTE GRÁTIS'
+  destaque: '+2.852'
+  objeto: um notebook comum rachando ao meio, com um cérebro dourado gigante explodindo
+    de dentro da tela entre faíscas
+  fontes:
+  - nome: github.com/trending
+    trecho: Niko1221/Strata · 2,852 stars today
+  - nome: github.com/trending
+    trecho: lukasz-madon/awesome-remote-job · 1,780 stars today
+abertura:
+  cena: quarto escuro à noite, mesa com um computador comum, só uma luz amarela forte
+    saindo do centro
+partes:
+- etapa: gancho
+  fala: Uma i-á gigante rodando no computador da sua casa, de graça e sem criar conta.
+    Esse projeto ganhou duas mil oitocentas e cinquenta e duas estrelas hoje no GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram onze mil trezentas e trinta
+    e uma estrelas. Vou do décimo ao primeiro.
+  numero: '11.331'
+- etapa: repo
+  repo: jesdga95/basalt
+  desc: Motor que roda inteligência artificial grande nas placas de vídeo mais novas
+    da NVIDIA.
+  destaque: mais novas
+  numero: '523'
+  fala: Em décimo, o Basalt. Um motor que roda i-á grande no seu computador, feito
+    pras placas de vídeo mais novas da NVIDIA. Voltou ao Top dez com quinhentas e
+    vinte e três estrelas.
+- etapa: repo
+  repo: bitcoin/bitcoin
+  desc: O programa oficial que faz a moeda digital Bitcoin funcionar no mundo inteiro.
+  destaque: moeda digital
+  numero: '573'
+  fala: 'Nono lugar, um velho conhecido: o Bitcoin. É o programa oficial que faz a
+    moeda digital funcionar, e ele não sai do Top dez. Ganhou quinhentas e setenta
+    e três estrelas.'
+- etapa: repo
+  repo: Infisical/infisical
+  desc: Cofre que guarda senhas e chaves da empresa, inclusive as usadas pela IA.
+  destaque: Cofre
+  numero: '582'
+  fala: Em oitavo, o Infisical, outro que não sai do Top dez. É um cofre pras senhas
+    e chaves da empresa, até as que a i-á usa. Senha vazada custa caro. Somou quinhentas
+    e oitenta e duas estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: Hacker de IA que ataca sistemas sozinho, para empresas testarem a própria
+    defesa.
+  destaque: ataca sistemas sozinho
+  numero: '684'
+  fala: Número sete, e esse é polêmico, cuidado. O Decepticon é um hacker de i-á que
+    ataca sistemas sozinho, feito pra empresas testarem a própria defesa. Foram seiscentas
+    e oitenta e quatro estrelas.
+- etapa: repo
+  repo: tt-a1i/archify
+  desc: Transforma qualquer ideia, plano ou viagem num desenho interativo pra explorar.
+  destaque: desenho interativo
+  numero: '712'
+  fala: Sexto, o Archify. Você descreve uma ideia, um plano ou até uma viagem, e a
+    i-á transforma tudo num desenho interativo pra explorar e compartilhar. Ganhou
+    setecentas e doze estrelas.
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Faz inteligências artificiais enormes rodarem em Mac e PC comum, sem pagar
+    nada.
+  destaque: Mac e PC comum
+  numero: '1.026'
+  fala: Em quinto, o Magnitude. Ele espalha a i-á pela placa de vídeo, pela memória
+    e pelo disco, e assim modelos enormes rodam no seu Mac ou PC comum. Somou mil
+    e vinte e seis estrelas.
+- etapa: repo
+  repo: RinDig/icm-architect
+  desc: Transforma qualquer tarefa em pastas organizadas que a IA segue sozinha.
+  destaque: pastas organizadas
+  numero: '1.293'
+  fala: Quarto lugar, o ICM Architect, que ontem era o primeiro. Você descreve seu
+    trabalho e ele monta pastas que guiam a i-á passo a passo. Foram mil duzentas
+    e noventa e três estrelas.
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com telas, gráficos e botões, até no WhatsApp.
+  destaque: até no WhatsApp
+  numero: '1.306'
+  fala: E agora o pódio. Em terceiro, o OpenUI, que não sai do Top dez. A i-á para
+    de só escrever e responde com gráficos, tabelas e botões, até no WhatsApp. São
+    mil trezentas e seis estrelas.
+- etapa: repo
+  repo: lukasz-madon/awesome-remote-job
+  desc: Lista gigante de vagas, dicas e empresas pra trabalhar de casa, de qualquer
+    lugar.
+  destaque: trabalhar de casa
+  numero: '1.780'
+  fala: Em segundo, a surpresa do dia. Uma lista de quase doze anos com vagas de trabalho
+    remoto, dicas e empresas que contratam de qualquer lugar. Medo de ficar para trás?
+    Foram mil setecentas e oitenta estrelas.
+- etapa: repo
+  repo: Niko1221/Strata
+  desc: Roda inteligências artificiais grandes em computador comum, com instalação
+    de um clique.
+  destaque: computador comum
+  numero: '2.852'
+  fala: E o número um. Disparado. O Strata, que não sai do Top dez. I-á poderosa no
+    seu computador, instalada com um clique, de graça e sem conta. Hoje foram duas
+    mil oitocentas e cinquenta e duas estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  onze mil trezentas e trinta e uma: '11.331'
+  quinhentas e vinte e três: '523'
+  quinhentas e setenta e três: '573'
+  quinhentas e oitenta e duas: '582'
+  seiscentas e oitenta e quatro: '684'
+  setecentas e doze: '712'
+  mil e vinte e seis: '1.026'
+  mil duzentas e noventa e três: '1.293'
+  mil trezentas e seis: '1.306'
+  mil setecentas e oitenta: '1.780'
+  duas mil oitocentas e cinquenta e duas: '2.852'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  Disparado: '#FACC15'
+  surpresa: '#FACC15'
+  polêmico: '#ff2a1f'
+  hacker: '#ff2a1f'
+  vazada: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'IA gigante grátis no seu computador explode no GitHub: +2.852 estrelas
+    em um dia'
+  contexto: Top 10 do GitHub de 08/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Strata, que roda IA grande em computador
+    comum, lidera com 2.852 estrelas.
+  telegram: O Strata, que roda IA poderosa no seu computador com um clique e de graça,
+    liderou o GitHub hoje com 2.852 estrelas. A surpresa foi uma lista de vagas de
+    trabalho remoto em segundo lugar. E um hacker de IA polêmico, o Decepticon, entrou
+    no Top 10.
