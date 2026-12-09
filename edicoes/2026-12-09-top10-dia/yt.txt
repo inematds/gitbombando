@@ -1,0 +1,12 @@
+Pastas que viram time de IA voltam ao topo do GitHub: +1.709 estrelas em um dia
+
+#1 RinDig/icm-architect — https://github.com/RinDig/icm-architect
+#2 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#3 thesysdev/openui — https://github.com/thesysdev/openui
+#4 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#5 jesdga95/basalt — https://github.com/jesdga95/basalt
+#6 jackwener/OpenCLI — https://github.com/jackwener/OpenCLI
+#7 unslothai/unsloth — https://github.com/unslothai/unsloth
+#8 ChromeDevTools/chrome-devtools-mcp — https://github.com/ChromeDevTools/chrome-devtools-mcp
+#9 andrewyng/openworker — https://github.com/andrewyng/openworker
+#10 rohitg00/ai-engineering-from-scratch — https://github.com/rohitg00/ai-engineering-from-scratch

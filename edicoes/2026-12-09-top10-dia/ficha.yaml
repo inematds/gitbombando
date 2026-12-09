@@ -1,0 +1,143 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+1.709 ESTRELAS: PASTAS VIRAM IA'
+  destaque: '+1.709'
+  objeto: uma pasta amarela de arquivos explodindo, com um cérebro dourado brilhante
+    saindo de dentro entre faíscas
+  fontes:
+  - nome: github.com/trending
+    trecho: RinDig/icm-architect · 1,709 stars today
+  - nome: github.com/trending
+    trecho: magnitudedev/magnitude · 1,409 stars today
+abertura:
+  cena: escritório escuro à noite, mesa com pilhas de pastas, só uma luz amarela forte
+    saindo do centro
+partes:
+- etapa: gancho
+  fala: Simples pastas no seu computador viraram um time de inteligência artificial.
+    Esse projeto ganhou mil setecentas e nove estrelas hoje e voltou ao topo do GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram sete mil quinhentas e quarenta
+    e uma estrelas. Vou do décimo ao primeiro.
+  numero: '7.541'
+- etapa: repo
+  repo: rohitg00/ai-engineering-from-scratch
+  desc: Curso grátis com mais de quinhentas aulas pra aprender a construir IA do zero.
+  destaque: Curso grátis
+  numero: '219'
+  fala: Em décimo, um curso de graça. São mais de quinhentas aulas pra aprender a
+    construir inteligência artificial do zero, até em português. Estreou no Top dez
+    com duzentas e dezenove estrelas.
+- etapa: repo
+  repo: andrewyng/openworker
+  desc: Colega de trabalho de IA no seu computador, criado por Andrew Ng.
+  destaque: Andrew Ng
+  numero: '247'
+  fala: Nono lugar, o OpenWorker, do professor Andrew Ng, um dos nomes mais famosos
+    da i-á. É um colega de trabalho digital que pesquisa, escreve e organiza pra você.
+    Não sai do Top dez. Foram duzentas e quarenta e sete estrelas.
+- etapa: repo
+  repo: ChromeDevTools/chrome-devtools-mcp
+  desc: Ferramenta do Google que deixa a IA controlar e inspecionar o navegador Chrome.
+  destaque: do Google
+  numero: '398'
+  fala: 'Em oitavo, uma big tech: o Google. Esse projeto deixa a i-á mexer no Chrome,
+    testar sites e achar erros sozinha. Ele não sai do Top dez. Somou trezentas e
+    noventa e oito estrelas.'
+- etapa: repo
+  repo: unslothai/unsloth
+  desc: Aplicativo pra rodar e treinar sua própria IA no computador, sem internet.
+  destaque: sua própria IA
+  numero: '465'
+  fala: Número sete, o Unsloth. Um aplicativo pra rodar e até treinar a sua própria
+    i-á em casa, sem mandar nada pra nuvem. Outro que não sai do Top dez, com quatrocentas
+    e sessenta e cinco estrelas.
+- etapa: repo
+  repo: jackwener/OpenCLI
+  desc: 'Deixa a IA usar qualquer site no seu Chrome: clicar, preencher e copiar dados.'
+  destaque: qualquer site
+  numero: '575'
+  fala: 'Sexto, o OpenCLI. Ele deixa a i-á usar sites no seu próprio Chrome: clicar,
+    preencher formulário, copiar dados. Aquela tarefa chata some. Ganhou quinhentas
+    e setenta e cinco estrelas.'
+- etapa: repo
+  repo: jesdga95/basalt
+  desc: Motor que roda inteligência artificial grande nas placas de vídeo mais novas
+    da NVIDIA.
+  destaque: mais novas
+  numero: '618'
+  fala: Em quinto, o Basalt. Um motor que roda i-á grande em casa, feito pras placas
+    de vídeo mais novas da NVIDIA. Não sai do Top dez e somou seiscentas e dezoito
+    estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: Hacker de IA que ataca sistemas sozinho, para empresas testarem a própria
+    defesa.
+  destaque: ataca sistemas sozinho
+  numero: '714'
+  fala: Quarto lugar, e esse é polêmico, cuidado. O Decepticon é um hacker de i-á
+    que ataca sistemas sozinho, feito pra empresas testarem a própria defesa. Foram
+    setecentas e catorze estrelas.
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com telas, gráficos e botões, até no WhatsApp.
+  destaque: até no WhatsApp
+  numero: '1.187'
+  fala: E agora o pódio. Em terceiro, o OpenUI, que não sai do Top dez. A i-á para
+    de só escrever e responde com gráficos, tabelas e botões, até no WhatsApp. São
+    mil cento e oitenta e sete estrelas.
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Faz inteligências artificiais enormes rodarem em Mac e PC comum, sem pagar
+    nada.
+  destaque: Mac e PC comum
+  numero: '1.409'
+  fala: 'Em segundo, o Magnitude. Ele espalha a i-á pela placa de vídeo, pela memória
+    e pelo disco. Resultado: modelos enormes no seu PC comum, de graça. Foram mil
+    quatrocentas e nove estrelas.'
+- etapa: repo
+  repo: RinDig/icm-architect
+  desc: Transforma qualquer tarefa em pastas organizadas que a IA segue sozinha.
+  destaque: pastas organizadas
+  numero: '1.709'
+  fala: E o número um. Voltou ao trono. O ICM Architect, que não sai do Top dez. Você
+    descreve seu trabalho e ele monta pastas que guiam a i-á passo a passo. Hoje foram
+    mil setecentas e nove estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  sete mil quinhentas e quarenta e uma: '7.541'
+  duzentas e dezenove: '219'
+  duzentas e quarenta e sete: '247'
+  trezentas e noventa e oito: '398'
+  quatrocentas e sessenta e cinco: '465'
+  quinhentas e setenta e cinco: '575'
+  seiscentas e dezoito: '618'
+  setecentas e catorze: '714'
+  mil cento e oitenta e sete: '1.187'
+  mil quatrocentas e nove: '1.409'
+  mil setecentas e nove: '1.709'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  trono: '#FACC15'
+  grátis: '#FACC15'
+  polêmico: '#ff2a1f'
+  hacker: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Pastas que viram time de IA voltam ao topo do GitHub: +1.709 estrelas em
+    um dia'
+  contexto: Top 10 do GitHub de 09/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O ICM Architect, que organiza tarefas em pastas
+    que a IA segue sozinha, lidera com 1.709 estrelas.
+  telegram: 'O ICM Architect voltou ao primeiro lugar do GitHub com 1.709 estrelas:
+    ele transforma qualquer tarefa em pastas que a IA segue sozinha. O Magnitude,
+    que roda IA enorme em PC comum, ficou em segundo. E tem Google e Andrew Ng no
+    Top 10.'

@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com 'TOP 10 DO GITHUB' grande e manchete idêntica à ficha; os números fixos das pílulas 🔥 e as estrelas totais dos 10 cartões batem com o top10.json; o avatar está presente e sem deformação; o fecho tem a caixa vermelha de pergunta e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a capa fica igual por 4 s; um zoom ou um pulso no '+1.709' prenderia mais quem rola o feed.",
+  "4.0–14.23 s: não aparece na folha um quadro do panorama com o total de 7.541; mostrar esse número grande reforçaria o gancho estatístico.",
+  "14.23–126.74 s: os gráficos de barras por hora são pequenos e têm rótulos ilegíveis no celular; aumentar as barras ou tirar os rótulos dos eixos.",
+  "85.83 s (#4 Decepticon): a fala alerta que o projeto é polêmico, mas o cartão não tem nenhum selo vermelho de alerta; um selo 'POLÊMICO' usaria a cor já prevista na ficha.",
+  "126.74 s (#1): o #1 tem o mesmo visual dos outros cartões; uma coroa ou um brilho dourado daria mais clímax ao 'voltou ao trono'.",
+  "IMPACTO 7: gancho e ritmo bons; falta variação visual entre os cartões, que são muito parecidos ao longo de 2 minutos."
+ ]
+}
