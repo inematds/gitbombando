@@ -1,0 +1,7 @@
+Robôs de IA que trabalham enquanto você dorme: Orca explode com 17.137 estrelas
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 Niko1221/Strata — https://github.com/Niko1221/Strata
+#3 VoltAgent/awesome-design-md — https://github.com/VoltAgent/awesome-design-md
+#4 thesysdev/openui — https://github.com/thesysdev/openui
+#5 tt-a1i/archify — https://github.com/tt-a1i/archify

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com 'TOP 5 DO GITHUB' e a manchete idêntica ao gancho; posições, estrelas da semana, totais e percentuais dos 5 cartões batem com o top10.json; o avatar aparece em todas as partes; o fecho tem a caixa vermelha de pergunta e a pílula inema.club; não há marcação crua.",
+ "sugestoes": [
+  "25.41–82.52: o gráfico de barras compara o total de antes com o de agora (ex.: 102 mil × 106 mil no archify), e as duas barras ficam quase iguais; mostrar o ganho por dia ou só a parte nova destacaria melhor o crescimento.",
+  "11.14–18.28: o painel do panorama deixa um vazio grande entre a lista e o contador; dá para aumentar a lista ou subir o painel.",
+  "0.05–4.0: a legenda karaokê fica sobre o notebook dourado e perde contraste; uma faixa escura atrás do texto ajudaria.",
+  "39.69: a descrição do OpenUI não explica para que serve no dia a dia ('a IA responde com gráficos…'); um exemplo concreto deixaria o cartão mais forte.",
+  "IMPACTO 7: o gancho com +17.137 e 'robôs que não dormem' é bom, mas os cartões do meio são parecidos e sem imagem do produto em ação; um print ou demo de cada projeto seguraria melhor quem rola o feed."
+ ]
+}
