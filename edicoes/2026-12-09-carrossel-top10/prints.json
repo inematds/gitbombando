@@ -1,0 +1,91 @@
+{
+ "RinDig/icm-architect": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "magnitudedev/magnitude": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "thesysdev/openui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/thesysdev/openui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ],
+  "existente": true
+ },
+ "jesdga95/basalt": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.gif",
+  "tam": [
+   960,
+   600
+  ],
+  "existente": true
+ },
+ "jackwener/OpenCLI": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/jackwener/OpenCLI",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "unslothai/unsloth": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "andrewyng/openworker": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+  "tam": [
+   1400,
+   593
+  ],
+  "existente": true
+ },
+ "rohitg00/ai-engineering-from-scratch": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/rohitg00/ai-engineering-from-scratch",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ }
+}

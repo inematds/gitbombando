@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "09/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+7.541",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "IA RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/4.png",
+   "prints/5.png",
+   "prints/7.png",
+   "prints/9.png",
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/6.png",
+   "prints/8.png",
+   "prints/10.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "RinDig/icm-architect",
+   "repo": "icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "gancho": [
+    "SUAS PASTAS",
+    "VIRAM UM AGENTE?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que transforma um processo ou ideia em pastas organizadas, que a IA segue passo a passo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Pastas no lugar de código",
+     "texto": "Pastas numeradas e arquivos de texto guardam a ordem e o estado do trabalho."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Codex, Cursor, Gemini e outros que leem SKILL.md."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE O FLUXO",
+    "A IA ORGANIZA",
+    "PASTAS PRONTAS"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.709",
+   "stat_rotulo": "hoje",
+   "total": "10.338",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "IA PESADA",
+    "NO PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no que você tem",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao agente que você já usa, como Codex, OpenCode e Hermes."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "IA LOCAL RODANDO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.409",
+   "stat_rotulo": "hoje",
+   "total": "13.853",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "thesysdev/openui",
+   "repo": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Um padrão aberto para a IA responder com gráficos, formulários e tabelas interativas em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Componentes prontos",
+     "texto": "Traz gráficos, formulários, tabelas e telas de chat prontos para usar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Vai até o WhatsApp",
+     "texto": "Mostra as respostas em Slack, Teams, Discord, Telegram e WhatsApp."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.187",
+   "stat_rotulo": "hoje",
+   "total": "21.859",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "UM HACKER DE IA",
+    "PARA TESTAR VOCÊ"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz testes de invasão sozinho para equipes de segurança encontrarem falhas antes dos atacantes.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Testes de invasão",
+     "texto": "Agentes de IA simulam ataques para achar falhas de segurança."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Painel web gratuito",
+     "texto": "Veja ao vivo os agentes usando terminal, navegador e outras ferramentas."
+    }
+   ],
+   "fluxo": [
+    "INSTALA DOCKER",
+    "CONFIGURA IA",
+    "AGENTE ATACA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+714",
+   "stat_rotulo": "hoje",
+   "total": "9.439",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "jesdga95/basalt",
+   "repo": "basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "gancho": [
+    "MODELOS GRANDES",
+    "NA SUA RTX NOVA"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA como Qwen, DeepSeek e Gemma no seu computador, feito para placas NVIDIA da linha Blackwell.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa placa e memória",
+     "texto": "O que não cabe na placa de vídeo vai para a memória do computador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Fala como OpenAI",
+     "texto": "Conversa no mesmo formato da OpenAI e da Anthropic, fácil de conectar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "IA NA SUA GPU"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+618",
+   "stat_rotulo": "hoje",
+   "total": "4.825",
+   "info2": "C++ · desde 10/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "jackwener/OpenCLI",
+   "repo": "OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "gancho": [
+    "QUALQUER SITE",
+    "NA MÃO DA IA"
+   ],
+   "o_que_e": "Uma ferramenta que deixa agentes de IA usarem seu Chrome já logado para navegar, clicar, preencher formulários e tirar dados de sites.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Mais de 170 sites",
+     "texto": "Já vem com atalhos prontos para Reddit, X, HackerNews e muitos outros."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Usa seu login",
+     "texto": "Trabalha no seu Chrome logado, sem exportar senhas ou cookies."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONECTA O CHROME",
+    "IA NAVEGA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "opengraph",
+   "stat": "+575",
+   "stat_rotulo": "hoje",
+   "total": "32.969",
+   "info2": "JavaScript · desde 03/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "unslothai/unsloth",
+   "repo": "unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "gancho": [
+    "RODE E TREINE IA",
+    "NO SEU DESKTOP"
+   ],
+   "o_que_e": "Um aplicativo de computador para rodar e treinar modelos de IA de texto e de imagem, como Qwen, DeepSeek, Gemma e FLUX.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "App para baixar",
+     "texto": "Tem versão para Windows, macOS e Linux, também em Docker."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Treina seu modelo",
+     "texto": "Além de rodar, ajusta modelos de IA com seus próprios dados."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "RODA OU TREINA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+465",
+   "stat_rotulo": "hoje",
+   "total": "82.657",
+   "info2": "Python · desde 11/2023"
+  },
+  {
+   "pos": 8,
+   "nome": "ChromeDevTools/chrome-devtools-mcp",
+   "repo": "chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "gancho": [
+    "A IA DENTRO",
+    "DO SEU CHROME"
+   ],
+   "o_que_e": "Uma ferramenta oficial do Chrome que deixa assistentes de programação controlarem e inspecionarem um navegador aberto.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha erros no site",
+     "texto": "Analisa conexões, tira prints e lê as mensagens de erro do navegador."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Mede a velocidade",
+     "texto": "Grava o carregamento da página e aponta o que deixa tudo lento."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "ABRE O CHROME",
+    "IA INVESTIGA"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+398",
+   "stat_rotulo": "hoje",
+   "total": "62.502",
+   "info2": "TypeScript · desde 09/2025"
+  },
+  {
+   "pos": 9,
+   "nome": "andrewyng/openworker",
+   "repo": "openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "gancho": [
+    "UM COLEGA DE IA",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um aplicativo de computador que pesquisa, escreve, revisa código e faz tarefas nas ferramentas que você já usa.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Você aprova as ações",
+     "texto": "Defina permissões e escolha o que precisa do seu aval antes."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Modelo na nuvem ou local",
+     "texto": "Use sua chave de um modelo de IA ou rode localmente com Ollama."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "PEDE A TAREFA",
+    "TRABALHO FEITO"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+247",
+   "stat_rotulo": "hoje",
+   "total": "22.371",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 10,
+   "nome": "rohitg00/ai-engineering-from-scratch",
+   "repo": "ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "gancho": [
+    "APRENDA IA",
+    "DO ZERO"
+   ],
+   "o_que_e": "Um curso gratuito e aberto de engenharia de IA, com centenas de aulas práticas para construir modelos e agentes do zero.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Tem em português",
+     "texto": "O material pode ser lido em português do Brasil e outras línguas."
+    },
+    {
+     "icone": "bot",
+     "titulo": "IA vira professora",
+     "texto": "Com um comando, seu assistente de programação vira um tutor do curso."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A TRILHA",
+    "FAZ AS AULAS",
+    "CRIA PROJETOS"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "opengraph",
+   "stat": "+219",
+   "stat_rotulo": "hoje",
+   "total": "82.710",
+   "info2": "Python · desde 03/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

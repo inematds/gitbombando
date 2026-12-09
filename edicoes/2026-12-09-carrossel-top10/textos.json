@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "RinDig/icm-architect": {
+   "gancho": [
+    "SUAS PASTAS",
+    "VIRAM UM AGENTE?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que transforma um processo ou ideia em pastas organizadas, que a IA segue passo a passo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Pastas no lugar de código",
+     "texto": "Pastas numeradas e arquivos de texto guardam a ordem e o estado do trabalho."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Codex, Cursor, Gemini e outros que leem SKILL.md."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE O FLUXO",
+    "A IA ORGANIZA",
+    "PASTAS PRONTAS"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "IA PESADA",
+    "NO PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no que você tem",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao agente que você já usa, como Codex, OpenCode e Hermes."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "IA LOCAL RODANDO"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Um padrão aberto para a IA responder com gráficos, formulários e tabelas interativas em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Componentes prontos",
+     "texto": "Traz gráficos, formulários, tabelas e telas de chat prontos para usar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Vai até o WhatsApp",
+     "texto": "Mostra as respostas em Slack, Teams, Discord, Telegram e WhatsApp."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "UM HACKER DE IA",
+    "PARA TESTAR VOCÊ"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz testes de invasão sozinho para equipes de segurança encontrarem falhas antes dos atacantes.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Testes de invasão",
+     "texto": "Agentes de IA simulam ataques para achar falhas de segurança."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Painel web gratuito",
+     "texto": "Veja ao vivo os agentes usando terminal, navegador e outras ferramentas."
+    }
+   ],
+   "fluxo": [
+    "INSTALA DOCKER",
+    "CONFIGURA IA",
+    "AGENTE ATACA"
+   ]
+  },
+  "jesdga95/basalt": {
+   "gancho": [
+    "MODELOS GRANDES",
+    "NA SUA RTX NOVA"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA como Qwen, DeepSeek e Gemma no seu computador, feito para placas NVIDIA da linha Blackwell.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa placa e memória",
+     "texto": "O que não cabe na placa de vídeo vai para a memória do computador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Fala como OpenAI",
+     "texto": "Conversa no mesmo formato da OpenAI e da Anthropic, fácil de conectar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "IA NA SUA GPU"
+   ]
+  },
+  "jackwener/OpenCLI": {
+   "gancho": [
+    "QUALQUER SITE",
+    "NA MÃO DA IA"
+   ],
+   "o_que_e": "Uma ferramenta que deixa agentes de IA usarem seu Chrome já logado para navegar, clicar, preencher formulários e tirar dados de sites.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Mais de 170 sites",
+     "texto": "Já vem com atalhos prontos para Reddit, X, HackerNews e muitos outros."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Usa seu login",
+     "texto": "Trabalha no seu Chrome logado, sem exportar senhas ou cookies."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONECTA O CHROME",
+    "IA NAVEGA"
+   ]
+  },
+  "unslothai/unsloth": {
+   "gancho": [
+    "RODE E TREINE IA",
+    "NO SEU DESKTOP"
+   ],
+   "o_que_e": "Um aplicativo de computador para rodar e treinar modelos de IA de texto e de imagem, como Qwen, DeepSeek, Gemma e FLUX.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "App para baixar",
+     "texto": "Tem versão para Windows, macOS e Linux, também em Docker."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Treina seu modelo",
+     "texto": "Além de rodar, ajusta modelos de IA com seus próprios dados."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "RODA OU TREINA"
+   ]
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "gancho": [
+    "A IA DENTRO",
+    "DO SEU CHROME"
+   ],
+   "o_que_e": "Uma ferramenta oficial do Chrome que deixa assistentes de programação controlarem e inspecionarem um navegador aberto.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha erros no site",
+     "texto": "Analisa conexões, tira prints e lê as mensagens de erro do navegador."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Mede a velocidade",
+     "texto": "Grava o carregamento da página e aponta o que deixa tudo lento."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "ABRE O CHROME",
+    "IA INVESTIGA"
+   ]
+  },
+  "andrewyng/openworker": {
+   "gancho": [
+    "UM COLEGA DE IA",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um aplicativo de computador que pesquisa, escreve, revisa código e faz tarefas nas ferramentas que você já usa.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Você aprova as ações",
+     "texto": "Defina permissões e escolha o que precisa do seu aval antes."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Modelo na nuvem ou local",
+     "texto": "Use sua chave de um modelo de IA ou rode localmente com Ollama."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "PEDE A TAREFA",
+    "TRABALHO FEITO"
+   ]
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+   "gancho": [
+    "APRENDA IA",
+    "DO ZERO"
+   ],
+   "o_que_e": "Um curso gratuito e aberto de engenharia de IA, com centenas de aulas práticas para construir modelos e agentes do zero.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Tem em português",
+     "texto": "O material pode ser lido em português do Brasil e outras línguas."
+    },
+    {
+     "icone": "bot",
+     "titulo": "IA vira professora",
+     "texto": "Com um comando, seu assistente de programação vira um tutor do curso."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A TRILHA",
+    "FAZ AS AULAS",
+    "CRIA PROJETOS"
+   ]
+  }
+ },
+ "legenda_abertura": "Hoje o GitHub foi dominado por projetos para rodar IA no seu próprio computador e por agentes que trabalham por você. Passe o carrossel e veja os 10 que mais cresceram no dia.",
+ "telegram": "Saiu o Top 10 do dia no GitHub: IA rodando em PC comum, agentes que usam o Chrome e até um hacker de IA. Confira o carrossel no @inema.tech. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
