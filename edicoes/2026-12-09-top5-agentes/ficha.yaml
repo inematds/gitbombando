@@ -1,0 +1,97 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+2.195/DIA: BLENDER EM PERIGO'
+  destaque: '+2.195/DIA:'
+  objeto: um cubo 3D dourado explodindo em mil pedaços, com raios de luz amarela escapando
+    pelas rachaduras
+  fontes:
+  - nome: github.com/wrong-nebula/sculta
+    trecho: 14,801 stars · created 2026-12-02 · 2195 stars/day
+abertura:
+  cena: oficina escura de modelagem 3D à noite, impressoras paradas, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Um projeto de uma semana de vida está ganhando duas mil cento e noventa e
+    cinco estrelas por dia. E ele quer substituir o Blender, gigante do três dê, por
+    um programinha quinhentas vezes menor.
+- etapa: panorama
+  fala: No Top cinco de sistemas de agentes de inteligência artificial, os cinco juntos
+    somam duas mil trezentas e setenta e três estrelas por dia desde que nasceram.
+    Vou do quinto ao primeiro.
+  numero: '2.373'
+- etapa: repo
+  repo: Kai-Jungsthoefel/SOMA
+  desc: Programa de desenho 3D onde a IA desenha a peça e você só diz o que quer.
+  destaque: a IA desenha a peça
+  numero: '10'
+  fala: Em quinto, o SOMA. Você descreve a peça que precisa, um suporte, uma caixinha,
+    e a inteligência artificial desenha em três dê pra você imprimir. Sem saber desenho
+    técnico. Dez estrelas por dia.
+- etapa: repo
+  repo: mainplane-ai/mainplane
+  desc: Central para comandar vários robôs de IA nos seus computadores, até pelo celular.
+  destaque: até pelo celular
+  numero: '12'
+  fala: Número quatro, o Mainplane. É uma central pra comandar vários robôs de inteligência
+    artificial nos seus próprios computadores. E você fala com eles pelo celular.
+    Doze estrelas por dia.
+- etapa: repo
+  repo: goodnight000/api-anything
+  desc: Transforma qualquer site numa porta de dados que o seu agente de IA consegue
+    usar.
+  destaque: qualquer site
+  numero: '60'
+  fala: 'E agora o pódio. Bronze pro API Anything. Ele faz o seu agente consultar
+    qualquer site sozinho: preço de voo, nota de livro. E se o site muda, ele se conserta.
+    Sessenta estrelas por dia.'
+- etapa: repo
+  repo: EL4CTEO/blender-skills
+  desc: Ensina os agentes de IA a usar o Blender como profissional, do modelo à animação.
+  destaque: como profissional
+  numero: '96'
+  fala: 'Prata pro Blender Skills. Ele ensina os agentes de inteligência artificial
+    a usar o Blender como um profissional: modelar, pintar, animar personagem. Noventa
+    e seis estrelas por dia.'
+- etapa: repo
+  repo: wrong-nebula/sculta
+  desc: Motor de 3D minúsculo feito para IA, até oitenta vezes mais rápido que o Blender.
+  destaque: oitenta vezes mais rápido
+  numero: '2.195'
+  fala: E o primeiro lugar? Disparado. O Sculta é um motor de três dê feito pra inteligência
+    artificial. Cabe num disquete, roda até oitenta vezes mais rápido que o Blender.
+    Duas mil cento e noventa e cinco estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  duas mil cento e noventa e cinco: '2.195'
+  Duas mil cento e noventa e cinco: '2.195'
+  duas mil trezentas e setenta e três: '2.373'
+  Top cinco: Top 5
+  três dê: 3D
+  quinhentas: '500'
+  oitenta: '80'
+  Dez: '10'
+  Doze: '12'
+  Sessenta: '60'
+  Noventa e seis: '96'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: Projeto de 1 semana ganha 2.195 estrelas por dia e desafia o Blender
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA de 09/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O Sculta, motor 3D minúsculo feito para IA,
+    lidera com 2.195 estrelas por dia desde que foi criado.
+  telegram: 'Em sistemas de agentes de IA, quem bombou foi o Sculta: um motor 3D minúsculo
+    feito para IA, com 2.195 estrelas por dia em uma semana de vida. Em segundo, o
+    Blender Skills, que ensina agentes a usar o Blender. O 3D com IA dominou o Top
+    5.'

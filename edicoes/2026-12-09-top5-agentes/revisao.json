@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa mostra TOP 5 DO GITHUB grande e a manchete exata. Ranking, estrelas totais, pílulas 🔥 e datas de criação batem com o top10.json. O avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club; nada que o público veja como erro.",
+ "sugestoes": [
+  "10.54s/17.08s: no gráfico CRESCENDO POR DIA as barras do 2º ao 5º lugar quase não aparecem perto do sculta; uma escala log ou um rótulo de destaque deixaria a diferença legível.",
+  "23.61s/30.15s: o ícone genérico de cubo do SOMA chama menos atenção que as fotos dos outros cartões; uma imagem da peça 3D gerada reforçaria a promessa.",
+  "69.38s/75.92s: o cartão do #1 poderia destacar 'cabe num disquete' ou '1 semana de vida', o gancho mais forte do roteiro, em vez de só '80 vezes mais rápido'.",
+  "82.46s: a pílula inema.club só entra depois da caixa vermelha; mostrá-la junto desde o início do fecho garante que quem sai cedo veja o link.",
+  "IMPACTO 7: o gancho '+2.195/DIA: BLENDER EM PERIGO' prende, mas o miolo (#5 e #4, com 10 e 12 estrelas/dia) é morno; um teaser do #1 no meio seguraria mais gente até o fim."
+ ]
+}
