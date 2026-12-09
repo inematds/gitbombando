@@ -516,7 +516,7 @@ def telegram(p, f, d, url):
         linhas += ["", f"▶️ No YouTube: {url}"]
     linhas += ["", "Qual desses você vai testar primeiro? 👇"]
     md = p / "telegram.md"; md.write_text("\n".join(linhas) + "\n")
-    cmd = [str(tg / "venv/bin/python"), "postar_topico.py", "--grupo", "INEMA.TOOLS", "--texto", str(md), "--enviar"]
+    cmd = [str(tg / "venv/bin/python"), "postar_topico.py", "--grupo", "INEMA.TOOLS", "--texto", str(md), "--sem-vip", "--enviar"]  # tops não vão ao INEMA.VIP 306 (Nei 09/12)
     if arq_top.exists():
         cmd += ["--topico", arq_top.read_text().strip(), "--titulo", f"{nome(d)} · {data_br}"]
     else:
