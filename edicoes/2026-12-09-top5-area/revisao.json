@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB grande e a manchete '+117 ESTRELAS POR DIA' certa; o ranking, as estrelas totais e as pílulas 🔥 (+43, +51, +72, +91, +117) batem com o top10.json; o avatar está presente e sem deformação; o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "31.88s: a transição entre Papermorph e lumreels sobrepõe nomes e descrições por um instante. Um corte mais seco ou um fade mais curto deixaria a troca mais limpa.",
+  "0.05–4.0s: a legenda karaokê fica em cima das chamas da claquete e as palavras ainda não faladas somem no fundo. Uma faixa escura atrás da legenda ajudaria a leitura.",
+  "24.91–80.66s: o contador do painel de baixo começa em 0 e fica bem abaixo da pílula durante boa parte da fala. Começar mais perto do valor, ou subir mais rápido, evita parecer número errado.",
+  "73.69s: o cartão do #1 poderia destacar '4 dias de vida' ou 'uso comercial proibido', que é o diferencial dito na fala e na capa.",
+  "4.0s: o gancho promete a 'IA que edita como profissional', mas a capa só mostra o número. Uma chamada como 'IA QUE EDITA SEUS VÍDEOS' junto do +117 prenderia mais quem rola o feed.",
+  "IMPACTO 7: o ritmo e os dados estão bons. Faltou mostrar um exemplo visual do resultado (vídeo gerado ou editado) para segurar o desconhecido até o fim."
+ ]
+}

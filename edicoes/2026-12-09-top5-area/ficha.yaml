@@ -1,0 +1,96 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: +117 ESTRELAS POR DIA
+  destaque: '+117'
+  objeto: uma claquete de cinema dourada pegando fogo, com faíscas e raios de luz
+    amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: sakuraoxo-clio/weiyu-vibevideo-skills · 117 estrelas por dia desde a criação
+      · criado em 05/12/2026
+abertura:
+  cena: ilha de edição de vídeo escura à noite, monitores apagados, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Um projeto feito na China, com só quatro dias de vida, promete que a inteligência
+    artificial edita seus vídeos como um profissional. E ele já está no topo do GitHub.
+- etapa: panorama
+  fala: No Top cinco de vídeo e imagem com inteligência artificial, os cinco projetos
+    somam trezentas e setenta e quatro estrelas por dia desde que nasceram. Vou do
+    quinto ao primeiro.
+  numero: '374'
+- etapa: repo
+  repo: DozenTwelve/Papermorph
+  desc: Transforma livros em aulas animadas e narradas, e histórias em filmes de papel.
+  destaque: aulas animadas
+  numero: '43'
+  fala: Em quinto, Papermorph. Ele pega um livro e transforma numa aula animada, com
+    narração e exercícios, ou até num filminho com bonecos de papel. Ótimo pra quem
+    estuda ou tem filho pequeno. Quarenta e três estrelas por dia.
+- etapa: repo
+  repo: lumtekvn/lumreels
+  desc: Você escreve um texto e ganha um vídeo vertical com música e voz, em 100+
+    estilos.
+  destaque: 100+ estilos
+  numero: '51'
+  fala: Número quatro, LumReels. Você escreve um texto e ele devolve um vídeo vertical
+    pronto pro celular, com música e narração, em mais de cem estilos diferentes.
+    Sem filmar nada. Cinquenta e uma estrelas por dia.
+- etapa: repo
+  repo: JamesDimachkie/make-the-film
+  desc: Com uma frase, a IA cria um curta do zero, com imagem e som sincronizados.
+  destaque: uma frase
+  numero: '72'
+  fala: E agora o pódio. Bronze pro make the film. Você dá uma única frase, e a inteligência
+    artificial cria um curta-metragem do zero, com imagem e som batendo juntinho.
+    Setenta e duas estrelas por dia.
+- etapa: repo
+  repo: haziqahmedqasmi/PeakCut
+  desc: Acha os melhores momentos de vídeos longos e lives e corta em clipes com legenda.
+  destaque: melhores momentos
+  numero: '91'
+  fala: Prata pro PeakCut. Você cola o link de um vídeo longo ou de uma live, e ele
+    acha os melhores momentos e corta em vídeos curtos com legenda. A versão do GitHub
+    é de graça. Noventa e uma estrelas por dia.
+- etapa: repo
+  repo: sakuraoxo-clio/weiyu-vibevideo-skills
+  desc: Kit chinês que faz a IA editar, legendar e criar a capa dos seus vídeos.
+  destaque: editar, legendar
+  numero: '117'
+  fala: E o primeiro lugar é o weiyu vibevideo skills, feito na China. A inteligência
+    artificial corta, legenda e faz até a capa dos seus vídeos. Uso pessoal grátis,
+    uso comercial proibido. Cento e dezessete estrelas por dia. Em quatro dias.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  quatro dias: 4 dias
+  Top cinco: Top 5
+  trezentas e setenta e quatro: '374'
+  Quarenta e três: '43'
+  cem estilos: 100 estilos
+  Cinquenta e uma: '51'
+  Setenta e duas: '72'
+  Noventa e uma: '91'
+  Cento e dezessete: '117'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '117 estrelas por dia em 4 dias: a IA que edita seus vídeos | Top 5 vídeo
+    e imagem'
+  contexto: O Top 5 de vídeo e imagem com IA do GitHub em 09/12/2026, do quinto ao
+    primeiro, explicado sem jargão. O líder é um kit chinês que faz a IA editar, legendar
+    e criar capas de vídeos, com 117 estrelas por dia desde a criação.
+  telegram: 'Vídeo e imagem com IA no GitHub: um kit chinês de só 4 dias lidera com
+    117 estrelas por dia, fazendo a IA editar, legendar e criar capas de vídeos. Logo
+    atrás, o PeakCut corta vídeos longos e lives em clipes curtos com legenda, e o
+    make-the-film cria curtas do zero com uma frase.'
