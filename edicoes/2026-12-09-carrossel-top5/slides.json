@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "09/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+42.417",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "ROBÔS DE IA TRABALHANDO POR VOCÊ",
+  "destaque": "ROBÔS",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/5.png",
+   "prints/3.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "VÁRIOS ROBÔS DE IA",
+    "NA SUA ASSINATURA?"
+   ],
+   "o_que_e": "Um programa de código aberto que põe vários robôs de IA para trabalhar por você, usando sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça para corrigir um erro no Slack e receba a correção já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os robôs continuam trabalhando mesmo com o seu notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+17.137",
+   "stat_rotulo": "na semana",
+   "total": "168.190",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA PESADA NO SEU",
+    "PRÓPRIO COMPUTADOR"
+   ],
+   "o_que_e": "Um programa gratuito que roda modelos de IA grandes no seu computador, para conversar, programar e trabalhar com imagens sem internet.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala com um clique",
+     "texto": "Funciona no Windows, Linux e Mac, e não precisa criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Começa numa placa de vídeo de 6 GB ou num Mac com 16 GB de memória."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "USA OFFLINE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+8.036",
+   "stat_rotulo": "na semana",
+   "total": "58.348",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "VoltAgent/awesome-design-md",
+   "repo": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "gancho": [
+    "UM SITE COM A CARA",
+    "DE GRANDES MARCAS?"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos, para a IA criar páginas com o mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Cada arquivo traz cores, padrões e regras tirados de sites reais."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Sem ferramenta extra",
+     "texto": "É só um arquivo de texto: não precisa de Figma nem de configuração."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "VISUAL PRONTO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+7.273",
+   "stat_rotulo": "na semana",
+   "total": "137.868",
+   "info2": "desde 03/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "thesysdev/openui",
+   "repo": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma ferramenta de código aberto que faz a IA responder com telas de verdade, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vai para o chat",
+     "texto": "Mostra as respostas como mensagens interativas no WhatsApp e no Slack."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos",
+     "texto": "Sua linguagem usa até 67% menos texto do modelo de IA que o JSON."
+    }
+   ],
+   "fluxo": [
+    "DEFINE PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+5.688",
+   "stat_rotulo": "na semana",
+   "total": "21.885",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 5,
+   "nome": "tt-a1i/archify",
+   "repo": "archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "gancho": [
+    "UMA IDEIA VIRA",
+    "UM DIAGRAMA?"
+   ],
+   "o_que_e": "Uma habilidade extra para o Claude Code, Codex e Cursor que transforma ideias, planos ou projetos em diagramas interativos.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Dez tipos de diagrama",
+     "texto": "Mapeia de roteiro de viagem até um sistema inteiro, em página interativa."
+    },
+    {
+     "icone": "video",
+     "titulo": "Exporta em vídeo",
+     "texto": "Gera explicações passo a passo e exporta em vídeo de 1080p."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A IDEIA",
+    "DIAGRAMA PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+4.283",
+   "stat_rotulo": "na semana",
+   "total": "106.554",
+   "info2": "JavaScript · desde 04/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "ROBÔS DE IA TRABALHANDO POR VOCÊ",
+  "destaque": "ROBÔS"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "VÁRIOS ROBÔS DE IA",
+    "NA SUA ASSINATURA?"
+   ],
+   "o_que_e": "Um programa de código aberto que põe vários robôs de IA para trabalhar por você, usando sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça para corrigir um erro no Slack e receba a correção já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os robôs continuam trabalhando mesmo com o seu notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA PESADA NO SEU",
+    "PRÓPRIO COMPUTADOR"
+   ],
+   "o_que_e": "Um programa gratuito que roda modelos de IA grandes no seu computador, para conversar, programar e trabalhar com imagens sem internet.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala com um clique",
+     "texto": "Funciona no Windows, Linux e Mac, e não precisa criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Começa numa placa de vídeo de 6 GB ou num Mac com 16 GB de memória."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "USA OFFLINE"
+   ]
+  },
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "UM SITE COM A CARA",
+    "DE GRANDES MARCAS?"
+   ],
+   "o_que_e": "Uma coleção de arquivos de texto que descrevem o visual de sites conhecidos, para a IA criar páginas com o mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Cada arquivo traz cores, padrões e regras tirados de sites reais."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Sem ferramenta extra",
+     "texto": "É só um arquivo de texto: não precisa de Figma nem de configuração."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "VISUAL PRONTO"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Uma ferramenta de código aberto que faz a IA responder com telas de verdade, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vai para o chat",
+     "texto": "Mostra as respostas como mensagens interativas no WhatsApp e no Slack."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Gasta menos",
+     "texto": "Sua linguagem usa até 67% menos texto do modelo de IA que o JSON."
+    }
+   ],
+   "fluxo": [
+    "DEFINE PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ]
+  },
+  "tt-a1i/archify": {
+   "gancho": [
+    "UMA IDEIA VIRA",
+    "UM DIAGRAMA?"
+   ],
+   "o_que_e": "Uma habilidade extra para o Claude Code, Codex e Cursor que transforma ideias, planos ou projetos em diagramas interativos.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Dez tipos de diagrama",
+     "texto": "Mapeia de roteiro de viagem até um sistema inteiro, em página interativa."
+    },
+    {
+     "icone": "video",
+     "titulo": "Exporta em vídeo",
+     "texto": "Gera explicações passo a passo e exporta em vídeo de 1080p."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A IDEIA",
+    "DIAGRAMA PRONTO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub nesta semana colocam robôs de IA para trabalhar por você, rodam IA no seu computador e transformam ideias em telas e diagramas. Passe o carrossel para ver cada um. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: robôs de IA em equipe, IA pesada no seu computador e páginas com o visual de grandes marcas. Veja o carrossel no @inema.tds. No inema.club está tudo, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
