@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · IA PARA VÍDEO E IMAGEM",
+ "conta": "@inema.tech",
+ "data_br": "09/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "IA PARA VÍDEO E IMAGEM",
+  "numero": "+374",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "A IA AGORA EDITA SEUS VÍDEOS",
+  "destaque": "EDITA",
+  "fundo": [
+   "prints/1.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/2.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "repo": "weiyu-vibevideo-skills",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "gancho": [
+    "MANDE O VÍDEO.",
+    "A IA EDITA TUDO."
+   ],
+   "o_que_e": "Um conjunto de instruções para o Claude Code ou o Codex editar vídeos falados: corte, título, capa, legenda e formato vertical.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Dois estilos verticais",
+     "texto": "Palavras grandes atrás de você ou uma janela redonda com mapa de relações."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Grátis para uso pessoal",
+     "texto": "Código aberto, mas o uso comercial é proibido pela licença do projeto."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O VÍDEO",
+    "A IA EDITA",
+    "VÍDEO VERTICAL"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+117",
+   "stat_rotulo": "por dia",
+   "total": "443",
+   "info2": "TypeScript · criado há 4 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "haziqahmedqasmi/PeakCut",
+   "repo": "PeakCut",
+   "url": "https://github.com/haziqahmedqasmi/PeakCut",
+   "gancho": [
+    "UM VÍDEO LONGO.",
+    "VÁRIOS CORTES."
+   ],
+   "o_que_e": "Um programa que transforma vídeos longos e lives em cortes verticais com legenda, prontos para Shorts, Reels e TikTok.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Cola o link e pronto",
+     "texto": "Aceita links do YouTube, Twitch e Kick, ou um arquivo do seu computador."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu computador",
+     "texto": "Grátis e aberto, usando a sua própria chave de um serviço de IA."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA ESCOLHE",
+    "CORTES PRONTOS"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+91",
+   "stat_rotulo": "por dia",
+   "total": "2.285",
+   "info2": "Python · criado há 25 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "JamesDimachkie/make-the-film",
+   "repo": "make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "gancho": [
+    "UMA FRASE.",
+    "UM CURTA PRONTO."
+   ],
+   "o_que_e": "Uma instrução para assistentes de programação como o Claude Code criarem curtas animados com imagem e som sincronizados do zero.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Sem modelos prontos",
+     "texto": "A IA escreve o próprio desenho das cenas, sem gerador de vídeo nem Blender."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Vários assistentes",
+     "texto": "Funciona com Claude Code, Codex, Cursor, Gemini e GitHub Copilot."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A IDEIA",
+    "A IA PROGRAMA",
+    "FILME COM SOM"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+72",
+   "stat_rotulo": "por dia",
+   "total": "739",
+   "info2": "criado há 10 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "lumtekvn/lumreels",
+   "repo": "lumreels",
+   "url": "https://github.com/lumtekvn/lumreels",
+   "gancho": [
+    "ESCREVA O TEXTO.",
+    "GANHE UM REELS."
+   ],
+   "o_que_e": "Uma ferramenta que transforma um texto em vídeo vertical, em mais de 100 estilos visuais, com música e narração em inglês.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 100 estilos",
+     "texto": "Pixel art, 3D simples, recorte de papel e novos estilos toda semana."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Som já incluído",
+     "texto": "Música, efeitos sonoros e narração por voz gerada no seu computador."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE O TEXTO",
+    "ESCOLHE ESTILO",
+    "VÍDEO EM MP4"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+51",
+   "stat_rotulo": "por dia",
+   "total": "606",
+   "info2": "JavaScript · criado há 12 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "DozenTwelve/Papermorph",
+   "repo": "Papermorph",
+   "url": "https://github.com/DozenTwelve/Papermorph",
+   "gancho": [
+    "UM LIVRO VIRA",
+    "FILME NARRADO?"
+   ],
+   "o_que_e": "Uma instrução para IA que transforma livros e apostilas em aulas narradas, filmes curtos e páginas interativas na internet.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Só uma página web",
+     "texto": "Sem servidor, sem banco de dados e sem conta: hospeda em qualquer lugar."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Aula a partir de PDF",
+     "texto": "Fórmulas e diagramas mudam passo a passo junto com a narração."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O LIVRO",
+    "A IA ANIMA",
+    "AULA NARRADA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+43",
+   "stat_rotulo": "por dia",
+   "total": "2.876",
+   "info2": "JavaScript · criado há 67 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
