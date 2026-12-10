@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e a manchete exata; posições, estrelas da semana, totais e datas batem com o top10.json; avatar presente e sem marcação crua; o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "q09 (46.59): durante a transição para o #3, a descrição aparece duplicada e fantasma sob o nome 'awesome-design-md'; vale fazer o texto entrar já limpo.",
+  "q04 (11.1): o painel 'SOMADOS' aparece com o contador ainda em 25; segurar o quadro até o 44.688 aparecer reforçaria o número da soma.",
+  "q15–q17 (89–103 s): o fecho parado por quase 15 s pode perder o público; encurtar ou dar movimento ao cartão ajudaria a retenção.",
+  "q09 (46.59): o nome 'awesome-design-md' quebra em duas linhas ('awesome-design-' / 'md'); usar 'Awesome Design MD', como na fala, leria melhor.",
+  "Impacto: o gancho com +17.969 e a imagem dos robôs prende; um choque visual mais forte no #1 (comparação 'o dobro do 2º' na tela) poderia subir a nota."
+ ]
+}
