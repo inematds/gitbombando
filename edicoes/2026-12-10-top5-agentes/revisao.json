@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Todos os quadros conferem com o top10.json: capa TOP 5 com a manchete exata, posições e pílulas 🔥 corretas (+10, +11, +59, +98, +2.156), contadores animados chegando ao valor, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "10.8–17.6s: o ranking 'Crescendo por dia' usa letra pequena e deixa uma faixa escura grande entre a lista e o painel de baixo; aumentar a lista ou subir o painel deixaria o quadro mais legível.",
+  "10.8–17.6s: como o sculta domina a escala, as barras do #2 ao #5 ficam quase invisíveis; uma escala logarítmica ou rótulos maiores dariam mais leitura.",
+  "72.0–78.8s: o cartão do #1 poderia trazer também o '530 vezes menor' e os '8 dias de vida', que são o dado mais chocante do gancho.",
+  "92.4–99.2s: o cartão de comentário cobre metade do banner INEMA.CLUB; vale reposicionar para a marca aparecer inteira no fecho."
+ ]
+}

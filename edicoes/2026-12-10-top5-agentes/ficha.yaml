@@ -1,0 +1,100 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: 'BLENDER AMEAÇADO: +2.156 POR DIA'
+  destaque: '+2.156'
+  objeto: um cubo 3D dourado rachando ao meio, com faíscas e luz amarela escapando
+    pelas fendas
+  fontes:
+  - nome: github.com/wrong-nebula/sculta
+    trecho: 16,693 stars · created 2026-12-02 · 2156 stars/day
+abertura:
+  cena: ateliê escuro de modelagem 3D de madrugada, telas apagadas, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Oito dias de vida. E esse projeto já ganha duas mil cento e cinquenta e seis
+    estrelas por dia, tentando aposentar o Blender, o gigante do três dê.
+- etapa: panorama
+  fala: No Top cinco de sistemas de agentes de inteligência artificial, a soma chega
+    a duas mil trezentas e trinta e quatro estrelas por dia desde a criação. Contando
+    do quinto ao primeiro.
+  numero: '2.334'
+- etapa: repo
+  repo: Kai-Jungsthoefel/SOMA
+  desc: Você descreve a peça, até com foto de um rabisco, e a IA desenha em 3D para
+    imprimir.
+  destaque: a IA desenha em 3D
+  numero: '10'
+  fala: Abrindo a contagem, em quinto, o SOMA. Você conta que peça quer, um suporte,
+    uma caixa, até por foto de um rabisco, e a inteligência artificial desenha em
+    três dê, pronta pra imprimir. Dez estrelas por dia.
+- etapa: repo
+  repo: mainplane-ai/mainplane
+  desc: Junta vários robôs de IA trabalhando nos seus computadores, comandados pelo
+    celular.
+  destaque: pelo celular
+  numero: '11'
+  fala: Na quarta posição, o Mainplane. Ele põe vários robôs de inteligência artificial
+    trabalhando nos seus próprios computadores, com a sua assinatura. E você manda
+    neles pelo celular. Onze estrelas por dia.
+- etapa: repo
+  repo: goodnight000/api-anything
+  desc: Deixa o seu agente de IA ler qualquer site sozinho e se conserta quando o
+    site muda.
+  destaque: se conserta
+  numero: '59'
+  fala: Agora o pódio. Em terceiro, o API Anything. Ele deixa o seu agente ler qualquer
+    site sozinho, cento e vinte e um já vêm prontos. Se o site muda, ele se conserta.
+    Cinquenta e nove estrelas por dia.
+- etapa: repo
+  repo: EL4CTEO/blender-skills
+  desc: '28 habilidades que ensinam a IA a usar o Blender: modelar, texturizar e animar.'
+  destaque: ensinam a IA
+  numero: '98'
+  fala: 'Em segundo, o Blender Skills. São vinte e oito habilidades que ensinam a
+    inteligência artificial a usar o Blender: modelar, pintar textura, animar personagem
+    de jogo. Noventa e oito estrelas por dia.'
+- etapa: repo
+  repo: wrong-nebula/sculta
+  desc: Motor 3D minúsculo feito para IA, até 89 vezes mais rápido que o Blender.
+  destaque: 89 vezes mais rápido
+  numero: '2.156'
+  fala: E o número um? Não tem pra ninguém. O Sculta, motor de três dê feito pra inteligência
+    artificial. Até oitenta e nove vezes mais rápido que o Blender, e quinhentas e
+    trinta vezes menor. Duas mil cento e cinquenta e seis estrelas por dia.
+- etapa: comentario
+  fala: E aí, qual desses você testaria primeiro? Escreve aqui embaixo. Tá tudo no
+    inema ponto club, e lá você aprende a integrar esses projetos no seu trabalho,
+    não só copiar, direto na internet.
+trocas:
+  Oito: '8'
+  duas mil cento e cinquenta e seis: '2.156'
+  Duas mil cento e cinquenta e seis: '2.156'
+  duas mil trezentas e trinta e quatro: '2.334'
+  Top cinco: Top 5
+  três dê: 3D
+  Dez: '10'
+  Onze: '11'
+  cento e vinte e um: '121'
+  Cinquenta e nove: '59'
+  vinte e oito: '28'
+  Noventa e oito: '98'
+  oitenta e nove: '89'
+  quinhentas e trinta: '530'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: '8 dias de vida e 2.156 estrelas por dia: o projeto que ameaça o Blender'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA de 10/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O Sculta, motor 3D minúsculo feito para IA,
+    lidera com 2.156 estrelas por dia desde que foi criado.
+  telegram: 'O 3D com IA segue dominando: o Sculta, com só 8 dias de vida, ganha 2.156
+    estrelas por dia e promete ser até 89 vezes mais rápido que o Blender. Em segundo,
+    o Blender Skills ensina agentes de IA a usar o Blender como profissional.'
