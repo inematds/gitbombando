@@ -1,0 +1,12 @@
+IA gigante no PC comum, de graça: Magnitude lidera o GitHub com +1.598 estrelas
+
+#1 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#2 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#3 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#4 PurpleDoubleD/locally-uncensored — https://github.com/PurpleDoubleD/locally-uncensored
+#5 ruvnet/ruflo — https://github.com/ruvnet/ruflo
+#6 unslothai/unsloth — https://github.com/unslothai/unsloth
+#7 langbot-app/LangBot — https://github.com/langbot-app/LangBot
+#8 ethanplusai/sellbird — https://github.com/ethanplusai/sellbird
+#9 XiaomingX/ai-money-maker-handbook — https://github.com/XiaomingX/ai-money-maker-handbook
+#10 elastic/elasticsearch — https://github.com/elastic/elasticsearch
