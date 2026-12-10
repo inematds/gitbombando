@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz TOP 5 DO GITHUB e a manchete igual à ficha; posições, estrelas totais, ganho por dia e datas de criação batem com o top10.json; o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "16.83s: na transição do panorama para o #5, o título 'CRESCENDO POR DIA' e as barras aparecem fantasmas atrás do cartão; um corte mais limpo evitaria a sobreposição.",
+  "10.41s: o gráfico ocupa só o topo do painel e deixa um grande vazio escuro embaixo; barras e nomes maiores ficariam mais legíveis no celular.",
+  "80.97s: o cartão do inema.club tem textos miúdos e ilegíveis em 9:16; vale um respiro com só o logo e uma frase.",
+  "29.66s/42.49s: ARTEX e Infinite Gen 5 são polêmicos na fala, mas o cartão não tem selo vermelho de alerta (cor polemico); um selo 'POLÊMICO' reforçaria o aviso visualmente."
+ ]
+}

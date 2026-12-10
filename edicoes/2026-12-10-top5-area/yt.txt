@@ -1,0 +1,7 @@
+58 estrelas por dia: a IA que blinda seus dados contra o quântico | Top 5 segurança
+
+#1 DrCintas/quantum-safe — https://github.com/DrCintas/quantum-safe
+#2 open-web-security/open-suite — https://github.com/open-web-security/open-suite
+#3 Minglink/dsh-infinite-gen-5 — https://github.com/Minglink/dsh-infinite-gen-5
+#4 failsafe-security/artex — https://github.com/failsafe-security/artex
+#5 CybeDefend/cybedefend — https://github.com/CybeDefend/cybedefend

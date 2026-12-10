@@ -1,0 +1,94 @@
+modo: area
+gancho:
+  tipo: perda
+  manchete: COMPUTADOR QUÂNTICO VAI QUEBRAR SENHAS
+  destaque: QUÂNTICO
+  objeto: um cadeado dourado gigante rachando ao meio, com raios de luz amarela escapando
+    pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: DrCintas/quantum-safe · 58 estrelas por dia desde a criação · criado em
+      05/12/2026
+abertura:
+  cena: sala escura de servidores à noite, cabos e luzes apagadas, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Os computadores quânticos vão quebrar a proteção que guarda seus dados hoje.
+    E um projeto de só cinco dias de vida já está correndo pra consertar isso.
+- etapa: panorama
+  fala: No Top cinco de segurança digital, os cinco projetos somam duzentas e vinte
+    estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '220'
+- etapa: repo
+  repo: CybeDefend/cybedefend
+  desc: Faz uma auditoria completa de segurança no seu programa com um único comando.
+  destaque: um único comando
+  numero: '32'
+  fala: Em quinto, CybeDefend. Com um único comando, a inteligência artificial vasculha
+    seu programa atrás de falhas e prova cada uma. É a alternativa gratuita a uma
+    ferramenta paga famosa. Trinta e duas estrelas por dia.
+- etapa: repo
+  repo: failsafe-security/artex
+  desc: Um hacker de IA que testa sozinho as defesas de um site e prova as falhas.
+  destaque: testa sozinho
+  numero: '40'
+  fala: Número quatro, ARTEX. É um time de robôs hackers que ataca um sistema pra
+    achar as brechas antes dos bandidos. Isso é polêmico, cuidado, só use no que é
+    seu. Quarenta estrelas por dia.
+- etapa: repo
+  repo: Minglink/dsh-infinite-gen-5
+  desc: Bancada chinesa em que a IA desmonta programas por dentro para achar segredos.
+  destaque: desmonta programas
+  numero: '42'
+  fala: E agora o pódio. Bronze pro Infinite Gen cinco, feito na China. A inteligência
+    artificial desmonta um programa por dentro, peça por peça. Polêmico, cuidado com
+    o uso. Quarenta e duas estrelas por dia.
+- etapa: repo
+  repo: open-web-security/open-suite
+  desc: Kit grátis para testar a segurança de sites, sem pagar licença cara.
+  destaque: grátis
+  numero: '48'
+  fala: Prata pro Open Suite. Ele faz de graça o que ferramentas caras cobram pra
+    testar a segurança de sites. Funciona no Windows, no Mac e no Linux. Quarenta
+    e oito estrelas por dia.
+- etapa: repo
+  repo: DrCintas/quantum-safe
+  desc: A IA blinda seu programa contra os computadores quânticos, sem quebrar nada.
+  destaque: computadores quânticos
+  numero: '58'
+  fala: E o primeiro lugar é o quantum safe. Você pede, e a inteligência artificial
+    troca a proteção do seu programa por uma que aguenta computador quântico, sem
+    quebrar nada. Cinquenta e oito estrelas por dia. Em cinco dias.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  cinco dias: 5 dias
+  Top cinco: Top 5
+  duzentas e vinte: '220'
+  Trinta e duas: '32'
+  Quarenta e duas: '42'
+  Quarenta e oito: '48'
+  Quarenta: '40'
+  Cinquenta e oito: '58'
+  Infinite Gen cinco: Infinite Gen 5
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '58 estrelas por dia: a IA que blinda seus dados contra o quântico | Top
+    5 segurança'
+  contexto: O Top 5 de segurança digital do GitHub em 10/12/2026, do quinto ao primeiro,
+    explicado sem jargão. O líder, com 5 dias de vida, faz a IA proteger programas
+    contra computadores quânticos, com 58 estrelas por dia desde a criação.
+  telegram: 'Segurança digital no GitHub: um projeto de só 5 dias lidera com 58 estrelas
+    por dia, usando IA pra proteger programas contra computadores quânticos. Logo
+    atrás, o Open Suite testa a segurança de sites de graça, e um kit chinês desmonta
+    programas por dentro.'
