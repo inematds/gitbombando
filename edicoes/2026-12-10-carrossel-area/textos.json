@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA QUE ATACA PARA PROTEGER",
+  "destaque": "PROTEGER"
+ },
+ "repos": {
+  "DrCintas/quantum-safe": {
+   "gancho": [
+    "SEU CÓDIGO PRONTO",
+    "PARA O QUÂNTICO?"
+   ],
+   "o_que_e": "Uma habilidade para o Claude Code que troca a criptografia antiga do seu projeto por uma resistente a computadores quânticos, sem quebrar nada.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha a cifra fraca",
+     "texto": "Um scanner lista RSA, chaves antigas e senhas no código, sem expor segredos."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Testa cada mudança",
+     "texto": "Roda testes após cada troca e confere conexões seguras ao vivo."
+    }
+   ],
+   "fluxo": [
+    "PEDE À IA",
+    "ELA MIGRA",
+    "RELATÓRIO PRONTO"
+   ]
+  },
+  "open-web-security/open-suite": {
+   "gancho": [
+    "TESTE SEU SITE",
+    "SEM PAGAR NADA"
+   ],
+   "o_que_e": "Uma suíte grátis e de código aberto para testar a segurança de sites, que intercepta o tráfego e procura falhas com o motor do ZAP.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Grátis e aberto",
+     "texto": "Todas as funções liberadas, sem licença paga travando o principal."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "Funciona em Linux, macOS e Windows, com painel de falhas por gravidade."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E ABRE",
+    "ESCANEIA O SITE",
+    "VÊ AS FALHAS"
+   ]
+  },
+  "Minglink/dsh-infinite-gen-5": {
+   "gancho": [
+    "A IA DESMONTA",
+    "QUALQUER PROGRAMA"
+   ],
+   "o_que_e": "Uma bancada de engenharia reversa com IA que analisa e desmonta programas prontos, ligada ao Claude Code, Codex e outros assistentes.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Várias ferramentas",
+     "texto": "Junta Ghidra, x64dbg e Unicorn num fluxo automático de análise."
+    },
+    {
+     "icone": "download",
+     "titulo": "Baixa e usa",
+     "texto": "Pacote para Windows pronto para uso, sem precisar do IDA pago."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ABRE O ARQUIVO",
+    "IA ANALISA"
+   ]
+  },
+  "failsafe-security/artex": {
+   "gancho": [
+    "UM HACKER DE IA",
+    "QUE PROVA A FALHA"
+   ],
+   "o_que_e": "Um time de agentes de IA que faz testes de invasão sozinho, explora o alvo com ferramentas reais e só aponta falhas com prova.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Divide o objetivo entre especialistas que trabalham ao mesmo tempo."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no Docker",
+     "texto": "Sobe com um comando na sua máquina, com painel todo em inglês."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O ALVO",
+    "AGENTES ATACAM",
+    "PROVAS PRONTAS"
+   ]
+  },
+  "CybeDefend/cybedefend": {
+   "gancho": [
+    "AUDITORIA COMPLETA",
+    "NUM COMANDO SÓ"
+   ],
+   "o_que_e": "Uma plataforma aberta de segurança de código que audita seu projeto pelo assistente de IA e prova cada falha com um teste real.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Resposta direta",
+     "texto": "Diz se pode publicar ou o que bloqueia, com a correção de cada falha."
+    },
+    {
+     "icone": "code",
+     "titulo": "Liga no Claude Code",
+     "texto": "Instala com um comando e roda dentro do seu assistente de código."
+    }
+   ],
+   "fluxo": [
+    "DIGITA O COMANDO",
+    "IA AUDITA",
+    "PUBLICA OU NÃO"
+   ]
+  }
+ },
+ "legenda_abertura": "A segurança digital ganhou ajudantes de IA que testam, atacam e corrigem por você. Arrasta o carrossel e veja os 5 repositórios que mais crescem no GitHub nessa área. Está tudo no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de segurança digital que mais crescem no GitHub, de IA que faz teste de invasão a código pronto para o computador quântico. Está tudo no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

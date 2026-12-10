@@ -1,0 +1,42 @@
+{
+ "DrCintas/quantum-safe": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/DrCintas/quantum-safe/main/docs/images/workflow.png",
+  "tam": [
+   1400,
+   587
+  ]
+ },
+ "open-web-security/open-suite": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/open-web-security/open-suite/main/docs/images/dashboard.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "Minglink/dsh-infinite-gen-5": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Minglink/dsh-infinite-gen-5/master/assets/ig5-whale.png",
+  "tam": [
+   1100,
+   1100
+  ]
+ },
+ "failsafe-security/artex": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/failsafe-security/artex",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "CybeDefend/cybedefend": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/CybeDefend/cybedefend/main/assets/audit-run.gif",
+  "tam": [
+   1400,
+   788
+  ]
+ }
+}
