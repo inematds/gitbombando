@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "MODELOS GRANDES",
+    "NO SEU PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodá-los em Macs e PCs do dia a dia.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda em qualquer chip",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao agente que você já usa, como OpenCode, Hermes e Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "IA NO SEU PC"
+   ]
+  },
+  "hindsightai/hindsight": {
+   "gancho": [
+    "AGENTES DE IA",
+    "QUE APRENDEM?"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA que faz eles aprenderem com o tempo, e não só lembrarem do histórico das conversas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória que aprende",
+     "texto": "Foca em agentes que melhoram com o uso, não só em guardar conversas."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Código aberto MIT",
+     "texto": "Projeto livre, com opção de versão na nuvem pelo Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "SOBE O SERVIDOR",
+    "LIGA AO AGENTE",
+    "ELE APRENDE"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "TESTE DE INVASÃO",
+    "FEITO POR IA"
+   ],
+   "o_que_e": "Um agente de IA que faz testes de invasão sozinho para equipes de segurança que simulam ataques e procuram falhas em sistemas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Painel no navegador",
+     "texto": "Junta terminal, navegador e ferramentas e mostra os agentes ao vivo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Roda via Docker",
+     "texto": "Funciona em macOS, Linux e Windows, no seu próprio computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONFIGURA A IA",
+    "AGENTE TESTA"
+   ]
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "gancho": [
+    "CHAT, IMAGEM E",
+    "VÍDEO NUM APP SÓ"
+   ],
+   "o_que_e": "Um estúdio de IA para o computador que junta chat, geração de imagem e vídeo e um agente de programação em um app grátis.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Tudo na sua máquina",
+     "texto": "No modo local, nada vai para a nuvem e não precisa criar conta."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem terminal",
+     "texto": "Sem Docker nem arquivos de configuração. Instala, escolhe e usa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "ESCOLHE MODELO",
+    "CRIA À VONTADE"
+   ]
+  },
+  "ruvnet/ruflo": {
+   "gancho": [
+    "VÁRIOS AGENTES",
+    "TRABALHANDO JUNTOS"
+   ],
+   "o_que_e": "Uma ferramenta que coloca equipes de agentes de IA, com memória própria, para trabalhar juntas dentro do Claude Code e do Codex.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Enxame de agentes",
+     "texto": "Divide tarefas como revisar o projeto e escrever testes entre agentes."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Um comando ativa",
+     "texto": "Um comando na pasta do projeto adiciona agentes, memória e ganchos."
+    }
+   ],
+   "fluxo": [
+    "RODA O INIT",
+    "ABRE O CLAUDE",
+    "PEDE A TAREFA"
+   ]
+  },
+  "unslothai/unsloth": {
+   "gancho": [
+    "TREINAR SUA IA",
+    "NO COMPUTADOR?"
+   ],
+   "o_que_e": "Um app de computador para rodar e treinar modelos de IA de texto e de imagem, como Gemma, Qwen, DeepSeek e FLUX.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "App para baixar",
+     "texto": "Tem instalador para Windows, macOS e Linux, além de Docker."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Várias placas",
+     "texto": "Suporta NVIDIA, AMD, Intel, processador e mais de uma placa."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "RODA OU TREINA"
+   ]
+  },
+  "langbot-app/LangBot": {
+   "gancho": [
+    "SEU ROBÔ DE IA",
+    "NO TELEGRAM"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para criar robôs de IA que conversam e fazem tarefas no Telegram, Discord, Slack e outros chats.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vários aplicativos",
+     "texto": "Publica o mesmo robô no Telegram, Discord, Slack, WeChat e mais."
+    },
+    {
+     "icone": "database",
+     "titulo": "Base de conhecimento",
+     "texto": "Responde com seus documentos e liga com Dify, n8n e Coze."
+    }
+   ],
+   "fluxo": [
+    "CRIA O ROBÔ",
+    "LIGA A IA",
+    "PUBLICA NO CHAT"
+   ]
+  },
+  "ethanplusai/sellbird": {
+   "gancho": [
+    "PROSPECÇÃO",
+    "NO PILOTO?"
+   ],
+   "o_que_e": "Uma plataforma que acha empresas e quem decide, confere o email, escreve um email de vendas pessoal, envia e cuida das respostas.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Usa seu plano de IA",
+     "texto": "Roda com sua assinatura do Claude ou do ChatGPT, na sua máquina."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Você aprova antes",
+     "texto": "Por padrão, nada é enviado até você dar o seu OK no app."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE VENDE",
+    "ELE PROSPECTA",
+    "VOCÊ APROVA"
+   ]
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+   "gancho": [
+    "RENDA EXTRA",
+    "USANDO IA?"
+   ],
+   "o_que_e": "Uma coleção de ideias, ferramentas e casos de como usar IA em projetos paralelos para ganhar renda extra, em chinês e inglês.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Casos reunidos",
+     "texto": "Junta artigos, sites e ferramentas sobre ganhar dinheiro com IA."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Dicas de estratégia",
+     "texto": "Traz conselhos como vender ferramentas e criar conteúdo."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE IDEIA",
+    "COLOCA EM AÇÃO"
+   ]
+  },
+  "elastic/elasticsearch": {
+   "gancho": [
+    "BUSCA RÁPIDA EM",
+    "MONTANHA DE DADOS"
+   ],
+   "o_que_e": "Um mecanismo de busca e análise gratuito que procura em enormes volumes de dados quase em tempo real e se conecta com apps de IA.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca quase ao vivo",
+     "texto": "Pesquisa textos e dados em grandes volumes quase em tempo real."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Pronto para IA",
+     "texto": "Faz busca por significado e alimenta assistentes de IA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ENVIA OS DADOS",
+    "BUSCA NA HORA"
+   ]
+  }
+ },
+ "legenda_abertura": "Hoje o GitHub mostrou uma tendência clara: IA rodando no seu próprio computador, de modelos grandes a estúdios completos. Arrasta o carrossel para ver os 10 projetos que mais ganharam estrelas no dia. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje, com muita IA rodando direto no seu computador. Confira o carrossel no @inema.tech. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

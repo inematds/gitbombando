@@ -1,0 +1,82 @@
+{
+ "magnitudedev/magnitude": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "hindsightai/hindsight": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/48eb6efa-01b9-48eb-8ca4-8ef27ead2059",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "PurpleDoubleD/locally-uncensored": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/demo.gif",
+  "tam": [
+   800,
+   500
+  ]
+ },
+ "ruvnet/ruflo": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/main/ruflo/assets/ruflo-neon-flicker.gif",
+  "tam": [
+   960,
+   469
+  ]
+ },
+ "unslothai/unsloth": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "langbot-app/LangBot": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "ethanplusai/sellbird": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-dark.png",
+  "tam": [
+   1400,
+   905
+  ]
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/XiaomingX/ai-money-maker-handbook",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "elastic/elasticsearch": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/elastic/elasticsearch",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
