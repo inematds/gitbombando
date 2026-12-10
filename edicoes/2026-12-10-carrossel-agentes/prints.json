@@ -1,0 +1,42 @@
+{
+ "wrong-nebula/sculta": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "EL4CTEO/blender-skills": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/assets/banner.png",
+  "tam": [
+   1400,
+   413
+  ]
+ },
+ "goodnight000/api-anything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/goodnight000/api-anything/main/docs/media/agent-race.gif",
+  "tam": [
+   1024,
+   576
+  ]
+ },
+ "mainplane-ai/mainplane": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/mainplane-ai/mainplane",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Kai-Jungsthoefel/SOMA": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Kai-Jungsthoefel/SOMA/main/docs/images/explode.png",
+  "tam": [
+   1400,
+   806
+  ]
+ }
+}

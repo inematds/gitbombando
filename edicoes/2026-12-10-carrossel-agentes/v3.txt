@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub · sistemas de agentes de IA · 10/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives12 item 4621
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: No slide do api-anything (4/7), o print parece ser o primeiro quadro de um GIF de demonstração: os dois painéis estão quase vazios ('No page open yet'). Nos próximos, pegue um quadro do meio da animação ou uma imagem do README que mostre o resultado da busca.

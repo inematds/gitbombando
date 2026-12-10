@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA APRENDEM A MODELAR",
+  "destaque": "MODELAR"
+ },
+ "repos": {
+  "wrong-nebula/sculta": {
+   "gancho": [
+    "MODELAGEM 3D",
+    "PARA SUA IA?"
+   ],
+   "o_que_e": "Um programa leve, feito em Rust, que deixa agentes de IA criarem modelos 3D sem precisar ter o Blender instalado.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "LEVE E RÁPIDO",
+     "texto": "Ocupa menos de 2 MB e mostra a prévia da peça sem placa de vídeo."
+    },
+    {
+     "icone": "link",
+     "titulo": "LIGA NO SEU AGENTE",
+     "texto": "Traz um servidor MCP, um conector padrão para agentes de IA usarem."
+    }
+   ],
+   "fluxo": [
+    "PEDE A PEÇA",
+    "IA MONTA O 3D",
+    "EXPORTA PRONTO"
+   ]
+  },
+  "EL4CTEO/blender-skills": {
+   "gancho": [
+    "BLENDER NA MÃO",
+    "DA SUA IA"
+   ],
+   "o_que_e": "Um pacote de habilidades testadas que ensinam agentes de IA, como o Claude Code, a trabalhar no Blender, da modelagem à animação.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "FLUXO 3D COMPLETO",
+     "texto": "Modelagem, texturas, rig, animação, exportação e checagem final."
+    },
+    {
+     "icone": "bot",
+     "titulo": "VÁRIOS AGENTES",
+     "texto": "Funciona com Claude Code, Codex, Gemini CLI, Copilot e Cursor."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE O MODELO",
+    "BLENDER EXECUTA"
+   ]
+  },
+  "goodnight000/api-anything": {
+   "gancho": [
+    "QUALQUER SITE",
+    "VIRA FERRAMENTA"
+   ],
+   "o_que_e": "Uma ferramenta que transforma sites em comandos que o seu agente de IA consegue chamar, aprendendo com o próprio tráfego do site.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "SITES JÁ PRONTOS",
+     "texto": "Vem com centenas de consultas prontas, como voos e notas de livros."
+    },
+    {
+     "icone": "wand",
+     "titulo": "SE CONSERTA SOZINHA",
+     "texto": "Quando o site muda, ela consegue reparar a consulta que quebrou."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O SITE",
+    "IA FAZ A BUSCA",
+    "DADOS PRONTOS"
+   ]
+  },
+  "mainplane-ai/mainplane": {
+   "gancho": [
+    "BOTS NA SUA",
+    "PRÓPRIA MÁQUINA"
+   ],
+   "o_que_e": "Um sistema aberto para criar bots de IA que rodam nos seus computadores, usando suas assinaturas do Claude, Codex ou OpenCode.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "CONTROLE PELO CELULAR",
+     "texto": "Fale com os bots pelo terminal, navegador ou celular, tudo sincronizado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "DIVIDE O TRABALHO",
+     "texto": "Um bot recebe o projeto e reparte as tarefas entre outros agentes."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CRIA O BOT",
+    "ELE TRABALHA"
+   ]
+  },
+  "Kai-Jungsthoefel/SOMA": {
+   "gancho": [
+    "DESCREVE A PEÇA",
+    "A IA MODELA"
+   ],
+   "o_que_e": "Um aplicativo de computador para criar peças 3D conversando com um agente de IA, que escreve o modelo e mostra o resultado na tela.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "PARA IMPRIMIR EM 3D",
+     "texto": "Caixas, suportes e encaixes: descreva, confira, exporte e imprima."
+    },
+    {
+     "icone": "mic",
+     "titulo": "VOZ, FOTO OU TEXTO",
+     "texto": "Traz a própria IA: descreva a peça por escrito, por voz ou com foto."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "CONFERE NO 3D",
+    "EXPORTA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os agentes de IA estão aprendendo a modelar peças em 3D, navegar em sites e trabalhar nas suas próprias máquinas. Passe o carrossel e veja os 5 projetos de sistemas de agentes que mais crescem no GitHub. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de sistemas de agentes de IA que mais crescem no GitHub, com três deles focados em modelagem 3D. Confira no perfil e depois passe no inema.club: está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
