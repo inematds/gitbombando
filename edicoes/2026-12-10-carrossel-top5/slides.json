@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "10/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+44.688",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "IA PODEROSA RODANDO NO SEU PC",
+  "destaque": "PC",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "UMA FROTA DE BOTS",
+    "NA SUA ASSINATURA"
+   ],
+   "o_que_e": "Um programa de código aberto para comandar vários bots de IA, como Claude Code e Codex, pelo computador, pelo celular ou pelo Slack.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Bug resolvido por bot",
+     "texto": "Você pede no Slack ou no GitHub e recebe a correção já testada."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Divide tarefas grandes",
+     "texto": "Um bot reparte o trabalho entre outros e junta os resultados."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "OS BOTS FAZEM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+17.969",
+   "stat_rotulo": "na semana",
+   "total": "171.284",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA GRANDE NO PC",
+    "SEM CONTA NENHUMA?"
+   ],
+   "o_que_e": "Um programa grátis e de código aberto que roda modelos de IA grandes no seu computador para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala com um clique",
+     "texto": "Funciona no Windows, no Linux e no Mac, sem precisar criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Começa numa placa de vídeo de 6 GiB ou num Mac com 16 GiB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O MODELO",
+    "USA OFFLINE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+8.593",
+   "stat_rotulo": "na semana",
+   "total": "59.371",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "VoltAgent/awesome-design-md",
+   "repo": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "gancho": [
+    "SITE COM A CARA",
+    "DE MARCA FAMOSA?"
+   ],
+   "o_que_e": "Uma coleção de arquivos DESIGN.md, textos com as regras visuais de sites conhecidos, para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Regras visuais tiradas de sites reais, prontas para copiar."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Visual consistente",
+     "texto": "A IA que programa lê o arquivo e mantém o mesmo estilo nas telas."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "TELA PRONTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+7.360",
+   "stat_rotulo": "na semana",
+   "total": "138.435",
+   "info2": "desde 03/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "thesysdev/openui",
+   "repo": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS"
+   ],
+   "o_que_e": "Uma ferramenta de código aberto para a IA responder com gráficos, formulários e tabelas interativas em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Peças prontas",
+     "texto": "Traz gráficos, formulários, tabelas e telas de chat para usar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Até no WhatsApp",
+     "texto": "Mostra as mesmas respostas no Slack, Teams, Discord e Telegram."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+6.157",
+   "stat_rotulo": "na semana",
+   "total": "22.285",
+   "info2": "TypeScript · desde 12/2024"
+  },
+  {
+   "pos": 5,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "IA ABERTA NO",
+    "PC QUE VOCÊ TEM"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e disco para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda até só no processador",
+     "texto": "Funciona com Apple, NVIDIA, AMD, Intel ou apenas o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao assistente que você já usa, como OpenCode e Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "LIGA AO AGENTE",
+    "IA LOCAL"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+4.609",
+   "stat_rotulo": "na semana",
+   "total": "15.636",
+   "info2": "Rust · desde 06/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
