@@ -1,0 +1,12 @@
+A IA que aprende sozinha: Hindsight derruba o rei do GitHub com +2.235 estrelas
+
+#1 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#2 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#3 XiaomingX/ai-money-maker-handbook — https://github.com/XiaomingX/ai-money-maker-handbook
+#4 PurpleDoubleD/locally-uncensored — https://github.com/PurpleDoubleD/locally-uncensored
+#5 zed-industries/gpui — https://github.com/zed-industries/gpui
+#6 langbot-app/LangBot — https://github.com/langbot-app/LangBot
+#7 mksglu/context-mode — https://github.com/mksglu/context-mode
+#8 NousResearch/hermes-agent — https://github.com/NousResearch/hermes-agent
+#9 koala73/worldmonitor — https://github.com/koala73/worldmonitor
+#10 elastic/elasticsearch — https://github.com/elastic/elasticsearch

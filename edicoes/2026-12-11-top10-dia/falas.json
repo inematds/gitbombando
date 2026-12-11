@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma inteligência artificial que não esquece e ainda aprende com você. Ela ganhou duas mil duzentas e trinta e cinco estrelas em um dia e tomou o topo do GitHub.",
+  "legenda": "Uma inteligência artificial que não esquece e ainda aprende com você. Ela ganhou 2.235 estrelas em um dia e tomou o topo do GitHub."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram nove mil trezentas e quarenta e uma estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 9.341 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, um veterano de mais de quinze anos, o Elasticsearch. É o motor de busca por trás de muitos sites e lojas. Ganhou duzentas e trinta e oito estrelas.",
+  "legenda": "Em décimo, um veterano de mais de quinze anos, o Elasticsearch. É o motor de busca por trás de muitos sites e lojas. Ganhou 238 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o World Monitor. Um painel que mostra o mundo ao vivo: conflitos, navios, mercados e o risco de cada país. Tipo central de espionagem, só que aberta. Foram duzentas e trinta e nove estrelas.",
+  "legenda": "Nono lugar, o World Monitor. Um painel que mostra o mundo ao vivo: conflitos, navios, mercados e o risco de cada país. Tipo central de espionagem, só que aberta. Foram 239 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, um gigante, o Hermes Agent. Um assistente de i-á que cria as próprias habilidades e fala com você pelo Telegram ou WhatsApp. Somou trezentas e oitenta e quatro estrelas.",
+  "legenda": "Em oitavo, um gigante, o Hermes Agent. Um assistente de i-á que cria as próprias habilidades e fala com você pelo Telegram ou WhatsApp. Somou 384 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Número sete, o Context Mode. Um complemento grátis que faz o assistente de programação gastar muito menos memória, e nada sai do seu computador. Ganhou quatrocentas e trinta e oito estrelas.",
+  "legenda": "Número sete, o Context Mode. Um complemento grátis que faz o assistente de programação gastar muito menos memória, e nada sai do seu computador. Ganhou 438 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o LangBot. Um kit pra colocar robôs de i-á atendendo cliente e cuidando de grupo no Telegram, no Discord e no Slack. Mais oitocentas e trinta e duas estrelas.",
+  "legenda": "Sexto, o LangBot. Um kit pra colocar robôs de i-á atendendo cliente e cuidando de grupo no Telegram, no Discord e no Slack. Mais 832 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super rápidos, que desenham direto na placa de vídeo. Estreou no ranking com novecentas e quarenta e oito estrelas.",
+  "legenda": "Em quinto, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super rápidos, que desenham direto na placa de vídeo. Estreou no ranking com 948 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, e esse é polêmico, cuidado. O Locally Uncensored é um estúdio de i-á sem filtros no seu computador, com conversa, imagem e vídeo. Sem trava, a responsabilidade é sua. Foram mil cento e duas estrelas.",
+  "legenda": "Quarto lugar, e esse é polêmico, cuidado. O Locally Uncensored é um estúdio de i-á sem filtros no seu computador, com conversa, imagem e vídeo. Sem trava, a responsabilidade é sua. Foram 1.102 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Em terceiro, um guia chinês de como ganhar dinheiro extra com i-á. Saltou do nono pro terceiro lugar em um dia, com mil cento e oitenta e quatro estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, um guia chinês de como ganhar dinheiro extra com i-á. Saltou do nono pro terceiro lugar em um dia, com 1.184 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o Magnitude, que não sai do Top dez. Ontem era o primeiro. Ele faz i-á enorme rodar no seu PC comum, de graça e sem mandar nada pra fora. Hoje, mil setecentas e quarenta e uma estrelas.",
+  "legenda": "Em segundo, o Magnitude, que não sai do Top dez. Ontem era o primeiro. Ele faz i-á enorme rodar no seu PC comum, de graça e sem mandar nada pra fora. Hoje, 1.741 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. Derrubou o rei. O Hindsight é uma memória pra i-á que não só lembra: ela aprende com o tempo. Foram duas mil duzentas e trinta e cinco estrelas.",
+  "legenda": "E o número um. Derrubou o rei. O Hindsight é uma memória pra i-á que não só lembra: ela aprende com o tempo. Foram 2.235 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

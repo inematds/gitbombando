@@ -1,0 +1,146 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+2.235: A IA QUE APRENDE SOZINHA'
+  destaque: '+2.235'
+  objeto: um cérebro dourado gigante rachando de tanta luz, com raios amarelos e faíscas
+    escapando pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: hindsightai/hindsight · 2,235 stars today
+  - nome: github.com/trending
+    trecho: magnitudedev/magnitude · 1,741 stars today
+abertura:
+  cena: biblioteca escura à noite, prateleiras sumindo na sombra, só uma luz amarela
+    forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Uma inteligência artificial que não esquece e ainda aprende com você. Ela
+    ganhou duas mil duzentas e trinta e cinco estrelas em um dia e tomou o topo do
+    GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram nove mil trezentas e quarenta
+    e uma estrelas. Vou do décimo ao primeiro.
+  numero: '9.341'
+- etapa: repo
+  repo: elastic/elasticsearch
+  desc: Motor de busca gratuito usado por sites e lojas, que também ajuda a IA a achar
+    informação.
+  destaque: Motor de busca
+  numero: '238'
+  fala: Em décimo, um veterano de mais de quinze anos, o Elasticsearch. É o motor
+    de busca por trás de muitos sites e lojas. Ganhou duzentas e trinta e oito estrelas.
+- etapa: repo
+  repo: koala73/worldmonitor
+  desc: 'Painel ao vivo do mundo: conflitos, guerras, rotas de navios, mercados e
+    risco de cada país.'
+  destaque: Painel ao vivo
+  numero: '239'
+  fala: 'Nono lugar, o World Monitor. Um painel que mostra o mundo ao vivo: conflitos,
+    navios, mercados e o risco de cada país. Tipo central de espionagem, só que aberta.
+    Foram duzentas e trinta e nove estrelas.'
+- etapa: repo
+  repo: NousResearch/hermes-agent
+  desc: Assistente de IA que aprende com o uso e conversa com você pelo Telegram e
+    WhatsApp.
+  destaque: aprende com o uso
+  numero: '384'
+  fala: Em oitavo, um gigante, o Hermes Agent. Um assistente de i-á que cria as próprias
+    habilidades e fala com você pelo Telegram ou WhatsApp. Somou trezentas e oitenta
+    e quatro estrelas.
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Complemento grátis que economiza a memória dos assistentes de IA que escrevem
+    código.
+  destaque: economiza a memória
+  numero: '438'
+  fala: Número sete, o Context Mode. Um complemento grátis que faz o assistente de
+    programação gastar muito menos memória, e nada sai do seu computador. Ganhou quatrocentas
+    e trinta e oito estrelas.
+- etapa: repo
+  repo: langbot-app/LangBot
+  desc: Kit para colocar robôs de IA atendendo no Telegram, Discord, Slack e outros.
+  destaque: robôs de IA
+  numero: '832'
+  fala: Sexto, o LangBot. Um kit pra colocar robôs de i-á atendendo cliente e cuidando
+    de grupo no Telegram, no Discord e no Slack. Mais oitocentas e trinta e duas estrelas.
+- etapa: repo
+  repo: zed-industries/gpui
+  desc: Kit dos criadores do editor Zed para fazer programas rápidos que desenham
+    direto na placa de vídeo.
+  destaque: programas rápidos
+  numero: '948'
+  fala: Em quinto, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas
+    super rápidos, que desenham direto na placa de vídeo. Estreou no ranking com novecentas
+    e quarenta e oito estrelas.
+- etapa: repo
+  repo: PurpleDoubleD/locally-uncensored
+  desc: Estúdio de IA sem filtros no seu computador, com conversa, imagem e vídeo.
+  destaque: sem filtros
+  numero: '1.102'
+  fala: Quarto lugar, e esse é polêmico, cuidado. O Locally Uncensored é um estúdio
+    de i-á sem filtros no seu computador, com conversa, imagem e vídeo. Sem trava,
+    a responsabilidade é sua. Foram mil cento e duas estrelas.
+- etapa: repo
+  repo: XiaomingX/ai-money-maker-handbook
+  desc: Guia chinês com ideias para ganhar dinheiro extra usando IA.
+  destaque: dinheiro extra
+  numero: '1.184'
+  fala: E agora o pódio. Em terceiro, um guia chinês de como ganhar dinheiro extra
+    com i-á. Saltou do nono pro terceiro lugar em um dia, com mil cento e oitenta
+    e quatro estrelas.
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Faz inteligências artificiais enormes rodarem em Mac e PC comum, sem pagar
+    nada.
+  destaque: Mac e PC comum
+  numero: '1.741'
+  fala: Em segundo, o Magnitude, que não sai do Top dez. Ontem era o primeiro. Ele
+    faz i-á enorme rodar no seu PC comum, de graça e sem mandar nada pra fora. Hoje,
+    mil setecentas e quarenta e uma estrelas.
+- etapa: repo
+  repo: hindsightai/hindsight
+  desc: Memória para IA que não só lembra das conversas, mas aprende com o tempo.
+  destaque: aprende com o tempo
+  numero: '2.235'
+  fala: 'E o número um. Derrubou o rei. O Hindsight é uma memória pra i-á que não
+    só lembra: ela aprende com o tempo. Foram duas mil duzentas e trinta e cinco estrelas.'
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  nove mil trezentas e quarenta e uma: '9.341'
+  duzentas e trinta e oito: '238'
+  duzentas e trinta e nove: '239'
+  trezentas e oitenta e quatro: '384'
+  quatrocentas e trinta e oito: '438'
+  oitocentas e trinta e duas: '832'
+  novecentas e quarenta e oito: '948'
+  mil cento e duas: '1.102'
+  mil cento e oitenta e quatro: '1.184'
+  mil setecentas e quarenta e uma: '1.741'
+  duas mil duzentas e trinta e cinco: '2.235'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  rei: '#FACC15'
+  graça: '#FACC15'
+  aprende: '#FACC15'
+  polêmico: '#ff2a1f'
+  filtros: '#ff2a1f'
+  conflitos: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'A IA que aprende sozinha: Hindsight derruba o rei do GitHub com +2.235
+    estrelas'
+  contexto: Top 10 do GitHub de 11/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Hindsight, uma memória que faz a IA aprender
+    com o tempo, tomou o topo com 2.235 estrelas.
+  telegram: 'O Hindsight tomou o primeiro lugar do GitHub com 2.235 estrelas: uma
+    memória que faz a IA aprender com o tempo. O Magnitude, que roda IA enorme em
+    PC comum, caiu pra segundo. E ainda tem estúdio de IA sem filtros e um guia de
+    renda extra com IA no Top 10.'

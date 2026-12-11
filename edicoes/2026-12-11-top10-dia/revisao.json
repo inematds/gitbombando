@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete idêntica ao gancho; nenhum quadro vazio. Pílulas 🔥, estrelas totais e posições batem com o top10.json. Os números menores no painel (233, 1.740, 2.221) são o contador animado. Avatar em meia tela e fecho com caixa vermelha e pílula inema.club estão presentes.",
+ "sugestoes": [
+  "84.72–94.81s (#4): a foto do dono do locally-uncensored é quase toda preta e parece um quadrado vazio; um ícone de alerta ou o logo do projeto chamaria mais atenção no item polêmico.",
+  "84.72–104.9s: o cartão do #4 fica cerca de 20 s na tela, mais que os outros; vale encurtar a fala do aviso ou alternar com uma imagem do app para manter o ritmo.",
+  "24.18–125.09s: os rótulos de hora dos gráficos de barras ficam ilegíveis no celular; bastaria marcar só o pico ou tirar os rótulos.",
+  "0.05–4.0s: a capa é forte, mas o cérebro dourado do gancho quase não aparece atrás do título; deixá-lo mais visível reforçaria a parada no feed.",
+  "125.09s (#1): dá para destacar na tela 'DERRUBOU O REI' com uma seta de subida do #2 para o #1, porque o histórico mostra que ontem ele era o 2º."
+ ]
+}
