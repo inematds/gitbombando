@@ -1,0 +1,82 @@
+{
+ "hindsightai/hindsight": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/48eb6efa-01b9-48eb-8ca4-8ef27ead2059",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "magnitudedev/magnitude": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/XiaomingX/ai-money-maker-handbook",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "PurpleDoubleD/locally-uncensored": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/demo.gif",
+  "tam": [
+   800,
+   500
+  ]
+ },
+ "zed-industries/gpui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/zed-industries/gpui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "langbot-app/LangBot": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "mksglu/context-mode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-dark.png",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "NousResearch/hermes-agent": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "koala73/worldmonitor": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+  "tam": [
+   1400,
+   910
+  ]
+ },
+ "elastic/elasticsearch": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/elastic/elasticsearch",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA LOCAL NO SEU COMPUTADOR",
+  "destaque": "LOCAL"
+ },
+ "repos": {
+  "hindsightai/hindsight": {
+   "gancho": [
+    "UM AGENTE DE IA",
+    "QUE APRENDE?"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA que faz o assistente aprender com o tempo, e não só lembrar o histórico das conversas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória que aprende",
+     "texto": "Foca em agentes que aprendem com a experiência, não só em recordar."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Código aberto",
+     "texto": "Licença MIT, com opção de usar a versão na nuvem Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "SOBE O SERVIDOR",
+    "LIGA O AGENTE",
+    "ELE APRENDE"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "IA PESADA",
+    "NO SEU PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodar em Macs e PCs do dia a dia.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda em quase tudo",
+     "texto": "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao agente que você já usa, como OpenCode, Hermes e Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "USA NO AGENTE"
+   ]
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+   "gancho": [
+    "RENDA EXTRA",
+    "COM IA?"
+   ],
+   "o_que_e": "Uma coletânea em chinês de ideias, ferramentas e artigos sobre como usar IA em projetos paralelos para ganhar renda extra.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Casos reunidos",
+     "texto": "Junta artigos, sites e posts sobre ganhar dinheiro usando IA."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Dicas de estratégia",
+     "texto": "Sugere criar conteúdo, vender ferramentas e construir ativos."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE A IDEIA",
+    "TESTA NA PRÁTICA"
+   ]
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "gancho": [
+    "CHAT, IMAGEM, VÍDEO",
+    "NUM APP SÓ"
+   ],
+   "o_que_e": "Um aplicativo grátis de código aberto que junta chat, geração de imagens e vídeo e um agente de programação, rodando no seu computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Tudo na sua máquina",
+     "texto": "No modo local, nada vai para a nuvem e não precisa criar conta."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configuração",
+     "texto": "Sem Docker, sem terminal e sem arquivos de configuração."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "ESCOLHE MODELO",
+    "COMEÇA A USAR"
+   ]
+  },
+  "zed-industries/gpui": {
+   "gancho": [
+    "APPS RÁPIDOS",
+    "FEITOS EM RUST"
+   ],
+   "o_que_e": "Uma base de código para criar a parte visual de aplicativos em Rust, desenhada direto pela placa de vídeo, dos criadores do editor Zed.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Roda em vários lugares",
+     "texto": "Funciona em macOS, Windows, Linux e no navegador, iOS em teste."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Desenho a 120 quadros",
+     "texto": "Usa a placa de vídeo para desenhar a tela a 120 quadros por segundo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA RUST",
+    "MONTA A TELA",
+    "APP RODANDO"
+   ]
+  },
+  "langbot-app/LangBot": {
+   "gancho": [
+    "IA TRABALHANDO",
+    "NO SEU GRUPO?"
+   ],
+   "o_que_e": "Uma plataforma de código aberto que coloca assistentes de IA no Telegram, Discord, Slack e outros chats para atender clientes e comunidades.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vários aplicativos",
+     "texto": "Funciona em Telegram, Discord, Slack, LINE, WeChat, QQ e outros."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Usa a IA que quiser",
+     "texto": "Liga com ChatGPT, Claude, Gemini, DeepSeek, Dify, n8n e Ollama."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O CHAT",
+    "LIGA A IA",
+    "BOT RESPONDE"
+   ]
+  },
+  "mksglu/context-mode": {
+   "gancho": [
+    "SEU AGENTE",
+    "SEM MEMÓRIA CHEIA"
+   ],
+   "o_que_e": "Um complemento grátis que tira resultados de ferramentas da memória de curto prazo do agente de programação, para ela não encher à toa.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Codex, OpenCode, Gemini CLI e Copilot CLI."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Dados ficam com você",
+     "texto": "Roda local e guarda os dados de uso só na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "USA O AGENTE",
+    "SOBRA ESPAÇO"
+   ]
+  },
+  "NousResearch/hermes-agent": {
+   "gancho": [
+    "UM AGENTE",
+    "QUE CRESCE COM VOCÊ"
+   ],
+   "o_que_e": "Um agente de IA que cria habilidades com a experiência, melhora com o uso e lembra quem você é entre uma conversa e outra.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Fala onde você está",
+     "texto": "Converse por Telegram, Discord, Slack, WhatsApp, Signal ou terminal."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Qualquer modelo",
+     "texto": "Troque entre OpenRouter, OpenAI e outros sem mudar o código."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "ELE APRENDE"
+   ]
+  },
+  "koala73/worldmonitor": {
+   "gancho": [
+    "O MUNDO INTEIRO",
+    "NUM SÓ PAINEL"
+   ],
+   "o_que_e": "Um painel de código aberto que reúne em tempo real notícias, geopolítica, conflitos, rotas de navios, mercados e risco de países com IA.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Visão global ao vivo",
+     "texto": "Junta notícias e monitoramento geopolítico numa só tela."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários jeitos de usar",
+     "texto": "Tem versão na web, app para Windows, macOS e Linux e no terminal."
+    }
+   ],
+   "fluxo": [
+    "ABRE O PAINEL",
+    "ESCOLHE O TEMA",
+    "ACOMPANHA"
+   ]
+  },
+  "elastic/elasticsearch": {
+   "gancho": [
+    "BUSCA RÁPIDA",
+    "EM DADOS GIGANTES"
+   ],
+   "o_que_e": "Um mecanismo de busca e análise de código aberto que procura em grandes volumes de dados quase em tempo real e se liga a apps de IA.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca em texto e IA",
+     "texto": "Faz busca por texto e busca vetorial, usada por apps de IA."
+    },
+    {
+     "icone": "database",
+     "titulo": "Logs e métricas",
+     "texto": "Guarda e analisa registros, métricas e logs de segurança."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ENVIA OS DADOS",
+    "BUSCA NA HORA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 10 projetos que mais ganharam estrelas hoje no GitHub mostram uma coisa clara: a IA está indo para o seu próprio computador. Passa o carrossel e veja o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com IA local, agentes que aprendem e bots para os seus chats. Veja o carrossel no @inema.tech. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

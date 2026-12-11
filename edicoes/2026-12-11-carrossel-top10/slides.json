@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "11/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+9.341",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "IA LOCAL NO SEU COMPUTADOR",
+  "destaque": "LOCAL",
+  "fundo": [
+   "prints/1.png",
+   "prints/4.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/9.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/8.png",
+   "prints/10.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "hindsightai/hindsight",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "gancho": [
+    "UM AGENTE DE IA",
+    "QUE APRENDE?"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA que faz o assistente aprender com o tempo, e não só lembrar o histórico das conversas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória que aprende",
+     "texto": "Foca em agentes que aprendem com a experiência, não só em recordar."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Código aberto",
+     "texto": "Licença MIT, com opção de usar a versão na nuvem Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "SOBE O SERVIDOR",
+    "LIGA O AGENTE",
+    "ELE APRENDE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+2.235",
+   "stat_rotulo": "hoje",
+   "total": "70.087",
+   "info2": "Python · desde 10/2025"
+  },
+  {
+   "pos": 2,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "IA PESADA",
+    "NO SEU PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodar em Macs e PCs do dia a dia.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda em quase tudo",
+     "texto": "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao agente que você já usa, como OpenCode, Hermes e Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "USA NO AGENTE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.741",
+   "stat_rotulo": "hoje",
+   "total": "17.033",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "XiaomingX/ai-money-maker-handbook",
+   "repo": "ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "gancho": [
+    "RENDA EXTRA",
+    "COM IA?"
+   ],
+   "o_que_e": "Uma coletânea em chinês de ideias, ferramentas e artigos sobre como usar IA em projetos paralelos para ganhar renda extra.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Casos reunidos",
+     "texto": "Junta artigos, sites e posts sobre ganhar dinheiro usando IA."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Dicas de estratégia",
+     "texto": "Sugere criar conteúdo, vender ferramentas e construir ativos."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE A IDEIA",
+    "TESTA NA PRÁTICA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.184",
+   "stat_rotulo": "hoje",
+   "total": "11.707",
+   "info2": "CSS · desde 11/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "PurpleDoubleD/locally-uncensored",
+   "repo": "locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "gancho": [
+    "CHAT, IMAGEM, VÍDEO",
+    "NUM APP SÓ"
+   ],
+   "o_que_e": "Um aplicativo grátis de código aberto que junta chat, geração de imagens e vídeo e um agente de programação, rodando no seu computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Tudo na sua máquina",
+     "texto": "No modo local, nada vai para a nuvem e não precisa criar conta."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Sem configuração",
+     "texto": "Sem Docker, sem terminal e sem arquivos de configuração."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "ESCOLHE MODELO",
+    "COMEÇA A USAR"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+1.102",
+   "stat_rotulo": "hoje",
+   "total": "7.785",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "zed-industries/gpui",
+   "repo": "gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "gancho": [
+    "APPS RÁPIDOS",
+    "FEITOS EM RUST"
+   ],
+   "o_que_e": "Uma base de código para criar a parte visual de aplicativos em Rust, desenhada direto pela placa de vídeo, dos criadores do editor Zed.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Roda em vários lugares",
+     "texto": "Funciona em macOS, Windows, Linux e no navegador, iOS em teste."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Desenho a 120 quadros",
+     "texto": "Usa a placa de vídeo para desenhar a tela a 120 quadros por segundo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA RUST",
+    "MONTA A TELA",
+    "APP RODANDO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+948",
+   "stat_rotulo": "hoje",
+   "total": "4.990",
+   "info2": "Rust · desde 06/2022"
+  },
+  {
+   "pos": 6,
+   "nome": "langbot-app/LangBot",
+   "repo": "LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "gancho": [
+    "IA TRABALHANDO",
+    "NO SEU GRUPO?"
+   ],
+   "o_que_e": "Uma plataforma de código aberto que coloca assistentes de IA no Telegram, Discord, Slack e outros chats para atender clientes e comunidades.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vários aplicativos",
+     "texto": "Funciona em Telegram, Discord, Slack, LINE, WeChat, QQ e outros."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Usa a IA que quiser",
+     "texto": "Liga com ChatGPT, Claude, Gemini, DeepSeek, Dify, n8n e Ollama."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O CHAT",
+    "LIGA A IA",
+    "BOT RESPONDE"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+832",
+   "stat_rotulo": "hoje",
+   "total": "22.522",
+   "info2": "Python · desde 12/2022"
+  },
+  {
+   "pos": 7,
+   "nome": "mksglu/context-mode",
+   "repo": "context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "gancho": [
+    "SEU AGENTE",
+    "SEM MEMÓRIA CHEIA"
+   ],
+   "o_que_e": "Um complemento grátis que tira resultados de ferramentas da memória de curto prazo do agente de programação, para ela não encher à toa.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Codex, OpenCode, Gemini CLI e Copilot CLI."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Dados ficam com você",
+     "texto": "Roda local e guarda os dados de uso só na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "USA O AGENTE",
+    "SOBRA ESPAÇO"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+438",
+   "stat_rotulo": "hoje",
+   "total": "36.063",
+   "info2": "JavaScript · desde 02/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "NousResearch/hermes-agent",
+   "repo": "hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "gancho": [
+    "UM AGENTE",
+    "QUE CRESCE COM VOCÊ"
+   ],
+   "o_que_e": "Um agente de IA que cria habilidades com a experiência, melhora com o uso e lembra quem você é entre uma conversa e outra.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Fala onde você está",
+     "texto": "Converse por Telegram, Discord, Slack, WhatsApp, Signal ou terminal."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Qualquer modelo",
+     "texto": "Troque entre OpenRouter, OpenAI e outros sem mudar o código."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "ELE APRENDE"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+384",
+   "stat_rotulo": "hoje",
+   "total": "270.524",
+   "info2": "Python · desde 07/2025"
+  },
+  {
+   "pos": 9,
+   "nome": "koala73/worldmonitor",
+   "repo": "worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "gancho": [
+    "O MUNDO INTEIRO",
+    "NUM SÓ PAINEL"
+   ],
+   "o_que_e": "Um painel de código aberto que reúne em tempo real notícias, geopolítica, conflitos, rotas de navios, mercados e risco de países com IA.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Visão global ao vivo",
+     "texto": "Junta notícias e monitoramento geopolítico numa só tela."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários jeitos de usar",
+     "texto": "Tem versão na web, app para Windows, macOS e Linux e no terminal."
+    }
+   ],
+   "fluxo": [
+    "ABRE O PAINEL",
+    "ESCOLHE O TEMA",
+    "ACOMPANHA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+239",
+   "stat_rotulo": "hoje",
+   "total": "92.583",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 10,
+   "nome": "elastic/elasticsearch",
+   "repo": "elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "gancho": [
+    "BUSCA RÁPIDA",
+    "EM DADOS GIGANTES"
+   ],
+   "o_que_e": "Um mecanismo de busca e análise de código aberto que procura em grandes volumes de dados quase em tempo real e se liga a apps de IA.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca em texto e IA",
+     "texto": "Faz busca por texto e busca vetorial, usada por apps de IA."
+    },
+    {
+     "icone": "database",
+     "titulo": "Logs e métricas",
+     "texto": "Guarda e analisa registros, métricas e logs de segurança."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ENVIA OS DADOS",
+    "BUSCA NA HORA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "opengraph",
+   "stat": "+238",
+   "stat_rotulo": "hoje",
+   "total": "79.489",
+   "info2": "Java · desde 02/2010"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
