@@ -1,0 +1,7 @@
+20 robôs testando seu app em 20 celulares: 176 estrelas por dia no GitHub
+
+#1 pierridotite/mobile-agent-testers — https://github.com/pierridotite/mobile-agent-testers
+#2 XiaoDuoYa/codex-with-chatgpt — https://github.com/XiaoDuoYa/codex-with-chatgpt
+#3 wang2122/sprix-sage-router — https://github.com/wang2122/sprix-sage-router
+#4 keli-wen/agy-staff — https://github.com/keli-wen/agy-staff
+#5 qybaihe/mu — https://github.com/qybaihe/mu

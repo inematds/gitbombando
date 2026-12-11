@@ -1,0 +1,97 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '20 ROBÔS TESTANDO SEU APP: +176/DIA'
+  destaque: +176/DIA
+  objeto: uma pilha de celulares dourados rachando, com faíscas e luz amarela escapando
+    das telas quebradas
+  fontes:
+  - nome: github.com/pierridotite/mobile-agent-testers
+    trecho: 4,335 stars · created 2026-11-16 · 176 stars/day
+abertura:
+  cena: laboratório escuro de testes de celular de madrugada, prateleiras de aparelhos
+    apagados, só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Vinte robôs. Vinte celulares. Todos usando o seu aplicativo ao mesmo tempo,
+    caçando defeito como gente de verdade. E esse projeto ganha cento e setenta e
+    seis estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de sistemas de agentes de inteligência artificial, a soma dá
+    duzentas e noventa estrelas por dia desde a criação. Vou do quinto ao primeiro.
+  numero: '290'
+- etapa: repo
+  repo: qybaihe/mu
+  desc: Um juiz de IA pequeno que decide o sim ou não do seu agente e evita trabalho
+    largado pela metade.
+  destaque: juiz de IA
+  numero: '8'
+  fala: Em quinto, o mu. Ele coloca um juiz pequeno do lado do seu agente programador.
+    Esse juiz decide o que é seguro, corta desperdício e não deixa o serviço parar
+    no meio. Oito estrelas por dia.
+- etapa: repo
+  repo: keli-wen/agy-staff
+  desc: Contrata a IA do Google como ajudante rápido do Claude Code e do Codex.
+  destaque: ajudante rápido
+  fala: Na quarta posição, o agy staff. Ele contrata a inteligência artificial do
+    Google como estagiário veloz. Ela pesquisa e revisa enquanto o Claude Code ou
+    o Codex cuidam do principal. Também com oito estrelas por dia.
+- etapa: repo
+  repo: wang2122/sprix-sage-router
+  desc: Decide no meio da tarefa se o agente continua sozinho, chama ajuda ou passa
+    o serviço.
+  destaque: chama ajuda
+  numero: '24'
+  fala: Agora o pódio. Em terceiro, o Sprix Sage Router. É um gerente de equipe de
+    robôs. No meio do serviço, ele decide se o agente segue sozinho, chama reforço
+    ou passa a bola. Vinte e quatro estrelas por dia.
+- etapa: repo
+  repo: XiaoDuoYa/codex-with-chatgpt
+  desc: O ChatGPT que você já paga pensa e planeja, e o Codex só executa o código.
+  destaque: você já paga
+  numero: '74'
+  fala: Em segundo, o Codex with ChatGPT. O ChatGPT que você já paga vira o cérebro
+    que planeja. O Codex só põe a mão na massa. Você economiza a cota cara. Setenta
+    e quatro estrelas por dia.
+- etapa: repo
+  repo: pierridotite/mobile-agent-testers
+  desc: Vinte testadores de IA usam seu app em celulares iPhone e Android e relatam
+    os defeitos.
+  destaque: Vinte testadores de IA
+  numero: '176'
+  fala: E o número um? Disparado. O Mobile Agent Testers. Vinte robôs testadores,
+    em vinte celulares, usando o seu aplicativo como gente de verdade. Cada um entrega
+    relatório com foto do erro. Cento e setenta e seis estrelas por dia.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo
+    no inema ponto club, e lá você aprende a integrar esses projetos no seu trabalho,
+    não só copiar, direto na internet.
+trocas:
+  Vinte robôs: 20 robôs
+  Vinte celulares: 20 celulares
+  vinte robôs: 20 robôs
+  vinte celulares: 20 celulares
+  cento e setenta e seis: '176'
+  Cento e setenta e seis: '176'
+  duzentas e noventa: '290'
+  Top cinco: Top 5
+  Oito: '8'
+  oito: '8'
+  Vinte e quatro: '24'
+  Setenta e quatro: '74'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: '20 robôs testando seu app em 20 celulares: 176 estrelas por dia no GitHub'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA de 11/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O Mobile Agent Testers, com 20 testadores de
+    IA em 20 celulares, lidera com 176 estrelas por dia desde que foi criado.
+  telegram: 'Robôs que testam aplicativos dominaram: o Mobile Agent Testers põe 20
+    testadores de IA em 20 celulares e ganha 176 estrelas por dia. Em segundo, o Codex
+    with ChatGPT usa o ChatGPT que você já paga como cérebro do Codex.'

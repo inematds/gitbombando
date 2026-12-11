@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; as pílulas 🔥, estrelas totais e datas dos cinco cartões batem com o top10.json; avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "17.7s: o número 290 do painel aparece apagado e com pouco contraste; ele poderia surgir já aceso para fixar a soma.",
+  "0.05-4.0s: a legenda karaokê sobre os celulares dourados perde leitura nas palavras ainda apagadas (ex.: 'USANDO O'); uma faixa escura atrás ajudaria.",
+  "45.1-51.95s: no cartão #3 sobra um vão vazio entre o nome sprix-sage-router e a descrição; dá para subir o texto.",
+  "10.85s: as barras de #4 e #5 (+8) ficam quase invisíveis; um mínimo de largura ou rótulo maior deixaria o gráfico mais legível.",
+  "65.65-72.5s: a virada para o #1 poderia ter uma chamada visual mais forte (ex.: 'DISPARADO' em destaque) para reforçar o clímax."
+ ]
+}
