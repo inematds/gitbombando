@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA GRANDE RODANDO NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "UMA EQUIPE DE BOTS",
+    "NA SUA ASSINATURA."
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários bots de IA para trabalhar com a sua assinatura do Claude Code ou Codex, no computador ou no celular.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Peça no Slack ou GitHub para corrigir um erro e receba a correção já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os bots seguem trabalhando em servidor remoto mesmo com o notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "BOTS TRABALHAM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA GRANDE NO SEU",
+    "PRÓPRIO PC."
+   ],
+   "o_que_e": "Um programa grátis que roda modelos de IA grandes no seu computador, com instalação em um clique para Windows, Linux e Mac.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Qualquer placa",
+     "texto": "Funciona com placas Intel, AMD, Nvidia e Apple, a partir de 6 GB de vídeo."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem criar conta",
+     "texto": "Grátis, de código aberto e sem conta: conversa, código e imagens."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "BAIXA O MODELO",
+    "CONVERSA LOCAL"
+   ]
+  },
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "O VISUAL DE SITES",
+    "FAMOSOS NA SUA IA."
+   ],
+   "o_que_e": "Uma coleção de arquivos DESIGN.md com o estilo visual de sites conhecidos, para a IA criar telas com a mesma aparência.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Pronto para usar",
+     "texto": "É só um arquivo de texto: copie para o projeto, sem Figma nem configuração."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Telas consistentes",
+     "texto": "Peça à IA uma página parecida e ela segue cores, padrões e regras do estilo."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "TELA PRONTA"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "MODELO GRANDE NO",
+    "SEU MAC OU PC."
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda até sem placa",
+     "texto": "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao assistente de IA que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "PEGA UM MODELO",
+    "RODA EM CASA"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE COM",
+    "TELAS, NÃO TEXTO."
+   ],
+   "o_que_e": "Uma ferramenta de código aberto que faz a IA responder com gráficos, formulários e tabelas interativos em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vai para os chats",
+     "texto": "Mostra as mesmas telas no Slack, Teams, Discord, Telegram e WhatsApp."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Peças prontas",
+     "texto": "Já vem com gráficos, formulários, tabelas e telas de chat para usar."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 5 projetos que mais cresceram no GitHub nesta semana mostram uma coisa: IA grande rodando no seu próprio computador e bots trabalhando por você. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: bots que corrigem código sozinhos, IA rodando no seu PC e telas geradas pela IA. Veja o carrossel no @inema.tds. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
