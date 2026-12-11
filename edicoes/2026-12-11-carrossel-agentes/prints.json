@@ -1,0 +1,46 @@
+{
+ "pierridotite/mobile-agent-testers": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pierridotite/mobile-agent-testers",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "XiaoDuoYa/codex-with-chatgpt": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/XiaoDuoYa/codex-with-chatgpt",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "wang2122/sprix-sage-router": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/wang2122/sprix-sage-router",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "keli-wen/agy-staff": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/assets/design.png",
+  "tam": [
+   1400,
+   682
+  ],
+  "existente": true
+ },
+ "qybaihe/mu": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/qybaihe/mu/main/desktop/resources/app.png",
+  "tam": [
+   1024,
+   1024
+  ],
+  "existente": true
+ }
+}

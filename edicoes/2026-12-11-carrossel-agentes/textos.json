@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "VINTE CELULARES TESTADOS POR IA",
+  "destaque": "CELULARES"
+ },
+ "repos": {
+  "pierridotite/mobile-agent-testers": {
+   "gancho": [
+    "TESTAR SEU APP",
+    "SEM ESCREVER TESTE?"
+   ],
+   "o_que_e": "Um time de testadores de IA que usa seu app de celular como gente de verdade e aponta telas quebradas, erros de tradução, layout e acessibilidade.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "20 celulares juntos",
+     "texto": "Cada agente roda num iPhone ou Android simulado, todos ao mesmo tempo."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Usuários variados",
+     "texto": "Simula pessoas em sueco, alemão, árabe e com letra gigante na tela."
+    }
+   ],
+   "fluxo": [
+    "APONTA O APP",
+    "IA USA O APP",
+    "RELATÓRIO"
+   ]
+  },
+  "XiaoDuoYa/codex-with-chatgpt": {
+   "gancho": [
+    "O CHATGPT PENSA.",
+    "O CODEX TRABALHA."
+   ],
+   "o_que_e": "Uma ponte que usa o ChatGPT que você já assina para planejar e revisar o código, enquanto o Codex, agente de programação, executa as tarefas.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Usa sua assinatura",
+     "texto": "Aproveita a cota parada do ChatGPT Plus ou Pro, sem chave de acesso paga."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Código não sai daqui",
+     "texto": "O ChatGPT só lê as linhas necessárias, por uma conexão protegida."
+    }
+   ],
+   "fluxo": [
+    "COLA O PEDIDO",
+    "CHATGPT PLANEJA",
+    "CODEX EXECUTA"
+   ]
+  },
+  "wang2122/sprix-sage-router": {
+   "gancho": [
+    "QUEM TERMINA",
+    "A TAREFA?"
+   ],
+   "o_que_e": "Um sistema que decide, no meio de uma tarefa, se um agente de IA continua sozinho, chama colegas para ajudar ou passa o trabalho para outro.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Três caminhos",
+     "texto": "Escolhe entre seguir sozinho, colaborar ou entregar a outro agente."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Olha prazo e custo",
+     "texto": "Considera o que já foi feito, falhas, orçamento e prazo final."
+    }
+   ],
+   "fluxo": [
+    "TAREFA RODANDO",
+    "AVALIA ESTADO",
+    "ESCOLHE ROTA"
+   ]
+  },
+  "keli-wen/agy-staff": {
+   "gancho": [
+    "CONTRATE O GEMINI",
+    "COMO AJUDANTE"
+   ],
+   "o_que_e": "Um complemento que coloca o programa de terminal Antigravity, do Google, como assistente do Claude Code, do Codex e de outros agentes.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Cinco papéis prontos",
+     "texto": "Pesquisador, revisor, executor e outros, prontos para usar."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Segunda opinião",
+     "texto": "Um modelo Gemini rápido revisa e pesquisa enquanto o principal trabalha."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DIGITA /AGY",
+    "GEMINI AJUDA"
+   ]
+  },
+  "qybaihe/mu": {
+   "gancho": [
+    "MENOS CLIQUES",
+    "EM PERMITIR"
+   ],
+   "o_que_e": "Um agente de programação que entrega decisões simples de sim ou não a um modelo de IA pequeno, gastando menos e parando menos no meio.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Juiz de comandos",
+     "texto": "Libera o que a tarefa precisa e só pergunta a você o que é duvidoso."
+    },
+    {
+     "icone": "download",
+     "titulo": "Terminal ou desktop",
+     "texto": "Roda no terminal ou como app para macOS, Windows e Linux."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O MU",
+    "DÁ A TAREFA",
+    "IA DECIDE"
+   ]
+  }
+ },
+ "legenda_abertura": "Os agentes de IA agora trabalham em equipe: testam apps em vários celulares, dividem tarefas e pedem ajuda uns aos outros. Arraste o carrossel e veja os 5 projetos que mais crescem no GitHub nessa área.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
