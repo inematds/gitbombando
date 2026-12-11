@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 5 DO GITHUB com a manchete correta. Ranking, estrelas totais, ganho por dia e datas de criação dos 5 cartões batem com o top10.json. O avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club; não há defeito visível.",
+ "sugestoes": [
+  "10.85–17.7s: o gráfico 'Crescendo por dia' ocupa só o topo e deixa um grande vazio escuro embaixo; barras e nomes maiores ajudariam a leitura no celular.",
+  "24.56–79.38s: há uma faixa vazia entre a linha de pílulas e o painel inferior; dá para subir o painel ou aumentar a descrição.",
+  "86.23s: a pílula inema.club só aparece a partir de ~93s; mostrá-la junto com a caixa vermelha reforça o CTA desde a primeira fala do fecho.",
+  "0.05–4.0s: o gancho visual é forte, mas abrir já com o número '258 estrelas por dia' ou '3 dias de vida' na capa daria uma prova concreta para segurar quem rola o feed."
+ ]
+}

@@ -1,0 +1,96 @@
+modo: area
+gancho:
+  tipo: perda
+  manchete: IA TRABALHA ENQUANTO VOCÊ DORME
+  destaque: DORME
+  objeto: um relógio despertador dourado gigante rachando ao meio, com raios de luz
+    amarela e faíscas escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: erkamyaman/sleepytoken · 258 estrelas por dia desde a criação · criado
+      em 08/12/2026
+abertura:
+  cena: quarto escuro de madrugada, um notebook aberto sobre a mesa e só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Você paga a assinatura da inteligência artificial e uma parte dela vai pro
+    lixo sem uso. Um projeto de só três dias de vida resolve isso. Ela trabalha enquanto
+    você dorme.
+- etapa: panorama
+  fala: No Top cinco de automação e produtividade, os cinco projetos somam quinhentas
+    e setenta estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '570'
+- etapa: repo
+  repo: mocasus/relay-hub
+  desc: Publica sozinho posts do X e de sites no seu WhatsApp, Telegram e Discord.
+  destaque: Publica sozinho
+  numero: '70'
+  fala: Em quinto, Relay Hub. Ele pega posts do X e de sites de notícia e publica
+    sozinho no seu canal de WhatsApp, Telegram e Discord. Roda até num celular Android
+    velho. Setenta estrelas por dia.
+- etapa: repo
+  repo: JosssphZhou/poki
+  desc: 'Uma IA que usa o seu iPhone como você: lê a tela, toca e digita nos apps.'
+  destaque: usa o seu iPhone
+  numero: '71'
+  fala: Número quatro, Poki. É uma inteligência artificial que mexe no seu iPhone
+    como você. Lê a tela, toca, digita e rola dentro dos aplicativos. Pagamento e
+    exclusão sempre pedem sua confirmação. Setenta e uma estrelas por dia.
+- etapa: repo
+  repo: oinkvm/oink
+  desc: Um só teclado e mouse controlando vários computadores, Mac e Windows juntos.
+  destaque: vários computadores
+  numero: '80'
+  fala: E agora o pódio. Bronze pro Oink. Um teclado e um mouse só pra controlar vários
+    computadores, Mac e Windows juntos, com copiar e colar e até o som passando de
+    um pro outro. Oitenta estrelas por dia.
+- etapa: repo
+  repo: Rover1218/PixelPerch
+  desc: Traz a ilha dinâmica do iPhone e uma barra de vidro pro Windows 11, de graça.
+  destaque: ilha dinâmica
+  numero: '91'
+  fala: Prata pro PixelPerch. Ele coloca no Windows onze aquela ilha dinâmica do iPhone,
+    com música, agenda e notas, e troca a barra de tarefas por uma de vidro. De graça.
+    Noventa e uma estrelas por dia.
+- etapa: repo
+  repo: erkamyaman/sleepytoken
+  desc: Usa a sobra da sua assinatura de IA de madrugada pra tirar suas ideias do
+    papel.
+  destaque: de madrugada
+  numero: '258'
+  fala: E o primeiro lugar é o sleepytoken. De madrugada, ele pega a sobra da sua
+    assinatura de inteligência artificial e transforma as ideias das suas anotações
+    em projetos prontos. Você acorda com um relatório. Duzentas e cinquenta e oito
+    estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  três dias: 3 dias
+  Top cinco: Top 5
+  quinhentas e setenta: '570'
+  Setenta e uma: '71'
+  Setenta: '70'
+  Oitenta: '80'
+  Windows onze: Windows 11
+  Noventa e uma: '91'
+  Duzentas e cinquenta e oito: '258'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '258 estrelas por dia: a IA que trabalha enquanto você dorme | Top 5 automação'
+  contexto: O Top 5 de automação e produtividade do GitHub em 11/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O líder, com 3 dias de vida, usa a sobra da
+    sua assinatura de IA de madrugada e soma 258 estrelas por dia desde a criação.
+  telegram: 'Automação no GitHub: um projeto de só 3 dias lidera com 258 estrelas
+    por dia, usando a sobra da sua assinatura de IA enquanto você dorme. Logo atrás,
+    o PixelPerch leva a ilha dinâmica do iPhone pro Windows 11, e o Oink controla
+    vários computadores com um só teclado.'
