@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA TRABALHA ENQUANTO VOCÊ DORME",
+  "destaque": "DORME"
+ },
+ "repos": {
+  "erkamyaman/sleepytoken": {
+   "gancho": [
+    "VOCÊ DORME.",
+    "A IA TRABALHA."
+   ],
+   "o_que_e": "Um programa que usa a cota de IA que sobrou na sua assinatura para transformar, durante a noite, as ideias das suas notas em projetos.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Trabalha de madrugada",
+     "texto": "Usa o limite de uso que sobra antes de a sua assinatura renovar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Claude, Codex, Gemini e Grok se revezam quando um atinge o limite."
+    }
+   ],
+   "fluxo": [
+    "LÊ SUAS NOTAS",
+    "ESCOLHE A IDEIA",
+    "PROJETO PRONTO"
+   ]
+  },
+  "Rover1218/PixelPerch": {
+   "gancho": [
+    "ILHA DINÂMICA",
+    "NO WINDOWS 11?"
+   ],
+   "o_que_e": "Um app grátis que coloca no topo da tela do Windows 11 uma pílula com música, busca, notas e lembretes, e pode trocar a barra de tarefas.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Leve de verdade",
+     "texto": "O download tem cerca de 2 MB e usa pouca memória do computador."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta",
+     "texto": "Nada de cadastro ou rastreio: seus dados ficam numa pasta do PC."
+    }
+   ],
+   "fluxo": [
+    "BAIXA NA LOJA",
+    "APONTA O MOUSE",
+    "A ILHA ABRE"
+   ]
+  },
+  "oinkvm/oink": {
+   "gancho": [
+    "UM MOUSE SÓ",
+    "PARA VÁRIOS PCS."
+   ],
+   "o_que_e": "Um programa que junta Macs e PCs: você usa um teclado e um mouse em todos, copia e arrasta arquivos entre eles e ouve o som num só fone.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Mac e Windows juntos",
+     "texto": "Controla qualquer máquina próxima com o mesmo teclado e mouse."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Tráfego protegido",
+     "texto": "Acha os aparelhos da rede sozinho e criptografa tudo por padrão."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NOS PCS",
+    "ACHA A REDE",
+    "ARRASTA O MOUSE"
+   ]
+  },
+  "JosssphZhou/poki": {
+   "gancho": [
+    "A IA USA",
+    "SEU IPHONE?"
+   ],
+   "o_que_e": "Um app de código aberto que roda no iPhone, lê a tela e toca, digita e rola dentro dos apps por você, usando sua conta de um modelo de IA.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Pede por voz",
+     "texto": "Aciona pelo chat, pelo botão de ação ou pela Siri, sem pular de app."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Você aprova",
+     "texto": "Pagamentos, exclusões e ações na Wallet sempre param para você confirmar."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "A IA LÊ A TELA",
+    "TAREFA FEITA"
+   ]
+  },
+  "mocasus/relay-hub": {
+   "gancho": [
+    "POSTA SOZINHO",
+    "EM TODO CANAL."
+   ],
+   "o_que_e": "Um painel que você instala no seu computador para pegar posts do X e de feeds RSS e publicar sozinho no WhatsApp, Telegram e Discord.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Várias saídas",
+     "texto": "Publica em canais do WhatsApp, Telegram e Discord automaticamente."
+    },
+    {
+     "icone": "database",
+     "titulo": "Instalação simples",
+     "texto": "Roda com Node.js e não exige Docker nem banco de dados separado."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "LIGA OS CANAIS",
+    "POSTA SOZINHO"
+   ]
+  }
+ },
+ "legenda_abertura": "Uma IA que trabalha enquanto você dorme, um mouse que controla vários computadores e um app que usa o iPhone por você. Passe o carrossel e veja os cinco projetos de automação e produtividade que mais crescem no GitHub. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os cinco repositórios de automação e produtividade que mais crescem no GitHub, da IA que trabalha de madrugada ao painel que posta sozinho no WhatsApp. Confira no perfil e depois passe no inema.club: está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

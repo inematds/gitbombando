@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · AUTOMAÇÃO",
+ "conta": "@inema.tech",
+ "data_br": "11/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "AUTOMAÇÃO",
+  "numero": "+570",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "A IA TRABALHA ENQUANTO VOCÊ DORME",
+  "destaque": "DORME",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "erkamyaman/sleepytoken",
+   "repo": "sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "gancho": [
+    "VOCÊ DORME.",
+    "A IA TRABALHA."
+   ],
+   "o_que_e": "Um programa que usa a cota de IA que sobrou na sua assinatura para transformar, durante a noite, as ideias das suas notas em projetos.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Trabalha de madrugada",
+     "texto": "Usa o limite de uso que sobra antes de a sua assinatura renovar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Claude, Codex, Gemini e Grok se revezam quando um atinge o limite."
+    }
+   ],
+   "fluxo": [
+    "LÊ SUAS NOTAS",
+    "ESCOLHE A IDEIA",
+    "PROJETO PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+258",
+   "stat_rotulo": "por dia",
+   "total": "784",
+   "info2": "Rust · criado há 3 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "Rover1218/PixelPerch",
+   "repo": "PixelPerch",
+   "url": "https://github.com/Rover1218/PixelPerch",
+   "gancho": [
+    "ILHA DINÂMICA",
+    "NO WINDOWS 11?"
+   ],
+   "o_que_e": "Um app grátis que coloca no topo da tela do Windows 11 uma pílula com música, busca, notas e lembretes, e pode trocar a barra de tarefas.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Leve de verdade",
+     "texto": "O download tem cerca de 2 MB e usa pouca memória do computador."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta",
+     "texto": "Nada de cadastro ou rastreio: seus dados ficam numa pasta do PC."
+    }
+   ],
+   "fluxo": [
+    "BAIXA NA LOJA",
+    "APONTA O MOUSE",
+    "A ILHA ABRE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+91",
+   "stat_rotulo": "por dia",
+   "total": "375",
+   "info2": "Rust · criado há 4 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "oinkvm/oink",
+   "repo": "oink",
+   "url": "https://github.com/oinkvm/oink",
+   "gancho": [
+    "UM MOUSE SÓ",
+    "PARA VÁRIOS PCS."
+   ],
+   "o_que_e": "Um programa que junta Macs e PCs: você usa um teclado e um mouse em todos, copia e arrasta arquivos entre eles e ouve o som num só fone.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Mac e Windows juntos",
+     "texto": "Controla qualquer máquina próxima com o mesmo teclado e mouse."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Tráfego protegido",
+     "texto": "Acha os aparelhos da rede sozinho e criptografa tudo por padrão."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NOS PCS",
+    "ACHA A REDE",
+    "ARRASTA O MOUSE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+80",
+   "stat_rotulo": "por dia",
+   "total": "4.235",
+   "info2": "Rust · criado há 53 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "JosssphZhou/poki",
+   "repo": "poki",
+   "url": "https://github.com/JosssphZhou/poki",
+   "gancho": [
+    "A IA USA",
+    "SEU IPHONE?"
+   ],
+   "o_que_e": "Um app de código aberto que roda no iPhone, lê a tela e toca, digita e rola dentro dos apps por você, usando sua conta de um modelo de IA.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Pede por voz",
+     "texto": "Aciona pelo chat, pelo botão de ação ou pela Siri, sem pular de app."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Você aprova",
+     "texto": "Pagamentos, exclusões e ações na Wallet sempre param para você confirmar."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "A IA LÊ A TELA",
+    "TAREFA FEITA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+71",
+   "stat_rotulo": "por dia",
+   "total": "2.563",
+   "info2": "Swift · criado há 36 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "mocasus/relay-hub",
+   "repo": "relay-hub",
+   "url": "https://github.com/mocasus/relay-hub",
+   "gancho": [
+    "POSTA SOZINHO",
+    "EM TODO CANAL."
+   ],
+   "o_que_e": "Um painel que você instala no seu computador para pegar posts do X e de feeds RSS e publicar sozinho no WhatsApp, Telegram e Discord.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Várias saídas",
+     "texto": "Publica em canais do WhatsApp, Telegram e Discord automaticamente."
+    },
+    {
+     "icone": "database",
+     "titulo": "Instalação simples",
+     "texto": "Roda com Node.js e não exige Docker nem banco de dados separado."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "LIGA OS CANAIS",
+    "POSTA SOZINHO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+70",
+   "stat_rotulo": "por dia",
+   "total": "343",
+   "info2": "TypeScript · criado há 5 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
