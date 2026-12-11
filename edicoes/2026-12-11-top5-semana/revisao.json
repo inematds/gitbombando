@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB e a manchete igual a gancho.manchete; posições, estrelas totais e pílulas 🔥 batem com o top10.json; avatar e fecho com a caixa vermelha e a pílula inema.club estão corretos.",
+ "sugestoes": [
+  "11.05: o painel BOMBANDO NA SEMANA deixa um vazio grande abaixo da lista; dá para subir o contador ou aumentar as barras e os nomes.",
+  "32.21–39.26: o gráfico do magnitude tem só duas barras (antes/agora), e os rótulos ficam pequenos e pouco legíveis; vale destacar o +59% em letra grande, porque é o diferencial falado.",
+  "46.31–53.37: o nome awesome-design-md quebra em duas linhas ('awesome-design-' / 'md'); uma fonte um pouco menor manteria o nome inteiro numa linha.",
+  "25.16 e 46.31: os rótulos numéricos em cima das barras do gráfico ficam miúdos e encavalados; dá para mostrar só o primeiro e o último valor.",
+  "88.63: o banner INEMA.CLUB fica alguns segundos sozinho antes da caixa de pergunta; a pergunta poderia entrar junto para manter o ritmo do fecho.",
+  "74.52–81.58: no #1, o comparativo 'quase o dobro do segundo' poderia aparecer na tela (ex.: 2x o Strata) para reforçar o gancho até o fim."
+ ]
+}
