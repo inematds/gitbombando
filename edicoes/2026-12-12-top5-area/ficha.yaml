@@ -1,0 +1,95 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+145 ESTRELAS POR DIA: VIDRO GRÁTIS'
+  destaque: '+145'
+  objeto: um painel de vidro transparente gigante rachando, com raios de luz amarela
+    entortando e escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: bilalgursen/liquid-glass · 145 estrelas por dia desde a criação · criado
+      em 29/10/2026
+abertura:
+  cena: estúdio escuro de design à noite, telas apagadas ao redor e só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Aquele visual de vidro dos aparelhos da Apple agora sai de graça pra qualquer
+    site. E o projeto que faz isso ganha cento e quarenta e cinco estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de desenvolvimento web e aplicativos, os cinco projetos somam
+    duzentas e noventa e quatro estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro.
+  numero: '294'
+- etapa: repo
+  repo: Caho1/open-claude-ui
+  desc: Recria peça por peça o visual do aplicativo do Claude pra você usar no seu.
+  destaque: peça por peça
+  numero: '31'
+  fala: Em quinto, Open Claude UI. Um projeto em chinês que desmontou o aplicativo
+    do Claude, a inteligência artificial da Anthropic, e recriou o visual dele peça
+    por peça. Isso é polêmico, cuidado. São trinta e uma estrelas por dia.
+- etapa: repo
+  repo: juliobsz/skills
+  desc: Você escreve uma linha e a IA monta um site digno de prêmio.
+  destaque: digno de prêmio
+  numero: '31'
+  fala: Número quatro, o skills, do Julio. Você escreve uma linha, tipo faz meu portfólio,
+    e a inteligência artificial monta um site digno de prêmio. Ela ainda confere tudo
+    no navegador. Também trinta e uma estrelas por dia.
+- etapa: repo
+  repo: ethanplusai/designtaste
+  desc: Faz a IA criar sites copiando o estilo de sites bonitos de verdade.
+  destaque: bonitos de verdade
+  numero: '37'
+  fala: E agora o pódio. Bronze pro DesignTaste. Sabe por que todo site feito por
+    inteligência artificial parece igual? Ele faz a máquina se inspirar em sites bonitos
+    de verdade, de uma galeria com mais de duzentos e setenta. Trinta e sete estrelas
+    por dia.
+- etapa: repo
+  repo: AdityaKodez/winkfold
+  desc: Bonequinhos animados pra foto de perfil, que piscam e seguem o mouse.
+  destaque: seguem o mouse
+  numero: '50'
+  fala: Prata pro Winkfold, com só seis dias de vida. São oitenta e seis bonequinhos
+    animados pra foto de perfil, que reagem ao clique e seguem o seu mouse com os
+    olhos. Cinquenta estrelas por dia.
+- etapa: repo
+  repo: bilalgursen/liquid-glass
+  desc: Botões e controles de vidro que entortam a luz, de graça pra qualquer site.
+  destaque: de vidro
+  numero: '145'
+  fala: E o primeiro lugar é o Liquid Glass. Botões, chaves e controles de vidro que
+    entortam a luz e balançam como mola. Igualzinho ao visual da Apple. De graça.
+    Cento e quarenta e cinco estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Top cinco: Top 5
+  cento e quarenta e cinco: '145'
+  Cento e quarenta e cinco: '145'
+  duzentas e noventa e quatro: '294'
+  trinta e uma: '31'
+  duzentos e setenta: '270'
+  Trinta e sete: '37'
+  seis dias: 6 dias
+  oitenta e seis: '86'
+  Cinquenta: '50'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '145 estrelas por dia: o visual de vidro da Apple de graça | Top 5 dev web'
+  contexto: O Top 5 de desenvolvimento web e apps do GitHub em 12/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O líder, Liquid Glass, traz botões de vidro
+    que entortam a luz para qualquer site e soma 145 estrelas por dia desde a criação.
+  telegram: 'Dev web no GitHub: o Liquid Glass lidera com 145 estrelas por dia, trazendo
+    botões de vidro estilo Apple de graça pra qualquer site. Logo atrás, o Winkfold,
+    com só 6 dias, cria bonequinhos de perfil que seguem o mouse com os olhos.'

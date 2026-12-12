@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; posições, estrelas totais e pílulas 🔥 (+31, +31, +37, +50, +145) batem com o top10.json; avatar em meia tela, fecho com caixa vermelha e pílula inema.club; os contadores menores (231, 0, 25, 135) são a animação permitida.",
+ "sugestoes": [
+  "11.0: o gráfico 'CRESCENDO POR DIA' ocupa só o terço de cima, com nomes e valores pequenos; ampliar as barras e a fonte deixaria o panorama legível no celular.",
+  "18.01/25.01: o cartão do #5 open-claude-ui não traz nenhum selo de alerta, embora a fala diga 'polêmico, cuidado'; uma tarja vermelha (#ff2a1f) reforçaria o aviso na tela.",
+  "0.05–4.0: a legenda karaokê logo abaixo da manchete ('AQUELE VISUAL DE…') disputa atenção com 'VIDRO GRÁTIS'; descer a legenda ou mostrar o vidro rachando do objeto do gancho daria mais força à capa.",
+  "88.06: o quadro do inema.club ainda aparece sem a pílula e com a caixa vermelha vazia de contexto; entrar já com a pergunta destacada seguraria melhor o fecho."
+ ]
+}

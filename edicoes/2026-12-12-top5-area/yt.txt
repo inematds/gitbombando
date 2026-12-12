@@ -1,0 +1,7 @@
+145 estrelas por dia: o visual de vidro da Apple de graça | Top 5 dev web
+
+#1 bilalgursen/liquid-glass — https://github.com/bilalgursen/liquid-glass
+#2 AdityaKodez/winkfold — https://github.com/AdityaKodez/winkfold
+#3 ethanplusai/designtaste — https://github.com/ethanplusai/designtaste
+#4 juliobsz/skills — https://github.com/juliobsz/skills
+#5 Caho1/open-claude-ui — https://github.com/Caho1/open-claude-ui
