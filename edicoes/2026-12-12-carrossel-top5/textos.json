@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA RODANDO NO SEU PRÓPRIO COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "PEDE NO CELULAR.",
+    "O BOT RESOLVE."
+   ],
+   "o_que_e": "Um programa de código aberto para comandar vários robôs de IA usando a sua própria assinatura, como Claude Code ou Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba o trabalho já testado."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os robôs seguem trabalhando mesmo com o notebook em repouso."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "O BOT TRABALHA",
+    "VOCÊ REVISA"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA PESADA",
+    "NO SEU PC?"
+   ],
+   "o_que_e": "Um programa grátis que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Funciona no Windows, Linux e Mac, sem precisar criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Começa numa placa de vídeo de 6 GB ou num Mac com 16 GB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "CONVERSA COM IA"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "O PC QUE VOCÊ TEM",
+    "JÁ RODA IA"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e disco para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Qualquer máquina",
+     "texto": "Funciona com Apple, NVIDIA, AMD, Intel ou apenas o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu assistente",
+     "texto": "Um clique conecta ao assistente de IA que você já usa, como Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E INSTALA",
+    "ESCOLHE MODELO",
+    "LIGA NO AGENTE"
+   ]
+  },
+  "VoltAgent/awesome-design-md": {
+   "gancho": [
+    "SEU SITE COM CARA",
+    "DE MARCA FAMOSA"
+   ],
+   "o_que_e": "Uma coleção de arquivos DESIGN.md com o visual de sites conhecidos, para a IA criar telas no mesmo estilo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivos prontos",
+     "texto": "Modelos de visual tirados de sites reais, prontos para copiar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "A IA entende sozinha",
+     "texto": "É só um arquivo de texto que o assistente de IA lê e segue."
+    }
+   ],
+   "fluxo": [
+    "COPIA O ARQUIVO",
+    "PEDE A PÁGINA",
+    "TELA NO ESTILO"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Um padrão aberto para a IA responder com telas interativas, como gráficos, formulários e tabelas, em vez de só texto.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Peças prontas",
+     "texto": "Gráficos, formulários, tabelas e layouts prontos para usar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Funciona nos chats",
+     "texto": "Mostra as telas no Slack, Teams, Discord, Telegram e WhatsApp."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos que mais cresceram no GitHub nesta semana mostram a IA rodando no seu próprio computador e trabalhando por você. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: robôs de IA que trabalham sozinhos e modelos grandes rodando no PC de casa. Confira o carrossel no Instagram. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

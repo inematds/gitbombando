@@ -1,0 +1,46 @@
+{
+ "stablyai/orca": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+  "tam": [
+   1400,
+   876
+  ],
+  "existente": true
+ },
+ "Niko1221/Strata": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/app-chat.png",
+  "tam": [
+   1400,
+   836
+  ],
+  "existente": true
+ },
+ "magnitudedev/magnitude": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "VoltAgent/awesome-design-md": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "thesysdev/openui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/thesysdev/openui",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
