@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 10 DO GITHUB e a manchete correta; os 10 cartões batem com o top10.json em posição, estrelas, ganho e data de criação; fecho com caixa vermelha e pílula inema.club; avatar presente em todos os quadros.",
+ "sugestoes": [
+  "24.41s: na transição do #10 para o #9, os dois cartões aparecem sobrepostos (minimax-code e security-audit-skill ao mesmo tempo); um corte mais seco deixaria o quadro limpo.",
+  "34.61s (#9 Cloudflare): a fala diz 'Não sai do Top dez', mas o histórico mostra o projeto no top só em 07 e 08/11; 'volta ao Top dez' seria mais fiel.",
+  "0.05–4.0s: a legenda karaokê fica sobre a arte do robô na capa; uma faixa escura atrás da legenda melhoraria a leitura.",
+  "126.46s (#1 LangBot): o clímax poderia ter um destaque visual extra (selo 'SUBIU DO 6º PRO TOPO') para reforçar o gancho do vídeo."
+ ]
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um robô de i-á que trabalha dentro do seu WhatsApp acabou de tomar o primeiro lugar do GitHub. Anteontem ele era só o sétimo.",
+  "legenda": "Um robô de i-á que trabalha dentro do seu WhatsApp acabou de tomar o primeiro lugar do GitHub. Anteontem ele era só o sétimo."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram oito mil quatrocentas e dezoito estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 8.418 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o MiniMax Code, da empresa chinesa de i-á MiniMax. É um assistente de programação de terminal que promete gastar menos e cansar menos você. Estreou com quatrocentas e treze estrelas.",
+  "legenda": "Em décimo, o MiniMax Code, da empresa chinesa de i-á MiniMax. É um assistente de programação de terminal que promete gastar menos e cansar menos você. Estreou com 413 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, a Cloudflare, gigante da internet. Ela liberou um kit que transforma seu assistente de i-á num auditor de segurança, caçando brechas no código. Não sai do Top dez: quatrocentas e sessenta e duas estrelas.",
+  "legenda": "Nono lugar, a Cloudflare, gigante da internet. Ela liberou um kit que transforma seu assistente de i-á num auditor de segurança, caçando brechas no código. Não sai do Top dez: 462 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, o Context Mode. Um complemento grátis que faz o assistente de programação gastar muito menos memória, sem mandar nada pra fora do seu computador. Mais quatrocentas e sessenta e oito estrelas.",
+  "legenda": "Em oitavo, o Context Mode. Um complemento grátis que faz o assistente de programação gastar muito menos memória, sem mandar nada pra fora do seu computador. Mais 468 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo, o xtool. Sabe aquele programa da Apple que só roda no Mac? Esse substitui ele: dá pra criar app de iPhone no Windows ou no Linux. Foram quinhentas e trinta estrelas.",
+  "legenda": "Sétimo, o xtool. Sabe aquele programa da Apple que só roda no Mac? Esse substitui ele: dá pra criar app de iPhone no Windows ou no Linux. Foram 530 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Número seis, o Ponytail. Ele faz a i-á programar como o veterano mais preguiçoso da sala: escreve menos código e entrega o mesmo resultado. Hoje ganhou seiscentas e quarenta e três estrelas.",
+  "legenda": "Número seis, o Ponytail. Ele faz a i-á programar como o veterano mais preguiçoso da sala: escreve menos código e entrega o mesmo resultado. Hoje ganhou 643 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o World Monitor. Um painel que mostra o planeta ao vivo: conflitos, rotas de navios, mercados e o risco de cada país. Somou seiscentas e setenta e cinco estrelas.",
+  "legenda": "Em quinto, o World Monitor. Um painel que mostra o planeta ao vivo: conflitos, rotas de navios, mercados e o risco de cada país. Somou 675 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super rápidos, que desenham direto na placa de vídeo. Cresceu quase vinte e quatro por cento em um dia: mil e oitenta estrelas.",
+  "legenda": "Quarto lugar, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super rápidos, que desenham direto na placa de vídeo. Cresceu quase 24 por cento em um dia: 1.080 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Em terceiro, o Hindsight, que ontem era o número um. É uma memória pra i-á que não só lembra, ela aprende com o tempo. Não sai do Top dez: mil duzentas e setenta e nove estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, o Hindsight, que ontem era o número um. É uma memória pra i-á que não só lembra, ela aprende com o tempo. Não sai do Top dez: 1.279 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, um guia chinês de como ganhar dinheiro extra com i-á. Ideias de renda, ferramentas e caminhos pra começar. Não sai do Top dez, e hoje somou mil trezentas e doze estrelas.",
+  "legenda": "Em segundo, um guia chinês de como ganhar dinheiro extra com i-á. Ideias de renda, ferramentas e caminhos pra começar. Não sai do Top dez, e hoje somou 1.312 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. Subiu do sexto pro topo. O LangBot coloca robôs de i-á trabalhando nos seus grupos de WhatsApp, Telegram e Discord. Eles respondem cliente e cuidam da comunidade. Foram mil quinhentas e cinquenta e seis estrelas.",
+  "legenda": "E o número um. Subiu do sexto pro topo. O LangBot coloca robôs de i-á trabalhando nos seus grupos de WhatsApp, Telegram e Discord. Eles respondem cliente e cuidam da comunidade. Foram 1.556 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

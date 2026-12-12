@@ -1,0 +1,148 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.556: ROBÔ INVADE SEUS CHATS'
+  destaque: '+1.556'
+  objeto: um celular gigante rachando ao meio, com um robô dourado saindo da tela
+    entre faíscas e balões de conversa explodindo
+  fontes:
+  - nome: github.com/trending
+    trecho: langbot-app/LangBot · 1,556 stars today
+  - nome: github.com/trending
+    trecho: XiaomingX/ai-money-maker-handbook · 1,312 stars today
+abertura:
+  cena: central de atendimento escura à noite, mesas vazias sumindo na sombra, só
+    uma luz amarela forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Um robô de i-á que trabalha dentro do seu WhatsApp acabou de tomar o primeiro
+    lugar do GitHub. Anteontem ele era só o sétimo.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram oito mil quatrocentas e dezoito
+    estrelas. Vou do décimo ao primeiro.
+  numero: '8.418'
+- etapa: repo
+  repo: MiniMax-AI/minimax-code
+  desc: Assistente de programação da chinesa MiniMax, feito para gastar menos e render
+    mais.
+  destaque: gastar menos
+  numero: '413'
+  fala: Em décimo, o MiniMax Code, da empresa chinesa de i-á MiniMax. É um assistente
+    de programação de terminal que promete gastar menos e cansar menos você. Estreou
+    com quatrocentas e treze estrelas.
+- etapa: repo
+  repo: cloudflare/security-audit-skill
+  desc: Kit da Cloudflare que transforma seu assistente de IA num caçador de brechas
+    de segurança.
+  destaque: caçador de brechas
+  numero: '462'
+  fala: 'Nono lugar, a Cloudflare, gigante da internet. Ela liberou um kit que transforma
+    seu assistente de i-á num auditor de segurança, caçando brechas no código. Não
+    sai do Top dez: quatrocentas e sessenta e duas estrelas.'
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Complemento grátis que faz o assistente de programação gastar bem menos memória.
+  destaque: grátis
+  numero: '468'
+  fala: Em oitavo, o Context Mode. Um complemento grátis que faz o assistente de programação
+    gastar muito menos memória, sem mandar nada pra fora do seu computador. Mais quatrocentas
+    e sessenta e oito estrelas.
+- etapa: repo
+  repo: xtool-org/xtool
+  desc: Cria e instala apps de iPhone no Windows e no Linux, sem precisar de um Mac.
+  destaque: sem precisar de um Mac
+  numero: '530'
+  fala: 'Sétimo, o xtool. Sabe aquele programa da Apple que só roda no Mac? Esse substitui
+    ele: dá pra criar app de iPhone no Windows ou no Linux. Foram quinhentas e trinta
+    estrelas.'
+- etapa: repo
+  repo: DietrichGebert/ponytail
+  desc: 'Faz a IA programar como o veterano mais preguiçoso: menos código, mesmo resultado.'
+  destaque: menos código
+  numero: '643'
+  fala: 'Número seis, o Ponytail. Ele faz a i-á programar como o veterano mais preguiçoso
+    da sala: escreve menos código e entrega o mesmo resultado. Hoje ganhou seiscentas
+    e quarenta e três estrelas.'
+- etapa: repo
+  repo: koala73/worldmonitor
+  desc: 'Painel ao vivo do planeta: conflitos, rotas de navios, mercados e risco de
+    cada país.'
+  destaque: Painel ao vivo
+  numero: '675'
+  fala: 'Em quinto, o World Monitor. Um painel que mostra o planeta ao vivo: conflitos,
+    rotas de navios, mercados e o risco de cada país. Somou seiscentas e setenta e
+    cinco estrelas.'
+- etapa: repo
+  repo: zed-industries/gpui
+  desc: Kit dos criadores do editor Zed para fazer programas rápidos que usam a placa
+    de vídeo.
+  destaque: programas rápidos
+  numero: '1.080'
+  fala: 'Quarto lugar, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas
+    super rápidos, que desenham direto na placa de vídeo. Cresceu quase vinte e quatro
+    por cento em um dia: mil e oitenta estrelas.'
+- etapa: repo
+  repo: hindsightai/hindsight
+  desc: Memória para IA que não só lembra das conversas, mas aprende com o tempo.
+  destaque: aprende com o tempo
+  numero: '1.279'
+  fala: 'E agora o pódio. Em terceiro, o Hindsight, que ontem era o número um. É uma
+    memória pra i-á que não só lembra, ela aprende com o tempo. Não sai do Top dez:
+    mil duzentas e setenta e nove estrelas.'
+- etapa: repo
+  repo: XiaomingX/ai-money-maker-handbook
+  desc: Guia chinês com ideias e ferramentas para ganhar dinheiro extra usando IA.
+  destaque: dinheiro extra
+  numero: '1.312'
+  fala: Em segundo, um guia chinês de como ganhar dinheiro extra com i-á. Ideias de
+    renda, ferramentas e caminhos pra começar. Não sai do Top dez, e hoje somou mil
+    trezentas e doze estrelas.
+- etapa: repo
+  repo: langbot-app/LangBot
+  desc: Coloca robôs de IA atendendo e cuidando de grupos no WhatsApp, Telegram e
+    Discord.
+  destaque: robôs de IA
+  numero: '1.556'
+  fala: E o número um. Subiu do sexto pro topo. O LangBot coloca robôs de i-á trabalhando
+    nos seus grupos de WhatsApp, Telegram e Discord. Eles respondem cliente e cuidam
+    da comunidade. Foram mil quinhentas e cinquenta e seis estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  oito mil quatrocentas e dezoito: '8.418'
+  quatrocentas e treze: '413'
+  quatrocentas e sessenta e duas: '462'
+  quatrocentas e sessenta e oito: '468'
+  quinhentas e trinta: '530'
+  seiscentas e quarenta e três: '643'
+  seiscentas e setenta e cinco: '675'
+  vinte e quatro: '24'
+  mil e oitenta: '1.080'
+  mil duzentas e setenta e nove: '1.279'
+  mil trezentas e doze: '1.312'
+  mil quinhentas e cinquenta e seis: '1.556'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  topo: '#FACC15'
+  grátis: '#FACC15'
+  dinheiro: '#FACC15'
+  aprende: '#FACC15'
+  brechas: '#ff2a1f'
+  conflitos: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Robô de IA no seu WhatsApp: LangBot dispara ao topo do GitHub com +1.556
+    estrelas'
+  contexto: Top 10 do GitHub de 12/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O LangBot, que coloca robôs de IA para trabalhar
+    nos seus chats, saltou do sexto para o primeiro lugar com 1.556 estrelas.
+  telegram: 'O LangBot tomou o primeiro lugar do GitHub com 1.556 estrelas: robôs
+    de IA que atendem e cuidam de grupos no WhatsApp, Telegram e Discord. Um guia
+    chinês de renda extra com IA ficou em segundo. E o Hindsight, rei de ontem, caiu
+    pra terceiro.'

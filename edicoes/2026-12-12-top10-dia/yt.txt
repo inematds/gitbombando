@@ -1,0 +1,12 @@
+Robô de IA no seu WhatsApp: LangBot dispara ao topo do GitHub com +1.556 estrelas
+
+#1 langbot-app/LangBot — https://github.com/langbot-app/LangBot
+#2 XiaomingX/ai-money-maker-handbook — https://github.com/XiaomingX/ai-money-maker-handbook
+#3 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#4 zed-industries/gpui — https://github.com/zed-industries/gpui
+#5 koala73/worldmonitor — https://github.com/koala73/worldmonitor
+#6 DietrichGebert/ponytail — https://github.com/DietrichGebert/ponytail
+#7 xtool-org/xtool — https://github.com/xtool-org/xtool
+#8 mksglu/context-mode — https://github.com/mksglu/context-mode
+#9 cloudflare/security-audit-skill — https://github.com/cloudflare/security-audit-skill
+#10 MiniMax-AI/minimax-code — https://github.com/MiniMax-AI/minimax-code
