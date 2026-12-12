@@ -1,0 +1,101 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: +19.578 E OS ROBÔS NÃO DORMEM
+  destaque: '+19.578'
+  objeto: um celular aceso rachando ao meio, com uma frota de pequenos robôs dourados
+    saltando pela fenda entre faíscas amarelas
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 19,578 stars this week
+  - nome: github.com/trending?since=weekly
+    trecho: Niko1221/Strata · 9,831 stars this week
+abertura:
+  cena: escritório vazio de madrugada, cadeiras desocupadas e telas apagadas, só uma
+    luz amarela pulsando no centro
+partes:
+- etapa: gancho
+  fala: Dezenove mil quinhentas e setenta e oito estrelas em sete dias. Robôs de inteligência
+    artificial que seguem trabalhando enquanto o seu notebook dorme. E ele quase dobrou
+    o segundo lugar.
+- etapa: panorama
+  fala: Juntos, os cinco projetos que mais cresceram na semana ganharam quarenta e
+    nove mil seiscentas e nove estrelas. Vou do quinto ao primeiro.
+  numero: '49.609'
+- etapa: repo
+  repo: thesysdev/openui
+  desc: A IA para de responder só com texto e monta gráficos, tabelas e formulários,
+    até no WhatsApp.
+  destaque: gráficos, tabelas e formulários
+  numero: '5.928'
+  fala: 'Começando pelo quinto: OpenUI. A inteligência artificial para de responder
+    só com texto e monta gráficos, tabelas e formulários, até no WhatsApp. Cresceu
+    trinta e cinco por cento: cinco mil novecentas e vinte e oito estrelas.'
+- etapa: repo
+  repo: VoltAgent/awesome-design-md
+  desc: Fichas com o visual de marcas famosas, pra IA fazer o seu site com a mesma
+    cara.
+  destaque: marcas famosas
+  numero: '6.685'
+  fala: 'Número quatro: Awesome Design MD. São fichas com o visual de marcas famosas,
+    como Claude e DeepSeek. Você entrega uma pra inteligência artificial e ela faz
+    o seu site com a mesma cara. Foram seis mil seiscentas e oitenta e cinco estrelas.'
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Espalha a IA pela memória e pelo disco, pra modelos enormes rodarem no computador
+    que você já tem.
+  destaque: computador que você já tem
+  numero: '7.587'
+  fala: 'E agora o pódio. Em terceiro, o que mais cresceu: Magnitude. Ele espalha
+    a inteligência artificial pela memória e pelo disco, e modelos enormes rodam no
+    computador que você já tem. Setenta e três por cento a mais: sete mil quinhentas
+    e oitenta e sete estrelas.'
+- etapa: repo
+  repo: Niko1221/Strata
+  desc: IA poderosa rodando no seu próprio computador, instalada em um clique, de
+    graça e sem conta.
+  destaque: um clique
+  numero: '9.831'
+  fala: Em segundo, o Strata. Inteligência artificial poderosa no seu próprio computador,
+    Windows, Mac ou Linux, instalada em um clique. De graça e sem precisar de conta.
+    Foram nove mil oitocentas e trinta e uma estrelas.
+- etapa: repo
+  repo: stablyai/orca
+  desc: Uma frota de robôs de IA divide a tarefa, trabalha por você e te chama pelo
+    celular.
+  destaque: frota de robôs
+  numero: '19.578'
+  fala: 'E o número um. Orca. Você pede pelo celular, uma frota de robôs divide o
+    trabalho e devolve tudo testado, com a assinatura de inteligência artificial que
+    você já paga. Disparado: dezenove mil quinhentas e setenta e oito estrelas.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema
+    ponto club, e lá você aprende a integrar esses projetos no seu trabalho, em vez
+    de só copiar. Direto na internet.
+trocas:
+  dezenove mil quinhentas e setenta e oito: '19.578'
+  quarenta e nove mil seiscentas e nove: '49.609'
+  cinco mil novecentas e vinte e oito: '5.928'
+  seis mil seiscentas e oitenta e cinco: '6.685'
+  sete mil quinhentas e oitenta e sete: '7.587'
+  nove mil oitocentas e trinta e uma: '9.831'
+  trinta e cinco por cento: 35%
+  setenta e três por cento: 73%
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Orca explode com 19.578 estrelas: robôs de IA que trabalham enquanto você
+    dorme'
+  contexto: O Top 5 do GitHub da semana de 12/12/2026, do quinto ao primeiro, sem
+    jargão. O Orca liderou com 19.578 estrelas, quase o dobro do Strata, que roda
+    IA poderosa no seu próprio computador.
+  telegram: 'O Orca dominou a semana no GitHub com 19.578 estrelas: uma frota de robôs
+    de IA que trabalha por você e te chama pelo celular. Em segundo, o Strata leva
+    IA poderosa pro seu computador em um clique. E o Magnitude cresceu 73% fazendo
+    modelos enormes rodarem no PC que você já tem.'

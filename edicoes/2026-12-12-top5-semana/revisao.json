@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Tudo confere com o top10.json: capa com TOP 5 DO GITHUB e manchete certa, pílulas 🔥 corretas em todas as posições, avatar na meia tela embaixo e fecho com caixa vermelha e inema.club; os contadores menores (25.857, 49, 205 etc.) são a animação permitida.",
+ "sugestoes": [
+  "11.05 s: o painel do ranking deixa um grande vazio entre a lista e o rodapé; aumentar as barras ou a fonte ocuparia melhor a tela.",
+  "18.1–81.55 s: os rótulos das barras nos gráficos do painel de baixo são minúsculos e ilegíveis no celular; mostrar só o primeiro e o último valor deixaria o gráfico claro.",
+  "32.2 s: o nome 'awesome-design-md' quebra em duas linhas ('awesome-design-' / 'md'); reduzir um pouco a fonte manteria o nome inteiro numa linha.",
+  "88.6–102.7 s: o fecho fica ~15 s quase parado; um destaque animado no #1 ou na pergunta seguraria melhor a retenção.",
+  "Impacto: a capa com robôs dourados e o +19.578 prende bem, mas os cartões de #5 a #2 são visualmente iguais; um elemento visual próprio de cada projeto (print ou demo) daria mais motivo para assistir até o #1."
+ ]
+}
