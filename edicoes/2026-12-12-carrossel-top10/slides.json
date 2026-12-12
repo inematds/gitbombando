@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "12/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+8.418",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "AGENTES DE IA DOMINAM O DIA",
+  "destaque": "AGENTES",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/10.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/9.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "langbot-app/LangBot",
+   "repo": "LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "gancho": [
+    "IA NO SEU GRUPO",
+    "DE TELEGRAM?"
+   ],
+   "o_que_e": "Um robô de IA de código aberto que você coloca no Slack, Discord, Telegram, WhatsApp e outros chats para responder clientes e ajudar a equipe.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vários aplicativos",
+     "texto": "Liga em Discord, Telegram, Slack, WhatsApp, QQ, WeChat e outros."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Escolhe o modelo de IA",
+     "texto": "Funciona com ChatGPT, Claude, Gemini, DeepSeek e Ollama."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O CHAT",
+    "LIGA A IA",
+    "BOT RESPONDE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.556",
+   "stat_rotulo": "hoje",
+   "total": "23.431",
+   "info2": "Python · desde 12/2022"
+  },
+  {
+   "pos": 2,
+   "nome": "XiaomingX/ai-money-maker-handbook",
+   "repo": "ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "gancho": [
+    "RENDA EXTRA",
+    "USANDO IA?"
+   ],
+   "o_que_e": "Uma coletânea, em chinês, de ideias, ferramentas e plataformas para usar a IA em projetos paralelos e ganhar uma renda extra.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Coleção de ideias",
+     "texto": "Reúne métodos, ferramentas e plataformas para ganhar com IA."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Conselhos práticos",
+     "texto": "Dicas como vender ferramentas e criar ativos em vez de vender tempo."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE A IDEIA",
+    "COLOCA EM AÇÃO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.312",
+   "stat_rotulo": "hoje",
+   "total": "12.418",
+   "info2": "CSS · desde 11/2024"
+  },
+  {
+   "pos": 3,
+   "nome": "hindsightai/hindsight",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "gancho": [
+    "AGENTE DE IA",
+    "QUE APRENDE"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA que faz o assistente aprender com o tempo, e não só lembrar conversas antigas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória que aprende",
+     "texto": "Guarda o que o agente vive e usa isso para agir melhor depois."
+    },
+    {
+     "icone": "code",
+     "titulo": "Grátis e aberto",
+     "texto": "Código aberto com licença MIT, com versão em nuvem opcional."
+    }
+   ],
+   "fluxo": [
+    "SOBE O SERVIDOR",
+    "LIGA O AGENTE",
+    "ELE APRENDE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+1.279",
+   "stat_rotulo": "hoje",
+   "total": "71.118",
+   "info2": "Python · desde 10/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "zed-industries/gpui",
+   "repo": "gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "gancho": [
+    "APPS RÁPIDOS",
+    "FEITOS EM RUST"
+   ],
+   "o_que_e": "Uma base de código aberto para criar programas com janelas em Rust, desenhados pela placa de vídeo, a mesma usada no editor Zed.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "Funciona em macOS, Windows, Linux e também no navegador."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Desenho a 120 quadros",
+     "texto": "Usa a placa de vídeo direto para telas fluidas a 120 quadros por segundo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O RUST",
+    "MONTA A TELA",
+    "APP RODANDO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.080",
+   "stat_rotulo": "hoje",
+   "total": "5.625",
+   "info2": "Rust · desde 06/2022"
+  },
+  {
+   "pos": 5,
+   "nome": "koala73/worldmonitor",
+   "repo": "worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "gancho": [
+    "O MUNDO AO VIVO",
+    "NUMA SÓ TELA"
+   ],
+   "o_que_e": "Um painel de código aberto que mostra em tempo real notícias, conflitos, rotas de navios, mercados e risco de cada país, com ajuda de IA.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Notícias reunidas",
+     "texto": "Junta notícias e acompanha geopolítica e infraestrutura no mesmo lugar."
+    },
+    {
+     "icone": "download",
+     "titulo": "Web, desktop e terminal",
+     "texto": "Use no site, baixe para Windows, macOS e Linux ou rode no terminal."
+    }
+   ],
+   "fluxo": [
+    "ABRE O PAINEL",
+    "ESCOLHE O TEMA",
+    "ACOMPANHA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+675",
+   "stat_rotulo": "hoje",
+   "total": "93.166",
+   "info2": "TypeScript · desde 01/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "DietrichGebert/ponytail",
+   "repo": "ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMO RESULTADO"
+   ],
+   "o_que_e": "Uma habilidade para agentes de programação, como o Claude Code, que faz a IA escrever só o código que a tarefa precisa.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Menos código e custo",
+     "texto": "Nos testes do autor, gerou menos código e gastou menos tempo e dinheiro."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "Nunca corta validação, tratamento de erros, segurança ou acessibilidade."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+643",
+   "stat_rotulo": "hoje",
+   "total": "209.811",
+   "info2": "JavaScript · desde 06/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "xtool-org/xtool",
+   "repo": "xtool",
+   "url": "https://github.com/xtool-org/xtool",
+   "gancho": [
+    "APP DE IPHONE",
+    "SEM USAR MAC?"
+   ],
+   "o_que_e": "Um substituto do Xcode que roda no Linux, Windows e macOS para criar, assinar e instalar apps de iPhone usando Swift.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Fora do Mac",
+     "texto": "Cria apps de iOS no Linux ou no Windows, via WSL."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Tudo no terminal",
+     "texto": "Um programa de terminal que cria, compila, assina e instala o app."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O XTOOL",
+    "CRIA O PROJETO",
+    "APP NO IPHONE"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+530",
+   "stat_rotulo": "hoje",
+   "total": "17.644",
+   "info2": "Swift · desde 11/2024"
+  },
+  {
+   "pos": 8,
+   "nome": "mksglu/context-mode",
+   "repo": "context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "gancho": [
+    "SEU AGENTE",
+    "MENOS ENTULHADO"
+   ],
+   "o_que_e": "Um complemento grátis que roda no seu computador e evita que resultados de ferramentas lotem a memória de curto prazo do seu agente de programação.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Contexto enxuto",
+     "texto": "Guarda as saídas à parte e busca só o necessário, com 99% menos dados."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Tudo no seu computador",
+     "texto": "Sem coleta de dados e funciona com Claude Code, Codex e Gemini CLI."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "AGENTE TRABALHA",
+    "CONTEXTO LIMPO"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+468",
+   "stat_rotulo": "hoje",
+   "total": "37.253",
+   "info2": "JavaScript · desde 02/2026"
+  },
+  {
+   "pos": 9,
+   "nome": "cloudflare/security-audit-skill",
+   "repo": "security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "gancho": [
+    "AUDITORIA DE",
+    "SEGURANÇA COM IA"
+   ],
+   "o_que_e": "Uma habilidade da Cloudflare que transforma seu agente de programação num auditor de segurança, que revisa o código e aponta falhas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Relatório de falhas",
+     "texto": "Cada falha vem com caminho do ataque, impacto, correção e segunda checagem."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Pede antes de agir",
+     "texto": "Mostra plano, tempo e custo e pede permissão antes de começar."
+    }
+   ],
+   "fluxo": [
+    "PEDE AUDITORIA",
+    "IA LÊ O CÓDIGO",
+    "FALHAS LISTADAS"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+462",
+   "stat_rotulo": "hoje",
+   "total": "85.708",
+   "info2": "JavaScript · desde 06/2026"
+  },
+  {
+   "pos": 10,
+   "nome": "MiniMax-AI/minimax-code",
+   "repo": "minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "gancho": [
+    "UM AGENTE QUE",
+    "PROGRAMA COM VOCÊ"
+   ],
+   "o_que_e": "Um agente de programação de código aberto da MiniMax que roda no terminal e também em automações, apps em Node.js e Python e editores.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Use sua chave",
+     "texto": "Funciona com conta MiniMax ou com modelos da OpenAI, Anthropic e Gemini."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Várias frentes",
+     "texto": "Um coordenador em prévia divide o trabalho em espaços paralelos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O MCODE",
+    "PEDE A TAREFA",
+    "CÓDIGO FEITO"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+413",
+   "stat_rotulo": "hoje",
+   "total": "3.434",
+   "info2": "TypeScript · desde 06/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

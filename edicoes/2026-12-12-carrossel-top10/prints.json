@@ -1,0 +1,82 @@
+{
+ "langbot-app/LangBot": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/XiaomingX/ai-money-maker-handbook",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "hindsightai/hindsight": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/48eb6efa-01b9-48eb-8ca4-8ef27ead2059",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "zed-industries/gpui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/zed-industries/gpui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "koala73/worldmonitor": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+  "tam": [
+   1400,
+   910
+  ]
+ },
+ "DietrichGebert/ponytail": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "xtool-org/xtool": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/xtool-org/xtool/main/Documentation/xtool.docc/Resources/Cover.png",
+  "tam": [
+   1400,
+   1112
+  ]
+ },
+ "mksglu/context-mode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-dark.png",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "cloudflare/security-audit-skill": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "MiniMax-AI/minimax-code": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/docs/assets/technical-report-overview.png",
+  "tam": [
+   1400,
+   873
+  ]
+ }
+}

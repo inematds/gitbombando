@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA DOMINAM O DIA",
+  "destaque": "AGENTES"
+ },
+ "repos": {
+  "langbot-app/LangBot": {
+   "gancho": [
+    "IA NO SEU GRUPO",
+    "DE TELEGRAM?"
+   ],
+   "o_que_e": "Um robô de IA de código aberto que você coloca no Slack, Discord, Telegram, WhatsApp e outros chats para responder clientes e ajudar a equipe.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Vários aplicativos",
+     "texto": "Liga em Discord, Telegram, Slack, WhatsApp, QQ, WeChat e outros."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Escolhe o modelo de IA",
+     "texto": "Funciona com ChatGPT, Claude, Gemini, DeepSeek e Ollama."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O CHAT",
+    "LIGA A IA",
+    "BOT RESPONDE"
+   ]
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+   "gancho": [
+    "RENDA EXTRA",
+    "USANDO IA?"
+   ],
+   "o_que_e": "Uma coletânea, em chinês, de ideias, ferramentas e plataformas para usar a IA em projetos paralelos e ganhar uma renda extra.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Coleção de ideias",
+     "texto": "Reúne métodos, ferramentas e plataformas para ganhar com IA."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Conselhos práticos",
+     "texto": "Dicas como vender ferramentas e criar ativos em vez de vender tempo."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE A IDEIA",
+    "COLOCA EM AÇÃO"
+   ]
+  },
+  "hindsightai/hindsight": {
+   "gancho": [
+    "AGENTE DE IA",
+    "QUE APRENDE"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA que faz o assistente aprender com o tempo, e não só lembrar conversas antigas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória que aprende",
+     "texto": "Guarda o que o agente vive e usa isso para agir melhor depois."
+    },
+    {
+     "icone": "code",
+     "titulo": "Grátis e aberto",
+     "texto": "Código aberto com licença MIT, com versão em nuvem opcional."
+    }
+   ],
+   "fluxo": [
+    "SOBE O SERVIDOR",
+    "LIGA O AGENTE",
+    "ELE APRENDE"
+   ]
+  },
+  "zed-industries/gpui": {
+   "gancho": [
+    "APPS RÁPIDOS",
+    "FEITOS EM RUST"
+   ],
+   "o_que_e": "Uma base de código aberto para criar programas com janelas em Rust, desenhados pela placa de vídeo, a mesma usada no editor Zed.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "Funciona em macOS, Windows, Linux e também no navegador."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Desenho a 120 quadros",
+     "texto": "Usa a placa de vídeo direto para telas fluidas a 120 quadros por segundo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O RUST",
+    "MONTA A TELA",
+    "APP RODANDO"
+   ]
+  },
+  "koala73/worldmonitor": {
+   "gancho": [
+    "O MUNDO AO VIVO",
+    "NUMA SÓ TELA"
+   ],
+   "o_que_e": "Um painel de código aberto que mostra em tempo real notícias, conflitos, rotas de navios, mercados e risco de cada país, com ajuda de IA.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Notícias reunidas",
+     "texto": "Junta notícias e acompanha geopolítica e infraestrutura no mesmo lugar."
+    },
+    {
+     "icone": "download",
+     "titulo": "Web, desktop e terminal",
+     "texto": "Use no site, baixe para Windows, macOS e Linux ou rode no terminal."
+    }
+   ],
+   "fluxo": [
+    "ABRE O PAINEL",
+    "ESCOLHE O TEMA",
+    "ACOMPANHA"
+   ]
+  },
+  "DietrichGebert/ponytail": {
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMO RESULTADO"
+   ],
+   "o_que_e": "Uma habilidade para agentes de programação, como o Claude Code, que faz a IA escrever só o código que a tarefa precisa.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Menos código e custo",
+     "texto": "Nos testes do autor, gerou menos código e gastou menos tempo e dinheiro."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "Nunca corta validação, tratamento de erros, segurança ou acessibilidade."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ]
+  },
+  "xtool-org/xtool": {
+   "gancho": [
+    "APP DE IPHONE",
+    "SEM USAR MAC?"
+   ],
+   "o_que_e": "Um substituto do Xcode que roda no Linux, Windows e macOS para criar, assinar e instalar apps de iPhone usando Swift.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Fora do Mac",
+     "texto": "Cria apps de iOS no Linux ou no Windows, via WSL."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Tudo no terminal",
+     "texto": "Um programa de terminal que cria, compila, assina e instala o app."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O XTOOL",
+    "CRIA O PROJETO",
+    "APP NO IPHONE"
+   ]
+  },
+  "mksglu/context-mode": {
+   "gancho": [
+    "SEU AGENTE",
+    "MENOS ENTULHADO"
+   ],
+   "o_que_e": "Um complemento grátis que roda no seu computador e evita que resultados de ferramentas lotem a memória de curto prazo do seu agente de programação.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Contexto enxuto",
+     "texto": "Guarda as saídas à parte e busca só o necessário, com 99% menos dados."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Tudo no seu computador",
+     "texto": "Sem coleta de dados e funciona com Claude Code, Codex e Gemini CLI."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "AGENTE TRABALHA",
+    "CONTEXTO LIMPO"
+   ]
+  },
+  "cloudflare/security-audit-skill": {
+   "gancho": [
+    "AUDITORIA DE",
+    "SEGURANÇA COM IA"
+   ],
+   "o_que_e": "Uma habilidade da Cloudflare que transforma seu agente de programação num auditor de segurança, que revisa o código e aponta falhas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Relatório de falhas",
+     "texto": "Cada falha vem com caminho do ataque, impacto, correção e segunda checagem."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Pede antes de agir",
+     "texto": "Mostra plano, tempo e custo e pede permissão antes de começar."
+    }
+   ],
+   "fluxo": [
+    "PEDE AUDITORIA",
+    "IA LÊ O CÓDIGO",
+    "FALHAS LISTADAS"
+   ]
+  },
+  "MiniMax-AI/minimax-code": {
+   "gancho": [
+    "UM AGENTE QUE",
+    "PROGRAMA COM VOCÊ"
+   ],
+   "o_que_e": "Um agente de programação de código aberto da MiniMax que roda no terminal e também em automações, apps em Node.js e Python e editores.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Use sua chave",
+     "texto": "Funciona com conta MiniMax ou com modelos da OpenAI, Anthropic e Gemini."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Várias frentes",
+     "texto": "Um coordenador em prévia divide o trabalho em espaços paralelos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O MCODE",
+    "PEDE A TAREFA",
+    "CÓDIGO FEITO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 10 projetos que mais ganharam estrelas hoje no GitHub mostram agentes de IA em todo canto: no seu chat, no seu código e na sua segurança. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos direto na internet, em vez de só copiar os repositórios.",
+ "telegram": "Saiu o Top 10 do dia no GitHub, com agentes de IA dominando a lista. Veja o carrossel para entender cada projeto em poucos segundos. No inema.club está tudo, e lá você aprende a integrar esses projetos direto na internet, em vez de só copiar os repositórios."
+}
