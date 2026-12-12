@@ -1,0 +1,91 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: 'ROBÔS NA BOLSA: +600/DIA'
+  destaque: +600/DIA
+  objeto: um gráfico dourado da bolsa de valores rachando ao meio, com faíscas e luz
+    amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/51bodila/awesome-chatgpt-trading
+    trecho: 600 stars · created 2026-12-11 · 600 stars/day
+abertura:
+  cena: sala de operações da bolsa às escuras de madrugada, monitores apagados, só
+    a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Um time de robôs que compra e vende ações por você, com uma inteligência artificial
+    no comando. Nasceu ontem. E já ganha seiscentas estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de sistemas de agentes de inteligência artificial, a soma dá
+    mil e uma estrelas por dia desde a criação. Vou do quinto ao primeiro.
+  numero: '1.001'
+- etapa: repo
+  repo: datamllab/HarborRL
+  desc: Uma academia de treino onde agentes de IA erram, ganham nota e melhoram sozinhos.
+  destaque: academia de treino
+  numero: '8'
+  fala: Em quinto, o HarborRL. É uma academia de treino pra agentes de inteligência
+    artificial. O agente tenta, erra, ganha nota e melhora sozinho, numa caixa isolada.
+    Oito estrelas por dia.
+- etapa: repo
+  repo: sailry/sailry-harness
+  desc: Kit leve para criar seu próprio app de robôs de IA no computador e no celular.
+  destaque: seu próprio app
+  fala: Na quarta posição, o Sailry Harness. Um kit pra montar seu próprio aplicativo
+    de robôs de inteligência artificial, leve, no computador e no celular, com controle
+    à distância protegido. Também com oito estrelas por dia.
+- etapa: repo
+  repo: xmanrui/dsh-im
+  desc: Liga a IA DeepSeek ao WhatsApp, Telegram, Slack e outros apps de mensagem.
+  destaque: WhatsApp, Telegram
+  numero: '34'
+  fala: Agora o pódio. Em terceiro, o DSH IM. Ele liga a inteligência artificial DeepSeek
+    ao WhatsApp, ao Telegram e a outros. Você escaneia um código e conversa com o
+    agente pelo celular. Trinta e quatro estrelas por dia.
+- etapa: repo
+  repo: warpdotdev/open-factory-spec
+  desc: Receita aberta para montar uma fábrica de software inteira tocada por agentes
+    de IA.
+  destaque: fábrica de software
+  numero: '351'
+  fala: Em segundo, o Open Factory Spec, da empresa Warp. Ele descreve uma fábrica
+    de software inteira tocada por robôs, numa receita só que a equipe toda compartilha.
+    Trezentas e cinquenta e uma estrelas por dia.
+- etapa: repo
+  repo: 51bodila/awesome-chatgpt-trading
+  desc: Um comitê de robôs de IA debate e opera ações por você, ou te ensina do zero.
+  destaque: opera ações
+  numero: '600'
+  fala: E o número um? Nasceu ontem. O Awesome ChatGPT Trading. Um comitê de robôs
+    discute se compra ou vende ações, e o ChatGPT decide. Isso é polêmico, é dinheiro
+    de verdade, cuidado. Seiscentas estrelas por dia.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Escreve aqui embaixo. Tá tudo
+    no inema ponto club, e lá você aprende a integrar esses projetos no seu dia a
+    dia, não só copiar, direto na internet.
+trocas:
+  seiscentas: '600'
+  Seiscentas: '600'
+  mil e uma: '1.001'
+  Top cinco: Top 5
+  Oito: '8'
+  oito: '8'
+  Trinta e quatro: '34'
+  Trezentas e cinquenta e uma: '351'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Robôs de IA operando na bolsa por você: 600 estrelas por dia no GitHub'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA de 12/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O Awesome ChatGPT Trading, um comitê de robôs
+    que opera ações, nasceu ontem e lidera com 600 estrelas por dia.
+  telegram: 'Robôs na bolsa dominaram: o Awesome ChatGPT Trading põe um comitê de
+    agentes de IA para decidir compra e venda de ações e ganha 600 estrelas por dia.
+    Em segundo, a Warp lançou uma receita aberta para fábricas de software tocadas
+    por agentes. Cuidado: operar com IA é dinheiro de verdade.'

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB e a manchete 'ROBÔS NA BOLSA: +600/DIA' corretas; ranking, estrelas e pílulas 🔥 batem com o top10.json (600, 351, 34, 8, 8); avatar presente e fecho com caixa vermelha e pílula inema.club; nenhum defeito visível.",
+ "sugestoes": [
+  "0.05–4.0s: a legenda da capa ('UM TIME DE', 'POR VOCÊ') fica sobre o gráfico dourado e perde contraste; um fundo escuro atrás dela ajudaria.",
+  "10.51s: no gráfico, o nome do #1 aparece cortado como 'awesome-chatgpt-t...'; dava para abreviar como 'chatgpt-trading' para caber inteiro.",
+  "69.14–75.66s: o alerta de 'dinheiro de verdade, cuidado' só aparece na fala; um selo vermelho 'POLÊMICO' no cartão do #1 reforçaria o aviso e o gancho.",
+  "56.11s: a descrição do open-factory-spec ('Receita aberta...') é abstrata para leigos; algo como 'robôs que programam em equipe' prenderia mais.",
+  "0.05s: o gancho já é forte; mostrar um selo 'nasceu ontem' na capa aumentaria a curiosidade."
+ ]
+}

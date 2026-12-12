@@ -1,0 +1,7 @@
+Robôs de IA operando na bolsa por você: 600 estrelas por dia no GitHub
+
+#1 51bodila/awesome-chatgpt-trading — https://github.com/51bodila/awesome-chatgpt-trading
+#2 warpdotdev/open-factory-spec — https://github.com/warpdotdev/open-factory-spec
+#3 xmanrui/dsh-im — https://github.com/xmanrui/dsh-im
+#4 sailry/sailry-harness — https://github.com/sailry/sailry-harness
+#5 datamllab/HarborRL — https://github.com/datamllab/HarborRL
