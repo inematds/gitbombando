@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA QUE DESENHA SITES COM GOSTO",
+  "destaque": "GOSTO"
+ },
+ "repos": {
+  "bilalgursen/liquid-glass": {
+   "gancho": [
+    "BOTÕES DE VIDRO",
+    "NO SEU SITE?"
+   ],
+   "o_que_e": "Uma coleção gratuita de botões, abas e controles com efeito de vidro que distorce o fundo, prontos para sites feitos em React.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Cada peça faz uma coisa",
+     "texto": "Botão, abas, selo e outros, cada um com um movimento próprio e sem repetição."
+    },
+    {
+     "icone": "download",
+     "titulo": "Copia e já funciona",
+     "texto": "Você copia o arquivo e recebe exatamente o que a demonstração mostra."
+    }
+   ],
+   "fluxo": [
+    "COPIA A PEÇA",
+    "COLA NO SITE",
+    "VIDRO NA TELA"
+   ]
+  },
+  "AdityaKodez/winkfold": {
+   "gancho": [
+    "AVATAR ANIMADO",
+    "PARA CADA USUÁRIO"
+   ],
+   "o_que_e": "Uma biblioteca de avatares desenhados e animados para sites: você passa um nome ou e-mail e recebe sempre o mesmo personagem.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "86 personagens",
+     "texto": "Quatro coleções desenhadas à mão, com traço nítido em qualquer tamanho."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Reage ao usuário",
+     "texto": "Olhos seguem o cursor, rostos inclinam e reagem a clique e teclado."
+    }
+   ],
+   "fluxo": [
+    "PASSA UM NOME",
+    "GERA O ROSTO",
+    "SEMPRE IGUAL"
+   ]
+  },
+  "ethanplusai/designtaste": {
+   "gancho": [
+    "SITE DE IA COM",
+    "CARA PRÓPRIA?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA como Claude Code que faz cada escolha de design partir de sites reais, não da média de sempre.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Mais de 274 sites",
+     "texto": "Uma galeria aberta de sites escolhidos a dedo para servir de referência."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga em vários agentes",
+     "texto": "Funciona com Claude Code, Codex, Cursor e outros assistentes de código."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE O DESIGN",
+    "IA USA FONTES"
+   ]
+  },
+  "juliobsz/skills": {
+   "gancho": [
+    "UMA FRASE.",
+    "UM SITE PREMIADO."
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que monta um site caprichado a partir de uma única frase e confere o resultado num navegador real.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Diretor de arte na IA",
+     "texto": "A IA faz o papel de diretor criativo, designer e programador ao mesmo tempo."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Nota de jurado",
+     "texto": "O comando /jury avalia qualquer site como um júri do Awwwards faria."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE O SITE",
+    "SITE PRONTO"
+   ]
+  },
+  "Caho1/open-claude-ui": {
+   "gancho": [
+    "O VISUAL DO CLAUDE",
+    "NO SEU APP"
+   ],
+   "o_que_e": "Uma coleção de peças visuais que recria a interface do aplicativo do Claude para computador, com 30 componentes para React.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "30 componentes",
+     "texto": "Peças de tela prontas, com as cores e o movimento do app do Claude."
+    },
+    {
+     "icone": "search",
+     "titulo": "Manual detalhado",
+     "texto": "Mais de 3000 linhas explicando como a interface original foi analisada."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "COLA NO APP",
+    "VISUAL CLAUDE"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos de desenvolvimento web que mais crescem no GitHub agora estão ensinando a IA a desenhar sites com gosto de verdade. Passe o carrossel e veja os cinco. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os cinco repositórios de desenvolvimento web e apps que mais crescem no GitHub. Dá uma olhada e conta qual você vai testar. No inema.club está tudo, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

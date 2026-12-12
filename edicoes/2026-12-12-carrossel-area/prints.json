@@ -1,0 +1,42 @@
+{
+ "bilalgursen/liquid-glass": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/bilalgursen/liquid-glass",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "AdityaKodez/winkfold": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/AdityaKodez/winkfold",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "ethanplusai/designtaste": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ethanplusai/designtaste/main/docs/images/demo.gif",
+  "tam": [
+   800,
+   450
+  ]
+ },
+ "juliobsz/skills": {
+  "fonte": "readme",
+  "url": "https://img.youtube.com/vi/BEcQoDs16IE/maxresdefault.jpg",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "Caho1/open-claude-ui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Caho1/open-claude-ui",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
