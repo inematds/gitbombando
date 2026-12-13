@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "13/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+51.900",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "IA PODEROSA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/3.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "PEDE NO CELULAR.",
+    "O BOT RESOLVE?"
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários robôs de IA para trabalhar por você, usando a sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Você pede a correção de um erro no Slack e recebe o trabalho testado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Divide a tarefa",
+     "texto": "Um agente quebra o trabalho grande e chama outros para ajudar."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "O BOT TRABALHA",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+19.818",
+   "stat_rotulo": "na semana",
+   "total": "178.620",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA GRANDE",
+    "NO SEU PC?"
+   ],
+   "o_que_e": "Um programa gratuito que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Tem instalador para Windows, Linux e Mac, sem precisar criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em placa comum",
+     "texto": "Funciona com placas Intel, AMD, Nvidia e computadores da Apple."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O MODELO",
+    "USA OFFLINE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+9.798",
+   "stat_rotulo": "na semana",
+   "total": "62.013",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "O PC QUE VOCÊ TEM.",
+    "RODANDO IA FORTE."
+   ],
+   "o_que_e": "Um programa de código aberto que divide a IA entre placa de vídeo, memória e disco para ela rodar em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda até sem placa",
+     "texto": "Funciona em Apple, NVIDIA, AMD, Intel ou só com o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao agente que você já usa, como OpenCode e Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "INSTALA",
+    "LIGA NO AGENTE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+8.325",
+   "stat_rotulo": "na semana",
+   "total": "18.655",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "hindsightai/hindsight",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "gancho": [
+    "UMA IA QUE",
+    "APRENDE COM O TEMPO"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA que não só lembra das conversas, mas aprende com elas ao longo do tempo.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende, não só lembra",
+     "texto": "O foco é fazer o agente melhorar com o tempo, não só guardar histórico."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Código aberto e livre",
+     "texto": "Usa licença MIT, e também existe uma versão pronta na nuvem."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "ELE GUARDA",
+    "ELE APRENDE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.402",
+   "stat_rotulo": "na semana",
+   "total": "72.193",
+   "info2": "Python · desde 10/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "RinDig/icm-architect",
+   "repo": "icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "gancho": [
+    "SUAS PASTAS",
+    "VIRAM UM AGENTE?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma um processo ou ideia em pastas organizadas que guiam o trabalho da IA.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Organiza o que existe",
+     "texto": "Analisa uma pasta sua, classifica os arquivos e propõe uma nova ordem."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Funciona em vários",
+     "texto": "Roda no Claude Code, Codex, Cursor, GitHub Copilot e outros."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A IDEIA",
+    "A IA ESTRUTURA",
+    "PASTAS PRONTAS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+6.557",
+   "stat_rotulo": "na semana",
+   "total": "11.787",
+   "info2": "Python · desde 07/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
