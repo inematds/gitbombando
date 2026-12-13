@@ -1,0 +1,7 @@
+Orca dispara com 19.818 estrelas: uma frota de robôs de IA trabalhando por você
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 Niko1221/Strata — https://github.com/Niko1221/Strata
+#3 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#4 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#5 RinDig/icm-architect — https://github.com/RinDig/icm-architect

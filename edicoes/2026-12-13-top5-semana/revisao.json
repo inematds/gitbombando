@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e a manchete exata, posições e estrelas das pílulas 🔥 batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club; os contadores parciais (47.289, 98, 220 etc.) são a animação permitida.",
+ "sugestoes": [
+  "10.7s: o painel do panorama deixa um grande vazio entre a lista e o painel de baixo; dá para aumentar as barras e os números da lista.",
+  "17.4s a 77.67s: os rótulos de valores acima das barras dos gráficos são minúsculos e ficam ilegíveis no celular; deixe só o primeiro e o último valor, maiores.",
+  "37.49s: o gráfico do Hindsight tem só duas barras e fica pobre perto dos outros; use a curva diária disponível.",
+  "44.19s: o grifo de 'computador que você já tem' quebra em duas linhas e deixa 'tem' sozinho; encurte a descrição para caber.",
+  "0.05s: a capa é forte, mas falta dizer o que é o Orca já no primeiro segundo (ex.: 'robôs que trabalham por você') para prender quem não conhece o GitHub.",
+  "84.37s a 97.77s: o fecho fica muito tempo parado; um corte mais cedo ou um movimento no cartão segura melhor a retenção até o fim."
+ ]
+}
