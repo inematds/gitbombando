@@ -1,0 +1,132 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: +19.818 ESTRELAS EM 7 DIAS
+  destaque: '+19.818'
+  objeto: um foguete dourado saindo de uma tela de notebook rachada, com faíscas e
+    luz amarela explodindo pelas rachaduras
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 19,818 stars this week
+abertura:
+  cena: sala de controle escura à noite, telas apagadas, só a luz amarela vindo do
+    centro
+partes:
+- etapa: gancho
+  fala: Quase vinte mil estrelas em sete dias. E esse projeto põe robôs pra trabalhar
+    por você.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram na semana somaram setenta e cinco mil novecentas
+    e setenta e três estrelas. Vou do décimo ao primeiro.
+  numero: '75.973'
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'Hacker de IA que ataca sistemas sozinho pra testar defesas. Polêmico: cuidado.'
+  destaque: ataca sistemas sozinho
+  numero: '3.784'
+  fala: Em décimo, Decepticon. Um hacker de inteligência artificial que ataca sistemas
+    sozinho, pra empresas testarem suas defesas. Isso é polêmico, cuidado. Ganhou
+    três mil setecentas e oitenta e quatro estrelas.
+- etapa: repo
+  repo: langbot-app/LangBot
+  desc: Coloca assistentes de IA no Telegram, Discord e outros chats pra atender clientes.
+  destaque: atender clientes
+  numero: '4.248'
+  fala: Número nove, LangBot. Ele põe um assistente de inteligência artificial no
+    Telegram e em outros chats, atendendo clientes e grupos. Foram quatro mil duzentas
+    e quarenta e oito estrelas.
+- etapa: repo
+  repo: tt-a1i/archify
+  desc: Você descreve uma ideia ou um plano e ele vira um diagrama interativo.
+  destaque: diagrama interativo
+  numero: '5.224'
+  fala: Em oitavo, Archify. Você descreve uma ideia, um plano, até uma viagem, e ele
+    vira um diagrama interativo. Somou cinco mil duzentas e vinte e quatro estrelas.
+- etapa: repo
+  repo: thesysdev/openui
+  desc: 'Faz a IA responder com telas de verdade: gráficos, tabelas e formulários.'
+  destaque: telas de verdade
+  numero: '5.302'
+  fala: 'Sétimo lugar, OpenUI. Em vez de só texto, a inteligência artificial responde
+    montando telas: gráficos, tabelas e formulários. Mais cinco mil trezentas e duas
+    estrelas.'
+- etapa: repo
+  repo: VoltAgent/awesome-design-md
+  desc: O visual de marcas famosas pronto pra IA criar páginas no mesmo estilo.
+  destaque: marcas famosas
+  numero: '5.515'
+  fala: Em sexto, Awesome Design MD. O visual de marcas famosas, pronto pra sua inteligência
+    artificial copiar o estilo. Ganhou cinco mil quinhentas e quinze estrelas.
+- etapa: repo
+  repo: RinDig/icm-architect
+  desc: Organiza qualquer processo em pastas que a IA entende e segue passo a passo.
+  destaque: passo a passo
+  numero: '6.557'
+  fala: 'Número cinco, ICM Architect. Organiza qualquer processo em pastas que a inteligência
+    artificial segue passo a passo. Mais que dobrou: seis mil quinhentas e cinquenta
+    e sete estrelas.'
+- etapa: repo
+  repo: hindsightai/hindsight
+  desc: 'Memória pra IA que não só lembra a conversa: aprende com o tempo.'
+  destaque: aprende com o tempo
+  numero: '7.402'
+  fala: 'Em quarto, Hindsight. Uma memória pra inteligência artificial que não só
+    lembra: aprende com o tempo. Foram sete mil quatrocentas e duas estrelas.'
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Roda IAs poderosas no computador que você já tem, de graça e sem internet.
+  destaque: de graça
+  numero: '8.325'
+  fala: 'E agora o pódio. Em terceiro, Magnitude. Roda inteligência artificial poderosa
+    no computador que você já tem, de graça. Cresceu oitenta por cento: oito mil trezentas
+    e vinte e cinco estrelas.'
+- etapa: repo
+  repo: Niko1221/Strata
+  desc: Um clique pra rodar IA grande em computador comum, sem conta e sem pagar.
+  destaque: sem pagar
+  numero: '9.798'
+  fala: Em segundo, Strata. Um clique, e uma inteligência artificial grande roda no
+    seu computador comum. Sem conta, sem pagar. Ganhou nove mil setecentas e noventa
+    e oito estrelas.
+- etapa: repo
+  repo: stablyai/orca
+  desc: Mande robôs de IA trabalharem pelo celular, com a assinatura que você já tem.
+  destaque: robôs de IA
+  numero: '19.818'
+  fala: 'E o número um. Orca. Você pede pelo celular, e um robô de inteligência artificial
+    volta com o trabalho pronto. Disparou: dezenove mil oitocentas e dezoito estrelas.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá
+    você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  quase vinte mil: quase 20 mil
+  sete dias: 7 dias
+  setenta e cinco mil novecentas e setenta e três: '75.973'
+  três mil setecentas e oitenta e quatro: '3.784'
+  quatro mil duzentas e quarenta e oito: '4.248'
+  cinco mil duzentas e vinte e quatro: '5.224'
+  cinco mil trezentas e duas: '5.302'
+  cinco mil quinhentas e quinze: '5.515'
+  seis mil quinhentas e cinquenta e sete: '6.557'
+  sete mil quatrocentas e duas: '7.402'
+  oito mil trezentas e vinte e cinco: '8.325'
+  oitenta por cento: 80%
+  nove mil setecentas e noventa e oito: '9.798'
+  dezenove mil oitocentas e dezoito: '19.818'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: '19.818 estrelas em 7 dias: os robôs de IA que trabalham por você lideram
+    o GitHub'
+  contexto: 'Top 10 da semana no GitHub, do décimo ao primeiro, explicado em português
+    simples. Destaque: o Orca, que coloca robôs de IA pra trabalhar a partir do celular,
+    ganhou 19.818 estrelas.'
+  telegram: O Top 10 da semana no GitHub somou 75.973 estrelas. No topo, o Orca, robôs
+    de IA que você comanda pelo celular, com 19.818 estrelas. Tem também IA grande
+    rodando de graça no seu computador e um hacker de IA polêmico.

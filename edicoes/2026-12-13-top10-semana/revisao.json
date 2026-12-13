@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete correta; todos os cartões batem com o top10.json nas pílulas 🔥 e nos totais; o avatar está correto e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "58.8s (#6): o nome 'awesome-design-md' quebra em duas linhas no hífen ('awesome-design-' / 'md'); vale reduzir a fonte para nomes longos.",
+  "31.4s (#9) e 77.07s (#4): o gráfico tem só duas barras (antes/agora) e fica mais pobre que os outros; uma curva diária ou o destaque do % ajudaria.",
+  "13.13s–113.6s: os rótulos numéricos sobre as barras do gráfico ficam minúsculos e ilegíveis no celular; vale mostrar só o primeiro e o último valor.",
+  "58.8s (#6): o cartão perdeu a pílula de linguagem (linguagem null) e fica desalinhado dos outros; dá para trocar por uma etiqueta como 'Coleção'.",
+  "113.6s (#1): no Orca, o que mais segura o público é dizer que ele já era #1 na semana passada (bicampeão); faltou explorar isso."
+ ]
+}

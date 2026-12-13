@@ -1,0 +1,12 @@
+19.818 estrelas em 7 dias: os robôs de IA que trabalham por você lideram o GitHub
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 Niko1221/Strata — https://github.com/Niko1221/Strata
+#3 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#4 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#5 RinDig/icm-architect — https://github.com/RinDig/icm-architect
+#6 VoltAgent/awesome-design-md — https://github.com/VoltAgent/awesome-design-md
+#7 thesysdev/openui — https://github.com/thesysdev/openui
+#8 tt-a1i/archify — https://github.com/tt-a1i/archify
+#9 langbot-app/LangBot — https://github.com/langbot-app/LangBot
+#10 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
