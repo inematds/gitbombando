@@ -1,0 +1,12 @@
+App adulto passa a Cloudflare e domina o GitHub com +1.618 estrelas em um dia
+
+#1 twobirdsfly/Hentai-Park — https://github.com/twobirdsfly/Hentai-Park
+#2 cloudflare/security-audit-skill — https://github.com/cloudflare/security-audit-skill
+#3 mksglu/context-mode — https://github.com/mksglu/context-mode
+#4 DietrichGebert/ponytail — https://github.com/DietrichGebert/ponytail
+#5 BaaRai/ARTEX — https://github.com/BaaRai/ARTEX
+#6 langbot-app/LangBot — https://github.com/langbot-app/LangBot
+#7 zed-industries/gpui — https://github.com/zed-industries/gpui
+#8 koala73/worldmonitor — https://github.com/koala73/worldmonitor
+#9 NousResearch/hermes-agent — https://github.com/NousResearch/hermes-agent
+#10 weave-os/router — https://github.com/weave-os/router

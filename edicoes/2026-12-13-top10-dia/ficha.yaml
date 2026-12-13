@@ -1,0 +1,146 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.618: POLÊMICA NO TOPO DO GITHUB'
+  destaque: '+1.618'
+  objeto: um troféu dourado rachando ao meio e pegando fogo, com uma placa vermelha
+    de proibido para menores brilhando por trás
+  fontes:
+  - nome: github.com/trending
+    trecho: twobirdsfly/Hentai-Park · 1,618 stars today
+  - nome: github.com/trending
+    trecho: cloudflare/security-audit-skill · 1,416 stars today
+abertura:
+  cena: quarto escuro à noite, só a tela de um celular acesa sobre a mesa, com luz
+    amarela e vermelha vindo do centro
+partes:
+- etapa: gancho
+  fala: Um aplicativo de conteúdo adulto acabou de passar a Cloudflare e tomou o primeiro
+    lugar do GitHub. E isso diz muito sobre a internet de hoje.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram nove mil trezentas e vinte
+    e cinco estrelas. Vou do décimo ao primeiro.
+  numero: '9.325'
+- etapa: repo
+  repo: weave-os/router
+  desc: Escolhe sozinho qual IA responde cada pedido e promete cortar boa parte da
+    conta.
+  destaque: cortar boa parte da conta
+  numero: '293'
+  fala: Em décimo, o Weave Router. Ele escolhe sozinho qual i-á responde cada pedido,
+    e promete cortar boa parte da sua conta. Estreou com duzentas e noventa e três
+    estrelas.
+- etapa: repo
+  repo: NousResearch/hermes-agent
+  desc: Assistente de IA que aprende com você e conversa até pelo Telegram.
+  destaque: aprende com você
+  numero: '342'
+  fala: Nono lugar, o Hermes Agent. Um assistente de i-á que aprende com você, cria
+    habilidades novas e conversa até pelo Telegram. É um dos maiores do GitHub, e
+    hoje somou trezentas e quarenta e duas estrelas.
+- etapa: repo
+  repo: koala73/worldmonitor
+  desc: 'Painel ao vivo do planeta: conflitos, rotas de navios, mercados e risco de
+    cada país.'
+  destaque: Painel ao vivo
+  numero: '607'
+  fala: 'Em oitavo, o World Monitor, que não sai do Top dez. Um painel do planeta
+    ao vivo: conflitos, rotas de navios, mercados e o risco de cada país. Mais seiscentas
+    e sete estrelas.'
+- etapa: repo
+  repo: zed-industries/gpui
+  desc: Kit dos criadores do editor Zed para fazer programas rápidos usando a placa
+    de vídeo.
+  destaque: programas rápidos
+  numero: '649'
+  fala: 'Sétimo, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super
+    rápidos, que desenham direto na placa de vídeo. Não sai do Top dez: seiscentas
+    e quarenta e nove estrelas.'
+- etapa: repo
+  repo: langbot-app/LangBot
+  desc: Coloca robôs de IA atendendo e cuidando de grupos no WhatsApp, Telegram e
+    Discord.
+  destaque: robôs de IA
+  numero: '927'
+  fala: 'Número seis, o LangBot, que ontem era o primeiro. Ele coloca robôs de i-á
+    atendendo nos seus grupos de WhatsApp, Telegram e Discord. Não sai do Top dez:
+    novecentas e vinte e sete estrelas.'
+- etapa: repo
+  repo: BaaRai/ARTEX
+  desc: 'IA que testa sozinha se um sistema pode ser invadido. Polêmico: só com permissão.'
+  destaque: só com permissão
+  numero: '1.090'
+  fala: 'Em quinto, o ARTEX. Uma i-á que testa sozinha se um sistema pode ser invadido.
+    Serve pra empresas acharem falhas antes dos criminosos, mas é polêmico: use só
+    com permissão. Foram mil e noventa estrelas.'
+- etapa: repo
+  repo: DietrichGebert/ponytail
+  desc: 'Faz a IA programar como o veterano preguiçoso: metade do código, mesmo resultado.'
+  destaque: metade do código
+  numero: '1.109'
+  fala: 'Quarto lugar, o Ponytail. Ele faz a i-á programar como o veterano mais preguiçoso
+    da sala: metade do código, mesmo resultado. Hoje ganhou mil cento e nove estrelas.'
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Complemento grátis que faz o assistente de programação gastar bem menos memória.
+  destaque: grátis
+  numero: '1.274'
+  fala: E agora o pódio. Em terceiro, o Context Mode, que não sai do Top dez. Um complemento
+    grátis que faz o assistente de programação gastar muito menos memória. Mais mil
+    duzentas e setenta e quatro estrelas.
+- etapa: repo
+  repo: cloudflare/security-audit-skill
+  desc: Kit da Cloudflare que transforma seu assistente de IA num caçador de brechas
+    de segurança.
+  destaque: caçador de brechas
+  numero: '1.416'
+  fala: 'Em segundo, a Cloudflare, gigante da internet. O kit dela transforma seu
+    assistente de i-á num caçador de brechas de segurança. Não sai do Top dez: mil
+    quatrocentas e dezesseis estrelas.'
+- etapa: repo
+  repo: twobirdsfly/Hentai-Park
+  desc: Aplicativo polêmico que reúne conteúdo adulto de vários sites. Só para maiores
+    de idade.
+  destaque: polêmico
+  numero: '1.618'
+  fala: 'E o número um é polêmico. O Hentai Park, um aplicativo que junta conteúdo
+    adulto de vários sites num lugar só. É só pra maiores de idade, e cuidado: tudo
+    vem de sites de terceiros. Foram mil seiscentas e dezoito estrelas.'
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  nove mil trezentas e vinte e cinco: '9.325'
+  duzentas e noventa e três: '293'
+  trezentas e quarenta e duas: '342'
+  seiscentas e sete: '607'
+  seiscentas e quarenta e nove: '649'
+  novecentas e vinte e sete: '927'
+  mil e noventa: '1.090'
+  mil cento e nove: '1.109'
+  mil duzentas e setenta e quatro: '1.274'
+  mil quatrocentas e dezesseis: '1.416'
+  mil seiscentas e dezoito: '1.618'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  grátis: '#FACC15'
+  aprende: '#FACC15'
+  polêmico: '#ff2a1f'
+  adulto: '#ff2a1f'
+  invadido: '#ff2a1f'
+  brechas: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: App adulto passa a Cloudflare e domina o GitHub com +1.618 estrelas em um
+    dia
+  contexto: Top 10 do GitHub de 13/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. Um polêmico aplicativo de conteúdo adulto ficou
+    em primeiro com 1.618 estrelas, à frente do kit de segurança da Cloudflare.
+  telegram: 'Polêmica no topo: um aplicativo de conteúdo adulto liderou o GitHub hoje
+    com 1.618 estrelas. Em segundo, o kit da Cloudflare que transforma sua IA em caçadora
+    de brechas. E o LangBot, rei de ontem, caiu para sexto.'

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um aplicativo de conteúdo adulto acabou de passar a Cloudflare e tomou o primeiro lugar do GitHub. E isso diz muito sobre a internet de hoje.",
+  "legenda": "Um aplicativo de conteúdo adulto acabou de passar a Cloudflare e tomou o primeiro lugar do GitHub. E isso diz muito sobre a internet de hoje."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram nove mil trezentas e vinte e cinco estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 9.325 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o Weave Router. Ele escolhe sozinho qual i-á responde cada pedido, e promete cortar boa parte da sua conta. Estreou com duzentas e noventa e três estrelas.",
+  "legenda": "Em décimo, o Weave Router. Ele escolhe sozinho qual i-á responde cada pedido, e promete cortar boa parte da sua conta. Estreou com 293 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o Hermes Agent. Um assistente de i-á que aprende com você, cria habilidades novas e conversa até pelo Telegram. É um dos maiores do GitHub, e hoje somou trezentas e quarenta e duas estrelas.",
+  "legenda": "Nono lugar, o Hermes Agent. Um assistente de i-á que aprende com você, cria habilidades novas e conversa até pelo Telegram. É um dos maiores do GitHub, e hoje somou 342 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, o World Monitor, que não sai do Top dez. Um painel do planeta ao vivo: conflitos, rotas de navios, mercados e o risco de cada país. Mais seiscentas e sete estrelas.",
+  "legenda": "Em oitavo, o World Monitor, que não sai do Top dez. Um painel do planeta ao vivo: conflitos, rotas de navios, mercados e o risco de cada país. Mais 607 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super rápidos, que desenham direto na placa de vídeo. Não sai do Top dez: seiscentas e quarenta e nove estrelas.",
+  "legenda": "Sétimo, o GPUI, dos criadores do editor Zed. Um kit pra fazer programas super rápidos, que desenham direto na placa de vídeo. Não sai do Top dez: 649 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Número seis, o LangBot, que ontem era o primeiro. Ele coloca robôs de i-á atendendo nos seus grupos de WhatsApp, Telegram e Discord. Não sai do Top dez: novecentas e vinte e sete estrelas.",
+  "legenda": "Número seis, o LangBot, que ontem era o primeiro. Ele coloca robôs de i-á atendendo nos seus grupos de WhatsApp, Telegram e Discord. Não sai do Top dez: 927 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o ARTEX. Uma i-á que testa sozinha se um sistema pode ser invadido. Serve pra empresas acharem falhas antes dos criminosos, mas é polêmico: use só com permissão. Foram mil e noventa estrelas.",
+  "legenda": "Em quinto, o ARTEX. Uma i-á que testa sozinha se um sistema pode ser invadido. Serve pra empresas acharem falhas antes dos criminosos, mas é polêmico: use só com permissão. Foram 1.090 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, o Ponytail. Ele faz a i-á programar como o veterano mais preguiçoso da sala: metade do código, mesmo resultado. Hoje ganhou mil cento e nove estrelas.",
+  "legenda": "Quarto lugar, o Ponytail. Ele faz a i-á programar como o veterano mais preguiçoso da sala: metade do código, mesmo resultado. Hoje ganhou 1.109 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Em terceiro, o Context Mode, que não sai do Top dez. Um complemento grátis que faz o assistente de programação gastar muito menos memória. Mais mil duzentas e setenta e quatro estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, o Context Mode, que não sai do Top dez. Um complemento grátis que faz o assistente de programação gastar muito menos memória. Mais 1.274 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, a Cloudflare, gigante da internet. O kit dela transforma seu assistente de i-á num caçador de brechas de segurança. Não sai do Top dez: mil quatrocentas e dezesseis estrelas.",
+  "legenda": "Em segundo, a Cloudflare, gigante da internet. O kit dela transforma seu assistente de i-á num caçador de brechas de segurança. Não sai do Top dez: 1.416 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um é polêmico. O Hentai Park, um aplicativo que junta conteúdo adulto de vários sites num lugar só. É só pra maiores de idade, e cuidado: tudo vem de sites de terceiros. Foram mil seiscentas e dezoito estrelas.",
+  "legenda": "E o número um é polêmico. O Hentai Park, um aplicativo que junta conteúdo adulto de vários sites num lugar só. É só pra maiores de idade, e cuidado: tudo vem de sites de terceiros. Foram 1.618 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

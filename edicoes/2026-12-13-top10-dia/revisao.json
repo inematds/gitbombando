@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz TOP 10 DO GITHUB e a manchete igual à ficha. Posições, estrelas totais e pílulas 🔥 batem com o top10.json do #10 ao #1. O avatar está presente e não aparece marcação crua. O fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "104.86: na transição do #3 para o #2, o texto da Cloudflare se sobrepõe ao do context-mode e o painel de baixo fica vazio; um corte mais seco evitaria o efeito borrado.",
+  "74.6: a foto do dono do ARTEX aparece como quadrado preto; vale um ícone substituto.",
+  "14.09 a 125.03: cada projeto fica cerca de 10 s na tela e o #9 ocupa dois quadros seguidos; encurtar as posições do meio aceleraria o ritmo até o #1 polêmico.",
+  "0.05: a manchete repete 'GITHUB' logo abaixo de 'TOP 10 DO GITHUB'; algo como '+1.618: APP ADULTO PASSA A CLOUDFLARE' seria mais específico e chamativo.",
+  "Impacto: o gancho polêmico segura bem; faltou um momento visual de virada no #1 para recompensar quem assistiu até o fim."
+ ]
+}
