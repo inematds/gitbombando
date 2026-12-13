@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "MÚSICA INTEIRA NO SEU PRÓPRIO PC",
+  "destaque": "MÚSICA"
+ },
+ "repos": {
+  "ACE-Music/ACE-Music-V1-Flash": {
+   "gancho": [
+    "DESCREVE A MÚSICA.",
+    "ELA SAI CANTADA."
+   ],
+   "o_que_e": "Um gerador de músicas que cria canções inteiras, com voz ou instrumentais, a partir de uma descrição e da letra, rodando no seu computador.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Canta em 30 idiomas",
+     "texto": "Músicas de até 10 minutos em estéreo, com voz ou só instrumental."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu hardware",
+     "texto": "Funciona em Mac, placas NVIDIA e AMD ou só no processador."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE O TEMA",
+    "COLA A LETRA",
+    "OUVE A MÚSICA"
+   ]
+  },
+  "liebridunin1973/meshmuse": {
+   "gancho": [
+    "MONTAR CENA 3D",
+    "SÓ PEDINDO?"
+   ],
+   "o_que_e": "Um assistente de IA que mora dentro do Blender: você descreve a cena em palavras e ele cria objetos, materiais e luzes por você.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Ponto de volta seguro",
+     "texto": "Salva um ponto de restauração antes de cada mudança na cena."
+    },
+    {
+     "icone": "link",
+     "titulo": "IA local ou na nuvem",
+     "texto": "Liga num modelo de IA no seu PC ou num serviço online com chave."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O ZIP",
+    "DESCREVE A CENA",
+    "A IA MONTA"
+   ]
+  },
+  "ThinkOffApp/tensorfold-iphone": {
+   "gancho": [
+    "CONVERSAR COM IA",
+    "SEM INTERNET?"
+   ],
+   "o_que_e": "Um aplicativo de iPhone para conversar por voz ou texto com um modelo de IA grande, rodando inteiro no aparelho e sem internet.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Funciona offline",
+     "texto": "A demonstração foi gravada com o celular em modo avião."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Voz e texto",
+     "texto": "Você fala, o celular escuta e responde em voz alta, sem usar as mãos."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "ATIVA O AVIÃO",
+    "FALA COM A IA"
+   ]
+  },
+  "wiseaser/qwen4-35b-on-8gb-vram-80toks": {
+   "gancho": [
+    "IA GRANDE EM",
+    "PLACA DE 8 GB"
+   ],
+   "o_que_e": "Um relatório de testes que mostra como rodar o modelo de IA Qwen4-35B numa placa de vídeo comum RTX 3060, com a configuração e as medições.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Números medidos",
+     "texto": "Toda velocidade foi medida na máquina descrita, nada estimado."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "PC de casa",
+     "texto": "Usa uma RTX 3060 de 8 GB com 32 GB de memória, no Windows."
+    }
+   ],
+   "fluxo": [
+    "VÊ A CONFIG",
+    "COPIA O AJUSTE",
+    "RODA NO SEU PC"
+   ]
+  },
+  "mizorewww/laya-coreml": {
+   "gancho": [
+    "IA QUE DECIDE",
+    "EM MILISSEGUNDOS"
+   ],
+   "o_que_e": "Um pacote Python que roda no Mac um modelo de IA que responde escolhas, notas ou verdadeiro e falso, sem precisar gerar texto.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Resposta rápida",
+     "texto": "Cerca de 5 milissegundos por decisão curta num Mac com chip M3 Max."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Usa o chip de IA",
+     "texto": "Roda no Neural Engine da Apple e gasta menos energia do sistema."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO MAC",
+    "DÁ AS OPÇÕES",
+    "IA ESCOLHE"
+   ]
+  }
+ },
+ "legenda_abertura": "Música cantada, cenas 3D e conversa por voz, tudo rodando no seu próprio aparelho. Passe o carrossel e veja os 5 repositórios de IA local que mais crescem no GitHub. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios que mais crescem em IA rodando no seu computador, de música a iPhone offline. Dá uma olhada e depois passa no inema.club: está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

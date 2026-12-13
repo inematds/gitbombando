@@ -1,0 +1,42 @@
+{
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
+  "tam": [
+   1400,
+   985
+  ]
+ },
+ "liebridunin1973/meshmuse": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/liebridunin1973/meshmuse/main/docs/01-chat-in-viewport.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "ThinkOffApp/tensorfold-iphone": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ThinkOffApp/tensorfold-iphone/main/Resources/thinkoff-heart.png",
+  "tam": [
+   908,
+   782
+  ]
+ },
+ "wiseaser/qwen4-35b-on-8gb-vram-80toks": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "mizorewww/laya-coreml": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mizorewww/laya-coreml/main/docs/assets/snake-demo.gif",
+  "tam": [
+   1040,
+   585
+  ]
+ }
+}
