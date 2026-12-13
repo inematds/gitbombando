@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e a manchete igual à ficha; posições, estrelas e pílulas 🔥 batem com o top10.json; avatar presente e fecho com caixa vermelha e pílula inema.club; os contadores baixos são a animação permitida.",
+ "sugestoes": [
+  "10.6s: no gráfico CRESCENDO POR DIA os nomes e valores estão pequenos e o fundo abaixo das barras fica vazio; aumentar a fonte ou as barras deixaria a leitura mais fácil no celular.",
+  "30.38s/36.98s: o nome comprido qwen4-35b-on-8gb-vram-80toks quebra em duas linhas e pesa; um apelido curto (ex.: Qwen4 35B em 8 GB) seria mais legível.",
+  "43.57s/50.17s: o cartão do TensorFold tem um espaço vazio entre o nome e a descrição; a descrição poderia subir ou ganhar o detalhe 'em modo avião'.",
+  "0.05s: o gancho é forte, mas a capa poderia trazer 'DE GRAÇA' ou 'CANTADA' para reforçar a surpresa nos primeiros 2 s.",
+  "83.14s: a pílula inema.club ainda aparece apagada no início do fecho; ela poderia entrar mais cedo, junto com a caixa vermelha.",
+  "IMPACTO 7: o gancho da música feita por IA prende, mas o meio (#5 e #4) é técnico e sem imagem do projeto rodando; um print ou demo curta de cada repo seguraria mais quem chega pelo feed."
+ ]
+}

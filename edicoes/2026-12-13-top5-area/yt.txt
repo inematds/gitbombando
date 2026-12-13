@@ -1,0 +1,7 @@
+717 estrelas por dia: música inteira feita por IA no seu PC | Top 5 IA local
+
+#1 ACE-Music/ACE-Music-V1-Flash — https://github.com/ACE-Music/ACE-Music-V1-Flash
+#2 liebridunin1973/meshmuse — https://github.com/liebridunin1973/meshmuse
+#3 ThinkOffApp/tensorfold-iphone — https://github.com/ThinkOffApp/tensorfold-iphone
+#4 wiseaser/qwen4-35b-on-8gb-vram-80toks — https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks
+#5 mizorewww/laya-coreml — https://github.com/mizorewww/laya-coreml

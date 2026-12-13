@@ -1,0 +1,97 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: 'MÚSICA INTEIRA NO SEU PC: +717'
+  destaque: '+717'
+  objeto: uma caixa de som dourada gigante explodindo de dentro de uma tela de notebook,
+    com notas musicais em chamas e raios de luz amarela saindo pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: ACE-Music/ACE-Music-V1-Flash · 717 estrelas por dia desde a criação ·
+      criado em 11/12/2026
+abertura:
+  cena: estúdio de música escuro à noite, mesa de som apagada e só a luz amarela vindo
+    do centro
+partes:
+- etapa: gancho
+  fala: Uma música inteira, cantada, feita no seu próprio computador. De graça. E
+    o projeto que faz isso ganha setecentas e dezessete estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de inteligência artificial rodando no seu computador, os cinco
+    projetos somam mil e noventa e uma estrelas por dia desde que nasceram. Vou do
+    quinto ao primeiro.
+  numero: '1.091'
+- etapa: repo
+  repo: mizorewww/laya-coreml
+  desc: IA que roda no Mac e decide na hora, tipo pra qual setor vai uma reclamação.
+  destaque: decide na hora
+  numero: '20'
+  fala: Em quinto, Laya CoreML. Uma inteligência artificial que roda no Mac e toma
+    decisões num piscar de olhos, tipo pra qual setor mandar a reclamação de um cliente.
+    Sem internet. Vinte estrelas por dia.
+- etapa: repo
+  repo: wiseaser/qwen4-35b-on-8gb-vram-80toks
+  desc: A prova de que uma IA gigante roda rápido numa placa de vídeo comum.
+  destaque: placa de vídeo comum
+  numero: '56'
+  fala: Número quatro, um projeto que mostra uma façanha. Uma inteligência artificial
+    gigante rodando rápido numa placa de vídeo comum, de oito gigas, dessas de computador
+    de jogo. Tudo medido. Cinquenta e seis estrelas por dia.
+- etapa: repo
+  repo: ThinkOffApp/tensorfold-iphone
+  desc: Converse por voz com uma IA poderosa no iPhone, sem internet nenhuma.
+  destaque: sem internet
+  numero: '75'
+  fala: E agora o pódio. Bronze pro TensorFold. Você conversa por voz com uma inteligência
+    artificial poderosa direto no iPhone, em modo avião. Sem nuvem, sem servidor.
+    Setenta e cinco estrelas por dia.
+- etapa: repo
+  repo: liebridunin1973/meshmuse
+  desc: Você descreve a cena e a IA monta objetos, cores e luzes no Blender.
+  destaque: monta objetos
+  numero: '223'
+  fala: Prata pro Meshmuse. Dentro do Blender, o programa de desenho em três dimensões,
+    você escreve, tipo uma mesa de madeira com um abajur, e a inteligência artificial
+    monta a cena pra você. Duzentas e vinte e três estrelas por dia.
+- etapa: repo
+  repo: ACE-Music/ACE-Music-V1-Flash
+  desc: Você descreve a música e ele compõe e canta uma canção inteira no seu PC.
+  destaque: canção inteira
+  numero: '717'
+  fala: E o primeiro lugar é o ACE Music. Você descreve a música, e ele compõe e canta
+    uma canção inteira, em trinta idiomas, no seu computador. Com só dois dias de
+    vida. Setecentas e dezessete estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Top cinco: Top 5
+  setecentas e dezessete: '717'
+  Setecentas e dezessete: '717'
+  mil e noventa e uma: '1.091'
+  Vinte: '20'
+  oito gigas: 8 GB
+  Cinquenta e seis: '56'
+  Setenta e cinco: '75'
+  três dimensões: 3D
+  Duzentas e vinte e três: '223'
+  trinta idiomas: 30 idiomas
+  dois dias: 2 dias
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '717 estrelas por dia: música inteira feita por IA no seu PC | Top 5 IA
+    local'
+  contexto: O Top 5 do GitHub de IA rodando no seu computador em 13/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O líder, ACE Music, compõe e canta músicas
+    inteiras no seu PC e soma 717 estrelas por dia desde a criação.
+  telegram: 'IA no seu PC: o ACE Music lidera com 717 estrelas por dia, criando músicas
+    inteiras cantadas direto no seu computador, de graça. Logo atrás, o Meshmuse monta
+    cenas 3D no Blender a partir de uma frase.'
