@@ -1,0 +1,97 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: 'IA FAZ SEU TRABALHO 3D: +195'
+  destaque: '+195'
+  objeto: uma mesa de madeira dourada gigante se montando sozinha e rachando no centro
+    de uma tela de notebook, com faíscas e raios de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: liebridunin1973/meshmuse · 195 estrelas por dia desde a criação · criado
+      em 07/12/2026
+abertura:
+  cena: escritório escuro à noite, mesas vazias e monitores apagados, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Você escreve uma frase, e a inteligência artificial monta a cena inteira em
+    três dimensões. O projeto que faz isso nasceu há sete dias e já ganha cento e
+    noventa e cinco estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de automação e produtividade, os cinco projetos somam quatrocentas
+    e sessenta e três estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '463'
+- etapa: repo
+  repo: AhmadHassan-BTed/Jantt
+  desc: Cronogramas de projeto com IA, de graça e sem assinatura.
+  destaque: sem assinatura
+  numero: '58'
+  fala: Em quinto, Jantt. Ele monta cronogramas de projeto com inteligência artificial,
+    de graça, sem pagar assinatura. Serve pra obra, casamento ou semestre da faculdade.
+    Cinquenta e oito estrelas por dia.
+- etapa: repo
+  repo: Renly1994/xiaotang-daozai
+  desc: Uma ilhazinha no topo da tela do Windows com clima, música e agenda.
+  destaque: ilhazinha
+  numero: '63'
+  fala: Número quatro, Daozai, um projeto chinês. Uma ilhazinha no topo da tela do
+    Windows, igual à do iPhone, com clima, música, agenda e lembretes. Tudo num relance.
+    Sessenta e três estrelas por dia.
+- etapa: repo
+  repo: andrew-babo/muse4ai
+  desc: Transforma suas contas no Muse em funcionários de IA com memória.
+  destaque: funcionários de IA
+  numero: '64'
+  fala: 'E agora o pódio. Bronze pro Muse Four AI. Ele transforma suas contas no Muse
+    em funcionários de inteligência artificial, com nome, memória e habilidades. Cuidado:
+    não é da Meta, e seguir as regras do Muse é por sua conta. Sessenta e quatro estrelas
+    por dia.'
+- etapa: repo
+  repo: AienTech/dossier
+  desc: Escreve um currículo e uma carta sob medida pra cada vaga de emprego.
+  destaque: sob medida
+  numero: '83'
+  fala: Prata pro Dossier. Você cadastra sua carreira uma vez, e pra cada vaga ele
+    escreve um currículo e uma carta sob medida, só com fatos seus. E roda no seu
+    próprio computador. Oitenta e três estrelas por dia.
+- etapa: repo
+  repo: liebridunin1973/meshmuse
+  desc: Você descreve a cena e a IA monta objetos, cores e luzes no Blender.
+  destaque: monta objetos
+  numero: '195'
+  fala: E o primeiro lugar é o Meshmuse. Dentro do Blender, você pede uma mesa com
+    abajur, e a inteligência artificial monta tudo, passo a passo. Sete dias de vida.
+    Cento e noventa e cinco estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Top cinco: Top 5
+  três dimensões: 3D
+  sete dias: 7 dias
+  Sete dias: 7 dias
+  Muse Four AI: Muse4AI
+  cento e noventa e cinco: '195'
+  Cento e noventa e cinco: '195'
+  quatrocentas e sessenta e três: '463'
+  Cinquenta e oito: '58'
+  Sessenta e três: '63'
+  Sessenta e quatro: '64'
+  Oitenta e três: '83'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '195 estrelas por dia: IA monta cenas 3D sozinha no Blender | Top 5 automação'
+  contexto: O Top 5 do GitHub de automação e produtividade em 14/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O líder, Meshmuse, monta cenas 3D no Blender
+    a partir de uma frase e soma 195 estrelas por dia desde a criação.
+  telegram: 'Automação: o Meshmuse lidera com 195 estrelas por dia, montando cenas
+    3D no Blender a partir de uma frase. Logo atrás, o Dossier escreve currículos
+    sob medida pra cada vaga.'

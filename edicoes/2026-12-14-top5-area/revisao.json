@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica ao gancho; ranking, estrelas totais, por dia, datas e soma 463 batem com o top10.json; avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "quadro 0 (0.05s): a manchete 'IA FAZ SEU TRABALHO 3D' é vaga; algo como 'IA MONTA CENA 3D NO BLENDER: +195' explica melhor o projeto e prende mais quem rola o feed.",
+  "quadro 4 (10.9s): na transição para o panorama, o avatar aparece sobreposto e fantasmagórico sobre a capa; um corte mais limpo evitaria a impressão de erro.",
+  "quadro 5 (17.8s): o gráfico de barras ocupa pouca largura e tem nomes pequenos; barras e rótulos maiores seriam mais legíveis no celular.",
+  "quadro 14 (86.83s): a pílula inema.club só aparece por volta de 93s; mostrá-la junto com a caixa vermelha reforçaria a chamada desde o início do fecho.",
+  "quadros 6-13 (24-80s): os cartões têm muito espaço vazio entre a descrição e o painel de baixo; um print ou GIF do projeto, como a ilha no Windows ou a cena no Blender, deixaria tudo mais visual."
+ ]
+}
