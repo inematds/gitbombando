@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas; todos os números fixos dos cartões e do panorama batem com o top10.json; avatar presente; fecho com caixa vermelha e pílula inema.club; sem marcação crua.",
+ "sugestoes": [
+  "0.05–4.0: a legenda karaokê fica sobre os robôs dourados e perde contraste; uma faixa escura atrás do texto ajudaria a ler.",
+  "17.97–80.84: os rótulos das barras do gráfico do painel de baixo estão minúsculos e não dá para ler no celular; mostre só o primeiro e o último valor, em fonte maior.",
+  "31.94–38.93: o gráfico do hindsight tem só duas barras e destoa dos outros; padronizar a curva diária ou destacar o '+11,8%' em fonte grande.",
+  "10.99: o painel com a lista do Top 5 fica parado e longo; destacar a barra do orca ('mais que o dobro') reforçaria o gancho.",
+  "87.83: a pílula inema.club só aparece depois; entrar já com a caixa vermelha manteria quem está saindo.",
+  "Impacto 7: o gancho numérico com robôs é forte, mas os cartões são quase iguais entre si; uma imagem ou demo real de cada projeto, sobretudo do #1 Orca no celular, prenderia mais até o fim."
+ ]
+}
