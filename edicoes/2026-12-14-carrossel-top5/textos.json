@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA PODEROSA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "UMA FROTA DE BOTS",
+    "NA SUA ASSINATURA"
+   ],
+   "o_que_e": "Um programa de código aberto que comanda vários bots de IA usando a sua própria assinatura, como Claude Code ou Codex, no computador e no celular.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Pede no Slack",
+     "texto": "Você pede a correção de um erro no Slack ou GitHub e recebe ela já testada."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Segue rodando sem você",
+     "texto": "Os agentes continuam trabalhando mesmo com o seu notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "BOTS TRABALHAM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA GRANDE NO",
+    "SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa grátis que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens sem criar conta.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Funciona no Windows, Linux e Mac, com instalação de um clique só."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em várias placas",
+     "texto": "Aceita Intel, AMD, Nvidia e Apple e começa com placa de vídeo de 6 GiB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "USA NO SEU PC"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "MODELO PESADO",
+    "NO PC QUE VOCÊ TEM"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para eles rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Divide o peso do modelo",
+     "texto": "Espalha a IA entre placa de vídeo, memória e SSD do seu computador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao agente que você já usa, como Codex ou OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E INSTALA",
+    "LIGA NO AGENTE",
+    "IA RODA LOCAL"
+   ]
+  },
+  "hindsightai/hindsight": {
+   "gancho": [
+    "IA QUE APRENDE",
+    "NÃO SÓ LEMBRA"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA (programas que fazem tarefas sozinhos) que faz eles aprenderem com o tempo, e não só lembrarem conversas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende com o tempo",
+     "texto": "Vai além de guardar conversas: o foco é fazer o agente aprender."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Código aberto MIT",
+     "texto": "Licença livre MIT, com opção de nuvem pronta no Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "ELE GUARDA",
+    "ELE APRENDE"
+   ]
+  },
+  "tt-a1i/archify": {
+   "gancho": [
+    "SUA IDEIA VIRA",
+    "UM DIAGRAMA"
+   ],
+   "o_que_e": "Uma habilidade extra para Claude Code, Codex e Cursor que transforma ideias, planos ou códigos em diagramas interativos para explorar e compartilhar.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "10 tipos de diagrama",
+     "texto": "De roteiros de viagem a sistemas complexos, numa página interativa."
+    },
+    {
+     "icone": "video",
+     "titulo": "Vira vídeo em 1080p",
+     "texto": "Gera um passeio guiado pelo projeto e exporta em vídeo 1080p."
+    }
+   ],
+   "fluxo": [
+    "CONTA A IDEIA",
+    "A IA DESENHA",
+    "EXPLORA E ENVIA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 5 projetos que mais ganharam estrelas no GitHub nesta semana mostram uma coisa: a IA forte está indo para o seu próprio computador. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: bots que trabalham por você, IA grande rodando no seu PC, memória que aprende e ideias virando diagrama. Veja o carrossel no Instagram. E no inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

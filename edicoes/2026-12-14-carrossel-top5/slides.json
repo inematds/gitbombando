@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "14/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+51.245",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "IA PODEROSA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "UMA FROTA DE BOTS",
+    "NA SUA ASSINATURA"
+   ],
+   "o_que_e": "Um programa de código aberto que comanda vários bots de IA usando a sua própria assinatura, como Claude Code ou Codex, no computador e no celular.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Pede no Slack",
+     "texto": "Você pede a correção de um erro no Slack ou GitHub e recebe ela já testada."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Segue rodando sem você",
+     "texto": "Os agentes continuam trabalhando mesmo com o seu notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "BOTS TRABALHAM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+19.830",
+   "stat_rotulo": "na semana",
+   "total": "181.600",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA GRANDE NO",
+    "SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa grátis que roda modelos de IA grandes no seu próprio computador, para conversar, programar e trabalhar com imagens sem criar conta.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala em um clique",
+     "texto": "Funciona no Windows, Linux e Mac, com instalação de um clique só."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em várias placas",
+     "texto": "Aceita Intel, AMD, Nvidia e Apple e começa com placa de vídeo de 6 GiB."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "USA NO SEU PC"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+9.653",
+   "stat_rotulo": "na semana",
+   "total": "63.044",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "MODELO PESADO",
+    "NO PC QUE VOCÊ TEM"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para eles rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Divide o peso do modelo",
+     "texto": "Espalha a IA entre placa de vídeo, memória e SSD do seu computador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao agente que você já usa, como Codex ou OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E INSTALA",
+    "LIGA NO AGENTE",
+    "IA RODA LOCAL"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+8.800",
+   "stat_rotulo": "na semana",
+   "total": "19.315",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "hindsightai/hindsight",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "gancho": [
+    "IA QUE APRENDE",
+    "NÃO SÓ LEMBRA"
+   ],
+   "o_que_e": "Um sistema de memória para agentes de IA (programas que fazem tarefas sozinhos) que faz eles aprenderem com o tempo, e não só lembrarem conversas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende com o tempo",
+     "texto": "Vai além de guardar conversas: o foco é fazer o agente aprender."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Código aberto MIT",
+     "texto": "Licença livre MIT, com opção de nuvem pronta no Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "ELE GUARDA",
+    "ELE APRENDE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.709",
+   "stat_rotulo": "na semana",
+   "total": "72.848",
+   "info2": "Python · desde 10/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "tt-a1i/archify",
+   "repo": "archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "gancho": [
+    "SUA IDEIA VIRA",
+    "UM DIAGRAMA"
+   ],
+   "o_que_e": "Uma habilidade extra para Claude Code, Codex e Cursor que transforma ideias, planos ou códigos em diagramas interativos para explorar e compartilhar.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "10 tipos de diagrama",
+     "texto": "De roteiros de viagem a sistemas complexos, numa página interativa."
+    },
+    {
+     "icone": "video",
+     "titulo": "Vira vídeo em 1080p",
+     "texto": "Gera um passeio guiado pelo projeto e exporta em vídeo 1080p."
+    }
+   ],
+   "fluxo": [
+    "CONTA A IDEIA",
+    "A IA DESENHA",
+    "EXPLORA E ENVIA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+5.253",
+   "stat_rotulo": "na semana",
+   "total": "109.963",
+   "info2": "JavaScript · desde 04/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
