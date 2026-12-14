@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete idêntica ao gancho, os 10 cartões batem com o top10.json (posição, total, +hoje e data de criação), o avatar está correto e o fecho traz a caixa vermelha e a pílula inema.club; não há defeito visível.",
+ "sugestoes": [
+  "84.7s (#4): a legenda mostra a grafia fonética 'ASSISTENTE DE I-Á'; vale trocar 'i-á' por 'IA' só na legenda (o mesmo vale para as outras falas com 'i-á').",
+  "0.05–4.0s (capa): as palavras ainda não faladas da legenda ficam em cinza sobre o troféu em chamas e quase somem; um fundo escuro atrás da legenda ajudaria.",
+  "Painel de baixo (14–125s): os rótulos de hora e de valor do gráfico ficam minúsculos no celular; dá para aumentar a fonte ou deixar só o número grande.",
+  "Panorama: a soma de 6.507 estrelas não aparece em nenhum quadro amostrado; um cartão com esse número reforçaria a abertura.",
+  "125.06s (#1): a descrição do Hentai-Park poderia destacar 'repete o trono / 2º dia seguido' no cartão para fechar o gancho da capa."
+ ]
+}

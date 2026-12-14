@@ -1,0 +1,142 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.646: POLÊMICA BICAMPEÃ NO GITHUB'
+  destaque: '+1.646'
+  objeto: um troféu dourado rachando ao meio e pegando fogo, com uma placa vermelha
+    de proibido para menores brilhando por trás
+  fontes:
+  - nome: github.com/trending
+    trecho: twobirdsfly/Hentai-Park · 1,646 stars today
+  - nome: github.com/trending
+    trecho: DietrichGebert/ponytail · 1,316 stars today
+abertura:
+  cena: quarto escuro de madrugada, só a tela de um celular acesa sobre a mesa, com
+    luz amarela e vermelha vindo do centro
+partes:
+- etapa: gancho
+  fala: Pelo segundo dia seguido, um aplicativo de conteúdo adulto é o projeto que
+    mais cresce no GitHub. E ninguém conseguiu tirar ele do topo.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram seis mil quinhentas e sete
+    estrelas. Vou do décimo ao primeiro.
+  numero: '6.507'
+- etapa: repo
+  repo: shiyu-coder/Kronos
+  desc: IA treinada em dados de mais de quarenta bolsas para ler gráficos do mercado
+    financeiro.
+  destaque: mercado financeiro
+  numero: '67'
+  fala: Em décimo, o Kronos. Uma i-á treinada com dados de mais de quarenta bolsas
+    do mundo pra ler os gráficos do mercado financeiro. Voltou ao ranking com sessenta
+    e sete estrelas.
+- etapa: repo
+  repo: KeygraphHQ/shannon
+  desc: 'IA que ataca sites de verdade para provar falhas. Polêmico: só com permissão.'
+  destaque: só com permissão
+  numero: '83'
+  fala: 'Nono lugar, o Shannon. Uma i-á que tenta invadir sites e aplicativos de verdade
+    pra provar onde estão as falhas. Ajuda empresas, mas é polêmico, cuidado: só com
+    permissão. Foram oitenta e três estrelas.'
+- etapa: repo
+  repo: abhinavxd/libredesk
+  desc: Central de atendimento grátis para e-mail, chat e WhatsApp, no lugar do Zendesk.
+  destaque: grátis
+  numero: '134'
+  fala: Em oitavo, o LibreDesk. Uma central de atendimento grátis que junta e-mail,
+    chat do site e WhatsApp num lugar só. Faz o que serviços pagos cobram caro. Estreou
+    com cento e trinta e quatro estrelas.
+- etapa: repo
+  repo: AlexsJones/llmfit
+  desc: Descobre com um comando quais IAs rodam bem no seu próprio computador.
+  destaque: no seu próprio computador
+  numero: '202'
+  fala: Sétimo, o llmfit. Com um comando só, ele olha o seu computador e diz quais
+    inteligências artificiais rodam bem nele, sem pagar nada. Estreou com duzentas
+    e duas estrelas.
+- etapa: repo
+  repo: NousResearch/hermes-agent
+  desc: Assistente de IA que aprende com você e conversa até pelo Telegram.
+  destaque: aprende com você
+  numero: '576'
+  fala: Número seis, o Hermes Agent, que não sai do Top dez. Um assistente de i-á
+    que aprende com você a cada conversa e trabalha até pelo Telegram. Hoje somou
+    quinhentas e setenta e seis estrelas.
+- etapa: repo
+  repo: koala73/worldmonitor
+  desc: 'Painel ao vivo do planeta: conflitos, rotas de navios, mercados e risco de
+    cada país.'
+  destaque: Painel ao vivo
+  numero: '604'
+  fala: 'Em quinto, o World Monitor, outro que não sai do Top dez. É o planeta ao
+    vivo numa tela: guerras, rotas de navios, mercados e o risco de cada país. Mais
+    seiscentas e quatro estrelas.'
+- etapa: repo
+  repo: cloudflare/security-audit-skill
+  desc: Kit da Cloudflare que transforma seu assistente de IA num caçador de brechas.
+  destaque: caçador de brechas
+  numero: '820'
+  fala: Quarto lugar, a Cloudflare, gigante da internet. O kit dela transforma seu
+    assistente de i-á num caçador de brechas de segurança. Ontem era segundo, hoje
+    caiu, mas somou oitocentas e vinte estrelas.
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Complemento grátis que faz o assistente de programação gastar bem menos memória.
+  destaque: grátis
+  numero: '1.059'
+  fala: E agora o pódio. Em terceiro, o Context Mode, que não sai do Top dez. Um complemento
+    grátis que faz o assistente de programação gastar muito menos memória. Foram mil
+    e cinquenta e nove estrelas.
+- etapa: repo
+  repo: DietrichGebert/ponytail
+  desc: 'Faz a IA programar como o veterano preguiçoso: menos código, mesmo resultado.'
+  destaque: menos código
+  numero: '1.316'
+  fala: 'Em segundo, o Ponytail, que também não sai do Top dez. Ele faz a i-á programar
+    como o veterano mais preguiçoso da sala: quase metade do código, mesmo resultado.
+    Ganhou mil trezentas e dezesseis estrelas.'
+- etapa: repo
+  repo: twobirdsfly/Hentai-Park
+  desc: Aplicativo polêmico que reúne conteúdo adulto de vários sites. Só para maiores.
+  destaque: polêmico
+  numero: '1.646'
+  fala: 'E o número um repete o trono. O Hentai Park, aplicativo que junta conteúdo
+    adulto de vários sites. É polêmico, só pra maiores, e cuidado: tudo vem de sites
+    de terceiros. Foram mil seiscentas e quarenta e seis estrelas.'
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  seis mil quinhentas e sete: '6.507'
+  sessenta e sete: '67'
+  oitenta e três: '83'
+  cento e trinta e quatro: '134'
+  duzentas e duas: '202'
+  quinhentas e setenta e seis: '576'
+  seiscentas e quatro: '604'
+  oitocentas e vinte: '820'
+  mil e cinquenta e nove: '1.059'
+  mil trezentas e dezesseis: '1.316'
+  mil seiscentas e quarenta e seis: '1.646'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  grátis: '#FACC15'
+  aprende: '#FACC15'
+  polêmico: '#ff2a1f'
+  adulto: '#ff2a1f'
+  invadir: '#ff2a1f'
+  brechas: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: App adulto lidera o GitHub pelo 2º dia seguido com +1.646 estrelas
+  contexto: Top 10 do GitHub de 14/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. Pelo segundo dia, um polêmico aplicativo de
+    conteúdo adulto ficou em primeiro, com 1.646 estrelas, à frente do Ponytail.
+  telegram: 'Polêmica repetida: pela segunda vez seguida, um aplicativo de conteúdo
+    adulto liderou o GitHub, com 1.646 estrelas. Em segundo, o Ponytail, que faz a
+    IA escrever menos código. E a Cloudflare caiu para quarto.'
