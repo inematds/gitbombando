@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · AUTOMAÇÃO",
+ "conta": "@inema.tech",
+ "data_br": "14/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "AUTOMAÇÃO",
+  "numero": "+463",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "IA QUE MONTA CENAS NO BLENDER",
+  "destaque": "BLENDER",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/2.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "liebridunin1973/meshmuse",
+   "repo": "meshmuse",
+   "url": "https://github.com/liebridunin1973/meshmuse",
+   "gancho": [
+    "MONTAR CENA 3D",
+    "SÓ DESCREVENDO?"
+   ],
+   "o_que_e": "Um assistente de IA que vive dentro do Blender: você descreve a cena em palavras e o modelo cria objetos, materiais e luzes, passo a passo.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Ponto de volta seguro",
+     "texto": "Cria um ponto de restauração antes de cada mudança na cena."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "IA local ou na nuvem",
+     "texto": "Funciona com um modelo no seu computador ou com um serviço online."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O ZIP",
+    "DESCREVE A CENA",
+    "IA MONTA TUDO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+195",
+   "stat_rotulo": "por dia",
+   "total": "1.453",
+   "info2": "criado há 7 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "AienTech/dossier",
+   "repo": "dossier",
+   "url": "https://github.com/AienTech/dossier",
+   "gancho": [
+    "UM CURRÍCULO",
+    "PARA CADA VAGA"
+   ],
+   "o_que_e": "Um app que você roda no seu servidor para buscar emprego: lê cada vaga e escreve currículo e carta sob medida, só com fatos do seu perfil.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Seus dados com você",
+     "texto": "Com IA local via Ollama, perfil e documentos ficam no seu computador."
+    },
+    {
+     "icone": "download",
+     "titulo": "PDF e acompanhamento",
+     "texto": "Baixa em PDF e acompanha cada candidatura do rascunho à oferta."
+    }
+   ],
+   "fluxo": [
+    "MONTA O PERFIL",
+    "COLA A VAGA",
+    "BAIXA O PDF"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+83",
+   "stat_rotulo": "por dia",
+   "total": "5.954",
+   "info2": "TypeScript · criado há 72 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "andrew-babo/muse4ai",
+   "repo": "muse4ai",
+   "url": "https://github.com/andrew-babo/muse4ai",
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "SÓ PARA VOCÊ"
+   ],
+   "o_que_e": "Um app de computador gratuito que transforma suas contas Muse em funcionários de IA com nome, memória e habilidades próprias.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Funcionários com memória",
+     "texto": "Cada funcionário responde com sua identidade, memória e habilidades."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Tudo salvo no seu PC",
+     "texto": "Cada tarefa ganha um código e as respostas ficam no seu computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "PEDE A TAREFA",
+    "RECEBE PRONTO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+64",
+   "stat_rotulo": "por dia",
+   "total": "2.620",
+   "info2": "TypeScript · criado há 41 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Renly1994/xiaotang-daozai",
+   "repo": "xiaotang-daozai",
+   "url": "https://github.com/Renly1994/xiaotang-daozai",
+   "gancho": [
+    "TUDO NUMA ILHA",
+    "NO SEU DESKTOP"
+   ],
+   "o_que_e": "Uma barrinha flutuante para Windows que mostra clima, desempenho do PC, letras de música, agenda, tarefas e avisos de mensagens num só lugar.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Avisos de mensagens",
+     "texto": "Mostra mensagens não lidas do WeChat, QQ e outros apps de conversa."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Visual do seu jeito",
+     "texto": "Cinco temas e duas formas, presa em qualquer borda da tela."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE O TEMA",
+    "OLHA A ILHA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+63",
+   "stat_rotulo": "por dia",
+   "total": "2.614",
+   "info2": "Rust · criado há 41 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "AhmadHassan-BTed/Jantt",
+   "repo": "Jantt",
+   "url": "https://github.com/AhmadHassan-BTed/Jantt",
+   "gancho": [
+    "CRONOGRAMA",
+    "FEITO COM IA?"
+   ],
+   "o_que_e": "Um app gratuito de cronogramas e planos de projeto com IA embutida, sem programar: prazos, quadro Kanban, dependências e orçamento.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Abre no navegador",
+     "texto": "Usa direto na web sem cadastro, ou instala no Android."
+    },
+    {
+     "icone": "link",
+     "titulo": "Conversa com MS Project",
+     "texto": "Importa e exporta arquivos do Microsoft Project e do Primavera P6."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SITE",
+    "PEDE O PLANO",
+    "AJUSTA PRAZOS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+58",
+   "stat_rotulo": "por dia",
+   "total": "6.232",
+   "info2": "TypeScript · criado há 108 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

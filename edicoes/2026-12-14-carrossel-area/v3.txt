@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub · automação e produtividade · 14/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives9 item 4709
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: No slide 6 o endereço do Jantt aparece cortado (github.com/AhmadHassan-BTed/J...). Vale reduzir a fonte ou quebrar a linha quando a URL for longa. O fecho também tem muito espaço vazio entre a lista de nomes e o rodapé.
