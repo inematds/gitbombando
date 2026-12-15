@@ -1,0 +1,7 @@
+2.151 estrelas por dia: o programa de 1 MB que desafia o Blender | Top 5 Claude Code e MCP
+
+#1 wrong-nebula/sculta — https://github.com/wrong-nebula/sculta
+#2 INK-Q/agy-fast — https://github.com/INK-Q/agy-fast
+#3 liebridunin1973/meshmuse — https://github.com/liebridunin1973/meshmuse
+#4 clipy-recorder/clipy — https://github.com/clipy-recorder/clipy
+#5 kajisho5/ffmpeg-skill — https://github.com/kajisho5/ffmpeg-skill

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Nenhum defeito: a capa traz TOP 5 DO GITHUB e a manchete igual ao gancho; posições, estrelas totais, pílulas 🔥, linguagens e datas dos cinco cartões batem com o top10.json; o avatar está presente; o fecho tem a caixa vermelha e a pílula inema.club; os números menores do painel de baixo são o contador animado.",
+ "sugestoes": [
+  "11.13s: no gráfico, as barras de 2º a 5º ficam quase do mesmo tamanho ao lado do sculta; um rótulo como '10x mais que o 2º' deixaria o contraste mais claro.",
+  "32.52s: na transição do #5 para o #4, os dois cartões se sobrepõem por um instante (ffmpeg-skill sob clipy); um corte mais seco evitaria esse texto embaralhado.",
+  "0.05–4.0s: a legenda karaokê branca sobre o cubo dourado da capa perde contraste; uma faixa escura atrás dela ajudaria.",
+  "89.57s: a pílula inema.club só aparece depois; ela poderia entrar junto com a caixa vermelha logo no início do fecho.",
+  "75.31s: a revelação do #1 poderia ter um destaque extra (zoom ou brilho no 2.151) para reforçar o pico do vídeo."
+ ]
+}
