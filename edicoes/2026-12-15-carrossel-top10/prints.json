@@ -1,0 +1,74 @@
+{
+ "mksglu/context-mode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-dark.png",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "heygen-com/hyperframes": {
+  "fonte": "readme",
+  "url": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-26s-v3.avif",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "abhinavxd/libredesk": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/abhinavxd/libredesk",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "KeygraphHQ/shannon": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/shannon-demo.gif",
+  "tam": [
+   800,
+   450
+  ]
+ },
+ "NousResearch/hermes-agent": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "AlexsJones/llmfit": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/cluster.gif",
+  "tam": [
+   1400,
+   691
+  ]
+ },
+ "Alishahryar1/free-claude-code": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/pic.png",
+  "tam": [
+   1400,
+   744
+  ]
+ },
+ "Genymobile/scrcpy": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Genymobile/scrcpy",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "openai/skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/openai/skills",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

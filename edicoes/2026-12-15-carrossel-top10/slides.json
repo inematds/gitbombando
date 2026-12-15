@@ -1,0 +1,339 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 9 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "15/12/2026",
+ "capa": {
+  "linha1": "TOP 9",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+6.465",
+  "numero_rotulo": "estrelas ganhas pelos 9 em 24 horas",
+  "manchete": "FERRAMENTAS PARA TURBINAR AGENTES DE IA",
+  "destaque": "AGENTES",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/8.png",
+   "prints/9.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mksglu/context-mode",
+   "repo": "context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "SEM MEMÓRIA CHEIA?"
+   ],
+   "o_que_e": "Um complemento grátis que impede que resultados de ferramentas lotem a memória de trabalho do seu agente de programação com IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Tudo na sua máquina",
+     "texto": "Roda local, sem telemetria, e os dados de uso ficam com você."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Funciona em 11 agentes",
+     "texto": "Liga no Claude Code, Codex, Gemini CLI, Copilot CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "AGENTE TRABALHA",
+    "CONTEXTO LEVE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.527",
+   "stat_rotulo": "hoje",
+   "total": "40.740",
+   "info2": "JavaScript · desde 02/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "heygen-com/hyperframes",
+   "repo": "hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "gancho": [
+    "EDITAR VÍDEO",
+    "PEDINDO À IA?"
+   ],
+   "o_que_e": "Um editor de vídeo de código aberto da HeyGen: você descreve o vídeo ou traz suas gravações, e a IA monta e ajusta o projeto.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Muda só o que pediu",
+     "texto": "Peça um título maior, um corte mais rápido ou legendas novas."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda com Claude Code",
+     "texto": "Use pelo Claude Code, Codex, Cursor ou pelo app Studio grátis."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE VÍDEO",
+    "A IA MONTA",
+    "BAIXA O MP4"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.514",
+   "stat_rotulo": "hoje",
+   "total": "105.524",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "abhinavxd/libredesk",
+   "repo": "libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "gancho": [
+    "ATENDIMENTO",
+    "NO SEU SERVIDOR."
+   ],
+   "o_que_e": "Um sistema de atendimento ao cliente de código aberto, instalado no seu próprio servidor, alternativa leve ao Zendesk e ao Intercom.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "E-mail, chat e WhatsApp",
+     "texto": "Todas as conversas numa única caixa de entrada compartilhada."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Assistente com IA",
+     "texto": "Responde no chat usando sua base de ajuda e passa para um humano."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CONECTA CANAIS",
+    "EQUIPE RESPONDE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+768",
+   "stat_rotulo": "hoje",
+   "total": "5.235",
+   "info2": "Go · desde 05/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "KeygraphHQ/shannon",
+   "repo": "shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "gancho": [
+    "IA QUE INVADE",
+    "SEU SITE ANTES?"
+   ],
+   "o_que_e": "Um testador de invasão com IA que lê o código do seu site, acha brechas e executa ataques reais para provar cada falha.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Só falha comprovada",
+     "texto": "Só entra no relatório o que ele conseguiu explorar de verdade."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Agente de código aberto que você inicia por um programa de terminal."
+    }
+   ],
+   "fluxo": [
+    "APONTA O CÓDIGO",
+    "IA ATACA",
+    "RELATÓRIO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+673",
+   "stat_rotulo": "hoje",
+   "total": "54.332",
+   "info2": "TypeScript · desde 09/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "NousResearch/hermes-agent",
+   "repo": "hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "gancho": [
+    "UM AGENTE DE IA",
+    "QUE APRENDE COM VOCÊ"
+   ],
+   "o_que_e": "Um agente de IA da Nous Research que cria habilidades com a experiência, guarda memória e conversa com você pelo Telegram e outros apps.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Fala onde você está",
+     "texto": "Telegram, Discord, Slack, WhatsApp e Signal num só lugar."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Qualquer modelo de IA",
+     "texto": "Troque entre OpenAI, OpenRouter e outros sem mudar código."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "MANDA TAREFA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+671",
+   "stat_rotulo": "hoje",
+   "total": "272.529",
+   "info2": "Python · desde 07/2025"
+  },
+  {
+   "pos": 6,
+   "nome": "AlexsJones/llmfit",
+   "repo": "llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "gancho": [
+    "QUAL IA RODA",
+    "NO SEU PC?"
+   ],
+   "o_que_e": "Um programa que analisa processador, memória e placa de vídeo do seu computador e indica quais modelos de IA abertos rodam bem nele.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Detecta seu hardware",
+     "texto": "Lê processador, memória RAM e placa de vídeo sozinho."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Testa a velocidade real",
+     "texto": "Baixa o modelo, mede a velocidade e compartilha o resultado."
+    }
+   ],
+   "fluxo": [
+    "RODA O COMANDO",
+    "LÊ A MÁQUINA",
+    "LISTA MODELOS"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+547",
+   "stat_rotulo": "hoje",
+   "total": "40.983",
+   "info2": "Rust · desde 02/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "Alishahryar1/free-claude-code",
+   "repo": "free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "gancho": [
+    "CLAUDE CODE",
+    "SEM PAGAR?"
+   ],
+   "o_que_e": "Um projeto independente que liga o Claude Code, o Codex e outros assistentes de programação a modelos de IA de vários provedores, com cota grátis.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "12 assistentes",
+     "texto": "Funciona com Claude Code, Codex, OpenCode, Cline, Aider e outros."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Usa até pelo celular",
+     "texto": "Acesse do terminal, do editor, do navegador ou do telefone."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE MODELO",
+    "LIGA ASSISTENTE",
+    "PROGRAMA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+496",
+   "stat_rotulo": "hoje",
+   "total": "80.300",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "Genymobile/scrcpy",
+   "repo": "scrcpy",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "gancho": [
+    "SEU ANDROID",
+    "NA TELA DO PC."
+   ],
+   "o_que_e": "Um programa grátis que mostra a tela do seu Android no computador e deixa você controlar com teclado e mouse, por cabo ou Wi-Fi.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Rápido e leve",
+     "texto": "Até 120 quadros por segundo e primeira imagem em cerca de 1 segundo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Nada no celular",
+     "texto": "Sem root, sem app instalado, sem conta, sem anúncio e sem internet."
+    }
+   ],
+   "fluxo": [
+    "LIGA O CABO",
+    "ABRE O SCRCPY",
+    "USA NO PC"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+174",
+   "stat_rotulo": "hoje",
+   "total": "158.098",
+   "info2": "C · desde 11/2017"
+  },
+  {
+   "pos": 9,
+   "nome": "openai/skills",
+   "repo": "skills",
+   "url": "https://github.com/openai/skills",
+   "gancho": [
+    "HABILIDADES",
+    "PRONTAS PRO CODEX."
+   ],
+   "o_que_e": "Um catálogo da OpenAI com pastas de instruções e scripts que ensinam o Codex a fazer tarefas. Foi descontinuado e trocado por outro repositório.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Pastas de instruções",
+     "texto": "Cada habilidade junta instruções, scripts e recursos numa pasta."
+    },
+    {
+     "icone": "download",
+     "titulo": "Instala pelo nome",
+     "texto": "Dentro do Codex, use o instalador de habilidades e escolha uma."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE SKILL",
+    "INSTALA",
+    "CODEX EXECUTA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+95",
+   "stat_rotulo": "hoje",
+   "total": "30.094",
+   "info2": "Python · desde 11/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 9 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
