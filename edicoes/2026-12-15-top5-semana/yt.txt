@@ -1,0 +1,7 @@
+Orca explode com 20.076 estrelas: robôs de IA trabalhando por você
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#3 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#4 Niko1221/Strata — https://github.com/Niko1221/Strata
+#5 DietrichGebert/ponytail — https://github.com/DietrichGebert/ponytail

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com 'TOP 5 DO GITHUB' e a manchete '+20.076 ESTRELAS EM 7 DIAS' corretas; as pílulas 🔥, as estrelas totais e as datas de criação dos 5 cartões batem com o top10.json; o avatar está presente e sem deformação; o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "17.72–79.48: as barras do gráfico mostram o total acumulado e ficam quase da mesma altura, o que esconde o crescimento da semana; barras com o ganho diário, ou um eixo que não comece em zero, mostrariam melhor a subida.",
+  "17.72–79.48: os rótulos de valor e as datas sob as barras ficam minúsculos e embolados no celular; vale mostrar só o primeiro e o último valor.",
+  "0.05–4.0: a legenda karaokê sobre a imagem dourada da capa ('MAIS DE VINTE…') tem pouco contraste; um fundo escuro atrás das palavras ajudaria a leitura.",
+  "10.86: a soma de 51.477 da fala poderia aparecer fixa no ranking do panorama, para reforçar o número além do contador animado.",
+  "72.62–79.48: o #1 merecia um destaque visual extra, como o selo 'mais que o dobro do #2', para fechar o suspense com mais força."
+ ]
+}

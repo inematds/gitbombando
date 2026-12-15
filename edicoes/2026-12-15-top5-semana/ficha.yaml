@@ -1,0 +1,96 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: +20.076 ESTRELAS EM 7 DIAS
+  destaque: '+20.076'
+  objeto: um notebook fechado rachando ao meio, com uma frota de pequenos robôs dourados
+    escapando pelas rachaduras entre faíscas amarelas
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 20,076 stars this week
+  - nome: github.com/trending?since=weekly
+    trecho: magnitudedev/magnitude · 8,440 stars this week
+abertura:
+  cena: quarto escuro de madrugada, um notebook fechado sobre a mesa e uma luz amarela
+    forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Mais de vinte mil estrelas em uma semana. Um projeto só. Ele põe robôs de
+    inteligência artificial pra trabalhar por você, mesmo com o seu notebook dormindo.
+- etapa: panorama
+  fala: Juntos, os cinco projetos que mais cresceram na semana ganharam cinquenta
+    e um mil quatrocentas e setenta e sete estrelas. Vou do quinto ao primeiro.
+  numero: '51.477'
+- etapa: repo
+  repo: DietrichGebert/ponytail
+  desc: 'Faz a IA programar como o veterano preguiçoso: menos código, mais rápido
+    e mais barato.'
+  destaque: menos código
+  numero: '6.790'
+  fala: 'Começando pelo quinto: Ponytail. Ele faz a inteligência artificial pensar
+    como aquele programador veterano que troca cinquenta linhas por uma. Menos código,
+    menos custo, sem perder segurança. Foram seis mil setecentas e noventa estrelas.'
+- etapa: repo
+  repo: Niko1221/Strata
+  desc: IA poderosa no seu próprio computador, instalada em um clique, de graça e
+    sem conta.
+  destaque: um clique
+  numero: '7.858'
+  fala: 'Número quatro: Strata. Inteligência artificial poderosa rodando no seu próprio
+    computador, Windows, Mac ou Linux, instalada em um clique. De graça e sem criar
+    conta. Ganhou sete mil oitocentas e cinquenta e oito estrelas.'
+- etapa: repo
+  repo: hindsightai/hindsight
+  desc: Uma memória para a IA que não só lembra a conversa, mas aprende com o tempo.
+  destaque: aprende com o tempo
+  numero: '8.313'
+  fala: 'E agora o pódio. Em terceiro, Hindsight. É uma memória para a inteligência
+    artificial. Ela não só lembra o que você disse: ela aprende com o tempo. Foram
+    oito mil trezentas e treze estrelas.'
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Divide a IA entre placa de vídeo, memória e disco, para rodar no PC que você
+    já tem.
+  destaque: PC que você já tem
+  numero: '8.440'
+  fala: 'Medalha de prata: Magnitude. Ele espalha a inteligência artificial pela placa
+    de vídeo, pela memória e pelo disco, e ela roda no computador que você já tem.
+    Sem pagar nada. Cresceu quase setenta e três por cento: oito mil quatrocentas
+    e quarenta estrelas.'
+- etapa: repo
+  repo: stablyai/orca
+  desc: Uma frota de robôs de IA divide a tarefa, trabalha por você e te chama no
+    celular.
+  destaque: frota de robôs
+  numero: '20.076'
+  fala: 'E o número um. Orca. Você pede pelo celular. Uma frota de robôs divide a
+    tarefa e devolve o trabalho pronto, usando a assinatura de inteligência artificial
+    que você já paga. Mais que o dobro do segundo: vinte mil e setenta e seis estrelas.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema
+    ponto club, e lá você aprende a integrar esses projetos no seu dia a dia, em vez
+    de só copiar. Direto na internet.
+trocas:
+  vinte mil e setenta e seis: '20.076'
+  cinquenta e um mil quatrocentas e setenta e sete: '51.477'
+  seis mil setecentas e noventa: '6.790'
+  sete mil oitocentas e cinquenta e oito: '7.858'
+  oito mil trezentas e treze: '8.313'
+  oito mil quatrocentas e quarenta: '8.440'
+  setenta e três por cento: 73%
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Orca explode com 20.076 estrelas: robôs de IA trabalhando por você'
+  contexto: O Top 5 do GitHub da semana de 15/12/2026, do quinto ao primeiro, sem
+    jargão. O Orca liderou com 20.076 estrelas, mais que o dobro do Magnitude, que
+    roda IA no PC que você já tem.
+  telegram: 'O Orca dominou a semana no GitHub com 20.076 estrelas: robôs de IA que
+    dividem a tarefa e te chamam no celular. O Magnitude cresceu quase 73% rodando
+    IA no computador que você já tem. E o Strata instala IA poderosa em um clique.'
