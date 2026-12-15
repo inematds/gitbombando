@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA PESADA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "VÁRIOS ROBÔS",
+    "TRABALHANDO POR VOCÊ"
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários robôs de IA para trabalhar usando a sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Você pede o conserto de um erro no Slack e recebe a correção já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Tem app de celular e segue rodando mesmo com o notebook desligado."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "IA GRANDE NO",
+    "SEU PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e disco para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no que você tem",
+     "texto": "Funciona com Apple, NVIDIA, AMD, Intel ou só com o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao assistente de IA que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "LIGA E USA"
+   ]
+  },
+  "hindsightai/hindsight": {
+   "gancho": [
+    "UMA IA QUE",
+    "APRENDE COM O USO"
+   ],
+   "o_que_e": "Uma memória de código aberto para assistentes de IA, feita para que eles aprendam com o tempo, e não só lembrem de conversas antigas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende, não só lembra",
+     "texto": "O foco é fazer o assistente melhorar com o tempo, além de guardar histórico."
+    },
+    {
+     "icone": "download",
+     "titulo": "Grátis ou na nuvem",
+     "texto": "Código aberto com licença MIT, e também tem uma versão pronta na nuvem."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "LIGA AO ROBÔ",
+    "ELE APRENDE"
+   ]
+  },
+  "Niko1221/Strata": {
+   "gancho": [
+    "IA PODEROSA",
+    "SEM SAIR DO PC"
+   ],
+   "o_que_e": "Um programa grátis e de código aberto para rodar modelos grandes de IA no seu computador, para conversar, programar e mexer com imagens.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Instala com um clique",
+     "texto": "Tem instalador para Windows, Linux e Mac, e não pede criação de conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Começa em placa modesta",
+     "texto": "Os pacotes rodam a partir de placa de 6 GB ou Mac com 16 GB de memória."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "BAIXA O PACOTE",
+    "USA NO PC"
+   ]
+  },
+  "DietrichGebert/ponytail": {
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMO RESULTADO"
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de IA como o Claude Code que faz a IA escrever só o código que a tarefa precisa, sem cortar segurança.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Código mais enxuto",
+     "texto": "Nos testes do projeto, gerou menos código e gastou menos tempo e dinheiro."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "A regra é nunca cortar validação, tratamento de erros nem segurança."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub esta semana mostram uma tendência clara: rodar IA pesada no seu próprio computador e colocar robôs para trabalhar por você. Passe o carrossel e veja o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: robôs que trabalham em equipe, IA grande rodando em PC comum e memória que faz o assistente aprender. Confira o carrossel no @inema.tds. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

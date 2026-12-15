@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "15/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+51.477",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "IA PESADA NO SEU COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/2.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "VÁRIOS ROBÔS",
+    "TRABALHANDO POR VOCÊ"
+   ],
+   "o_que_e": "Um programa de código aberto que coloca vários robôs de IA para trabalhar usando a sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Você pede o conserto de um erro no Slack e recebe a correção já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Tem app de celular e segue rodando mesmo com o notebook desligado."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "ROBÔS DIVIDEM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+20.076",
+   "stat_rotulo": "na semana",
+   "total": "184.639",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "IA GRANDE NO",
+    "SEU PC COMUM?"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e disco para rodarem em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no que você tem",
+     "texto": "Funciona com Apple, NVIDIA, AMD, Intel ou só com o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao assistente de IA que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE MODELO",
+    "LIGA E USA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+8.440",
+   "stat_rotulo": "na semana",
+   "total": "20.060",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "hindsightai/hindsight",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "gancho": [
+    "UMA IA QUE",
+    "APRENDE COM O USO"
+   ],
+   "o_que_e": "Uma memória de código aberto para assistentes de IA, feita para que eles aprendam com o tempo, e não só lembrem de conversas antigas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende, não só lembra",
+     "texto": "O foco é fazer o assistente melhorar com o tempo, além de guardar histórico."
+    },
+    {
+     "icone": "download",
+     "titulo": "Grátis ou na nuvem",
+     "texto": "Código aberto com licença MIT, e também tem uma versão pronta na nuvem."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "LIGA AO ROBÔ",
+    "ELE APRENDE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+8.313",
+   "stat_rotulo": "na semana",
+   "total": "73.486",
+   "info2": "Python · desde 10/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "Niko1221/Strata",
+   "repo": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "gancho": [
+    "IA PODEROSA",
+    "SEM SAIR DO PC"
+   ],
+   "o_que_e": "Um programa grátis e de código aberto para rodar modelos grandes de IA no seu computador, para conversar, programar e mexer com imagens.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Instala com um clique",
+     "texto": "Tem instalador para Windows, Linux e Mac, e não pede criação de conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Começa em placa modesta",
+     "texto": "Os pacotes rodam a partir de placa de 6 GB ou Mac com 16 GB de memória."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "BAIXA O PACOTE",
+    "USA NO PC"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.858",
+   "stat_rotulo": "na semana",
+   "total": "63.884",
+   "info2": "C++ · desde 09/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "DietrichGebert/ponytail",
+   "repo": "ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMO RESULTADO"
+   ],
+   "o_que_e": "Uma habilidade extra para assistentes de IA como o Claude Code que faz a IA escrever só o código que a tarefa precisa, sem cortar segurança.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Código mais enxuto",
+     "texto": "Nos testes do projeto, gerou menos código e gastou menos tempo e dinheiro."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "A regra é nunca cortar validação, tratamento de erros nem segurança."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+6.790",
+   "stat_rotulo": "na semana",
+   "total": "213.483",
+   "info2": "JavaScript · desde 06/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
