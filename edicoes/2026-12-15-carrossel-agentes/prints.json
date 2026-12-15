@@ -1,0 +1,42 @@
+{
+ "51bodila/awesome-chatgpt-trading": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/51bodila/awesome-chatgpt-trading/main/assets/astra-hedge-fund-card.png",
+  "tam": [
+   1400,
+   1984
+  ]
+ },
+ "warpdotdev/open-factory-spec": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/warpdotdev/open-factory-spec/main/docs/assets/factory-stack.png",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "Exploit-Garbage/Plumb": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Exploit-Garbage/Plumb/main/assets/logo.png",
+  "tam": [
+   512,
+   512
+  ]
+ },
+ "future-agi/omega": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/future-agi/omega/main/docs/assets/readme/omega-hero-dark.png",
+  "tam": [
+   1400,
+   455
+  ]
+ },
+ "BotHarness/DeepSeekBot": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/BotHarness/DeepSeekBot/f995657f424e/docs/assets/readme/v2/zh/promo-video-v16.jpg",
+  "tam": [
+   1280,
+   720
+  ]
+ }
+}

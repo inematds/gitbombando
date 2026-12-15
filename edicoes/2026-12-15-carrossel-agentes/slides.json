@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "15/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+891",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA VIRAM EQUIPE",
+  "destaque": "EQUIPE",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "51bodila/awesome-chatgpt-trading",
+   "repo": "awesome-chatgpt-trading",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "gancho": [
+    "APRENDER TRADING",
+    "OU OPERAR COM IA?"
+   ],
+   "o_que_e": "Um repositório com dois caminhos: aprender a operar na bolsa do zero ou operar com uma equipe de agentes de IA que analisam o mercado.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Curso do zero",
+     "texto": "Mapa de estudos, plano de 30 dias, 44 estratégias e 100 comandos prontos."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Treino sem risco",
+     "texto": "Testa estratégias no passado e opera com dinheiro fictício na Alpaca."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O PLANO",
+    "AGENTES DEBATEM",
+    "TESTA E OPERA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+305",
+   "stat_rotulo": "por dia",
+   "total": "1.098",
+   "info2": "Python · criado há 4 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "warpdotdev/open-factory-spec",
+   "repo": "open-factory-spec",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "gancho": [
+    "AGENTES DO TIME",
+    "NUMA SÓ RECEITA"
+   ],
+   "o_que_e": "Uma especificação aberta da Warp para descrever, em arquivos de texto, uma fábrica de software: agentes de IA que trabalham juntos para o time.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Tudo em arquivos",
+     "texto": "Agentes, gatilhos e regras descritos em arquivos Markdown e YAML."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Um padrão pro time",
+     "texto": "Troca a configuração solta de cada máquina por uma definição compartilhada."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AGENTES",
+    "CRIA GATILHOS",
+    "TIME MEDE TUDO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+247",
+   "stat_rotulo": "por dia",
+   "total": "1.376",
+   "info2": "criado há 6 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "Exploit-Garbage/Plumb",
+   "repo": "Plumb",
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "gancho": [
+    "ACHAR FALHAS",
+    "SEM AJUDA HUMANA?"
+   ],
+   "o_que_e": "Um sistema de agentes de IA que procura falhas de segurança desconhecidas em programas fechados, em laboratório isolado e com autorização.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Teste no alvo real",
+     "texto": "Instala o serviço num laboratório isolado e confirma se a falha funciona."
+    },
+    {
+     "icone": "search",
+     "titulo": "Raciocínio aberto",
+     "texto": "Mostra todo o raciocínio dos agentes e publica esses registros."
+    }
+   ],
+   "fluxo": [
+    "SOBE O ALVO",
+    "AGENTES SONDAM",
+    "FALHA PROVADA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+214",
+   "stat_rotulo": "por dia",
+   "total": "642",
+   "info2": "Python · criado há 3 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "future-agi/omega",
+   "repo": "omega",
+   "url": "https://github.com/future-agi/omega",
+   "gancho": [
+    "AGENTES QUE",
+    "NUNCA PARAM?"
+   ],
+   "o_que_e": "Uma base de código aberto para criar equipes de agentes de IA que trabalham por horas ou dias, lembram do que fizeram e melhoram sozinhas.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Trabalho contínuo",
+     "texto": "Agem por agenda e eventos, e continuam mesmo depois de uma falha."
+    },
+    {
+     "icone": "database",
+     "titulo": "Memória entre sessões",
+     "texto": "Lembram de conversas antigas e se ajustam pelos resultados conferidos."
+    }
+   ],
+   "fluxo": [
+    "DÁ UM OBJETIVO",
+    "CONECTA TUDO",
+    "EQUIPE EXECUTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+113",
+   "stat_rotulo": "por dia",
+   "total": "587",
+   "info2": "TypeScript · criado há 5 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "BotHarness/DeepSeekBot",
+   "repo": "DeepSeekBot",
+   "url": "https://github.com/BotHarness/DeepSeekBot",
+   "gancho": [
+    "SEU TIME",
+    "DE BOTS COM MEMÓRIA"
+   ],
+   "o_que_e": "Um plugin de código aberto que cria uma equipe de bots pessoais, cada um com identidade e memória, que fazem tarefas para você.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Responde onde você está",
+     "texto": "Os bots respondem no Slack, Discord, QQ e WeChat com nome próprio."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Cada bot, uma função",
+     "texto": "Crie bots para pesquisar, escrever ou programar e mande tarefas no grupo."
+    }
+   ],
+   "fluxo": [
+    "CRIA OS BOTS",
+    "PASSA A TAREFA",
+    "ELES ENTREGAM"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+12",
+   "stat_rotulo": "por dia",
+   "total": "1.110",
+   "info2": "TypeScript · criado há 90 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
