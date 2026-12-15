@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Nenhum defeito visível: a capa traz TOP 9 DO GITHUB e a manchete igual ao gancho; as posições, as estrelas totais e as pílulas 🔥 batem com o top10.json; o avatar está presente em todos os quadros; o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "13.55s: no painel BOMBANDO HOJE, a linha 4 (shannon) aparece sem ícone; vale um ícone de reserva para não parecer falha.",
+  "23.09s a 118.54s: os gráficos de barras por hora ficam minúsculos e com rótulos ilegíveis, e o pico isolado às 02h parece erro; melhor ampliar o gráfico ou trocá-lo por um número de crescimento.",
+  "0.05s: a manchete 'GRÁTIS DERRUBA GIGANTE' exagera, porque o HyperFrames também é grátis e de código aberto e a diferença é de só 13 estrelas; 'GRÁTIS DE 1 PESSOA BATE GIGANTE DO VÍDEO POR 13' seria mais fiel e ainda forte.",
+  "80.36s: o logo do Shannon é só o texto 'Keygraph' numa caixa; uma imagem mais marcante ajudaria no projeto polêmico.",
+  "IMPACTO 7: o gancho do duelo está bom, mas faltou um momento visual de tensão entre o #2 e o #1 (por exemplo, as duas barras lado a lado com '13' em destaque) para segurar o espectador até o fim."
+ ]
+}
