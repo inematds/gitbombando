@@ -32,9 +32,19 @@ Para publicar assim mesmo: cd $RAIZ && python3 carrossel/carrossel.py publicar $
 
 python3 "$RAIZ/auto/ia.py" validar >/dev/null || avisar "configuração de IA inválida (auto/ia.yaml)"
 
-python3 "$RAIZ/carrossel/carrossel.py" fazer "$ED" "$TIPO" "$DIA" > "$ED/fazer.log" 2>&1
-RC=$?
-V=$(python3 -c "import json;print(json.load(open('$ED/revisao.json'))['veredito'])" 2>/dev/null)
+# 2ª rodada automática (Nei, 15/12/2026: o "area" caiu no portão com "capa.manchete sem algarismo" e ninguém refez):
+# reprovou → espera 10 min, descarta textos/slides/revisão (a coleta fica) e refaz tudo uma vez; só então avisa o v3.
+for RODADA in 1 2; do
+  python3 "$RAIZ/carrossel/carrossel.py" fazer "$ED" "$TIPO" "$DIA" > "$ED/fazer.log" 2>&1
+  RC=$?
+  V=$(python3 -c "import json;print(json.load(open('$ED/revisao.json'))['veredito'])" 2>/dev/null)
+  { [ "$RC" = 0 ] && [ "$V" = aprovado ]; } && break
+  [ "$RODADA" = 2 ] && break
+  echo "rodada 1 reprovada (${V:-sem veredito}: $(tail -1 "$ED/fazer.log" | cut -c1-200)); 2ª rodada em ${GB_CARR_ESPERA:-600} s"
+  mkdir -p "$ED/rodada1"; mv "$ED"/{fazer.log,textos.json,textos.log,slides.json,revisao.json,prints-trocar.json,folha.jpg} "$ED/rodada1/" 2>/dev/null
+  rm -rf "$ED/slides"
+  sleep "${GB_CARR_ESPERA:-600}"
+done
 [ "$RC" = 0 ] && [ "$V" = aprovado ] || avisar "revisor/portão: ${V:-sem veredito} — $(python3 -c "import json;print(json.load(open('$ED/revisao.json')).get('motivo',''))" 2>/dev/null || tail -2 "$ED/fazer.log" | cut -c1-300)"
 
 python3 "$RAIZ/carrossel/carrossel.py" publicar "$ED" > "$ED/publicar.log" 2>&1 || echo "publicar saiu com erro (ver publicar.log)"
