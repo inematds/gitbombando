@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · CLAUDE CODE E MCP",
+ "conta": "@inema.tech",
+ "data_br": "15/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "CLAUDE CODE E MCP",
+  "numero": "+2.877",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SUA IA AGORA MODELA EM 3D",
+  "destaque": "3D",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/5.png",
+   "prints/3.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "wrong-nebula/sculta",
+   "repo": "sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "gancho": [
+    "MODELAR EM 3D",
+    "SEM ABRIR BLENDER"
+   ],
+   "o_que_e": "Um programa de modelagem 3D bem pequeno, feito em Rust, que agentes de IA usam para criar objetos 3D sem precisar do Blender.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Cabe em menos de 2 MB",
+     "texto": "É um único programa leve, contra quase 1 GB do Blender sem tela."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga direto na IA",
+     "texto": "Traz um servidor MCP, um conector que deixa agentes de IA usarem o programa."
+    }
+   ],
+   "fluxo": [
+    "A IA DESCREVE",
+    "O MOTOR MODELA",
+    "EXPORTA O 3D"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+2.151",
+   "stat_rotulo": "por dia",
+   "total": "27.416",
+   "info2": "Rust · criado há 13 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "INK-Q/agy-fast",
+   "repo": "agy-fast",
+   "url": "https://github.com/INK-Q/agy-fast",
+   "gancho": [
+    "ANTIGRAVITY",
+    "MAIS RÁPIDO?"
+   ],
+   "o_que_e": "Um complemento para o Google Antigravity, ferramenta de programar com IA, que junta buscas e edições para o agente trabalhar mais rápido.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Menos idas e voltas",
+     "texto": "Corta cerca de um terço das rodadas de conversa com o modelo de IA."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Não mexe no app",
+     "texto": "Funciona sem alterar o Antigravity nem pular as checagens de segurança."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "A IA AGRUPA",
+    "GASTA MENOS"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+217",
+   "stat_rotulo": "por dia",
+   "total": "5.707",
+   "info2": "TypeScript · criado há 26 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "liebridunin1973/meshmuse",
+   "repo": "meshmuse",
+   "url": "https://github.com/liebridunin1973/meshmuse",
+   "gancho": [
+    "DESCREVA A CENA",
+    "E O BLENDER FAZ"
+   ],
+   "o_que_e": "Um assistente de IA que mora dentro do Blender: você descreve em palavras e ele cria objetos, materiais e luzes na cena.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "IA local ou na nuvem",
+     "texto": "Funciona com um modelo de IA no seu computador ou num serviço online."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Ponto de volta",
+     "texto": "Salva um ponto de restauração antes de cada mudança na cena."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A CENA",
+    "A IA MONTA",
+    "CENA PRONTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+173",
+   "stat_rotulo": "por dia",
+   "total": "1.459",
+   "info2": "criado há 8 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "clipy-recorder/clipy",
+   "repo": "clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "gancho": [
+    "GRAVE A TELA",
+    "E A IA ENTENDE"
+   ],
+   "o_que_e": "Um gravador de tela de código aberto: você grava e fala, e agentes como o Claude Code recebem a transcrição, os momentos e as imagens.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Vídeo vira texto",
+     "texto": "Gera a transcrição, os momentos-chave e capturas para a IA ler."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Começa no navegador",
+     "texto": "Tem extensão para Chrome, além de app para macOS e Windows."
+    }
+   ],
+   "fluxo": [
+    "GRAVA E FALA",
+    "A IA ASSISTE",
+    "ELA AGE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+172",
+   "stat_rotulo": "por dia",
+   "total": "3.934",
+   "info2": "Rust · criado há 23 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "kajisho5/ffmpeg-skill",
+   "repo": "ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "gancho": [
+    "EDITAR VÍDEO",
+    "PEDINDO À IA?"
+   ],
+   "o_que_e": "Um editor de vídeo para agentes como o Claude Code: você pede cortes, legendas e formatos, e ele edita no seu próprio computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem",
+     "texto": "Edita no seu computador, sem enviar o vídeo e sem chave de acesso."
+    },
+    {
+     "icone": "wand",
+     "titulo": "41 ferramentas prontas",
+     "texto": "Cortes, legendas animadas, vídeo vertical e volume no padrão."
+    }
+   ],
+   "fluxo": [
+    "PEDE O CORTE",
+    "A IA EDITA",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+164",
+   "stat_rotulo": "por dia",
+   "total": "16.871",
+   "info2": "Python · criado há 103 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

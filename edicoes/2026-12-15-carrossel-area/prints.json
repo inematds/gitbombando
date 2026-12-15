@@ -1,0 +1,42 @@
+{
+ "wrong-nebula/sculta": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "INK-Q/agy-fast": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/INK-Q/agy-fast/main/assets/demo-before-after.gif",
+  "tam": [
+   1080,
+   580
+  ]
+ },
+ "liebridunin1973/meshmuse": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/liebridunin1973/meshmuse",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "clipy-recorder/clipy": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/clipy-recorder/clipy",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "kajisho5/ffmpeg-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/og.png",
+  "tam": [
+   1280,
+   640
+  ]
+ }
+}

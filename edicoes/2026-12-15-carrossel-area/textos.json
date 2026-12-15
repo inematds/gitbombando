@@ -1,0 +1,52 @@
+{
+  "capa": {"manchete": "SUA IA AGORA MODELA EM 3D", "destaque": "3D"},
+  "repos": {
+    "wrong-nebula/sculta": {
+      "gancho": ["MODELAR EM 3D", "SEM ABRIR BLENDER"],
+      "o_que_e": "Um programa de modelagem 3D bem pequeno, feito em Rust, que agentes de IA usam para criar objetos 3D sem precisar do Blender.",
+      "beneficios": [
+        {"icone": "cpu", "titulo": "Cabe em menos de 2 MB", "texto": "É um único programa leve, contra quase 1 GB do Blender sem tela."},
+        {"icone": "link", "titulo": "Liga direto na IA", "texto": "Traz um servidor MCP, um conector que deixa agentes de IA usarem o programa."}
+      ],
+      "fluxo": ["A IA DESCREVE", "O MOTOR MODELA", "EXPORTA O 3D"]
+    },
+    "INK-Q/agy-fast": {
+      "gancho": ["ANTIGRAVITY", "MAIS RÁPIDO?"],
+      "o_que_e": "Um complemento para o Google Antigravity, ferramenta de programar com IA, que junta buscas e edições para o agente trabalhar mais rápido.",
+      "beneficios": [
+        {"icone": "zap", "titulo": "Menos idas e voltas", "texto": "Corta cerca de um terço das rodadas de conversa com o modelo de IA."},
+        {"icone": "shield", "titulo": "Não mexe no app", "texto": "Funciona sem alterar o Antigravity nem pular as checagens de segurança."}
+      ],
+      "fluxo": ["INSTALA", "A IA AGRUPA", "GASTA MENOS"]
+    },
+    "liebridunin1973/meshmuse": {
+      "gancho": ["DESCREVA A CENA", "E O BLENDER FAZ"],
+      "o_que_e": "Um assistente de IA que mora dentro do Blender: você descreve em palavras e ele cria objetos, materiais e luzes na cena.",
+      "beneficios": [
+        {"icone": "brain", "titulo": "IA local ou na nuvem", "texto": "Funciona com um modelo de IA no seu computador ou num serviço online."},
+        {"icone": "clock", "titulo": "Ponto de volta", "texto": "Salva um ponto de restauração antes de cada mudança na cena."}
+      ],
+      "fluxo": ["DESCREVE A CENA", "A IA MONTA", "CENA PRONTA"]
+    },
+    "clipy-recorder/clipy": {
+      "gancho": ["GRAVE A TELA", "E A IA ENTENDE"],
+      "o_que_e": "Um gravador de tela de código aberto: você grava e fala, e agentes como o Claude Code recebem a transcrição, os momentos e as imagens.",
+      "beneficios": [
+        {"icone": "video", "titulo": "Vídeo vira texto", "texto": "Gera a transcrição, os momentos-chave e capturas para a IA ler."},
+        {"icone": "globe", "titulo": "Começa no navegador", "texto": "Tem extensão para Chrome, além de app para macOS e Windows."}
+      ],
+      "fluxo": ["GRAVA E FALA", "A IA ASSISTE", "ELA AGE"]
+    },
+    "kajisho5/ffmpeg-skill": {
+      "gancho": ["EDITAR VÍDEO", "PEDINDO À IA?"],
+      "o_que_e": "Um editor de vídeo para agentes como o Claude Code: você pede cortes, legendas e formatos, e ele edita no seu próprio computador.",
+      "beneficios": [
+        {"icone": "lock", "titulo": "Sem nuvem", "texto": "Edita no seu computador, sem enviar o vídeo e sem chave de acesso."},
+        {"icone": "wand", "titulo": "41 ferramentas prontas", "texto": "Cortes, legendas animadas, vídeo vertical e volume no padrão."}
+      ],
+      "fluxo": ["PEDE O CORTE", "A IA EDITA", "VÍDEO PRONTO"]
+    }
+  },
+  "legenda_abertura": "Os projetos de Claude Code e MCP que mais crescem no GitHub agora fazem a IA modelar em 3D, editar vídeo e assistir à sua tela. Passe o carrossel para ver os cinco. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+  "telegram": "Saiu o carrossel com os cinco repositórios de Claude Code, MCP e skills que mais crescem no GitHub, de modelagem 3D a edição de vídeo com IA. Confira no perfil e passe no inema.club: está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
