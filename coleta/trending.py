@@ -222,6 +222,15 @@ def main(a):
     # e o gráfico ficava sem sentido: o 1º com 1.068 e o 4º com 2.371, 28/10/2026)
     for it in lista:
         it["pos_trending"] = it["pos"]
+    # Nei 15/12/2026: repositório impróprio (adulto etc.) sai da lista e o seguinte sobe, em vez de barrar o Top inteiro.
+    # Um "dono/repo" por linha em auto/bloqueados.txt (# comenta).
+    blq = R / "auto/bloqueados.txt"
+    if blq.exists():
+        fora = {l.split("#")[0].strip().lower() for l in blq.read_text().splitlines()} - {""}
+        tirados = [x["nome"] for x in lista if x["nome"].lower() in fora]
+        if tirados:
+            log(f"bloqueados (auto/bloqueados.txt): {', '.join(tirados)}")
+        lista = [x for x in lista if x["nome"].lower() not in fora]
     top = sorted(lista, key=lambda x: -x["estrelas_periodo"])[:int(os.environ.get("GB_TOP", "10"))]   # GB_TOP=5: Top 5 (grade de 18/11/2026)
     for k, it in enumerate(top, 1):
         it["pos"] = k
