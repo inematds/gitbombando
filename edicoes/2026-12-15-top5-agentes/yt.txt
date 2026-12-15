@@ -1,0 +1,7 @@
+Robôs que brigam pra decidir seus investimentos: 305 estrelas por dia no GitHub
+
+#1 51bodila/awesome-chatgpt-trading — https://github.com/51bodila/awesome-chatgpt-trading
+#2 warpdotdev/open-factory-spec — https://github.com/warpdotdev/open-factory-spec
+#3 Exploit-Garbage/Plumb — https://github.com/Exploit-Garbage/Plumb
+#4 future-agi/omega — https://github.com/future-agi/omega
+#5 BotHarness/DeepSeekBot — https://github.com/BotHarness/DeepSeekBot

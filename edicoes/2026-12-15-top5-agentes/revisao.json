@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete idêntica à ficha. Ranking, estrelas e por dia batem com o top10.json. Avatar e fecho (caixa vermelha e pílula inema.club) estão corretos, e Plumb tem alerta de polêmico.",
+ "sugestoes": [
+  "11.35s/18.7s: o gráfico do panorama ocupa só o topo e deixa um grande vazio abaixo das barras; barras mais altas e espaçadas, com nomes maiores, ficariam mais legíveis no celular (e o nome 'awesome-chatgpt-t…' apareceria inteiro).",
+  "62.78s/70.13s: no cartão #2 a descrição fica deslocada para baixo, com um vão entre o nome e o texto; alinhar como nos outros cartões.",
+  "0.05s: o gancho é forte; um alerta visual de 'dinheiro real, cuidado' na capa ou no #1 reforçaria a responsabilidade e a curiosidade.",
+  "92.17s: a caixa vermelha aparece antes da pílula inema.club, que só entra perto de 99s; mostrar as duas juntas desde o início do fecho deixaria o CTA mais claro."
+ ]
+}

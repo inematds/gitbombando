@@ -1,0 +1,103 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+305 POR DIA: ROBÔS NA BOLSA'
+  destaque: '+305'
+  objeto: um touro e um urso robóticos dourados se chocando em cima de um gráfico
+    de bolsa que racha ao meio, com faíscas amarelas explodindo
+  fontes:
+  - nome: github.com/topics
+    trecho: 51bodila/awesome-chatgpt-trading · 1,098 stars · created 2026-12-11
+abertura:
+  cena: escritório de corretora vazio de madrugada, monitores apagados, só uma luz
+    amarela pulsando no centro da mesa
+partes:
+- etapa: gancho
+  fala: Robôs que discutem entre si se você deve comprar ou vender ações. Com só quatro
+    dias de vida, já é o projeto de agentes que mais cresce no GitHub.
+- etapa: panorama
+  fala: Esse é o Top cinco de sistemas de agentes de IA, medido em estrelas por dia
+    desde a criação. Juntos, eles somam oitocentas e noventa e uma estrelas por dia.
+    Vou do quinto ao primeiro.
+  numero: '891'
+- etapa: repo
+  repo: BotHarness/DeepSeekBot
+  desc: Time de robôs pessoais com nome, personalidade e memória, que respondem no
+    seu aplicativo de conversa.
+  destaque: memória
+  numero: '12'
+  fala: Em quinto, o DeepSeekBot. Você monta um time de robôs pessoais, cada um com
+    nome, personalidade e memória, que respondem até no seu aplicativo de conversa.
+    Uma alternativa aberta a um robô pago. Doze estrelas por dia.
+- etapa: repo
+  repo: future-agi/omega
+  desc: Kit para criar agentes de IA que trabalham por dias seguidos, lembram de tudo
+    e melhoram sozinhos.
+  destaque: melhoram sozinhos
+  numero: '113'
+  fala: Número quatro, Omega. Um kit pra criar agentes de IA que trabalham por horas
+    ou dias seguidos, lembram de tudo, aprendem com os próprios resultados e seguem
+    firmes mesmo se o computador travar. Cento e treze estrelas por dia.
+- etapa: repo
+  repo: Exploit-Garbage/Plumb
+  desc: Agentes de IA que vasculham programas atrás de brechas graves, só para testes
+    autorizados. Polêmico.
+  destaque: brechas graves
+  numero: '214'
+  fala: E agora o pódio, com um projeto que assusta. Plumb junta vários agentes que
+    vasculham programas atrás de brechas graves, até conseguir controlar a máquina
+    de longe. Feito pra teste autorizado. É polêmico, cuidado. Duzentas e catorze
+    estrelas por dia.
+- etapa: repo
+  repo: warpdotdev/open-factory-spec
+  desc: Manual aberto da empresa Warp para transformar um time de agentes de IA numa
+    fábrica de software.
+  destaque: fábrica de software
+  numero: '247'
+  fala: Medalha de prata pra Warp, empresa de ferramentas de programação. O Open Factory
+    Spec é um manual aberto pra transformar um time de agentes numa fábrica de software,
+    todos seguindo as mesmas regras. Duzentas e quarenta e sete estrelas por dia.
+- etapa: repo
+  repo: 51bodila/awesome-chatgpt-trading
+  desc: Ensina a investir do zero ou põe um comitê de robôs de IA para debater cada
+    compra e venda.
+  destaque: comitê de robôs
+  numero: '305'
+  fala: E o campeão? O awesome chatgpt trading. Ele te ensina a investir do zero,
+    ou põe um comitê de robôs, um otimista e um pessimista, pra brigar por cada compra.
+    Dinheiro real, cuidado. Trezentas e cinco estrelas por dia.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Conta aqui embaixo. Tá tudo no
+    inema ponto club, e lá você aprende a integrar esses projetos no seu dia a dia,
+    em vez de só copiar, direto na internet.
+trocas:
+  oitocentas e noventa e uma: '891'
+  Doze: '12'
+  doze: '12'
+  Cento e treze: '113'
+  cento e treze: '113'
+  Duzentas e catorze: '214'
+  duzentas e catorze: '214'
+  Duzentas e quarenta e sete: '247'
+  duzentas e quarenta e sete: '247'
+  Trezentas e cinco: '305'
+  trezentas e cinco: '305'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Robôs que brigam pra decidir seus investimentos: 305 estrelas por dia no
+    GitHub'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA, medido em estrelas por
+    dia desde a criação, explicado sem jargão. Lidera o awesome-chatgpt-trading, um
+    comitê de robôs que debate compra e venda de ações, com 305 estrelas por dia em
+    apenas quatro dias de vida.
+  telegram: 'Em sistemas de agentes de IA, quem mais cresce no GitHub é um comitê
+    de robôs que debate se vale comprar ou vender ações: 305 estrelas por dia. Logo
+    atrás, a Warp com um manual de fábrica de software tocada por agentes. E um alerta:
+    um time de agentes que caça brechas para invadir programas também disparou.'
