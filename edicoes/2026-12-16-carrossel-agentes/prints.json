@@ -1,0 +1,42 @@
+{
+ "pibotspace/PiBot": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pibotspace/PiBot",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "sailry/sailry-harness": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/sailry/sailry-harness/main/assets/branding/sailry.png",
+  "tam": [
+   1024,
+   1024
+  ]
+ },
+ "bohr109/cs329z-learning-notes": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/bohr109/cs329z-learning-notes",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "datamllab/HarborRL": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/datamllab/HarborRL/main/assets/demos/harborrl-web-en.gif",
+  "tam": [
+   1400,
+   972
+  ]
+ },
+ "dragonked2/alphacode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/dragonked2/alphacode/main/logo.png",
+  "tam": [
+   1400,
+   700
+  ]
+ }
+}

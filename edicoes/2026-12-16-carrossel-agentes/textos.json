@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "EQUIPES DE IA NO SEU COMPUTADOR",
+  "destaque": "EQUIPES"
+ },
+ "repos": {
+  "pibotspace/PiBot": {
+   "gancho": [
+    "UMA EQUIPE DE IA",
+    "NO SEU COMPUTADOR."
+   ],
+   "o_que_e": "Um aplicativo de código aberto em que uma equipe de robôs de IA planeja e faz tarefas no seu computador, pedindo seu OK antes de cada passo arriscado.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Aprova pelo celular",
+     "texto": "O app de Android liga ao seu computador por uma conexão criptografada."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Claude Code na equipe",
+     "texto": "Claude Code, Codex, Cursor e outros entram como robôs nos chats em grupo."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "BOTS PLANEJAM",
+    "VOCÊ APROVA"
+   ]
+  },
+  "sailry/sailry-harness": {
+   "gancho": [
+    "SEU APP DE IA",
+    "EM GO PURO."
+   ],
+   "o_que_e": "Uma base de código aberto em Go para criar apps de IA para computador e celular, com vários robôs de IA trabalhando juntos.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Sem Electron",
+     "texto": "Usa a placa de vídeo direto, sem navegador embutido pesando na memória."
+    },
+    {
+     "icone": "link",
+     "titulo": "Rede ponto a ponto",
+     "texto": "Os aparelhos conversam entre si por uma conexão criptografada."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A BASE",
+    "MONTA OS BOTS",
+    "APP NATIVO"
+   ]
+  },
+  "bohr109/cs329z-learning-notes": {
+   "gancho": [
+    "ESTUDE AGENTES DE IA",
+    "COMO EM STANFORD."
+   ],
+   "o_que_e": "Uma wiki não oficial e gratuita com guias das aulas do curso CS 329Z de Stanford sobre como criar, testar e corrigir agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Guias de cada aula",
+     "texto": "Resumos das 17 aulas na ordem do curso, mais de 60 notas práticas."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Estude com uma IA",
+     "texto": "Traz instruções prontas para você estudar com um assistente de IA."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A ROTA",
+    "LÊ A AULA",
+    "TESTA O AGENTE"
+   ]
+  },
+  "datamllab/HarborRL": {
+   "gancho": [
+    "TREINE AGENTES",
+    "PELA PRÁTICA."
+   ],
+   "o_que_e": "Uma ferramenta leve de código aberto para treinar agentes de IA por aprendizado por reforço, em que o modelo melhora tentando tarefas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Configuração guiada",
+     "texto": "Tem um assistente de configuração e um painel web para acompanhar o treino."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários servidores",
+     "texto": "Distribui o treino com Docker e máquinas remotas, sem precisar de SSH."
+    }
+   ],
+   "fluxo": [
+    "CONFIGURA",
+    "AGENTE TREINA",
+    "MODELO MELHOR"
+   ]
+  },
+  "dragonked2/alphacode": {
+   "gancho": [
+    "UM AGENTE DE CÓDIGO",
+    "NO SEU TERMINAL."
+   ],
+   "o_que_e": "Um programa de terminal gratuito que lê seu projeto, edita arquivos, roda comandos e testes, e confere o próprio trabalho.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Mais de 50 provedores",
+     "texto": "Liga no Claude, GPT, Gemini, DeepSeek ou num modelo local via Ollama."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Navegador e desktop",
+     "texto": "Controla uma sessão real do Firefox e aplicativos do seu computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "CÓDIGO PRONTO"
+   ]
+  }
+ },
+ "legenda_abertura": "Equipes de robôs de IA trabalhando no seu próprio computador: esses são os 5 projetos de agentes que mais crescem no GitHub hoje. Arraste o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub, de equipes de robôs no seu computador a guias de estudo de Stanford. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
