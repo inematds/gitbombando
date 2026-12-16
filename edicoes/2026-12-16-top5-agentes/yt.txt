@@ -1,0 +1,7 @@
+Um time de robôs de IA no seu computador: 39 estrelas por dia no GitHub
+
+#1 pibotspace/PiBot — https://github.com/pibotspace/PiBot
+#2 sailry/sailry-harness — https://github.com/sailry/sailry-harness
+#3 bohr109/cs329z-learning-notes — https://github.com/bohr109/cs329z-learning-notes
+#4 datamllab/HarborRL — https://github.com/datamllab/HarborRL
+#5 dragonked2/alphacode — https://github.com/dragonked2/alphacode

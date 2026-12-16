@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um time inteiro de robôs trabalhando dentro do seu computador, e pedindo sua permissão pelo celular. Com menos de um mês de vida, é o projeto de agentes que mais cresce no GitHub.",
+  "legenda": "Um time inteiro de robôs trabalhando dentro do seu computador, e pedindo sua permissão pelo celular. Com menos de um mês de vida, é o projeto de agentes que mais cresce no GitHub."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco de sistemas de agentes de IA, medido em estrelas por dia desde a criação. Juntos, eles somam setenta estrelas por dia. Vou do quinto ao primeiro.",
+  "legenda": "Esse é o Top cinco de sistemas de agentes de IA, medido em estrelas por dia desde a criação. Juntos, eles somam 70 estrelas por dia. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, o AlphaCode. Um programador de IA gratuito, que roda no terminal, edita arquivos, testa o próprio trabalho e aceita mais de cinquenta fornecedores de inteligência artificial. Sete estrelas por dia.",
+  "legenda": "Em quinto, o AlphaCode. Um programador de IA gratuito, que roda no terminal, edita arquivos, testa o próprio trabalho e aceita mais de 50 fornecedores de inteligência artificial. 7 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, HarborRL. Um kit pra treinar agentes de IA na base da tentativa e erro, em tarefas reais e isoladas, até eles ficarem bons de verdade. É assim que os robôs aprendem. Oito estrelas por dia.",
+  "legenda": "Número quatro, HarborRL. Um kit pra treinar agentes de IA na base da tentativa e erro, em tarefas reais e isoladas, até eles ficarem bons de verdade. É assim que os robôs aprendem. 8 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, uma apostila gratuita do curso de agentes de IA de Stanford, feita pela comunidade. Dezessete aulas explicadas, pra você aprender sem pagar faculdade. Também oito estrelas por dia.",
+  "legenda": "E agora o pódio. Em terceiro, uma apostila gratuita do curso de agentes de IA de Stanford, feita pela comunidade. Dezes7 aulas explicadas, pra você aprender sem pagar faculdade. Também 8 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "Medalha de prata pro Sailry Harness. Um motor leve pra montar esquadrões de robôs de IA, cada um com sua função, e comandar tudo pelo celular com conexão protegida. Oito estrelas por dia.",
+  "legenda": "Medalha de prata pro Sailry Harness. Um motor leve pra montar esquadrões de robôs de IA, cada um com sua função, e comandar tudo pelo celular com conexão protegida. 8 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o campeão? Disparado. O PiBot. Você diz o que precisa e um time de robôs planeja e faz no seu próprio computador. Tudo arriscado espera seu sim, até pelo celular. Trinta e nove estrelas por dia.",
+  "legenda": "E o campeão? Disparado. O PiBot. Você diz o que precisa e um time de robôs planeja e faz no seu próprio computador. Tudo arriscado espera seu sim, até pelo celular. 39 estrelas por dia."
+ },
+ {
+  "id": "f8",
+  "fala": "E aí, qual desses você vai testar primeiro? Conta aqui embaixo. Tá tudo no inema ponto club, e lá você aprende a integrar esses projetos no seu dia a dia, em vez de só copiar, direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Conta aqui embaixo. Tá tudo no inema.club, e lá você aprende a integrar esses projetos no seu dia a dia, em vez de só copiar, direto na internet."
+ }
+]

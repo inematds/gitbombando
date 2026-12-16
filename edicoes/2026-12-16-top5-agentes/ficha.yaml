@@ -1,0 +1,100 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+39 POR DIA: ROBÔS NO PC'
+  destaque: '+39'
+  objeto: um notebook aberto com uma equipe de pequenos robôs dourados saindo da tela,
+    faíscas amarelas estourando do teclado rachado
+  fontes:
+  - nome: github.com/topics
+    trecho: pibotspace/PiBot · 992 stars · created 2026-11-21
+abertura:
+  cena: quarto escuro de madrugada, só a luz amarela de um notebook aberto no centro
+    da mesa
+partes:
+- etapa: gancho
+  fala: Um time inteiro de robôs trabalhando dentro do seu computador, e pedindo sua
+    permissão pelo celular. Com menos de um mês de vida, é o projeto de agentes que
+    mais cresce no GitHub.
+- etapa: panorama
+  fala: Esse é o Top cinco de sistemas de agentes de IA, medido em estrelas por dia
+    desde a criação. Juntos, eles somam setenta estrelas por dia. Vou do quinto ao
+    primeiro.
+  numero: '70'
+- etapa: repo
+  repo: dragonked2/alphacode
+  desc: Programador de IA gratuito que funciona com Claude, GPT, Gemini e dezenas
+    de outras inteligências.
+  destaque: gratuito
+  numero: '7'
+  fala: Em quinto, o AlphaCode. Um programador de IA gratuito, que roda no terminal,
+    edita arquivos, testa o próprio trabalho e aceita mais de cinquenta fornecedores
+    de inteligência artificial. Sete estrelas por dia.
+- etapa: repo
+  repo: datamllab/HarborRL
+  desc: Kit para treinar agentes de IA na prática, com tarefas testadas em ambiente
+    isolado e seguro.
+  destaque: treinar agentes
+  numero: '8'
+  fala: Número quatro, HarborRL. Um kit pra treinar agentes de IA na base da tentativa
+    e erro, em tarefas reais e isoladas, até eles ficarem bons de verdade. É assim
+    que os robôs aprendem. Oito estrelas por dia.
+- etapa: repo
+  repo: bohr109/cs329z-learning-notes
+  desc: Apostila gratuita e não oficial do curso de agentes de IA da universidade
+    de Stanford.
+  destaque: Stanford
+  numero: '8'
+  fala: E agora o pódio. Em terceiro, uma apostila gratuita do curso de agentes de
+    IA de Stanford, feita pela comunidade. Dezessete aulas explicadas, pra você aprender
+    sem pagar faculdade. Também oito estrelas por dia.
+- etapa: repo
+  repo: sailry/sailry-harness
+  desc: Motor leve para montar esquadrões de robôs de IA no computador e controlar
+    tudo pelo celular.
+  destaque: esquadrões de robôs
+  numero: '8'
+  fala: Medalha de prata pro Sailry Harness. Um motor leve pra montar esquadrões de
+    robôs de IA, cada um com sua função, e comandar tudo pelo celular com conexão
+    protegida. Oito estrelas por dia.
+- etapa: repo
+  repo: pibotspace/PiBot
+  desc: Time de robôs de IA que trabalha no seu computador e pede sua permissão antes
+    de qualquer risco.
+  destaque: pede sua permissão
+  numero: '39'
+  fala: E o campeão? Disparado. O PiBot. Você diz o que precisa e um time de robôs
+    planeja e faz no seu próprio computador. Tudo arriscado espera seu sim, até pelo
+    celular. Trinta e nove estrelas por dia.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Conta aqui embaixo. Tá tudo no
+    inema ponto club, e lá você aprende a integrar esses projetos no seu dia a dia,
+    em vez de só copiar, direto na internet.
+trocas:
+  setenta: '70'
+  Sete: '7'
+  sete: '7'
+  Oito: '8'
+  oito: '8'
+  Trinta e nove: '39'
+  trinta e nove: '39'
+  cinquenta: '50'
+  Dezessete: '17'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Um time de robôs de IA no seu computador: 39 estrelas por dia no GitHub'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA, medido em estrelas por
+    dia desde a criação, explicado sem jargão. Lidera o PiBot, um time de robôs que
+    trabalha no seu computador e pede permissão pelo celular, com 39 estrelas por
+    dia.
+  telegram: 'Em sistemas de agentes de IA, quem mais cresce no GitHub é o PiBot: um
+    time de robôs que trabalha no seu computador e pede seu OK pelo celular, com 39
+    estrelas por dia. Na lista tem ainda uma apostila grátis do curso de agentes de
+    Stanford e um programador de IA gratuito.'

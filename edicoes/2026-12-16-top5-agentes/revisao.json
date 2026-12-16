@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "A capa traz \"TOP 5 DO GITHUB\" grande e a manchete idêntica ao gancho; o gráfico e todas as pílulas 🔥, estrelas, linguagens e datas batem com o top10.json; o avatar está correto e o fecho tem a caixa vermelha e a pílula inema.club. Não há defeito visível.",
+ "sugestoes": [
+  "0.05–4.0: a legenda karaokê sobre a imagem dos robôs dourados tem pouco contraste (\"UM TIME INTEIRO\", \"COMPUTADOR\"); uma faixa escura atrás do texto ajudaria a leitura.",
+  "10.9–17.8: o gráfico ocupa só o topo e deixa um grande vazio escuro até o painel; barras maiores ou nomes mais legíveis aproveitariam melhor a tela.",
+  "10.9–17.8: as barras de #2 a #5 ficam quase iguais e minúsculas perto do PiBot; vale reforçar visualmente o 'disparado' do campeão com um destaque ou multiplicador (ex.: '5x mais').",
+  "52.3: o cartão #3 mostra só o nome técnico 'cs329z-learning-notes'; um rótulo como 'Apostila de Stanford' em destaque deixaria a ideia mais clara para leigos.",
+  "73.0–79.9: o #1 poderia ganhar um selo ou efeito de campeão (coroa, brilho) para marcar o clímax.",
+  "Impacto 7: o gancho numérico e a imagem são bons, mas falta um momento visual de surpresa no meio (#4 a #2 têm números iguais, +8), o que pode fazer o espectador rolar antes do pódio."
+ ]
+}
