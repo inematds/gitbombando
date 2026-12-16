@@ -1,0 +1,82 @@
+{
+ "heygen-com/hyperframes": {
+  "fonte": "readme",
+  "url": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-26s-v3.avif",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "horizon-rust/horizon": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/hero-lookout.webp",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "mksglu/context-mode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-dark.png",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ]
+ },
+ "NousResearch/hermes-agent": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "danieldaeschle/rusty-teams": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "obra/superpowers": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/obra/superpowers",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "openai/plugins": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/openai/plugins",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "shiyu-coder/Kronos": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/overview.png",
+  "tam": [
+   1400,
+   653
+  ]
+ }
+}

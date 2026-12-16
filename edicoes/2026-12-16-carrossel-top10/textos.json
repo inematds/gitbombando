@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "EDITOR DE VÍDEO COM IA LIDERA",
+  "destaque": "VÍDEO"
+ },
+ "repos": {
+  "heygen-com/hyperframes": {
+   "gancho": [
+    "EDITAR VÍDEO",
+    "PEDINDO À IA?"
+   ],
+   "o_que_e": "Um editor de vídeo de código aberto da HeyGen: você descreve o vídeo ou traz suas gravações, e a IA monta um projeto que você ajusta.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Muda só o que pede",
+     "texto": "Peça um título maior ou novas legendas e só isso muda no vídeo."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda com Claude Code",
+     "texto": "Funciona com Claude Code, Codex, Cursor ou o app Studio grátis."
+    }
+   ],
+   "fluxo": [
+    "PEDE O VÍDEO",
+    "PEDE AJUSTES",
+    "MP4 PRONTO"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "TESTAR INVASÕES",
+    "COM UM AGENTE IA?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz testes de invasão sozinho, para equipes que atacam sistemas com permissão e acham falhas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Painel no navegador",
+     "texto": "Veja os agentes usando o terminal e outras ferramentas ao vivo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Roda com Docker",
+     "texto": "Instala com Docker no macOS, Linux e Windows, na sua máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE A IA",
+    "AGENTE TESTA"
+   ]
+  },
+  "horizon-rust/horizon": {
+   "gancho": [
+    "MINECRAFT",
+    "REFEITO EM RUST"
+   ],
+   "o_que_e": "Uma versão do Minecraft Java reescrita do zero na linguagem Rust, que abre seus mundos salvos e entra em servidores comuns.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Joga com amigos",
+     "texto": "Entre em servidores comuns ou compartilhe seu mundo por convite."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Mods e shaders",
+     "texto": "Sistema próprio de mods, como zoom e minimapa, e pacotes de shader."
+    }
+   ],
+   "fluxo": [
+    "COMPRA O JOGO",
+    "BAIXA O HORIZON",
+    "ABRE SEU MUNDO"
+   ]
+  },
+  "mksglu/context-mode": {
+   "gancho": [
+    "SEU AGENTE IA",
+    "SEM ENTULHO?"
+   ],
+   "o_que_e": "Um complemento grátis que impede que resultados de ferramentas lotem a memória de curto prazo do seu agente de programação com IA.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Tudo na sua máquina",
+     "texto": "Roda localmente, sem enviar seus dados de uso para fora."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga em 11 agentes",
+     "texto": "Funciona com Claude Code, Codex, Gemini CLI, Copilot CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "AGENTE TRABALHA",
+    "MEMÓRIA LIVRE"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "HABILIDADES",
+    "PARA SEU AGENTE"
+   ],
+   "o_que_e": "Um conjunto de habilidades prontas que o programador Matt Pocock usa todo dia com agentes de IA para criar software de verdade.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e ajustáveis",
+     "texto": "Habilidades curtas que você adapta e combina do seu jeito."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Instala em segundos",
+     "texto": "Um comando instala no Claude Code, Codex ou GitHub Copilot."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "AGENTE SEGUE"
+   ]
+  },
+  "NousResearch/hermes-agent": {
+   "gancho": [
+    "UM AGENTE IA",
+    "QUE APRENDE"
+   ],
+   "o_que_e": "Um agente de IA da Nous Research que cria habilidades com a experiência, lembra conversas antigas e fala com você pelo Telegram.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Fala onde você está",
+     "texto": "Telegram, Discord, Slack, WhatsApp e Signal num só lugar."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Qualquer modelo",
+     "texto": "Use OpenRouter, OpenAI ou outros e troque sem mexer no código."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE A IA",
+    "ELE APRENDE"
+   ]
+  },
+  "danieldaeschle/rusty-teams": {
+   "gancho": [
+    "TEAMS MAIS LEVE",
+    "E RÁPIDO?"
+   ],
+   "o_que_e": "Um aplicativo não oficial do Microsoft Teams, feito em Rust, que roda no Windows, Linux e macOS: é só entrar com a sua conta.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Não vê sua senha",
+     "texto": "O login fica no navegador e as chaves no cofre do sistema."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chats e canais",
+     "texto": "Pastas de chats, respostas nos posts, recibos de leitura e status."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ENTRA NA CONTA",
+    "CONVERSA"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "SEU AGENTE IA",
+    "PERGUNTA ANTES"
+   ],
+   "o_que_e": "Um método de criar software para agentes de IA: antes de programar, o agente pergunta o que você quer e mostra o plano em partes.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Entende antes de agir",
+     "texto": "O agente tira dúvidas e monta uma especificação com você."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "CONTA A IDEIA",
+    "LÊ O PLANO",
+    "AGENTE CONSTRÓI"
+   ]
+  },
+  "openai/plugins": {
+   "gancho": [
+    "PLUGINS PRONTOS",
+    "PARA O CODEX"
+   ],
+   "o_que_e": "Uma coleção da OpenAI com exemplos de complementos para o Codex, o agente de programação dela, ligando a Figma, Notion e mais.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com Figma e Notion",
+     "texto": "Exemplos para Figma, Notion, Netlify e Google Slides."
+    },
+    {
+     "icone": "code",
+     "titulo": "Apps iOS e web",
+     "texto": "Pacotes para criar apps de iPhone, Mac e sites com o Codex."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE PLUGIN",
+    "INSTALA",
+    "CODEX USA"
+   ]
+  },
+  "shiyu-coder/Kronos": {
+   "gancho": [
+    "IA QUE LÊ",
+    "GRÁFICOS DA BOLSA"
+   ],
+   "o_que_e": "Um modelo de IA aberto treinado com gráficos de velas de mais de 45 bolsas do mundo, para prever movimentos do mercado financeiro.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Demo ao vivo",
+     "texto": "Uma página mostra a previsão do par BTC/USDT para as próximas 24 horas."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Ajusta ao seu uso",
+     "texto": "Scripts de ajuste fino para adaptar o modelo às suas tarefas."
+    }
+   ],
+   "fluxo": [
+    "DÁ OS DADOS",
+    "IA ANALISA",
+    "SAI A PREVISÃO"
+   ]
+  }
+ },
+ "legenda_abertura": "Um editor de vídeo com IA liderou o GitHub hoje, seguido por um agente de testes de invasão e um Minecraft refeito em Rust. Passe o carrossel para ver os 10 projetos do dia. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje: editor de vídeo com IA, agentes que aprendem e até um Minecraft em Rust. Veja o carrossel no @inema.tech. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
