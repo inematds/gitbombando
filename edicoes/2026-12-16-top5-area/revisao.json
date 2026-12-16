@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 e manchete correta, números dos cartões (estrelas, +por dia, datas) batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club; nenhum defeito visível.",
+ "sugestoes": [
+  "0.05–4.0: a legenda karaokê fica sobre a câmera dourada e as palavras em cinza se confundem com o brilho; uma faixa escura atrás dela ajudaria a leitura.",
+  "10.71: no gráfico 'Crescendo por dia', os nomes e valores das barras ficam pequenos no celular; vale aumentar a fonte ou deixar só 5 barras mais grossas.",
+  "57.7–64.41: o cartão #2 (ai-pose-gallery-zh) não traz nenhum selo visual de alerta; um selo 'POLÊMICO' na cor #ff2a1f reforçaria o aviso de conteúdo adulto que o Nei fala.",
+  "84.54: a imagem do INEMA.CLUB aparece antes da pílula inema.club e da caixa de pergunta completa; dá para entrar com a pílula junto para o CTA ficar claro mais cedo.",
+  "IMPACTO 7: o gancho '+229 por dia, custo zero' é bom, mas os primeiros segundos mostram só o rosto; um vislumbre do resultado (um quadro de vídeo no estilo Kurzgesagt) prenderia mais quem rola o feed."
+ ]
+}

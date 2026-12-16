@@ -1,0 +1,97 @@
+modo: area
+gancho:
+  tipo: perda
+  manchete: +229 ESTRELAS POR DIA, CUSTO ZERO
+  destaque: '+229'
+  objeto: uma câmera de cinema dourada rachando ao meio, com raios de luz amarela
+    e notas de dinheiro queimando saindo pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: doorlessai/explainer-video · 229 estrelas por dia desde a criação · criado
+      em 06/12/2026
+abertura:
+  cena: estúdio de edição de vídeo escuro à noite, monitores apagados, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Um projeto com dez dias de vida promete vídeos no estilo dos maiores canais
+    do YouTube. Sem pagar nada de inteligência artificial.
+- etapa: panorama
+  fala: No Top cinco de vídeo e imagem com inteligência artificial, os cinco projetos
+    somam seiscentas e três estrelas por dia desde que nasceram. Vou do quinto ao
+    primeiro.
+  numero: '603'
+- etapa: repo
+  repo: HeyChengC/vibe-knowledge-film
+  desc: Cria vídeos curtos de curiosidade científica, com desenho, narração e som.
+  destaque: curiosidade científica
+  numero: '28'
+  fala: Em quinto, vibe knowledge film. Ele faz aqueles vídeos curtos de curiosidade
+    que bombam no Douyin, o TikTok chinês. Você dá o tema, e ele desenha, monta as
+    cenas e põe efeito sonoro. Vinte e oito estrelas por dia.
+- etapa: repo
+  repo: Aaryan1524/Visualize
+  desc: Transforma uma pergunta numa aula animada e narrada, passo a passo.
+  destaque: aula animada
+  numero: '60'
+  fala: Número quatro, Visualize. Você pergunta como funciona um motor a jato, e ele
+    monta uma explicação animada, com voz, passo a passo. Uma aula visual feita na
+    hora. Sessenta estrelas por dia.
+- etapa: repo
+  repo: PopostAI/popost
+  desc: Cola o link de um vídeo viral e a IA refaz no seu estilo, de graça.
+  destaque: refaz no seu estilo
+  numero: '73'
+  fala: E agora o pódio. Bronze pro Popost. Você cola o link de um vídeo viral do
+    TikTok, do Instagram ou do YouTube, e a inteligência artificial refaz com a sua
+    cara. Grátis no seu computador. Setenta e três estrelas por dia.
+- etapa: repo
+  repo: anhao/ai-pose-gallery-zh
+  desc: Estúdio chinês com milhares de poses, roupas e rostos para criar personagens.
+  destaque: milhares de poses
+  numero: '213'
+  fala: 'Prata pro AI Pose Gallery. Um estúdio chinês com milhares de poses, roupas
+    e rostos pra criar personagens com inteligência artificial. Atenção: tem conteúdo
+    adulto escondido. Isso é polêmico, cuidado. Duzentas e treze estrelas por dia.'
+- etapa: repo
+  repo: doorlessai/explainer-video
+  desc: Imita o visual de mais de 100 canais famosos do YouTube, sem gastar com IA.
+  destaque: sem gastar com IA
+  numero: '229'
+  fala: E o primeiro lugar é o Explainer Video. Ele copia o visual de mais de cem
+    canais famosos do YouTube, como o Kurzgesagt, só com código. Custo zero. Dez dias
+    de vida. Duzentas e vinte e nove estrelas por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Duzentas e vinte e nove: '229'
+  Duzentas e treze: '213'
+  Setenta e três: '73'
+  Sessenta: '60'
+  Vinte e oito: '28'
+  seiscentas e três: '603'
+  Top cinco: Top 5
+  mais de cem: mais de 100
+  dez dias: 10 dias
+  Dez dias: 10 dias
+  vibe knowledge film: vibe-knowledge-film
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '229 estrelas por dia: vídeos no estilo dos maiores canais do YouTube a
+    custo zero | Top 5'
+  contexto: O Top 5 do GitHub de vídeo e imagem com IA em 16/12/2026, do quinto ao
+    primeiro, explicado sem jargão. O líder, Explainer Video, imita mais de 100 canais
+    famosos do YouTube só com código e soma 229 estrelas por dia desde a criação.
+  telegram: 'Vídeo e imagem com IA: o Explainer Video lidera com 229 estrelas por
+    dia, recriando o visual de mais de 100 canais do YouTube sem gastar com IA. Logo
+    atrás, o AI Pose Gallery, um estúdio de personagens, mas polêmico por ter conteúdo
+    adulto.'
