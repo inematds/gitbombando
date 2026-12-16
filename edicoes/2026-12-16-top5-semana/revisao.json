@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete correta; posições, estrelas da semana, totais e datas batem com o top10.json; avatar presente; fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "17.36–77.49: o gráfico mostra o total acumulado, então as barras ficam todas quase da mesma altura e os rótulos são minúsculos; mostrar o ganho por dia deixaria o crescimento visível.",
+  "24.04–77.49: os valores no topo das barras são ilegíveis no celular; remover ou aumentar.",
+  "0.05–4.0: a capa poderia trazer o nome Orca ou a ideia dos 'robôs trabalhando enquanto você dorme' para segurar mais o scroll.",
+  "70.81: o cartão do #1 poderia destacar 'mais que o dobro do #2' para reforçar o clímax.",
+  "84.17–97.53: o fecho fica longo e parado; um corte mais curto ajudaria a retenção até o fim."
+ ]
+}

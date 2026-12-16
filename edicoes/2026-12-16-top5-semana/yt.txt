@@ -1,0 +1,7 @@
+Orca dispara com 19.879 estrelas: robôs de IA trabalhando enquanto você dorme
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#3 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#4 Niko1221/Strata — https://github.com/Niko1221/Strata
+#5 DietrichGebert/ponytail — https://github.com/DietrichGebert/ponytail
