@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um editor de vídeo com i-á, de graça, ganhou três mil cento e noventa e três estrelas em um dia. Quase o dobro do segundo lugar.",
+  "legenda": "Um editor de vídeo com i-á, de graça, ganhou 3.193 estrelas em um dia. Quase o dobro do segundo lugar."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram dez mil e setenta e oito estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 10.078 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o Kronos. Uma i-á treinada com dados de mais de quarenta bolsas do mundo pra ler gráficos de preço. Não é bola de cristal, mas chama atenção. Ganhou setenta e seis estrelas.",
+  "legenda": "Em décimo, o Kronos. Uma i-á treinada com dados de mais de quarenta bolsas do mundo pra ler gráficos de preço. Não é bola de cristal, mas chama atenção. Ganhou 76 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, um projeto da OpenAI, a dona do ChatGPT. É uma coleção de complementos prontos, que ligam o assistente dela ao Figma, ao Notion e a outros programas. Somou cento e seis estrelas.",
+  "legenda": "Nono lugar, um projeto da OpenAI, a dona do ChatGPT. É uma coleção de complementos prontos, que ligam o assistente dela ao Figma, ao Notion e a outros programas. Somou 106 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Número oito, o superpowers, que não sai do Top dez. Ele faz o assistente de programação perguntar o que você quer e planejar antes de sair fazendo. Mais quinhentas e oitenta e oito estrelas.",
+  "legenda": "Número oito, o superpowers, que não sai do Top dez. Ele faz o assistente de programação perguntar o que você quer e planejar antes de sair fazendo. Mais 588 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, feita por um desenvolvedor, sem ser oficial. Cresceu quarenta por cento num dia só. Somou seiscentas e vinte e uma estrelas.",
+  "legenda": "Em sétimo, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, feita por um desenvolvedor, sem ser oficial. Cresceu 40% num dia só. Somou 621 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o Hermes Agent, outro que não sai do Top dez. Um assistente que aprende com você a cada conversa e responde até pelo WhatsApp. Foram seiscentas e setenta e duas estrelas.",
+  "legenda": "Sexto, o Hermes Agent, outro que não sai do Top dez. Um assistente que aprende com você a cada conversa e responde até pelo WhatsApp. Foram 672 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o skills, do Matt Pocock. São as habilidades que ele usa todo dia pra programar com i-á de verdade, sem improviso. Não sai do Top dez. Hoje, novecentas e cinquenta e três estrelas.",
+  "legenda": "Em quinto, o skills, do Matt Pocock. São as habilidades que ele usa todo dia pra programar com i-á de verdade, sem improviso. Não sai do Top dez. Hoje, 953 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, o Context Mode, que ontem estava em segundo. Um complemento grátis que faz o assistente de programação gastar muito menos memória. Ganhou novecentas e sessenta e oito estrelas.",
+  "legenda": "Quarto lugar, o Context Mode, que ontem estava em segundo. Um complemento grátis que faz o assistente de programação gastar muito menos memória. Ganhou 968 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, o Horizon. Um grupo reescreveu o Minecraft do zero pra rodar mais rápido, abrindo os mesmos mundos. Você ainda precisa do jogo original. Foram mil duzentas e dezesseis estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o Horizon. Um grupo reescreveu o Minecraft do zero pra rodar mais rápido, abrindo os mesmos mundos. Você ainda precisa do jogo original. Foram 1.216 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o Decepticon. Uma i-á que tenta invadir sistemas sozinha, pra achar falhas antes dos criminosos. É polêmico, cuidado: só com permissão. Somou mil seiscentas e oitenta e cinco estrelas.",
+  "legenda": "Em segundo, o Decepticon. Uma i-á que tenta invadir sistemas sozinha, pra achar falhas antes dos criminosos. É polêmico, cuidado: só com permissão. Somou 1.685 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro? O HyperFrames, da HeyGen, gigante do vídeo com i-á. Você descreve o vídeo, e ele monta e muda só o que você pedir. De graça. Foram três mil cento e noventa e três estrelas.",
+  "legenda": "E o primeiro? O HyperFrames, da HeyGen, gigante do vídeo com i-á. Você descreve o vídeo, e ele monta e muda só o que você pedir. De graça. Foram 3.193 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

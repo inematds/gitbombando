@@ -1,0 +1,12 @@
+Editor de vídeo com IA grátis explode no GitHub: +3.193 estrelas em um dia
+
+#1 heygen-com/hyperframes — https://github.com/heygen-com/hyperframes
+#2 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#3 horizon-rust/horizon — https://github.com/horizon-rust/horizon
+#4 mksglu/context-mode — https://github.com/mksglu/context-mode
+#5 mattpocock/skills — https://github.com/mattpocock/skills
+#6 NousResearch/hermes-agent — https://github.com/NousResearch/hermes-agent
+#7 danieldaeschle/rusty-teams — https://github.com/danieldaeschle/rusty-teams
+#8 obra/superpowers — https://github.com/obra/superpowers
+#9 openai/plugins — https://github.com/openai/plugins
+#10 shiyu-coder/Kronos — https://github.com/shiyu-coder/Kronos

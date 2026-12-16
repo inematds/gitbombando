@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz TOP 10 DO GITHUB e a manchete igual ao gancho. As pílulas 🔥, as estrelas totais e as posições de #10 a #1 batem com o top10.json. O avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club. Não há defeito visível ao público.",
+ "sugestoes": [
+  "24.09: a transição entre Kronos e plugins mostra os textos dos dois cartões sobrepostos e fantasmas por um instante; vale um corte mais seco ou um fade mais curto.",
+  "14.04 e 104.43: o painel de baixo aparece com 0 e o gráfico vazio no início da parte; começar o contador já com as barras desenhadas deixaria o quadro menos morto.",
+  "0.05–4.0: o quadro da capa fica igual por 4 s; um zoom ou um brilho pulsando no +3.193 ajudaria a segurar quem rola o feed.",
+  "104.43–114.47: o #2 (Decepticon) fica mais tempo na tela que os outros; daria para encurtar e chegar mais rápido ao #1.",
+  "134.56: o cartão INEMA.CLUB tem muitos ícones pequenos e ilegíveis no celular; um card mais limpo com uma frase só reforçaria o CTA."
+ ]
+}

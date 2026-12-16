@@ -1,0 +1,143 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: '+3.193 ESTRELAS: VÍDEO COM IA GRÁTIS'
+  destaque: '+3.193'
+  objeto: uma câmera de vídeo dourada explodindo em estrelas, com rachaduras soltando
+    luz amarela
+  fontes:
+  - nome: github.com/trending
+    trecho: heygen-com/hyperframes · 3,193 stars today
+  - nome: github.com/trending
+    trecho: BitterSecurity/Decepticon · 1,685 stars today
+abertura:
+  cena: estúdio de edição escuro à noite, telas apagadas, só a luz amarela vindo do
+    centro
+partes:
+- etapa: gancho
+  fala: Um editor de vídeo com i-á, de graça, ganhou três mil cento e noventa e três
+    estrelas em um dia. Quase o dobro do segundo lugar.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram dez mil e setenta e oito estrelas.
+    Vou do décimo ao primeiro.
+  numero: '10.078'
+- etapa: repo
+  repo: shiyu-coder/Kronos
+  desc: IA treinada para ler gráficos da bolsa e tentar prever o próximo movimento.
+  destaque: prever
+  numero: '76'
+  fala: Em décimo, o Kronos. Uma i-á treinada com dados de mais de quarenta bolsas
+    do mundo pra ler gráficos de preço. Não é bola de cristal, mas chama atenção.
+    Ganhou setenta e seis estrelas.
+- etapa: repo
+  repo: openai/plugins
+  desc: Coleção oficial da OpenAI de complementos prontos para o assistente de programação
+    dela.
+  destaque: OpenAI
+  numero: '106'
+  fala: Nono lugar, um projeto da OpenAI, a dona do ChatGPT. É uma coleção de complementos
+    prontos, que ligam o assistente dela ao Figma, ao Notion e a outros programas.
+    Somou cento e seis estrelas.
+- etapa: repo
+  repo: obra/superpowers
+  desc: Kit que ensina o assistente de programação a planejar antes de sair escrevendo.
+  destaque: planejar
+  numero: '588'
+  fala: Número oito, o superpowers, que não sai do Top dez. Ele faz o assistente de
+    programação perguntar o que você quer e planejar antes de sair fazendo. Mais quinhentas
+    e oitenta e oito estrelas.
+- etapa: repo
+  repo: danieldaeschle/rusty-teams
+  desc: Versão leve e rápida do Microsoft Teams, feita por fora. Não é oficial.
+  destaque: leve e rápida
+  numero: '621'
+  fala: Em sétimo, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, feita
+    por um desenvolvedor, sem ser oficial. Cresceu quarenta por cento num dia só.
+    Somou seiscentas e vinte e uma estrelas.
+- etapa: repo
+  repo: NousResearch/hermes-agent
+  desc: Assistente de IA que aprende com você e atende até pelo Telegram e WhatsApp.
+  destaque: aprende com você
+  numero: '672'
+  fala: Sexto, o Hermes Agent, outro que não sai do Top dez. Um assistente que aprende
+    com você a cada conversa e responde até pelo WhatsApp. Foram seiscentas e setenta
+    e duas estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Habilidades prontas que um programador experiente usa todo dia com a IA.
+  destaque: todo dia
+  numero: '953'
+  fala: Em quinto, o skills, do Matt Pocock. São as habilidades que ele usa todo dia
+    pra programar com i-á de verdade, sem improviso. Não sai do Top dez. Hoje, novecentas
+    e cinquenta e três estrelas.
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Complemento grátis que faz o assistente de programação gastar bem menos memória.
+  destaque: grátis
+  numero: '968'
+  fala: Quarto lugar, o Context Mode, que ontem estava em segundo. Um complemento
+    grátis que faz o assistente de programação gastar muito menos memória. Ganhou
+    novecentas e sessenta e oito estrelas.
+- etapa: repo
+  repo: horizon-rust/horizon
+  desc: O Minecraft reescrito do zero para rodar mais rápido. Precisa do jogo original.
+  destaque: reescrito do zero
+  numero: '1.216'
+  fala: E agora o pódio. Terceiro, o Horizon. Um grupo reescreveu o Minecraft do zero
+    pra rodar mais rápido, abrindo os mesmos mundos. Você ainda precisa do jogo original.
+    Foram mil duzentas e dezesseis estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'IA que tenta invadir sistemas sozinha para achar falhas. Polêmico: só com
+    permissão.'
+  destaque: só com permissão
+  numero: '1.685'
+  fala: 'Em segundo, o Decepticon. Uma i-á que tenta invadir sistemas sozinha, pra
+    achar falhas antes dos criminosos. É polêmico, cuidado: só com permissão. Somou
+    mil seiscentas e oitenta e cinco estrelas.'
+- etapa: repo
+  repo: heygen-com/hyperframes
+  desc: 'Editor de vídeo grátis da HeyGen: você descreve e a IA monta e ajusta o vídeo.'
+  destaque: você descreve
+  numero: '3.193'
+  fala: E o primeiro? O HyperFrames, da HeyGen, gigante do vídeo com i-á. Você descreve
+    o vídeo, e ele monta e muda só o que você pedir. De graça. Foram três mil cento
+    e noventa e três estrelas.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  três mil cento e noventa e três: '3.193'
+  dez mil e setenta e oito: '10.078'
+  setenta e seis: '76'
+  cento e seis: '106'
+  quinhentas e oitenta e oito: '588'
+  seiscentas e setenta e duas: '672'
+  seiscentas e vinte e uma: '621'
+  quarenta por cento: 40%
+  novecentas e cinquenta e três: '953'
+  novecentas e sessenta e oito: '968'
+  mil duzentas e dezesseis: '1.216'
+  mil seiscentas e oitenta e cinco: '1.685'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  grátis: '#FACC15'
+  graça: '#FACC15'
+  polêmico: '#ff2a1f'
+  invadir: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Editor de vídeo com IA grátis explode no GitHub: +3.193 estrelas em um
+    dia'
+  contexto: Top 10 do GitHub de 16/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O HyperFrames, editor de vídeo com IA grátis
+    da HeyGen, liderou com 3.193 estrelas, quase o dobro do segundo lugar.
+  telegram: O HyperFrames, editor de vídeo com IA grátis da HeyGen, disparou no GitHub
+    com 3.193 estrelas em um dia. Em segundo veio o Decepticon, uma IA polêmica que
+    testa invasões sozinha. E tem até o Minecraft reescrito do zero no pódio.
