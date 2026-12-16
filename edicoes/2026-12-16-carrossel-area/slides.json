@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · IA PARA VÍDEO E IMAGEM",
+ "conta": "@inema.tech",
+ "data_br": "16/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "IA PARA VÍDEO E IMAGEM",
+  "numero": "+603",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "VÍDEOS VIRAIS FEITOS SÓ COM CÓDIGO",
+  "destaque": "CÓDIGO",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "doorlessai/explainer-video",
+   "repo": "explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "gancho": [
+    "ESTILO KURZGESAGT",
+    "SEM PAGAR NADA?"
+   ],
+   "o_que_e": "Um complemento para assistentes de IA como Claude Code e Cursor que recria em código o visual de mais de 100 canais do YouTube e gera o vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "MP4 em 1080p pronto",
+     "texto": "Sai com voz, legendas e som, gerado no seu próprio computador."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Custo zero de vídeo IA",
+     "texto": "Usa código, sem pagar por vídeo como no Sora, Runway ou Kling."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "ESCOLHE ESTILO",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+229",
+   "stat_rotulo": "por dia",
+   "total": "2.299",
+   "info2": "HTML · criado há 10 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "anhao/ai-pose-gallery-zh",
+   "repo": "ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "gancho": [
+    "POSES E ROUPAS",
+    "PARA SUA ARTE"
+   ],
+   "o_que_e": "Uma bancada de referências para criar personagens com IA, que junta acervos de poses, roupas e retratos e se liga ao ComfyUI.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Milhares de referências",
+     "texto": "Poses, roupas e retratos organizados, com imagens em alta resolução."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga a várias IAs",
+     "texto": "Conecta a GPT Image, Gemini e PixAI e tem plugin para o ComfyUI."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A POSE",
+    "ESCOLHE A ROUPA",
+    "A IA GERA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+213",
+   "stat_rotulo": "por dia",
+   "total": "10.652",
+   "info2": "TypeScript · criado há 50 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "PopostAI/popost",
+   "repo": "popost",
+   "url": "https://github.com/PopostAI/popost",
+   "gancho": [
+    "COLA UM LINK",
+    "REFAZ O VIRAL"
+   ],
+   "o_que_e": "Uma ferramenta que transforma links de TikTok, Instagram, YouTube e outras redes em projetos editáveis para refazer vídeos e carrosséis virais.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 200 modelos",
+     "texto": "Modelos prontos de vídeos e posts de imagem em formatos virais."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Funciona com Claude Code",
+     "texto": "Roda de graça no seu computador com Codex, Claude Code e outros."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA REFAZ",
+    "VOCÊ EDITA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+73",
+   "stat_rotulo": "por dia",
+   "total": "1.995",
+   "info2": "HTML · criado há 27 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Aaryan1524/Visualize",
+   "repo": "Visualize",
+   "url": "https://github.com/Aaryan1524/Visualize",
+   "gancho": [
+    "UMA FRASE VIRA",
+    "AULA ANIMADA"
+   ],
+   "o_que_e": "Um complemento para assistentes de IA que transforma um pedido de uma linha numa explicação visual passo a passo, com figura 3D e narração.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos 3D interativos",
+     "texto": "Mostra motores, foguetes e máquinas em cortes 3D que você explora."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Voz que explica",
+     "texto": "Uma narração guia a explicação e você pratica prevendo o resultado."
+    }
+   ],
+   "fluxo": [
+    "PEDE O TEMA",
+    "A IA MONTA",
+    "VOCÊ EXPLORA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+60",
+   "stat_rotulo": "por dia",
+   "total": "2.119",
+   "info2": "HTML · criado há 35 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "HeyChengC/vibe-knowledge-film",
+   "repo": "vibe-knowledge-film",
+   "url": "https://github.com/HeyChengC/vibe-knowledge-film",
+   "gancho": [
+    "VÍDEO DE CIÊNCIA",
+    "COM ROTEIRO SEU"
+   ],
+   "o_que_e": "Um complemento para Claude Code e Codex que cria vídeos curtos de conhecimento no estilo viral do Douyin, desenhados quadro a quadro em código.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Amostra de 30 segundos",
+     "texto": "Você aprova o estilo e o ritmo antes de gerar o vídeo completo."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Dois estilos prontos",
+     "texto": "Um para ciência, outro em fábula, com efeitos sonoros automáticos."
+    }
+   ],
+   "fluxo": [
+    "MANDA O TEMA",
+    "VÊ A AMOSTRA",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+28",
+   "stat_rotulo": "por dia",
+   "total": "2.001",
+   "info2": "JavaScript · criado há 71 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "doorlessai/explainer-video": {
+  "fonte": "readme",
+  "url": "https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "anhao/ai-pose-gallery-zh": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/anhao/ai-pose-gallery-zh/main/docs/preview.jpg",
+  "tam": [
+   1400,
+   971
+  ]
+ },
+ "PopostAI/popost": {
+  "fonte": "readme",
+  "url": "https://static.popost.ai/readme/tim-synchronized-20261215-5a69682f73d6/T01-synchronized.webp",
+  "tam": [
+   576,
+   512
+  ]
+ },
+ "Aaryan1524/Visualize": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Aaryan1524/Visualize/main/gallery/previews/raptor-engine.webp",
+  "tam": [
+   760,
+   460
+  ]
+ },
+ "HeyChengC/vibe-knowledge-film": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HeyChengC/vibe-knowledge-film/main/examples/fold_C.gif",
+  "tam": [
+   800,
+   450
+  ]
+ }
+}

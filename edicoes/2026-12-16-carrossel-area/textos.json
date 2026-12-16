@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "VÍDEOS VIRAIS FEITOS SÓ COM CÓDIGO",
+  "destaque": "CÓDIGO"
+ },
+ "repos": {
+  "doorlessai/explainer-video": {
+   "gancho": [
+    "ESTILO KURZGESAGT",
+    "SEM PAGAR NADA?"
+   ],
+   "o_que_e": "Um complemento para assistentes de IA como Claude Code e Cursor que recria em código o visual de mais de 100 canais do YouTube e gera o vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "MP4 em 1080p pronto",
+     "texto": "Sai com voz, legendas e som, gerado no seu próprio computador."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Custo zero de vídeo IA",
+     "texto": "Usa código, sem pagar por vídeo como no Sora, Runway ou Kling."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "ESCOLHE ESTILO",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "gancho": [
+    "POSES E ROUPAS",
+    "PARA SUA ARTE"
+   ],
+   "o_que_e": "Uma bancada de referências para criar personagens com IA, que junta acervos de poses, roupas e retratos e se liga ao ComfyUI.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Milhares de referências",
+     "texto": "Poses, roupas e retratos organizados, com imagens em alta resolução."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga a várias IAs",
+     "texto": "Conecta a GPT Image, Gemini e PixAI e tem plugin para o ComfyUI."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A POSE",
+    "ESCOLHE A ROUPA",
+    "A IA GERA"
+   ]
+  },
+  "PopostAI/popost": {
+   "gancho": [
+    "COLA UM LINK",
+    "REFAZ O VIRAL"
+   ],
+   "o_que_e": "Uma ferramenta que transforma links de TikTok, Instagram, YouTube e outras redes em projetos editáveis para refazer vídeos e carrosséis virais.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 200 modelos",
+     "texto": "Modelos prontos de vídeos e posts de imagem em formatos virais."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Funciona com Claude Code",
+     "texto": "Roda de graça no seu computador com Codex, Claude Code e outros."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA REFAZ",
+    "VOCÊ EDITA"
+   ]
+  },
+  "Aaryan1524/Visualize": {
+   "gancho": [
+    "UMA FRASE VIRA",
+    "AULA ANIMADA"
+   ],
+   "o_que_e": "Um complemento para assistentes de IA que transforma um pedido de uma linha numa explicação visual passo a passo, com figura 3D e narração.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos 3D interativos",
+     "texto": "Mostra motores, foguetes e máquinas em cortes 3D que você explora."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Voz que explica",
+     "texto": "Uma narração guia a explicação e você pratica prevendo o resultado."
+    }
+   ],
+   "fluxo": [
+    "PEDE O TEMA",
+    "A IA MONTA",
+    "VOCÊ EXPLORA"
+   ]
+  },
+  "HeyChengC/vibe-knowledge-film": {
+   "gancho": [
+    "VÍDEO DE CIÊNCIA",
+    "COM ROTEIRO SEU"
+   ],
+   "o_que_e": "Um complemento para Claude Code e Codex que cria vídeos curtos de conhecimento no estilo viral do Douyin, desenhados quadro a quadro em código.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Amostra de 30 segundos",
+     "texto": "Você aprova o estilo e o ritmo antes de gerar o vídeo completo."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Dois estilos prontos",
+     "texto": "Um para ciência, outro em fábula, com efeitos sonoros automáticos."
+    }
+   ],
+   "fluxo": [
+    "MANDA O TEMA",
+    "VÊ A AMOSTRA",
+    "VÍDEO PRONTO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os projetos de vídeo e imagem com IA que mais crescem no GitHub agora fazem vídeos virais usando código, sem pagar por vídeo gerado. Passe o carrossel para ver os cinco e o que cada um faz.",
+ "telegram": "Saiu o carrossel com os cinco repositórios de vídeo e imagem com IA que mais crescem no GitHub. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
