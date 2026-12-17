@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "17/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+49.495",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "BOTS DE IA COM SUA ASSINATURA",
+  "destaque": "BOTS",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "BOTS QUE PROGRAMAM",
+    "ENQUANTO VOCÊ SAI"
+   ],
+   "o_que_e": "Um aplicativo de código aberto que coloca vários robôs de IA para programar por você, usando sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba o trabalho já testado."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Acompanha no celular",
+     "texto": "O app avisa quando um robô precisa de você, e você responde de longe."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "BOTS TRABALHAM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+19.863",
+   "stat_rotulo": "na semana",
+   "total": "190.652",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "hindsightai/hindsight",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "gancho": [
+    "SUA IA COM",
+    "MEMÓRIA QUE APRENDE"
+   ],
+   "o_que_e": "Um sistema de memória para robôs de IA que faz eles aprenderem com o tempo, e não só lembrarem das conversas antigas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende, não só lembra",
+     "texto": "Feito para a IA melhorar com o uso, além de guardar o histórico."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Código aberto e livre",
+     "texto": "Licença MIT, com a opção de usar na nuvem pelo Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "LIGA NA SUA IA",
+    "ELA GUARDA",
+    "ELA APRENDE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+7.890",
+   "stat_rotulo": "na semana",
+   "total": "74.292",
+   "info2": "Python · desde 10/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "UM HACKER DE IA",
+    "PARA TESTAR DEFESAS"
+   ],
+   "o_que_e": "Um robô de IA que age sozinho como hacker em testes de invasão, feito para equipes que checam a segurança de sistemas.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda com Docker",
+     "texto": "Funciona em macOS, Linux e Windows, aberto por um programa de terminal."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Painel no navegador",
+     "texto": "Em breve: veja os robôs usando as ferramentas ao vivo, de graça."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE A IA",
+    "ELE TESTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+7.756",
+   "stat_rotulo": "na semana",
+   "total": "18.522",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "DietrichGebert/ponytail",
+   "repo": "ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMA SEGURANÇA"
+   ],
+   "o_que_e": "Um complemento para o Claude Code que faz a IA escrever só o código necessário, como um programador experiente e econômico.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Menos código e custo",
+     "texto": "Nos testes, gerou cerca de metade do código e gastou menos."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Sem cortar segurança",
+     "texto": "Mantém validação, tratamento de erros e testes no que é arriscado."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NA IA",
+    "VOCÊ PEDE",
+    "CÓDIGO ENXUTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.014",
+   "stat_rotulo": "na semana",
+   "total": "215.048",
+   "info2": "JavaScript · desde 06/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "IA PODEROSA",
+    "NO SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa de código aberto que roda modelos de IA abertos no seu Mac ou PC, dividindo o peso entre placa de vídeo, memória e disco.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda até sem placa",
+     "texto": "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao robô de IA que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE A IA",
+    "RODA EM CASA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+6.972",
+   "stat_rotulo": "na semana",
+   "total": "21.467",
+   "info2": "Rust · desde 06/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

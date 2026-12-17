@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "BOTS DE IA COM SUA ASSINATURA",
+  "destaque": "BOTS"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "BOTS QUE PROGRAMAM",
+    "ENQUANTO VOCÊ SAI"
+   ],
+   "o_que_e": "Um aplicativo de código aberto que coloca vários robôs de IA para programar por você, usando sua própria assinatura do Claude Code ou do Codex.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba o trabalho já testado."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Acompanha no celular",
+     "texto": "O app avisa quando um robô precisa de você, e você responde de longe."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "BOTS TRABALHAM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "hindsightai/hindsight": {
+   "gancho": [
+    "SUA IA COM",
+    "MEMÓRIA QUE APRENDE"
+   ],
+   "o_que_e": "Um sistema de memória para robôs de IA que faz eles aprenderem com o tempo, e não só lembrarem das conversas antigas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende, não só lembra",
+     "texto": "Feito para a IA melhorar com o uso, além de guardar o histórico."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Código aberto e livre",
+     "texto": "Licença MIT, com a opção de usar na nuvem pelo Hindsight Cloud."
+    }
+   ],
+   "fluxo": [
+    "LIGA NA SUA IA",
+    "ELA GUARDA",
+    "ELA APRENDE"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "UM HACKER DE IA",
+    "PARA TESTAR DEFESAS"
+   ],
+   "o_que_e": "Um robô de IA que age sozinho como hacker em testes de invasão, feito para equipes que checam a segurança de sistemas.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda com Docker",
+     "texto": "Funciona em macOS, Linux e Windows, aberto por um programa de terminal."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Painel no navegador",
+     "texto": "Em breve: veja os robôs usando as ferramentas ao vivo, de graça."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE A IA",
+    "ELE TESTA"
+   ]
+  },
+  "DietrichGebert/ponytail": {
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMA SEGURANÇA"
+   ],
+   "o_que_e": "Um complemento para o Claude Code que faz a IA escrever só o código necessário, como um programador experiente e econômico.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Menos código e custo",
+     "texto": "Nos testes, gerou cerca de metade do código e gastou menos."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Sem cortar segurança",
+     "texto": "Mantém validação, tratamento de erros e testes no que é arriscado."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NA IA",
+    "VOCÊ PEDE",
+    "CÓDIGO ENXUTO"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "IA PODEROSA",
+    "NO SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa de código aberto que roda modelos de IA abertos no seu Mac ou PC, dividindo o peso entre placa de vídeo, memória e disco.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda até sem placa",
+     "texto": "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com um clique",
+     "texto": "Conecta ao robô de IA que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE A IA",
+    "RODA EM CASA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os 5 projetos que mais ganharam estrelas no GitHub nesta semana: robôs que programam com sua assinatura, memória que aprende e IA rodando no seu próprio PC. Arraste o carrossel para ver cada um. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub, com robôs de IA que programam por você, memória que aprende e IA rodando no seu computador. Confira o carrossel no @inema.tds. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
