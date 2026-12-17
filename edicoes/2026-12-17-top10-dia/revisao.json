@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz 'TOP 10 DO GITHUB' e a manchete 'IA HACKER: +2.614 ESTRELAS' corretas. Os 10 cartões batem com o top10.json em posição, estrelas totais, pílula 🔥 e data de criação. O avatar está presente e sem deformação, e o fecho tem a caixa vermelha e a pílula inema.club; não há defeito visível.",
+ "sugestoes": [
+  "0.05–2.2: a legenda karaokê sobre o cadeado ('UMA I-Á QUE', 'SISTEMAS SOZINHA E') aparece clara/apagada sobre fundo claro; um contorno ou faixa escura ajudaria a leitura.",
+  "32.07 (#9): o nome 'production-agentic-rag-course' quebra em duas linhas e aperta a descrição; uma fonte um pouco menor manteria tudo numa linha.",
+  "13.36–22.71: o panorama com o total de 10.027 estrelas não aparece nos quadros amostrados; vale conferir se esse número tem destaque visual próprio, porque é um bom gancho de escala.",
+  "116.29 (#1): o alerta 'só com permissão' poderia vir em vermelho (cor de 'polêmico'/'cuidado' na ficha) para reforçar o aviso no cartão mais polêmico.",
+  "IMPACTO 8: o gancho 'IA hacker' com cadeado rachando é forte; a sequência do 10 ao 4 é longa e homogênea, e um contraste visual no pódio (cor ou efeito diferente) seguraria mais quem rola o feed."
+ ]
+}

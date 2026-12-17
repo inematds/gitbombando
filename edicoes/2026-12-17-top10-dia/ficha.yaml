@@ -1,0 +1,143 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: 'IA HACKER: +2.614 ESTRELAS'
+  destaque: '+2.614'
+  objeto: um cadeado dourado gigante rachando ao meio, com luz vermelha e amarela
+    escapando pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: BitterSecurity/Decepticon · 2,614 stars today
+  - nome: github.com/trending
+    trecho: heygen-com/hyperframes · 2,118 stars today
+abertura:
+  cena: central de segurança escura à noite, telas apagadas, só a luz amarela vindo
+    do centro
+partes:
+- etapa: gancho
+  fala: Uma i-á que tenta invadir sistemas sozinha é o projeto mais quente do GitHub
+    hoje. Desbancou até a gigante do vídeo com i-á.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram dez mil e vinte e sete estrelas.
+    Vou do décimo ao primeiro.
+  numero: '10.027'
+- etapa: repo
+  repo: aquasecurity/trivy
+  desc: Detetive de falhas que vasculha sistemas atrás de brechas e senhas esquecidas.
+  destaque: brechas
+  numero: '48'
+  fala: Em décimo, o Trivy. Um detetive que vasculha sistemas atrás de brechas e senhas
+    esquecidas à vista. Discreto, mas protege muita empresa. Ganhou quarenta e oito
+    estrelas.
+- etapa: repo
+  repo: jamwithai/production-agentic-rag-course
+  desc: Curso grátis para montar um assistente de IA que lê artigos e responde perguntas.
+  destaque: Curso grátis
+  numero: '173'
+  fala: Nono lugar, um curso grátis que ensina a montar um assistente de i-á que lê
+    artigos científicos e responde suas perguntas, até pelo Telegram. Somou cento
+    e setenta e três estrelas.
+- etapa: repo
+  repo: Zaneris/passenger
+  desc: Programa grátis para programar em C#, com ferramentas que costumam ser pagas.
+  destaque: grátis
+  numero: '523'
+  fala: Número oito, o Passenger. Um programa grátis pra programar em C sharp, com
+    ferramentas que costumam ser pagas. Cresceu trinta e cinco por cento hoje. Foram
+    quinhentas e vinte e três estrelas.
+- etapa: repo
+  repo: openai/plugins
+  desc: Coleção oficial da OpenAI de complementos para o assistente de programação
+    dela.
+  destaque: OpenAI
+  numero: '620'
+  fala: Em sétimo, um projeto da OpenAI, a dona do ChatGPT. Complementos que ligam
+    o assistente de programação dela ao Figma e ao Notion. Mais seiscentas e vinte
+    estrelas.
+- etapa: repo
+  repo: shanraisshan/claude-code-best-practice
+  desc: Manual com os melhores truques para tirar o máximo do Claude na programação.
+  destaque: melhores truques
+  numero: '753'
+  fala: Sexto, o claude-code best practice. Um manual com os melhores truques pra
+    tirar o máximo do Claude, a i-á que programa. Ganhou setecentas e cinquenta e
+    três estrelas.
+- etapa: repo
+  repo: danieldaeschle/rusty-teams
+  desc: Versão leve e rápida do Microsoft Teams, feita por fora. Não é oficial.
+  destaque: leve e rápida
+  numero: '825'
+  fala: Em quinto, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, sem
+    ser oficial. Cresceu quarenta e um por cento num dia só. Somou oitocentas e vinte
+    e cinco estrelas.
+- etapa: repo
+  repo: horizon-rust/horizon
+  desc: O Minecraft reescrito do zero para rodar mais leve. Precisa do jogo original.
+  destaque: reescrito do zero
+  numero: '1.040'
+  fala: Quarto lugar, o Horizon. Um grupo reescreveu o Minecraft do zero pra rodar
+    mais leve, abrindo os mesmos mundos. Você ainda precisa do jogo original. Foram
+    mil e quarenta estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Habilidades prontas que um programador experiente usa todo dia com a IA.
+  destaque: todo dia
+  numero: '1.313'
+  fala: E agora o pódio. Terceiro, o skills, do Matt Pocock, que não sai do Top dez.
+    As habilidades que ele usa todo dia pra programar com i-á sem improviso. Hoje,
+    mil trezentas e treze estrelas.
+- etapa: repo
+  repo: heygen-com/hyperframes
+  desc: 'Editor de vídeo grátis da HeyGen: você descreve e a IA monta e ajusta o vídeo.'
+  destaque: você descreve
+  numero: '2.118'
+  fala: Em segundo, o HyperFrames, da HeyGen, que ontem era o primeiro. Você descreve
+    o vídeo e a i-á monta e edita. De graça. Mais duas mil cento e dezoito estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'IA que tenta invadir sistemas sozinha para achar falhas. Polêmico: só com
+    permissão.'
+  destaque: só com permissão
+  numero: '2.614'
+  fala: 'E o primeiro? O Decepticon. Uma i-á que tenta invadir sistemas sozinha, pra
+    achar falhas antes dos criminosos. Não sai do Top dez. É polêmico, cuidado: só
+    com permissão. Somou duas mil seiscentas e catorze estrelas.'
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  dez mil e vinte e sete: '10.027'
+  quarenta e oito: '48'
+  cento e setenta e três: '173'
+  trinta e cinco por cento: 35%
+  quinhentas e vinte e três: '523'
+  seiscentas e vinte: '620'
+  setecentas e cinquenta e três: '753'
+  quarenta e um por cento: 41%
+  oitocentas e vinte e cinco: '825'
+  mil e quarenta: '1.040'
+  mil trezentas e treze: '1.313'
+  duas mil cento e dezoito: '2.118'
+  duas mil seiscentas e catorze: '2.614'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  grátis: '#FACC15'
+  graça: '#FACC15'
+  polêmico: '#ff2a1f'
+  invadir: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'IA que invade sistemas sozinha lidera o GitHub: +2.614 estrelas em um dia'
+  contexto: Top 10 do GitHub de 17/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Decepticon, uma IA polêmica que testa invasões
+    sozinha, liderou com 2.614 estrelas e desbancou o HyperFrames.
+  telegram: O Decepticon, uma IA polêmica que tenta invadir sistemas sozinha para
+    achar falhas, liderou o GitHub com 2.614 estrelas em um dia. O editor de vídeo
+    grátis HyperFrames caiu para segundo. E o Minecraft reescrito do zero segue no
+    Top 10.

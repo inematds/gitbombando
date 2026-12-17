@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma i-á que tenta invadir sistemas sozinha é o projeto mais quente do GitHub hoje. Desbancou até a gigante do vídeo com i-á.",
+  "legenda": "Uma i-á que tenta invadir sistemas sozinha é o projeto mais quente do GitHub hoje. Desbancou até a gigante do vídeo com i-á."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram dez mil e vinte e sete estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 10.027 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o Trivy. Um detetive que vasculha sistemas atrás de brechas e senhas esquecidas à vista. Discreto, mas protege muita empresa. Ganhou quarenta e oito estrelas.",
+  "legenda": "Em décimo, o Trivy. Um detetive que vasculha sistemas atrás de brechas e senhas esquecidas à vista. Discreto, mas protege muita empresa. Ganhou 48 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, um curso grátis que ensina a montar um assistente de i-á que lê artigos científicos e responde suas perguntas, até pelo Telegram. Somou cento e setenta e três estrelas.",
+  "legenda": "Nono lugar, um curso grátis que ensina a montar um assistente de i-á que lê artigos científicos e responde suas perguntas, até pelo Telegram. Somou 173 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Número oito, o Passenger. Um programa grátis pra programar em C sharp, com ferramentas que costumam ser pagas. Cresceu trinta e cinco por cento hoje. Foram quinhentas e vinte e três estrelas.",
+  "legenda": "Número oito, o Passenger. Um programa grátis pra programar em C sharp, com ferramentas que costumam ser pagas. Cresceu 35% hoje. Foram 523 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, um projeto da OpenAI, a dona do ChatGPT. Complementos que ligam o assistente de programação dela ao Figma e ao Notion. Mais seiscentas e vinte estrelas.",
+  "legenda": "Em sétimo, um projeto da OpenAI, a dona do ChatGPT. Complementos que ligam o assistente de programação dela ao Figma e ao Notion. Mais 620 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o claude-code best practice. Um manual com os melhores truques pra tirar o máximo do Claude, a i-á que programa. Ganhou setecentas e cinquenta e três estrelas.",
+  "legenda": "Sexto, o claude-code best practice. Um manual com os melhores truques pra tirar o máximo do Claude, a i-á que programa. Ganhou 753 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, sem ser oficial. Cresceu quarenta e um por cento num dia só. Somou oitocentas e vinte e cinco estrelas.",
+  "legenda": "Em quinto, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, sem ser oficial. Cresceu 41% num dia só. Somou 825 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Quarto lugar, o Horizon. Um grupo reescreveu o Minecraft do zero pra rodar mais leve, abrindo os mesmos mundos. Você ainda precisa do jogo original. Foram mil e quarenta estrelas.",
+  "legenda": "Quarto lugar, o Horizon. Um grupo reescreveu o Minecraft do zero pra rodar mais leve, abrindo os mesmos mundos. Você ainda precisa do jogo original. Foram 1.040 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, o skills, do Matt Pocock, que não sai do Top dez. As habilidades que ele usa todo dia pra programar com i-á sem improviso. Hoje, mil trezentas e treze estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o skills, do Matt Pocock, que não sai do Top dez. As habilidades que ele usa todo dia pra programar com i-á sem improviso. Hoje, 1.313 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o HyperFrames, da HeyGen, que ontem era o primeiro. Você descreve o vídeo e a i-á monta e edita. De graça. Mais duas mil cento e dezoito estrelas.",
+  "legenda": "Em segundo, o HyperFrames, da HeyGen, que ontem era o primeiro. Você descreve o vídeo e a i-á monta e edita. De graça. Mais 2.118 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro? O Decepticon. Uma i-á que tenta invadir sistemas sozinha, pra achar falhas antes dos criminosos. Não sai do Top dez. É polêmico, cuidado: só com permissão. Somou duas mil seiscentas e catorze estrelas.",
+  "legenda": "E o primeiro? O Decepticon. Uma i-á que tenta invadir sistemas sozinha, pra achar falhas antes dos criminosos. Não sai do Top dez. É polêmico, cuidado: só com permissão. Somou 2.614 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E aí, qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E aí, qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
