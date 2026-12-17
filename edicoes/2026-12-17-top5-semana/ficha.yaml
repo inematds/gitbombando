@@ -1,0 +1,95 @@
+modo: semana
+gancho:
+  tipo: noticia
+  manchete: HACKER DE IA DISPARA 72%
+  destaque: 72%
+  objeto: um cadeado dourado gigante rachando ao meio, com faíscas vermelhas e um
+    olho robótico brilhando pela fenda
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: BitterSecurity/Decepticon · 7,756 stars this week
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 19,863 stars this week
+abertura:
+  cena: sala de segurança escura de madrugada, telas apagadas, só uma luz amarela
+    forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Um hacker de inteligência artificial, que ataca sozinho, cresceu setenta e
+    dois por cento em sete dias. E nem ele chegou perto do primeiro lugar.
+- etapa: panorama
+  fala: Os cinco projetos que mais cresceram no GitHub nesta semana somaram quarenta
+    e nove mil quatrocentas e noventa e cinco estrelas. Vou do quinto ao primeiro.
+  numero: '49.495'
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Roda IA poderosa no computador que você já tem, de graça e sem nada sair da
+    máquina.
+  destaque: de graça
+  numero: '6.972'
+  fala: 'Começando pelo quinto: Magnitude. Ele faz inteligência artificial poderosa
+    rodar no computador que você já tem, até sem placa de vídeo. É de graça, e nada
+    sai da sua máquina. Ganhou seis mil novecentas e setenta e duas estrelas.'
+- etapa: repo
+  repo: DietrichGebert/ponytail
+  desc: 'Põe um programador veterano e preguiçoso dentro da IA: metade do código,
+    mais barato.'
+  destaque: metade do código
+  numero: '7.014'
+  fala: 'Número quatro: Ponytail. Ele coloca um programador veterano e preguiçoso
+    dentro da sua inteligência artificial. O resultado é metade do código, e mais
+    barato. Foram sete mil e catorze estrelas.'
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'Hacker de IA que testa sozinho as defesas de sistemas. Polêmico: só com autorização.'
+  destaque: Polêmico
+  numero: '7.756'
+  fala: 'E agora o pódio. Em terceiro, Decepticon. Um hacker de inteligência artificial
+    que testa defesas sozinho. Isso é polêmico, cuidado: só vale em sistema seu, com
+    autorização. Cresceu setenta e dois por cento: sete mil setecentas e cinquenta
+    e seis estrelas.'
+- etapa: repo
+  repo: hindsightai/hindsight
+  desc: Uma memória para a IA que não só lembra a conversa, mas aprende com o tempo.
+  destaque: aprende com o tempo
+  numero: '7.890'
+  fala: 'Medalha de prata: Hindsight. É uma memória pra inteligência artificial. Ela
+    não só lembra o que você disse. Ela aprende com o tempo. Foram sete mil oitocentas
+    e noventa estrelas.'
+- etapa: repo
+  repo: stablyai/orca
+  desc: Você pede pelo celular e uma frota de robôs de IA resolve a tarefa e entrega
+    pronta.
+  destaque: frota de robôs
+  numero: '19.863'
+  fala: 'E o número um. Orca. Você pede pelo celular e uma frota de robôs resolve,
+    usando a assinatura de inteligência artificial que você já paga. Mais que o dobro
+    do segundo: dezenove mil oitocentas e sessenta e três estrelas.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema
+    ponto club, e lá você aprende a integrar esses projetos no seu dia a dia, em vez
+    de só copiar. Direto na internet.
+trocas:
+  setenta e dois por cento: 72%
+  quarenta e nove mil quatrocentas e noventa e cinco: '49.495'
+  seis mil novecentas e setenta e duas: '6.972'
+  sete mil e catorze: '7.014'
+  sete mil setecentas e cinquenta e seis: '7.756'
+  sete mil oitocentas e noventa: '7.890'
+  dezenove mil oitocentas e sessenta e três: '19.863'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: Orca explode com 19.863 estrelas e um hacker de IA cresce 72% na semana
+  contexto: O Top 5 do GitHub da semana de 17/12/2026, do quinto ao primeiro, sem
+    jargão. O Orca liderou com 19.863 estrelas, e o polêmico hacker de IA Decepticon
+    cresceu 72%.
+  telegram: 'O Orca dominou a semana no GitHub com 19.863 estrelas: uma frota de robôs
+    de IA que você comanda pelo celular. O Decepticon, um hacker de IA polêmico, cresceu
+    72%. E o Magnitude roda IA de graça no PC que você já tem.'

@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "A capa traz 'TOP 5 DO GITHUB' grande com a manchete 'HACKER DE IA DISPARA 72%' correta, e posições, estrelas totais, ganhos nas pílulas 🔥 e datas de criação batem com o top10.json; o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club, sem nenhum defeito visível.",
+ "sugestoes": [
+  "17.21–70.05 s: os mini-gráficos usam estrelas totais, então as barras ficam quase iguais e os rótulos minúsculos; mostrar o ganho por dia deixaria visível a explosão do Decepticon (72%) e do Orca.",
+  "10.6 s: o contador do panorama aparece em 49.475 enquanto a legenda já diz 49.495; acelerar a contagem para chegar ao valor antes da fala evita parecer número errado.",
+  "43.63 s: o Decepticon é o gancho do vídeo; um selo vermelho 'POLÊMICO' no cartão (cor polemico) reforçaria o alerta e a curiosidade.",
+  "83.26–96.47 s: o fecho fica parado cerca de 13 s; um corte mais curto ajudaria a retenção até o fim."
+ ]
+}

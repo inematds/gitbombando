@@ -1,0 +1,7 @@
+Orca explode com 19.863 estrelas e um hacker de IA cresce 72% na semana
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 hindsightai/hindsight — https://github.com/hindsightai/hindsight
+#3 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#4 DietrichGebert/ponytail — https://github.com/DietrichGebert/ponytail
+#5 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
