@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub · sistemas de agentes de IA · 17/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives12 item 4925
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: No slide 3 o link do rodapé aparece cortado (github.com/emo-xiaoyu/harness-...); vale reduzir a fonte do link quando ele for longo. Também vale alinhar as estrelas do cartão do GitHub com o total: no slide 2 o cartão mostra 421 e o rodapé mostra 422.

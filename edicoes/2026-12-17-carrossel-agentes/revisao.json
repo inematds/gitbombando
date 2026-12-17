@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 3 o link do rodapé aparece cortado (github.com/emo-xiaoyu/harness-...); vale reduzir a fonte do link quando ele for longo. Também vale alinhar as estrelas do cartão do GitHub com o total: no slide 2 o cartão mostra 421 e o rodapé mostra 422.",
+ "prints_ruins": []
+}

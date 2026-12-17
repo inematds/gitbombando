@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "17/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+36",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA ATÉ NO CELULAR",
+  "destaque": "CELULAR",
+  "fundo": [
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Chisiki1/muse-agent-operations-kit",
+   "repo": "muse-agent-operations-kit",
+   "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "MELHORA SOZINHO?"
+   ],
+   "o_que_e": "Um kit de instruções para manter um agente de IA pessoal funcionando bem, com ciclo de melhoria e checagens automáticas.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Checagens automáticas",
+     "texto": "Scripts conferem se cada tarefa está completa antes de fechar."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Poda de mecanismos",
+     "texto": "Revisa cada regra por efeito e custo e aposenta o que sobrou."
+    }
+   ],
+   "fluxo": [
+    "A IA LÊ O KIT",
+    "ADOTA AS REGRAS",
+    "SCRIPT CONFERE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+12",
+   "stat_rotulo": "por dia",
+   "total": "422",
+   "info2": "Python · criado há 36 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "emo-xiaoyu/harness-mix",
+   "repo": "harness-mix",
+   "url": "https://github.com/emo-xiaoyu/harness-mix",
+   "gancho": [
+    "18 AGENTES DE CÓDIGO",
+    "NUMA SÓ TELA."
+   ],
+   "o_que_e": "Uma extensão para o app Codex Desktop que reúne vários agentes de programação, como Claude Code e Cursor, numa só tela.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Tarefa passa adiante",
+     "texto": "Um agente continua, revisa ou reanalisa o trabalho de outro."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Subagentes na mesma tela",
+     "texto": "Os ajudantes de cada agente aparecem como cartões no Codex."
+    }
+   ],
+   "fluxo": [
+    "ABRE O CODEX",
+    "ESCOLHE AGENTE",
+    "PASSA A TAREFA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+6",
+   "stat_rotulo": "por dia",
+   "total": "630",
+   "info2": "TypeScript · criado há 101 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "mattabate/life-distributable",
+   "repo": "life-distributable",
+   "url": "https://github.com/mattabate/life-distributable",
+   "gancho": [
+    "UM TIME DE AGENTES",
+    "NO SEU IPHONE."
+   ],
+   "o_que_e": "Uma equipe de agentes de IA feita com Claude Code que roda no seu computador e conversa com você pelo iPhone, Mac ou web.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Fora da internet pública",
+     "texto": "Só seus aparelhos acessam, por uma rede privada Tailscale."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Aprovação antes de agir",
+     "texto": "Ações arriscadas, como enviar e-mail, pedem sua aprovação."
+    }
+   ],
+   "fluxo": [
+    "COLA UM PROMPT",
+    "AGENTE INSTALA",
+    "FALA PELO APP"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+6",
+   "stat_rotulo": "por dia",
+   "total": "516",
+   "info2": "Go · criado há 80 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "scaleapi/agentenv-framework",
+   "repo": "agentenv-framework",
+   "url": "https://github.com/scaleapi/agentenv-framework",
+   "gancho": [
+    "TESTAR SEU AGENTE",
+    "E DAR NOTA?"
+   ],
+   "o_que_e": "Um kit em Python da Scale AI para criar ambientes de teste onde agentes de IA executam tarefas e recebem nota.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Ambientes em Docker",
+     "texto": "Cada ambiente vira um contêiner com versão, pronto para rodar."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Nota automática",
+     "texto": "Aponta um agente para o ambiente e pontua o que ele fez."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O KIT",
+    "RODA A TAREFA",
+    "SAI A NOTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+6",
+   "stat_rotulo": "por dia",
+   "total": "477",
+   "info2": "Python · criado há 84 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "Soodok/Deepseek-Harness-Local-Android",
+   "repo": "Deepseek-Harness-Local-Android",
+   "url": "https://github.com/Soodok/Deepseek-Harness-Local-Android",
+   "gancho": [
+    "AGENTE DEEPSEEK",
+    "NO SEU CELULAR."
+   ],
+   "o_que_e": "Um app para Android que roda o agente de IA DeepSeek Harness no próprio celular, sem root e sem Termux.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Abre em segundos",
+     "texto": "Inicia em cerca de 2,3 segundos, até em aparelho de 3 GB."
+    },
+    {
+     "icone": "code",
+     "titulo": "Compila no celular",
+     "texto": "Traz clang, JDK, gradle, rustc e go para programar no aparelho."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APK",
+    "ABRE O APP",
+    "AGENTE RODA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+6",
+   "stat_rotulo": "por dia",
+   "total": "628",
+   "info2": "Kotlin · criado há 113 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

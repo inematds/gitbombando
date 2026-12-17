@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA ATÉ NO CELULAR",
+  "destaque": "CELULAR"
+ },
+ "repos": {
+  "Chisiki1/muse-agent-operations-kit": {
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "MELHORA SOZINHO?"
+   ],
+   "o_que_e": "Um kit de instruções para manter um agente de IA pessoal funcionando bem, com ciclo de melhoria e checagens automáticas.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Checagens automáticas",
+     "texto": "Scripts conferem se cada tarefa está completa antes de fechar."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Poda de mecanismos",
+     "texto": "Revisa cada regra por efeito e custo e aposenta o que sobrou."
+    }
+   ],
+   "fluxo": [
+    "A IA LÊ O KIT",
+    "ADOTA AS REGRAS",
+    "SCRIPT CONFERE"
+   ]
+  },
+  "emo-xiaoyu/harness-mix": {
+   "gancho": [
+    "18 AGENTES DE CÓDIGO",
+    "NUMA SÓ TELA."
+   ],
+   "o_que_e": "Uma extensão para o app Codex Desktop que reúne vários agentes de programação, como Claude Code e Cursor, numa só tela.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Tarefa passa adiante",
+     "texto": "Um agente continua, revisa ou reanalisa o trabalho de outro."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Subagentes na mesma tela",
+     "texto": "Os ajudantes de cada agente aparecem como cartões no Codex."
+    }
+   ],
+   "fluxo": [
+    "ABRE O CODEX",
+    "ESCOLHE AGENTE",
+    "PASSA A TAREFA"
+   ]
+  },
+  "mattabate/life-distributable": {
+   "gancho": [
+    "UM TIME DE AGENTES",
+    "NO SEU IPHONE."
+   ],
+   "o_que_e": "Uma equipe de agentes de IA feita com Claude Code que roda no seu computador e conversa com você pelo iPhone, Mac ou web.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Fora da internet pública",
+     "texto": "Só seus aparelhos acessam, por uma rede privada Tailscale."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Aprovação antes de agir",
+     "texto": "Ações arriscadas, como enviar e-mail, pedem sua aprovação."
+    }
+   ],
+   "fluxo": [
+    "COLA UM PROMPT",
+    "AGENTE INSTALA",
+    "FALA PELO APP"
+   ]
+  },
+  "scaleapi/agentenv-framework": {
+   "gancho": [
+    "TESTAR SEU AGENTE",
+    "E DAR NOTA?"
+   ],
+   "o_que_e": "Um kit em Python da Scale AI para criar ambientes de teste onde agentes de IA executam tarefas e recebem nota.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Ambientes em Docker",
+     "texto": "Cada ambiente vira um contêiner com versão, pronto para rodar."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Nota automática",
+     "texto": "Aponta um agente para o ambiente e pontua o que ele fez."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O KIT",
+    "RODA A TAREFA",
+    "SAI A NOTA"
+   ]
+  },
+  "Soodok/Deepseek-Harness-Local-Android": {
+   "gancho": [
+    "AGENTE DEEPSEEK",
+    "NO SEU CELULAR."
+   ],
+   "o_que_e": "Um app para Android que roda o agente de IA DeepSeek Harness no próprio celular, sem root e sem Termux.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Abre em segundos",
+     "texto": "Inicia em cerca de 2,3 segundos, até em aparelho de 3 GB."
+    },
+    {
+     "icone": "code",
+     "titulo": "Compila no celular",
+     "texto": "Traz clang, JDK, gradle, rustc e go para programar no aparelho."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APK",
+    "ABRE O APP",
+    "AGENTE RODA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os sistemas de agentes de IA que mais crescem no GitHub agora vão do celular Android a times de agentes no iPhone. Passe o carrossel e veja o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub, com agente rodando até no celular. Confira no perfil e depois passe no inema.club: está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

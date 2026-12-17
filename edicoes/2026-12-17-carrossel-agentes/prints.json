@@ -1,0 +1,42 @@
+{
+ "Chisiki1/muse-agent-operations-kit": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Chisiki1/muse-agent-operations-kit",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "emo-xiaoyu/harness-mix": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/emo-xiaoyu/harness-mix/main/src/assets/brand-harness-mix.png",
+  "tam": [
+   1254,
+   1254
+  ]
+ },
+ "mattabate/life-distributable": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mattabate/life-distributable/main/docs/img/sessions.png",
+  "tam": [
+   1280,
+   860
+  ]
+ },
+ "scaleapi/agentenv-framework": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/scaleapi/agentenv-framework",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Soodok/Deepseek-Harness-Local-Android": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Soodok/Deepseek-Harness-Local-Android/main/docs/promo/dsh-mobile-github.png",
+  "tam": [
+   1400,
+   788
+  ]
+ }
+}
