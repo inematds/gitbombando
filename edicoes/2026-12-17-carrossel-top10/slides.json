@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "17/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+10.027",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "AGENTE HACKER DE IA LIDERA",
+  "destaque": "HACKER",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/8.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/7.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "TESTAR SUA DEFESA",
+    "COM UM HACKER DE IA?"
+   ],
+   "o_que_e": "Um agente de IA que faz testes de invasão sozinho. Ele simula um ataque para achar falhas de segurança antes que alguém de fora ache.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda com Docker",
+     "texto": "Instala com um comando e sobe tudo na sua máquina pelo Docker."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Mac, Linux e Windows",
+     "texto": "Funciona em macOS, Linux e Windows, direto ou pelo WSL2."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE A IA",
+    "O AGENTE TESTA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+2.614",
+   "stat_rotulo": "hoje",
+   "total": "18.471",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 2,
+   "nome": "heygen-com/hyperframes",
+   "repo": "hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "gancho": [
+    "EDITAR VÍDEO",
+    "PEDINDO PARA A IA?"
+   ],
+   "o_que_e": "Um editor de vídeo de código aberto da HeyGen. Você descreve o vídeo ou traz suas filmagens, e a IA monta um projeto que você ajusta.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Muda só o que pede",
+     "texto": "Peça um título maior ou novas legendas e ele altera só aquele ponto."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga no Claude Code",
+     "texto": "Funciona com Claude Code, Codex, Cursor ou o app grátis Studio."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA EDITA",
+    "SAI EM MP4"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+2.118",
+   "stat_rotulo": "hoje",
+   "total": "109.301",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SEU AGENTE"
+   ],
+   "o_que_e": "Uma coleção de habilidades para agentes de IA que programam. São pequenas, fáceis de adaptar, e o autor usa no dia a dia.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Instala em 30 segundos",
+     "texto": "Vira um plugin que se atualiza sozinho no Claude Code e no Codex."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Funciona com qualquer IA",
+     "texto": "Servem para qualquer modelo de IA, e você edita do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ADAPTA AO GOSTO",
+    "O AGENTE USA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+1.313",
+   "stat_rotulo": "hoje",
+   "total": "350.154",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "horizon-rust/horizon",
+   "repo": "horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "gancho": [
+    "MINECRAFT",
+    "REESCRITO EM RUST"
+   ],
+   "o_que_e": "Uma versão do Minecraft 26.3 refeita do zero na linguagem Rust. Ela abre seus mundos salvos e entra em servidores que já existem.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Jogue com amigos",
+     "texto": "Entra em servidores normais, em rede local ou em mundo por convite."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Mods e shaders",
+     "texto": "Tem sistema de mods próprio, com zoom, minimapa e pacotes de shader."
+    }
+   ],
+   "fluxo": [
+    "TEM O JAVA",
+    "BAIXA O HORIZON",
+    "ABRE SEU MUNDO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+1.040",
+   "stat_rotulo": "hoje",
+   "total": "15.043",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "danieldaeschle/rusty-teams",
+   "repo": "rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "gancho": [
+    "TEAMS MAIS LEVE",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo não oficial para o chat do Microsoft Teams, feito em Rust, que roda direto no Windows, no Linux e no macOS.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Não vê sua senha",
+     "texto": "A sessão da Microsoft fica no navegador de login, não no app."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Abre rápido",
+     "texto": "Começa pelo que já está salvo e depois sincroniza ao vivo."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ENTRA NA CONTA",
+    "CONVERSA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+825",
+   "stat_rotulo": "hoje",
+   "total": "2.834",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "shanraisshan/claude-code-best-practice",
+   "repo": "claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "gancho": [
+    "DOMINAR O",
+    "CLAUDE CODE?"
+   ],
+   "o_que_e": "Um guia de boas práticas do Claude Code, com explicações e exemplos de subagentes, comandos, habilidades e fluxos de trabalho.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Conceitos explicados",
+     "texto": "Cada recurso tem uma página de boas práticas e outra de exemplo."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Exemplos prontos",
+     "texto": "Traz arquivos de exemplo para colocar na pasta .claude do projeto."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "COPIA O EXEMPLO",
+    "ADAPTA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+753",
+   "stat_rotulo": "hoje",
+   "total": "71.818",
+   "info2": "HTML · desde 10/2025"
+  },
+  {
+   "pos": 7,
+   "nome": "openai/plugins",
+   "repo": "plugins",
+   "url": "https://github.com/openai/plugins",
+   "gancho": [
+    "PLUGINS OFICIAIS",
+    "PARA O CODEX"
+   ],
+   "o_que_e": "Uma coleção de exemplos de plugins da OpenAI para o Codex, o agente que programa, ligando-o a ferramentas como Figma e Notion.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Figma, Notion e mais",
+     "texto": "Exemplos para Figma, Notion, Netlify, Google Slides e Remotion."
+    },
+    {
+     "icone": "code",
+     "titulo": "Apps de iPhone e web",
+     "texto": "Plugins para criar apps de iOS, macOS e web com o Codex."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE",
+    "INSTALA",
+    "O CODEX USA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "opengraph",
+   "stat": "+620",
+   "stat_rotulo": "hoje",
+   "total": "10.611",
+   "info2": "JavaScript · desde 03/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "Zaneris/passenger",
+   "repo": "passenger",
+   "url": "https://github.com/Zaneris/passenger",
+   "gancho": [
+    "PROGRAMAR EM C#",
+    "SEM PAGAR NADA?"
+   ],
+   "o_que_e": "Um programa gratuito e aberto para escrever e testar código em C# e .NET, com caçador de erros e medidor de memória embutidos.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Ao parar num erro, você volta pelos passos que levaram até ele."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Sem conta nem licença",
+     "texto": "Grátis, sem chave de licença e sem coleta de dados de uso."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "ABRE O PROJETO",
+    "ACHA O ERRO"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+523",
+   "stat_rotulo": "hoje",
+   "total": "2.019",
+   "info2": "C# · desde 10/2026"
+  },
+  {
+   "pos": 9,
+   "nome": "jamwithai/production-agentic-rag-course",
+   "repo": "production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "gancho": [
+    "CRIE SEU ASSISTENTE",
+    "DE PESQUISA COM IA"
+   ],
+   "o_que_e": "Um curso prático em que você monta um assistente que busca artigos científicos no arXiv, entende o conteúdo e responde perguntas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca bem feita",
+     "texto": "Começa pela busca por palavras e depois junta com a busca por IA."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Semana a semana",
+     "texto": "Cada semana constrói uma parte, da estrutura com Docker à busca."
+    }
+   ],
+   "fluxo": [
+    "MONTA A BASE",
+    "COLETA ARTIGOS",
+    "PERGUNTA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+173",
+   "stat_rotulo": "hoje",
+   "total": "11.102",
+   "info2": "Python · desde 08/2025"
+  },
+  {
+   "pos": 10,
+   "nome": "aquasecurity/trivy",
+   "repo": "trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "gancho": [
+    "ACHAR FALHAS",
+    "ANTES DO ATAQUE"
+   ],
+   "o_que_e": "Um verificador de segurança que procura falhas conhecidas, configurações erradas e senhas expostas em código, contêineres e nuvem.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Varre vários alvos",
+     "texto": "Analisa imagens de contêiner, pastas, repositórios Git e Kubernetes."
+    },
+    {
+     "icone": "download",
+     "titulo": "Fácil de instalar",
+     "texto": "Instala pelo Homebrew, roda via Docker ou baixa o programa pronto."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "APONTA O ALVO",
+    "VÊ AS FALHAS"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+48",
+   "stat_rotulo": "hoje",
+   "total": "40.637",
+   "info2": "Go · desde 04/2019"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
