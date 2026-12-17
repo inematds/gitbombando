@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SEGURANÇA",
+ "conta": "@inema.tech",
+ "data_br": "17/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SEGURANÇA",
+  "numero": "+268",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "IA JÁ FAZ TESTE DE INVASÃO",
+  "destaque": "IA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Exploit-Garbage/Plumb",
+   "repo": "Plumb",
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM VÁRIAS IAS?"
+   ],
+   "o_que_e": "Um sistema de código aberto em que vários agentes de IA procuram falhas desconhecidas em softwares autorizados, rodando tudo num laboratório isolado.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Laboratório isolado",
+     "texto": "Instala o programa real num ambiente fechado para testar com segurança."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Raciocínio registrado",
+     "texto": "Guarda o passo a passo do que os agentes pensaram em cada teste."
+    }
+   ],
+   "fluxo": [
+    "SOBE O ALVO",
+    "AGENTES TESTAM",
+    "FALHA PROVADA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+158",
+   "stat_rotulo": "por dia",
+   "total": "790",
+   "info2": "Python · criado há 5 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "HACKER2025998/cvedeck",
+   "repo": "cvedeck",
+   "url": "https://github.com/HACKER2025998/cvedeck",
+   "gancho": [
+    "TODAS AS FALHAS",
+    "NUMA BIBLIOTECA."
+   ],
+   "o_que_e": "Um aplicativo de computador que baixa as falhas de segurança públicas, com ataques e correções, e deixa tudo para consultar sem internet.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Funciona offline",
+     "texto": "Guarda mais de 420 mil falhas num banco de dados no seu computador."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Assistente Claude",
+     "texto": "O Claude responde suas dúvidas consultando a biblioteca local."
+    }
+   ],
+   "fluxo": [
+    "BAIXA A BASE",
+    "ESCOLHE A FALHA",
+    "VÊ A CORREÇÃO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+41",
+   "stat_rotulo": "por dia",
+   "total": "492",
+   "info2": "Rust · criado há 12 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "sresarehumantoo/ARTEX-CC",
+   "repo": "ARTEX-CC",
+   "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+   "gancho": [
+    "PENTEST COM",
+    "O CLAUDE CODE"
+   ],
+   "o_que_e": "Uma plataforma que deixa o Claude Code fazer testes de invasão autorizados usando a sua assinatura do Claude, sem chave paga à parte.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Sem chave extra",
+     "texto": "Usa a assinatura do Claude que você já tem, sem gastar à parte."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Relatório pronto",
+     "texto": "Registra achados e tráfego da rede e gera o relatório do teste."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O ALVO",
+    "CLAUDE DECIDE",
+    "ARTEX EXECUTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+24",
+   "stat_rotulo": "por dia",
+   "total": "617",
+   "info2": "Go · criado há 26 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Seren0721/Biaz",
+   "repo": "Biaz",
+   "url": "https://github.com/Seren0721/Biaz",
+   "gancho": [
+    "AUDITAR APP",
+    "SEM SAIR DO PC."
+   ],
+   "o_que_e": "Uma bancada de revisão de segurança para apps Android e seus servidores, que roda no seu computador e guarda as provas de cada falha.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Dados no seu PC",
+     "texto": "Banco de dados e provas ficam na sua máquina, não na nuvem."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Relatório em Word",
+     "texto": "Gera relatório em Markdown e Word, com provas e como reproduzir."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "DEFINE O ESCOPO",
+    "SAI O RELATÓRIO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+23",
+   "stat_rotulo": "por dia",
+   "total": "305",
+   "info2": "Go · criado há 13 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "nukeratframework/nukerat",
+   "repo": "nukerat",
+   "url": "https://github.com/nukeratframework/nukerat",
+   "gancho": [
+    "SIMULAR ATAQUE",
+    "DEPOIS DA INVASÃO"
+   ],
+   "o_que_e": "Uma ferramenta para equipes que simulam ataques reais, controlando máquinas de teste depois do acesso, em Windows, Linux e macOS.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 550 utilitários",
+     "texto": "Traz um arsenal de ferramentas prontas para os testes da equipe."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com ARTEX",
+     "texto": "Conecta ao ARTEX e ao Claude e avisa pelo Telegram ou Discord."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO KALI",
+    "CONTROLA TESTES",
+    "GERA RELATÓRIO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+22",
+   "stat_rotulo": "por dia",
+   "total": "896",
+   "info2": "TypeScript · criado há 41 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 6 o passo 'CONTROLA TESTES' quebrou em duas linhas; encurtar para caber numa só. Ferramentas C2/pós-exploração como o nukerat pedem uma menção curta de 'uso só autorizado' para evitar leitura ambígua. Os prints de Plumb e Biaz são só logos; um print de tela do projeto mostraria melhor o que ele faz.",
+ "prints_ruins": []
+}

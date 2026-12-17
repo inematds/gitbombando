@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA JÁ FAZ TESTE DE INVASÃO",
+  "destaque": "IA"
+ },
+ "repos": {
+  "Exploit-Garbage/Plumb": {
+   "gancho": [
+    "CAÇAR FALHAS",
+    "COM VÁRIAS IAS?"
+   ],
+   "o_que_e": "Um sistema de código aberto em que vários agentes de IA procuram falhas desconhecidas em softwares autorizados, rodando tudo num laboratório isolado.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Laboratório isolado",
+     "texto": "Instala o programa real num ambiente fechado para testar com segurança."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Raciocínio registrado",
+     "texto": "Guarda o passo a passo do que os agentes pensaram em cada teste."
+    }
+   ],
+   "fluxo": [
+    "SOBE O ALVO",
+    "AGENTES TESTAM",
+    "FALHA PROVADA"
+   ]
+  },
+  "HACKER2025998/cvedeck": {
+   "gancho": [
+    "TODAS AS FALHAS",
+    "NUMA BIBLIOTECA."
+   ],
+   "o_que_e": "Um aplicativo de computador que baixa as falhas de segurança públicas, com ataques e correções, e deixa tudo para consultar sem internet.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Funciona offline",
+     "texto": "Guarda mais de 420 mil falhas num banco de dados no seu computador."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Assistente Claude",
+     "texto": "O Claude responde suas dúvidas consultando a biblioteca local."
+    }
+   ],
+   "fluxo": [
+    "BAIXA A BASE",
+    "ESCOLHE A FALHA",
+    "VÊ A CORREÇÃO"
+   ]
+  },
+  "sresarehumantoo/ARTEX-CC": {
+   "gancho": [
+    "PENTEST COM",
+    "O CLAUDE CODE"
+   ],
+   "o_que_e": "Uma plataforma que deixa o Claude Code fazer testes de invasão autorizados usando a sua assinatura do Claude, sem chave paga à parte.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Sem chave extra",
+     "texto": "Usa a assinatura do Claude que você já tem, sem gastar à parte."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Relatório pronto",
+     "texto": "Registra achados e tráfego da rede e gera o relatório do teste."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O ALVO",
+    "CLAUDE DECIDE",
+    "ARTEX EXECUTA"
+   ]
+  },
+  "Seren0721/Biaz": {
+   "gancho": [
+    "AUDITAR APP",
+    "SEM SAIR DO PC."
+   ],
+   "o_que_e": "Uma bancada de revisão de segurança para apps Android e seus servidores, que roda no seu computador e guarda as provas de cada falha.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Dados no seu PC",
+     "texto": "Banco de dados e provas ficam na sua máquina, não na nuvem."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Relatório em Word",
+     "texto": "Gera relatório em Markdown e Word, com provas e como reproduzir."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "DEFINE O ESCOPO",
+    "SAI O RELATÓRIO"
+   ]
+  },
+  "nukeratframework/nukerat": {
+   "gancho": [
+    "SIMULAR ATAQUE",
+    "DEPOIS DA INVASÃO"
+   ],
+   "o_que_e": "Uma ferramenta para equipes que simulam ataques reais, controlando máquinas de teste depois do acesso, em Windows, Linux e macOS.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 550 utilitários",
+     "texto": "Traz um arsenal de ferramentas prontas para os testes da equipe."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com ARTEX",
+     "texto": "Conecta ao ARTEX e ao Claude e avisa pelo Telegram ou Discord."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO KALI",
+    "CONTROLA TESTES",
+    "GERA RELATÓRIO"
+   ]
+  }
+ },
+ "legenda_abertura": "A IA já está fazendo teste de invasão, caçando falhas e escrevendo relatório de segurança. Arraste o carrossel e veja os 5 repositórios de segurança digital que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de segurança digital que mais crescem no GitHub, com IA testando falhas em ambientes autorizados. Confira e depois passe no inema.club: está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

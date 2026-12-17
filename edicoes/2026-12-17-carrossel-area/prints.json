@@ -1,0 +1,42 @@
+{
+ "Exploit-Garbage/Plumb": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Exploit-Garbage/Plumb/main/assets/logo.png",
+  "tam": [
+   512,
+   512
+  ]
+ },
+ "HACKER2025998/cvedeck": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HACKER2025998/cvedeck/main/assets/screenshots/home.png",
+  "tam": [
+   1400,
+   761
+  ]
+ },
+ "sresarehumantoo/ARTEX-CC": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/sresarehumantoo/ARTEX-CC/main/docs/web-demo.gif",
+  "tam": [
+   1100,
+   688
+  ]
+ },
+ "Seren0721/Biaz": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Seren0721/Biaz/main/web/public/brand/baize-cinnabar-c-v1.png",
+  "tam": [
+   1254,
+   1254
+  ]
+ },
+ "nukeratframework/nukerat": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/nukeratframework/nukerat",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
