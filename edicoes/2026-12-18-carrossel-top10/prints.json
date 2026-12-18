@@ -1,0 +1,82 @@
+{
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ]
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/root/boris-slider.gif",
+  "tam": [
+   1216,
+   776
+  ]
+ },
+ "openai/plugins": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/openai/plugins",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "danieldaeschle/rusty-teams": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "obra/superpowers": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/obra/superpowers",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Zaneris/passenger": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Zaneris/passenger/main/site/images/step-back-light.webp",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "gofiber/fiber": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/gofiber/docs/master/static/img/v3/plaintext.png",
+  "tam": [
+   1130,
+   595
+  ]
+ },
+ "aquasecurity/trivy": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+  "tam": [
+   1400,
+   593
+  ]
+ },
+ "google-gemini/gemini-skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

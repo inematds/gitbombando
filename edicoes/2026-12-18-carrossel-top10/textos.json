@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA DOMINAM O DIA",
+  "destaque": "AGENTES"
+ },
+ "repos": {
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "TESTAR INVASÕES",
+    "COM UM AGENTE DE IA"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz testes de invasão sozinho, para equipes de segurança que simulam ataques.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "Instala como programa de terminal junto com uma pilha Docker."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Feito para red team",
+     "texto": "Pensado para equipes que simulam ataques e testam a própria defesa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE O ALVO",
+    "O AGENTE TESTA"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "SKILLS DE QUEM",
+    "PROGRAMA DE VERDADE"
+   ],
+   "o_que_e": "Uma coleção de habilidades para agentes de programação, usadas no dia a dia por um engenheiro experiente.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Vale para vários agentes",
+     "texto": "Instala no Claude Code, Codex e GitHub Copilot com um comando."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Pequenas e editáveis",
+     "texto": "Arquivos curtos que você adapta e combina do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CHAMA A SKILL",
+    "CÓDIGO MELHOR"
+   ]
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "gancho": [
+    "CLAUDE CODE",
+    "DO JEITO CERTO"
+   ],
+   "o_que_e": "Um guia de boas práticas do Claude Code, com exemplos de subagentes, comandos, skills e fluxos de trabalho.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Conceitos explicados",
+     "texto": "Mostra onde ficam e como usar subagentes, comandos e skills."
+    },
+    {
+     "icone": "code",
+     "titulo": "Exemplos prontos",
+     "texto": "Cada conceito tem uma implementação para você copiar e estudar."
+    }
+   ],
+   "fluxo": [
+    "LÊ O GUIA",
+    "COPIA O EXEMPLO",
+    "AJUSTA AO SEU"
+   ]
+  },
+  "openai/plugins": {
+   "gancho": [
+    "PLUGINS OFICIAIS",
+    "PARA O CODEX"
+   ],
+   "o_que_e": "Uma coleção de exemplos de plugins da OpenAI para o Codex, o agente de programação que escreve código com você.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com Figma e Notion",
+     "texto": "Plugins para Figma, Notion, Netlify, Remotion e Google Slides."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Apps web, iOS e macOS",
+     "texto": "Plugins que ajudam a criar, publicar e depurar aplicativos."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE PLUGIN",
+    "LIGA NO CODEX",
+    "CODEX FAZ MAIS"
+   ]
+  },
+  "danieldaeschle/rusty-teams": {
+   "gancho": [
+    "TEAMS MAIS LEVE",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo de Microsoft Teams não oficial, feito em Rust, para conversar em chats e canais de forma rápida.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Windows, Linux e macOS",
+     "texto": "Roda nos três sistemas; basta entrar com sua conta de trabalho."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chats organizados",
+     "texto": "Fixa conversas, cria pastas de chat e esconde equipes."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ENTRA NA CONTA",
+    "CONVERSA"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "SEU AGENTE PENSA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método de desenvolvimento para agentes de programação: antes de escrever código, a IA pergunta o que você quer fazer.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Pergunta primeiro",
+     "texto": "Tira da conversa uma especificação e mostra em partes curtas."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona com Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "IA PERGUNTA",
+    "PLANO E CÓDIGO"
+   ]
+  },
+  "Zaneris/passenger": {
+   "gancho": [
+    "PROGRAMAR EM C#",
+    "SEM PAGAR NADA"
+   ],
+   "o_que_e": "Um ambiente de programação gratuito para C# e .NET, com depurador, medidor de desempenho e mudanças com o programa rodando.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Do ponto de parada, você volta pelas chamadas e vê os valores."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta nem licença",
+     "texto": "Grátis, código aberto, sem coleta de dados, em Windows, macOS e Linux."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "ABRE O PROJETO",
+    "DEPURA E AJUSTA"
+   ]
+  },
+  "gofiber/fiber": {
+   "gancho": [
+    "SITES RÁPIDOS",
+    "EM GO"
+   ],
+   "o_que_e": "Uma base pronta para criar sites e serviços web na linguagem Go, inspirada no Express e pensada para velocidade.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Foco em desempenho",
+     "texto": "Construído sobre o Fasthttp, com zero alocação de memória."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Migra sozinho",
+     "texto": "Uma ferramenta de terminal atualiza seu projeto da v2 para a v3."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O GO",
+    "ADICIONA FIBER",
+    "SOBE O SITE"
+   ]
+  },
+  "aquasecurity/trivy": {
+   "gancho": [
+    "ACHA FALHAS",
+    "ANTES DO ATAQUE"
+   ],
+   "o_que_e": "Um verificador de segurança que procura falhas conhecidas, senhas expostas e configurações erradas em containers e código.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Vários alvos",
+     "texto": "Analisa imagens de container, pastas, repositórios Git e Kubernetes."
+    },
+    {
+     "icone": "download",
+     "titulo": "Fácil de instalar",
+     "texto": "Sai com brew, Docker ou baixando o programa pronto."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ALVO",
+    "TRIVY ANALISA",
+    "LISTA DE FALHAS"
+   ]
+  },
+  "google-gemini/gemini-skills": {
+   "gancho": [
+    "IA QUE CONHECE",
+    "O PRÓPRIO GEMINI"
+   ],
+   "o_que_e": "Uma coleção de habilidades do Google que ensina agentes de IA a criar apps com o Gemini do jeito atual.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Atualiza o agente",
+     "texto": "Modelos param no tempo; as skills trazem as práticas mais novas."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Código mais correto",
+     "texto": "Nos testes do Google, acertos de código chegaram a 96% no Gemini 3.1 Pro."
+    }
+   ],
+   "fluxo": [
+    "INSTALA SKILL",
+    "AGENTE APRENDE",
+    "APP NO GEMINI"
+   ]
+  }
+ },
+ "legenda_abertura": "Agentes de IA e suas habilidades tomaram conta do GitHub hoje: veja no carrossel os 10 projetos que mais ganharam estrelas. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje, com agentes de IA, skills e ferramentas de segurança em alta: passe o carrossel para ver cada um. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
