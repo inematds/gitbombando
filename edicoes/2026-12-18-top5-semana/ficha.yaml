@@ -1,0 +1,96 @@
+modo: semana
+gancho:
+  tipo: noticia
+  manchete: RIVAL DO WINDOWS DISPARA +84%
+  destaque: +84%
+  objeto: uma janela de vidro gigante do Windows estilhaçando, com um olho dourado
+    brilhando pelas rachaduras e faíscas amarelas escapando
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: Ray-lea/Argus · 11,560 stars this week
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 19,640 stars this week
+abertura:
+  cena: escritório escuro de madrugada, monitores apagados, só uma luz amarela forte
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Um programa novo quer tomar o lugar do gerenciador de tarefas do Windows.
+    Ele cresceu oitenta e quatro por cento em uma semana. E mesmo assim não ficou
+    em primeiro.
+- etapa: panorama
+  fala: Os cinco projetos que mais cresceram no GitHub nesta semana somaram cinquenta
+    e um mil oitocentas e vinte estrelas. Vou do quinto ao primeiro.
+  numero: '51.820'
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Faz IA poderosa rodar no seu computador comum, de graça e sem nada sair da
+    máquina.
+  destaque: de graça
+  numero: '5.835'
+  fala: Em quinto lugar, Magnitude. Sabe aquela inteligência artificial que parece
+    exigir um supercomputador? Ele faz rodar no seu notebook comum, de graça, sem
+    mandar nada pra fora. Ganhou cinco mil oitocentas e trinta e cinco estrelas.
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Plugin grátis que impede a IA de se perder com informação demais e entrega
+    só o essencial.
+  destaque: só o essencial
+  numero: '6.461'
+  fala: 'Número quatro: Context Mode. Quem programa com inteligência artificial sabe:
+    ela se perde quando lê informação demais. Esse plugin gratuito filtra tudo e entrega
+    só o que importa. Ganhou seis mil quatrocentas e sessenta e uma estrelas.'
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'Hacker de IA que ataca sozinho para testar defesas. Polêmico: só com autorização.'
+  destaque: Polêmico
+  numero: '8.324'
+  fala: 'E agora o pódio. Em terceiro, Decepticon: um hacker de inteligência artificial
+    que ataca sozinho, pra testar as defesas. Isso é polêmico, cuidado: só em sistema
+    seu, com autorização. Foram oito mil trezentas e vinte e quatro estrelas.'
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas novo para o Windows, bem mais rápido e mostrando a
+    temperatura do PC.
+  destaque: bem mais rápido
+  numero: '11.560'
+  fala: 'Medalha de prata: Argus. Um gerenciador de tarefas novo pro Windows, até
+    quatro vezes mais rápido que o original, e que mostra a temperatura do processador.
+    Saltou oitenta e quatro por cento: onze mil quinhentas e sessenta estrelas.'
+- etapa: repo
+  repo: stablyai/orca
+  desc: Você pede pelo celular e uma frota de robôs de IA resolve a tarefa com a sua
+    assinatura.
+  destaque: frota de robôs
+  numero: '19.640'
+  fala: 'E o número um. Orca. Você manda uma tarefa pelo celular e uma frota de robôs
+    resolve, usando a assinatura de inteligência artificial que você já paga. Quase
+    o dobro do segundo lugar: dezenove mil seiscentas e quarenta estrelas.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema
+    ponto club, e lá você aprende a integrar esses projetos no seu trabalho, em vez
+    de só copiar. Direto na internet.
+trocas:
+  oitenta e quatro por cento: 84%
+  cinquenta e um mil oitocentas e vinte: '51.820'
+  cinco mil oitocentas e trinta e cinco: '5.835'
+  seis mil quatrocentas e sessenta e uma: '6.461'
+  oito mil trezentas e vinte e quatro: '8.324'
+  onze mil quinhentas e sessenta: '11.560'
+  dezenove mil seiscentas e quarenta: '19.640'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: Orca lidera com 19.640 estrelas e um rival do Windows dispara 84% na semana
+  contexto: O Top 5 do GitHub da semana de 18/12/2026, do quinto ao primeiro, sem
+    jargão. O Orca liderou com 19.640 estrelas, e o Argus, novo gerenciador de tarefas
+    do Windows, cresceu 84%.
+  telegram: 'O Orca dominou a semana no GitHub com 19.640 estrelas: robôs de IA que
+    você comanda pelo celular. O Argus, um gerenciador de tarefas mais rápido para
+    o Windows, cresceu 84%. E o polêmico hacker de IA Decepticon ficou em terceiro.'

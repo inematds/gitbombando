@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete correta; posições, estrelas totais e pílulas 🔥 batem com o top10.json; avatar na posição certa; fecho com caixa vermelha e pílula inema.club; o projeto polêmico aparece com alerta.",
+ "sugestoes": [
+  "0.05–4.0: o olho na janela estilhaçada é forte, mas mostrar o '+84%' também perto do olho ou em cor de destaque maior faria o gancho parar o feed mais rápido.",
+  "86.69: o cartão do INEMA.CLUB fica sem a pílula inema.club embaixo até cerca de 93 s; mostrar a pílula junto com a caixa vermelha desde o início do fecho reforça a chamada.",
+  "86.69–100.47: o subtítulo 'comenta o número aqui embaixo' na caixa vermelha está pequeno demais para ler no celular; vale aumentar a fonte.",
+  "31.56/38.45: a foto do dono do context-mode (um auditório) quase não se lê como logo; um ícone do projeto ajudaria a reconhecê-lo.",
+  "59.12/66.01: no #2, o gráfico de duas barras (antes/agora) tem rótulos muito pequenos; o '+84,1% em 7 dias' merecia destaque grande, porque é o gancho do vídeo."
+ ]
+}
