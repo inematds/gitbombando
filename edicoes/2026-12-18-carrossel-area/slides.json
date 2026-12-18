@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · AUTOMAÇÃO",
+ "conta": "@inema.tech",
+ "data_br": "18/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "AUTOMAÇÃO",
+  "numero": "+232",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SITES VIRAM FERRAMENTAS PARA IA",
+  "destaque": "IA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "goodnight000/api-anything",
+   "repo": "api-anything",
+   "url": "https://github.com/goodnight000/api-anything",
+   "gancho": [
+    "QUALQUER SITE",
+    "VIRA FERRAMENTA?"
+   ],
+   "o_que_e": "Uma ferramenta de código aberto que aprende como um site funciona por dentro e deixa seu agente de IA consultar esse site sem abrir o navegador.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Sites já prontos",
+     "texto": "Já vem com mais de cem sites e centenas de consultas prontas para usar."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Se conserta sozinho",
+     "texto": "Quando o site muda, ele consegue reparar a consulta que parou de funcionar."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O SITE",
+    "A IA PERGUNTA",
+    "DADOS PRONTOS"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+55",
+   "stat_rotulo": "por dia",
+   "total": "4.526",
+   "info2": "TypeScript · criado há 82 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "totec448-spec/chat-on-steroids",
+   "repo": "chat-on-steroids",
+   "url": "https://github.com/totec448-spec/chat-on-steroids",
+   "gancho": [
+    "O CHATGPT MEXENDO",
+    "NO SEU PROJETO"
+   ],
+   "o_que_e": "Um aplicativo que deixa o ChatGPT ler e editar seus arquivos, rodar testes e usar o seu computador, dividindo tarefas longas entre vários ajudantes.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Uma equipe de agentes",
+     "texto": "Divide tarefas independentes entre ajudantes e junta os resultados no fim."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Aviso no Telegram",
+     "texto": "Manda mensagem quando um chat termina, falha ou precisa de você."
+    }
+   ],
+   "fluxo": [
+    "CONECTA O APP",
+    "PEDE A TAREFA",
+    "ACOMPANHA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+51",
+   "stat_rotulo": "por dia",
+   "total": "5.970",
+   "info2": "TypeScript · criado há 118 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "alejandrobujan/tendedero",
+   "repo": "tendedero",
+   "url": "https://github.com/alejandrobujan/tendedero",
+   "gancho": [
+    "SEUS PRINTS",
+    "NUM VARAL"
+   ],
+   "o_que_e": "Um aplicativo pequeno para Mac que pendura cada print e tudo que você copia numa linha no topo da tela, e acha qualquer palavra neles.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Prints sempre à mão",
+     "texto": "Encoste o mouse no meio da barra de menu e o varal desce na hora."
+    },
+    {
+     "icone": "download",
+     "titulo": "Grátis e aberto",
+     "texto": "Código aberto e gratuito, para macOS 14 em diante."
+    }
+   ],
+   "fluxo": [
+    "TIRA O PRINT",
+    "VAI PRO VARAL",
+    "ARRASTA E USA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+50",
+   "stat_rotulo": "por dia",
+   "total": "3.622",
+   "info2": "Swift · criado há 72 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Zen-Labs-Corp/hatamoto",
+   "repo": "hatamoto",
+   "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+   "gancho": [
+    "SEU SITE NO",
+    "SEU SERVIDOR"
+   ],
+   "o_que_e": "Um sistema de código aberto para criar e gerenciar sites no seu próprio servidor, uma alternativa ao WordPress com SEO e análise com IA.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Tudo num pacote só",
+     "texto": "Formulários, comentários, SEO, mídias e cache sem instalar plugins extras."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Atualiza sozinho",
+     "texto": "Instala com HTTPS, faz backup toda noite e atualiza de forma assinada."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "CRIA O CONTEÚDO",
+    "SITE NO AR"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+39",
+   "stat_rotulo": "por dia",
+   "total": "2.035",
+   "info2": "Go · criado há 52 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "cloudflare/kitesurf",
+   "repo": "kitesurf",
+   "url": "https://github.com/cloudflare/kitesurf",
+   "gancho": [
+    "UM NAVEGADOR",
+    "SEM O CHROME?"
+   ],
+   "o_que_e": "Um navegador experimental da Cloudflare que roda na nuvem dela, abre páginas, executa seus scripts e tira prints sem precisar do Chrome.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Prints de páginas",
+     "texto": "Lê o HTML, aplica o visual e gera a captura da página sem o Chrome."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com Puppeteer",
+     "texto": "Fala a mesma língua do Chrome, então funciona com o Puppeteer."
+    }
+   ],
+   "fluxo": [
+    "SOBE NA NUVEM",
+    "ABRE A PÁGINA",
+    "PRINT PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+37",
+   "stat_rotulo": "por dia",
+   "total": "2.896",
+   "info2": "TypeScript · criado há 79 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

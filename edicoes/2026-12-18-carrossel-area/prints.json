@@ -1,0 +1,42 @@
+{
+ "goodnight000/api-anything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/goodnight000/api-anything/main/docs/media/agent-race.gif",
+  "tam": [
+   1024,
+   576
+  ]
+ },
+ "totec448-spec/chat-on-steroids": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/totec448-spec/chat-on-steroids/main/docs/images/demo.gif",
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "alejandrobujan/tendedero": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/alejandrobujan/tendedero/main/docs/images/hero-dark.png",
+  "tam": [
+   1400,
+   747
+  ]
+ },
+ "Zen-Labs-Corp/hatamoto": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Zen-Labs-Corp/hatamoto/main/docs/images/builder-dark.webp",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "cloudflare/kitesurf": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/cloudflare/kitesurf",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
