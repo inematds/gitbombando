@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "ROBÔS DE IA DOMINAM O GITHUB",
+  "destaque": "ROBÔS"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "UM TIME DE ROBÔS",
+    "NA SUA ASSINATURA"
+   ],
+   "o_que_e": "Um aplicativo de código aberto que coloca vários robôs de IA para programar por você, usando sua própria assinatura do Claude Code ou Codex.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Pede pelo Slack",
+     "texto": "Peça a correção de um erro no Slack e receba o trabalho já testado."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Celular, computador ou servidor remoto; segue rodando com o notebook dormindo."
+    }
+   ],
+   "fluxo": [
+    "PEDE A TAREFA",
+    "OS ROBÔS FAZEM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "Ray-lea/Argus": {
+   "gancho": [
+    "GERENCIADOR DE",
+    "TAREFAS TURBINADO"
+   ],
+   "o_que_e": "Um gerenciador de tarefas para Windows, de código aberto, que abre mais rápido que o do sistema e mostra temperatura, disco e histórico.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Histórico de 30 dias",
+     "texto": "Clique num momento do gráfico e veja qual programa pesava naquela hora."
+    },
+    {
+     "icone": "search",
+     "titulo": "Quem trava o arquivo",
+     "texto": "Arraste um arquivo na janela e veja quais programas estão usando ele."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ABRE O ARGUS",
+    "VÊ O QUE PESA"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "UM HACKER DE IA",
+    "QUE AGE SOZINHO"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz testes de invasão sozinho, simulando um atacante para equipes de segurança (red team).",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Programa de terminal",
+     "texto": "A versão instalável roda no terminal, com tudo montado via Docker."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Feito para red team",
+     "texto": "Age de forma autônoma, como um atacante, em testes de segurança."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE O ALVO",
+    "A IA ATACA"
+   ]
+  },
+  "mksglu/context-mode": {
+   "gancho": [
+    "MENOS LIXO NA",
+    "CONVERSA DA IA"
+   ],
+   "o_que_e": "Um complemento gratuito que impede que os resultados das ferramentas lotem a memória de curto prazo do seu agente de programação com IA.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Menos texto no contexto",
+     "texto": "Reduz em 99% o volume que vai para a janela de contexto do agente."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Local e sem rastreio",
+     "texto": "Roda no seu computador, é grátis e não envia dados de uso para ninguém."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "LIGA NO AGENTE",
+    "IA MAIS LEVE"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "IA POTENTE",
+    "NO SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa de código aberto que divide modelos de IA entre placa de vídeo, memória e SSD para rodarem em Macs e PCs do dia a dia.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Qualquer máquina",
+     "texto": "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só com o processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu agente",
+     "texto": "Um clique conecta ao agente que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "ESCOLHE MODELO",
+    "RODA EM CASA"
+   ]
+  }
+ },
+ "legenda_abertura": "Robôs de IA que programam por você, um gerenciador de tarefas novo para Windows e modelos rodando no seu próprio PC: esse é o Top 5 da semana no GitHub. Passe o carrossel e veja o que cada projeto faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub, com robôs de IA, segurança e modelos rodando em casa. Veja o carrossel no @inema.tds. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
