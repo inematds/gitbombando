@@ -1,0 +1,94 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: +55 ESTRELAS POR DIA DOMANDO SITES
+  destaque: '+55'
+  objeto: um site gigante de vidro rachando ao meio, com um robô dourado puxando os
+    dados pelas rachaduras e raios de luz amarela escapando
+  fontes:
+  - nome: github.com/topics
+    trecho: goodnight000/api-anything · 55 estrelas por dia desde a criação · criado
+      em 27/09/2026
+abertura:
+  cena: escritório escuro à noite, várias telas de navegador apagadas, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Qualquer site da internet virando um botão que a sua inteligência artificial
+    aperta sozinha. E quando o site muda, ele se conserta sozinho.
+- etapa: panorama
+  fala: No Top cinco de automação e produtividade, os cinco projetos somam duzentas
+    e trinta e duas estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '232'
+- etapa: repo
+  repo: cloudflare/kitesurf
+  desc: Navegador experimental da Cloudflare que abre sites sem precisar do Chrome.
+  destaque: sem precisar do Chrome
+  numero: '37'
+  fala: Em quinto, Kitesurf, da Cloudflare, uma gigante da internet. É um navegador
+    experimental que roda nos servidores dela e abre páginas sem precisar do Chrome.
+    Feito pra robôs de inteligência artificial. Trinta e sete estrelas por dia.
+- etapa: repo
+  repo: Zen-Labs-Corp/hatamoto
+  desc: Kit para montar seu próprio site, alternativa ao WordPress, com IA embutida.
+  destaque: alternativa ao WordPress
+  numero: '39'
+  fala: Número quatro, Hatamoto. É um kit pra montar e cuidar do seu próprio site,
+    uma alternativa ao WordPress, no seu servidor, com atualização automática e análise
+    com inteligência artificial. Trinta e nove estrelas por dia.
+- etapa: repo
+  repo: alejandrobujan/tendedero
+  desc: App de Mac que pendura capturas de tela e tudo que você copia num varal.
+  destaque: num varal
+  numero: '50'
+  fala: E agora o pódio. Bronze pro Tendedero, que em espanhol quer dizer varal. Um
+    aplicativo de Mac que pendura cada captura de tela e tudo que você copia num varal
+    no topo da tela. Cinquenta estrelas por dia.
+- etapa: repo
+  repo: totec448-spec/chat-on-steroids
+  desc: 'Dá superpoderes ao ChatGPT: mexe nos seus arquivos e trabalha em equipe.'
+  destaque: superpoderes ao ChatGPT
+  numero: '51'
+  fala: 'Prata pro Chat on Steroids. Ele dá superpoderes ao ChatGPT: mexer nos arquivos
+    do seu computador, dividir tarefas entre vários ajudantes e te avisar no celular.
+    É beta, use por sua conta e risco. Cinquenta e uma estrelas por dia.'
+- etapa: repo
+  repo: goodnight000/api-anything
+  desc: Transforma qualquer site num serviço que sua IA consulta, e se conserta sozinho.
+  destaque: qualquer site
+  numero: '55'
+  fala: E o primeiro lugar é o API Anything. Ele transforma qualquer site num serviço
+    que a sua inteligência artificial consulta sozinha. Já vem com cento e vinte e
+    dois sites prontos. O site mudou? Ele se conserta. Cinquenta e cinco estrelas
+    por dia.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  duzentas e trinta e duas: '232'
+  cento e vinte e dois: '122'
+  Cinquenta e cinco: '55'
+  Cinquenta e uma: '51'
+  Cinquenta estrelas: 50 estrelas
+  Trinta e sete: '37'
+  Trinta e nove: '39'
+  Top cinco: Top 5
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '55 estrelas por dia: a IA que transforma qualquer site em serviço | Top
+    5 automação'
+  contexto: O Top 5 do GitHub de automação e produtividade em 18/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O líder, API Anything, faz sua IA consultar
+    qualquer site e soma 55 estrelas por dia desde a criação.
+  telegram: 'Automação e produtividade: o API Anything lidera com 55 estrelas por
+    dia, transformando qualquer site num serviço que sua IA consulta e que se conserta
+    sozinho. Logo atrás, o Chat on Steroids dá superpoderes ao ChatGPT. E a Cloudflare
+    aparece com um navegador que dispensa o Chrome.'

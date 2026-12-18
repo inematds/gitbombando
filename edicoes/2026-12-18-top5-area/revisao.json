@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e a manchete idêntica ao gancho; ranking, posições, estrelas totais, por dia e datas de criação batem com o top10.json; o fecho tem a caixa vermelha e a pílula inema.club; o avatar está presente e sem deformação.",
+ "sugestoes": [
+  "10.83s/17.66s: no painel CRESCENDO POR DIA, os nomes e os números +55…+37 estão pequenos no celular; dá para aumentar a fonte ou ocupar a área vazia abaixo da lista.",
+  "0.05s: a capa abre com a legenda 'QUALQUER SITE DA' e só depois revela a ideia; um texto de apoio fixo como 'SUA IA USA QUALQUER SITE' prenderia mais nos primeiros 2s.",
+  "58.65s/65.48s: a foto do dono do chat-on-steroids é pouco reconhecível; o logo ou um ícone do ChatGPT reforçaria a ideia de superpoderes ao ChatGPT.",
+  "72.31s/79.14s: o #1 merecia um destaque visual extra (cor, brilho ou um print do 'site virando API') para fechar o suspense com mais força.",
+  "85.97s: o cartão do inema.club aparece antes da pílula e da pergunta completas; antecipar a pílula inema.club deixaria o CTA mais claro desde o início do fecho."
+ ]
+}
