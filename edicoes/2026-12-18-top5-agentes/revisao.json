@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e manchete idêntica à ficha; posições, estrelas e estrelas por dia dos cartões (pílulas 🔥) batem com o top10.json; o avatar está presente; o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a manchete '+52 POR DIA: 8X O SEGUNDO' é técnica para quem não conhece o GitHub; algo como 'A MEMÓRIA DOS ROBÔS QUE EXPLODIU EM 11 DIAS' prenderia mais no feed.",
+  "10.72–17.44 s: o gráfico do panorama ocupa só o topo do cartão e deixa um grande vazio abaixo; as barras do #2 ao #5 ficam miúdas e poderiam ser maiores ou mais espaçadas.",
+  "24.16–77.94 s: os cartões têm uma faixa vazia entre a data de criação e a legenda; dá para aumentar a descrição ou o logo.",
+  "71.21–77.94 s: o logo do mirabase aparece apagado e genérico; um ícone mais forte ou o destaque '+52/dia' maior reforçaria o campeão.",
+  "IMPACTO 7: o gancho do crescimento 8x é bom, mas os quatro primeiros projetos têm números iguais (5, 5, 5, 6), o que deixa o meio do vídeo morno; um contraste visual maior ao revelar o #1 ajudaria a reter até o fim."
+ ]
+}

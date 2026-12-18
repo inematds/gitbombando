@@ -1,0 +1,97 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: '+52 POR DIA: 8X O SEGUNDO'
+  destaque: '+52'
+  objeto: um cofre dourado de memória explodindo, com papéis e faíscas amarelas voando
+    para todos os lados
+  fontes:
+  - nome: github.com/topics
+    trecho: mirabase/mirabase · 574 stars · created 2026-12-07
+abertura:
+  cena: depósito escuro de arquivos à noite, só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Ele nasceu há só onze dias. E já cresce mais de oito vezes mais rápido que
+    o segundo colocado. É a memória que faltava pros robôs de inteligência artificial.
+- etapa: panorama
+  fala: Esse é o Top cinco de sistemas de agentes de IA, medido em estrelas por dia
+    desde a criação. Juntos, eles somam setenta e três estrelas por dia. Vou do quinto
+    ao primeiro.
+  numero: '73'
+- etapa: repo
+  repo: droidrun/mobilerun-agents
+  desc: Você diz o que quer e um agente de IA mexe sozinho no seu celular Android
+    ou iPhone.
+  destaque: mexe sozinho
+  numero: '5'
+  fala: Em quinto, o Mobilerun Agents. Você escreve o que quer, tipo abrir os ajustes
+    e ver a bateria, e um agente de IA mexe sozinho no celular, Android ou iPhone.
+    Cinco estrelas por dia.
+- etapa: repo
+  repo: acryldev/acryl
+  desc: Kit para montar aplicativos que já vêm com um agente de IA dentro, que muda
+    o app na hora.
+  destaque: muda o app na hora
+  numero: '5'
+  fala: Número quatro, o ACRYL. Um kit pra montar aplicativos que já vêm com um agente
+    de IA dentro. Quem usa pede uma função nova e, em segundos, ela aparece. Também
+    cinco estrelas por dia.
+- etapa: repo
+  repo: jzjzzzzzzz/agent-me
+  desc: Transforma o que você sabe, suas memórias e decisões num gêmeo digital feito
+    de IA.
+  destaque: gêmeo digital
+  numero: '5'
+  fala: E agora o pódio. Em terceiro, o Agent-Me. Você alimenta com o que sabe, suas
+    memórias e decisões, e ele monta um gêmeo digital seu, que aprende como você pensa.
+    Cinco estrelas por dia.
+- etapa: repo
+  repo: VanGong1999/FDE
+  desc: Guia gigante em chinês para levar a IA para dentro das empresas, com treino
+    de entrevista.
+  destaque: dentro das empresas
+  numero: '6'
+  fala: Medalha de prata pro FDE, um guia gigante em chinês. Ensina a levar a inteligência
+    artificial pra dentro das empresas, com roteiro de estudo e perguntas de entrevista
+    de emprego. Seis estrelas por dia.
+- etapa: repo
+  repo: mirabase/mirabase
+  desc: Uma espécie de Dropbox com memória, onde pessoas e agentes de IA dividem os
+    mesmos arquivos.
+  destaque: Dropbox com memória
+  numero: '52'
+  fala: E o campeão? Disparado. O Mirabase. Um Dropbox com memória pros agentes de
+    IA. Todos leem os mesmos arquivos e lembram do que mudou. Com onze dias de vida,
+    cinquenta e duas estrelas por dia.
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Conta aqui embaixo. Tá tudo no
+    inema ponto club, e lá você aprende a integrar esses projetos no seu dia a dia,
+    em vez de só copiar, direto na internet.
+trocas:
+  setenta e três: '73'
+  cinquenta e duas: '52'
+  Cinco: '5'
+  cinco: '5'
+  Seis: '6'
+  seis: '6'
+  onze: '11'
+  oito: '8'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: Com 11 dias de vida, a memória dos agentes de IA já faz 52 estrelas por
+    dia
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA, medido em estrelas por
+    dia desde a criação, explicado sem jargão. Lidera o Mirabase, um Dropbox com memória
+    para agentes de IA, com 52 estrelas por dia em só 11 dias de vida.
+  telegram: 'Em sistemas de agentes de IA, quem mais cresce no GitHub é o Mirabase:
+    um Dropbox com memória onde pessoas e agentes dividem os mesmos arquivos, com
+    52 estrelas por dia e só 11 dias de vida. Na lista ainda tem um gêmeo digital
+    feito de IA e um agente que mexe sozinho no seu celular.'

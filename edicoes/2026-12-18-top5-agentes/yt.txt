@@ -1,0 +1,7 @@
+Com 11 dias de vida, a memória dos agentes de IA já faz 52 estrelas por dia
+
+#1 mirabase/mirabase — https://github.com/mirabase/mirabase
+#2 VanGong1999/FDE — https://github.com/VanGong1999/FDE
+#3 jzjzzzzzzz/agent-me — https://github.com/jzjzzzzzzz/agent-me
+#4 acryldev/acryl — https://github.com/acryldev/acryl
+#5 droidrun/mobilerun-agents — https://github.com/droidrun/mobilerun-agents
