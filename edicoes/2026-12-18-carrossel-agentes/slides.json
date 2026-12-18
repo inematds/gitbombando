@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "18/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+73",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA GANHAM MEMÓRIA",
+  "destaque": "MEMÓRIA",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mirabase/mirabase",
+   "repo": "mirabase",
+   "url": "https://github.com/mirabase/mirabase",
+   "gancho": [
+    "SEUS AGENTES",
+    "COM MEMÓRIA?"
+   ],
+   "o_que_e": "Um sistema de código aberto em que pessoas e agentes de IA dividem arquivos com versões, uma base de conhecimento e memória de longo prazo.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Memória com fonte",
+     "texto": "Cada memória aponta para o arquivo e a frase de onde ela veio."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no Claude Code",
+     "texto": "Claude Code, Codex e outros dividem o mesmo espaço, cada um com permissões."
+    }
+   ],
+   "fluxo": [
+    "SOBE ARQUIVOS",
+    "LIGA O AGENTE",
+    "ELE CONSULTA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+52",
+   "stat_rotulo": "por dia",
+   "total": "574",
+   "info2": "TypeScript · criado há 11 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "VanGong1999/FDE",
+   "repo": "FDE",
+   "url": "https://github.com/VanGong1999/FDE",
+   "gancho": [
+    "LEVAR IA PARA",
+    "O CLIENTE REAL"
+   ],
+   "o_que_e": "Uma base de conhecimento em chinês sobre como levar projetos de IA da ideia até o uso diário dentro de empresas, com agentes e busca em documentos.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Modelos prontos",
+     "texto": "Traz modelos de entrevista, escopo, relatório semanal e entrega do projeto."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Treino de entrevista",
+     "texto": "Tem banco de perguntas, desenho de sistemas e simulação com cliente."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A META",
+    "SEGUE A TRILHA",
+    "APLICA NO CASO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+6",
+   "stat_rotulo": "por dia",
+   "total": "544",
+   "info2": "TypeScript · criado há 87 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "jzjzzzzzzz/agent-me",
+   "repo": "agent-me",
+   "url": "https://github.com/jzjzzzzzzz/agent-me",
+   "gancho": [
+    "UMA IA QUE",
+    "PENSA COMO VOCÊ?"
+   ],
+   "o_que_e": "Um projeto de código aberto que transforma seus conhecimentos, memórias e decisões num gêmeo digital de IA que você pode inspecionar.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Resposta verificada",
+     "texto": "Busca, planeja, junta evidências e confere antes de responder a você."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Memória em texto",
+     "texto": "Seu conhecimento fica em arquivos Markdown que você pode revisar."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE NOTAS",
+    "A IA APRENDE",
+    "ELA RESPONDE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+5",
+   "stat_rotulo": "por dia",
+   "total": "605",
+   "info2": "HTML · criado há 113 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "acryldev/acryl",
+   "repo": "acryl",
+   "url": "https://github.com/acryldev/acryl",
+   "gancho": [
+    "APPS QUE MUDAM",
+    "QUANDO VOCÊ PEDE"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para criar aplicativos com um agente de IA dentro, montados com peças trocáveis chamadas plugins.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Tudo é plugin",
+     "texto": "Cada recurso do app é uma peça que você troca sem refazer o resto."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "O app roda no computador, na web, no terminal ou na nuvem."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "PEDE A MUDANÇA",
+    "JÁ ESTÁ NO AR"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+5",
+   "stat_rotulo": "por dia",
+   "total": "558",
+   "info2": "TypeScript · criado há 115 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "droidrun/mobilerun-agents",
+   "repo": "mobilerun-agents",
+   "url": "https://github.com/droidrun/mobilerun-agents",
+   "gancho": [
+    "MANDE A IA",
+    "USAR SEU CELULAR"
+   ],
+   "o_que_e": "Um programa que roda no seu computador e transforma pedidos em linguagem comum em ações em celulares Android e iPhone.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Android e iOS",
+     "texto": "Abre apps, toca na tela e lê informações seguindo o seu pedido."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Compara agentes",
+     "texto": "Roda testes padronizados para comparar o desempenho de agentes."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "ESCREVE O PEDIDO",
+    "O CELULAR AGE"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+5",
+   "stat_rotulo": "por dia",
+   "total": "490",
+   "info2": "Python · criado há 92 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

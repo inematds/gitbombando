@@ -1,0 +1,42 @@
+{
+ "mirabase/mirabase": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mirabase/mirabase/main/docs/assets/films/console-graph.gif",
+  "tam": [
+   960,
+   540
+  ]
+ },
+ "VanGong1999/FDE": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/VanGong1999/FDE",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "jzjzzzzzzz/agent-me": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/jzjzzzzzzz/agent-me/main/docs/assets/agent-me-social-preview.png",
+  "tam": [
+   1280,
+   640
+  ]
+ },
+ "acryldev/acryl": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/acryldev/acryl",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "droidrun/mobilerun-agents": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/droidrun/mobilerun-agents",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

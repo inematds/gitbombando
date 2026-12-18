@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA GANHAM MEMÓRIA",
+  "destaque": "MEMÓRIA"
+ },
+ "repos": {
+  "mirabase/mirabase": {
+   "gancho": [
+    "SEUS AGENTES",
+    "COM MEMÓRIA?"
+   ],
+   "o_que_e": "Um sistema de código aberto em que pessoas e agentes de IA dividem arquivos com versões, uma base de conhecimento e memória de longo prazo.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Memória com fonte",
+     "texto": "Cada memória aponta para o arquivo e a frase de onde ela veio."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no Claude Code",
+     "texto": "Claude Code, Codex e outros dividem o mesmo espaço, cada um com permissões."
+    }
+   ],
+   "fluxo": [
+    "SOBE ARQUIVOS",
+    "LIGA O AGENTE",
+    "ELE CONSULTA"
+   ]
+  },
+  "VanGong1999/FDE": {
+   "gancho": [
+    "LEVAR IA PARA",
+    "O CLIENTE REAL"
+   ],
+   "o_que_e": "Uma base de conhecimento em chinês sobre como levar projetos de IA da ideia até o uso diário dentro de empresas, com agentes e busca em documentos.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Modelos prontos",
+     "texto": "Traz modelos de entrevista, escopo, relatório semanal e entrega do projeto."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Treino de entrevista",
+     "texto": "Tem banco de perguntas, desenho de sistemas e simulação com cliente."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A META",
+    "SEGUE A TRILHA",
+    "APLICA NO CASO"
+   ]
+  },
+  "jzjzzzzzzz/agent-me": {
+   "gancho": [
+    "UMA IA QUE",
+    "PENSA COMO VOCÊ?"
+   ],
+   "o_que_e": "Um projeto de código aberto que transforma seus conhecimentos, memórias e decisões num gêmeo digital de IA que você pode inspecionar.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Resposta verificada",
+     "texto": "Busca, planeja, junta evidências e confere antes de responder a você."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Memória em texto",
+     "texto": "Seu conhecimento fica em arquivos Markdown que você pode revisar."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE NOTAS",
+    "A IA APRENDE",
+    "ELA RESPONDE"
+   ]
+  },
+  "acryldev/acryl": {
+   "gancho": [
+    "APPS QUE MUDAM",
+    "QUANDO VOCÊ PEDE"
+   ],
+   "o_que_e": "Uma plataforma de código aberto para criar aplicativos com um agente de IA dentro, montados com peças trocáveis chamadas plugins.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Tudo é plugin",
+     "texto": "Cada recurso do app é uma peça que você troca sem refazer o resto."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em todo lugar",
+     "texto": "O app roda no computador, na web, no terminal ou na nuvem."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "PEDE A MUDANÇA",
+    "JÁ ESTÁ NO AR"
+   ]
+  },
+  "droidrun/mobilerun-agents": {
+   "gancho": [
+    "MANDE A IA",
+    "USAR SEU CELULAR"
+   ],
+   "o_que_e": "Um programa que roda no seu computador e transforma pedidos em linguagem comum em ações em celulares Android e iPhone.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Android e iOS",
+     "texto": "Abre apps, toca na tela e lê informações seguindo o seu pedido."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Compara agentes",
+     "texto": "Roda testes padronizados para comparar o desempenho de agentes."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "ESCREVE O PEDIDO",
+    "O CELULAR AGE"
+   ]
+  }
+ },
+ "legenda_abertura": "Os agentes de IA estão ganhando memória, contexto e até mãos para usar o seu celular. Arraste o carrossel e veja os 5 projetos que mais crescem no GitHub nessa área. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de sistemas de agentes de IA que mais crescem no GitHub. Vale ver como cada um dá memória e contexto aos agentes. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
