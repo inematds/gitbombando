@@ -1,0 +1,138 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: +1.419 PRA IA QUE INVADE
+  destaque: '+1.419'
+  objeto: um cadeado dourado gigante estourando, com faíscas vermelhas e luz amarela
+    saindo pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: BitterSecurity/Decepticon · 1,419 stars today
+  - nome: github.com/trending
+    trecho: openai/plugins · 1,248 stars today
+abertura:
+  cena: sala de segurança escura de madrugada, monitores apagados, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: A i-á que tenta invadir sistemas sozinha segue no topo do GitHub. E a OpenAI
+    e o Google correm atrás.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram sete mil novecentos e vinte
+    e cinco estrelas. Vou do décimo ao primeiro.
+  numero: '7.925'
+- etapa: repo
+  repo: google-gemini/gemini-skills
+  desc: Coleção do Google que ensina a IA Gemini a usar as próprias ferramentas novas.
+  destaque: Google
+  fala: Em décimo, um projeto do Google. O Gemini skills ensina a i-á do Google a
+    usar as próprias ferramentas mais novas. Assim ela erra menos quando escreve programas.
+- etapa: repo
+  repo: aquasecurity/trivy
+  desc: Detetive de falhas que vasculha sistemas atrás de brechas e senhas esquecidas.
+  destaque: brechas
+  numero: '369'
+  fala: Nono lugar, o Trivy. Um detetive que vasculha sistemas atrás de brechas e
+    senhas esquecidas. Discreto, mas protege muita empresa. Mais trezentas e sessenta
+    e nove estrelas.
+- etapa: repo
+  repo: gofiber/fiber
+  desc: Kit para montar sites e serviços que respondem rápido, mesmo com muita gente.
+  destaque: rápido
+  numero: '385'
+  fala: Número oito, o Fiber. Um kit pra montar sites e serviços que respondem rápido,
+    mesmo com muita gente acessando. Velho conhecido, voltou com força. Ganhou trezentas
+    e oitenta e cinco estrelas.
+- etapa: repo
+  repo: Zaneris/passenger
+  desc: Programa grátis para programar em C#, com ferramentas que costumam ser pagas.
+  destaque: grátis
+  numero: '386'
+  fala: Em sétimo, o Passenger. Um programa grátis pra programar em C sharp, com ferramentas
+    que normalmente são pagas. E a sua i-á pode usar ele também. Foram trezentas e
+    oitenta e seis estrelas.
+- etapa: repo
+  repo: obra/superpowers
+  desc: Método que faz a IA programadora perguntar, planejar e só depois trabalhar.
+  destaque: planejar
+  numero: '571'
+  fala: Sexto, o superpowers, que não sai do Top dez. Ele faz a i-á programadora parar,
+    perguntar o que você quer e só depois trabalhar, com plano. Somou quinhentas e
+    setenta e uma estrelas.
+- etapa: repo
+  repo: danieldaeschle/rusty-teams
+  desc: Versão leve e rápida do Microsoft Teams, feita por fora. Não é oficial.
+  destaque: leve e rápida
+  numero: '670'
+  fala: Em quinto, o Rusty Teams. Uma versão leve e rápida do Microsoft Teams, feita
+    por fora, sem ser oficial. Também não sai do Top dez. Hoje foram seiscentas e
+    setenta estrelas.
+- etapa: repo
+  repo: openai/plugins
+  desc: Coleção oficial da OpenAI de complementos para o assistente de programação
+    dela.
+  destaque: OpenAI
+  numero: '1.248'
+  fala: Quarto lugar, a OpenAI, dona do ChatGPT. Uma coleção oficial de complementos
+    que ligam o assistente de programação dela ao Figma, ao Notion e muito mais. Mais
+    mil duzentas e quarenta e oito estrelas.
+- etapa: repo
+  repo: shanraisshan/claude-code-best-practice
+  desc: Manual com os melhores truques para tirar o máximo do Claude na programação.
+  destaque: melhores truques
+  numero: '1.265'
+  fala: E agora o pódio. Terceiro, o claude-code best practice. Um manual com os melhores
+    truques pra tirar o máximo do Claude, a i-á que programa. Ganhou mil duzentas
+    e sessenta e cinco estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Habilidades prontas que um programador experiente usa todo dia com a IA.
+  destaque: todo dia
+  numero: '1.347'
+  fala: Em segundo, o skills, do Matt Pocock, que não sai do Top dez. São as habilidades
+    que ele usa todo dia pra programar com i-á sem improviso. Hoje, mil trezentas
+    e quarenta e sete estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'IA que tenta invadir sistemas sozinha para achar falhas. Polêmico: só com
+    permissão.'
+  destaque: só com permissão
+  numero: '1.419'
+  fala: 'E o primeiro? De novo, o Decepticon. Uma i-á que tenta invadir sistemas sozinha,
+    pra achar falhas antes dos criminosos. É polêmico, cuidado: só com permissão.
+    Somou mil quatrocentas e dezenove estrelas.'
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  sete mil novecentos e vinte e cinco: '7.925'
+  trezentas e sessenta e nove: '369'
+  trezentas e oitenta e cinco: '385'
+  trezentas e oitenta e seis: '386'
+  quinhentas e setenta e uma: '571'
+  seiscentas e setenta: '670'
+  mil duzentas e quarenta e oito: '1.248'
+  mil duzentas e sessenta e cinco: '1.265'
+  mil trezentas e quarenta e sete: '1.347'
+  mil quatrocentas e dezenove: '1.419'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  grátis: '#FACC15'
+  polêmico: '#ff2a1f'
+  invadir: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'IA que invade sistemas sozinha segue no topo do GitHub: +1.419 estrelas
+    em um dia'
+  contexto: Top 10 do GitHub de 18/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Decepticon, uma IA polêmica que testa invasões
+    sozinha, liderou de novo com 1.419 estrelas, à frente de OpenAI e Google.
+  telegram: O Decepticon, IA polêmica que tenta invadir sistemas sozinha para achar
+    falhas, segue em primeiro no GitHub com 1.419 estrelas em um dia. A OpenAI aparece
+    em quarto com seus complementos oficiais e o Google entra no Top 10.

@@ -1,0 +1,12 @@
+IA que invade sistemas sozinha segue no topo do GitHub: +1.419 estrelas em um dia
+
+#1 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#2 mattpocock/skills — https://github.com/mattpocock/skills
+#3 shanraisshan/claude-code-best-practice — https://github.com/shanraisshan/claude-code-best-practice
+#4 openai/plugins — https://github.com/openai/plugins
+#5 danieldaeschle/rusty-teams — https://github.com/danieldaeschle/rusty-teams
+#6 obra/superpowers — https://github.com/obra/superpowers
+#7 Zaneris/passenger — https://github.com/Zaneris/passenger
+#8 gofiber/fiber — https://github.com/gofiber/fiber
+#9 aquasecurity/trivy — https://github.com/aquasecurity/trivy
+#10 google-gemini/gemini-skills — https://github.com/google-gemini/gemini-skills

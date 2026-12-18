@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Nenhum defeito: a capa traz TOP 10 DO GITHUB e a manchete '+1.419 PRA IA QUE INVADE', as pílulas 🔥, os totais e as datas batem com o top10.json, o avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "22.95s e 32.43s: as transições #10→#9 e #9→#8 sobrepõem os dois cartões (o '#19' fica fantasma); um corte mais seco ou um fade mais curto deixaria a troca mais limpa.",
+  "#10 gemini-skills (~18–23s): é o único projeto em que o Nei não fala as +265 estrelas; vale dizer o número para manter o padrão dos outros.",
+  "32.43s: o painel do Trivy ainda está em 0 com as barras vazias quando o cartão já sai; o contador poderia começar mais cedo nessa parte curta.",
+  "108.24s: a pausa antes do #1 mostra o painel zerado; um efeito de suspense (pulso ou contagem) daria mais peso ao momento.",
+  "Impacto: o gancho da IA que invade é forte, mas o meio (#8 a #5) tem projetos menos chamativos; uma frase de ganho concreto para o espectador em cada cartão seguraria melhor a atenção."
+ ]
+}
