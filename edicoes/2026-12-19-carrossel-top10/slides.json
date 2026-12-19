@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "19/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+6.818",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "HABILIDADES PARA IA DOMINAM O DIA",
+  "destaque": "HABILIDADES",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/6.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SUA IA CODAR"
+   ],
+   "o_que_e": "Uma coleção de habilidades pequenas e editáveis que um programador usa no dia a dia para guiar assistentes de IA que escrevem código.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Instala em 30 segundos",
+     "texto": "Vira plugin no Claude Code, Codex e GitHub Copilot com um comando."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Funciona com qualquer IA",
+     "texto": "Pequenas e fáceis de adaptar, servem para qualquer modelo de IA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "PEDE A TAREFA",
+    "IA SEGUE MÉTODO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.243",
+   "stat_rotulo": "hoje",
+   "total": "352.461",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "shanraisshan/claude-code-best-practice",
+   "repo": "claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "gancho": [
+    "CLAUDE CODE",
+    "DO JEITO CERTO?"
+   ],
+   "o_que_e": "Um guia aberto com boas práticas e exemplos para usar o Claude Code, assistente de IA que programa, com subagentes, comandos e habilidades.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Conceito e exemplo",
+     "texto": "Cada recurso tem a explicação e uma implementação para você copiar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Dicas e truques",
+     "texto": "Reúne dicas publicadas por Boris Cherny no X e truques de uso."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE O TEMA",
+    "USA NO PROJETO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.184",
+   "stat_rotulo": "hoje",
+   "total": "73.891",
+   "info2": "HTML · desde 10/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "openai/plugins",
+   "repo": "plugins",
+   "url": "https://github.com/openai/plugins",
+   "gancho": [
+    "PLUGINS PRONTOS",
+    "PARA O CODEX"
+   ],
+   "o_que_e": "Uma coleção oficial da OpenAI com exemplos de plugins que ligam o Codex, assistente de IA que programa, ao Figma, ao Notion e a outros.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com Figma e Notion",
+     "texto": "Planeje, pesquise, registre reuniões e traga designs do Figma ao código."
+    },
+    {
+     "icone": "code",
+     "titulo": "Apps iOS, Mac e web",
+     "texto": "Plugins guiam a criação de apps para iPhone, Mac, web e React Native."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE PLUGIN",
+    "LIGA NO CODEX",
+    "IA GANHA FUNÇÃO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.136",
+   "stat_rotulo": "hoje",
+   "total": "12.165",
+   "info2": "JavaScript · desde 03/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "commaai/openpilot",
+   "repo": "openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "gancho": [
+    "SEU CARRO COM",
+    "PILOTO ASSISTIDO"
+   ],
+   "o_que_e": "Um sistema aberto para robótica que melhora a assistência ao motorista em mais de 325 modelos de carros compatíveis.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no comma four",
+     "texto": "Instala no aparelho comma four, ligado ao carro por um chicote próprio."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Mais de 325 carros",
+     "texto": "Tem uma lista pública de modelos de carro compatíveis para conferir."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO CARRO",
+    "COLA A URL",
+    "CARRO ASSISTIDO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+719",
+   "stat_rotulo": "hoje",
+   "total": "65.965",
+   "info2": "Python · desde 11/2016"
+  },
+  {
+   "pos": 5,
+   "nome": "google-gemini/gemini-skills",
+   "repo": "gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "gancho": [
+    "IA QUE CONHECE",
+    "O PRÓPRIO GEMINI"
+   ],
+   "o_que_e": "Uma biblioteca do Google com habilidades que ensinam assistentes de IA a criar apps com o Gemini seguindo as práticas mais recentes.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Código mais certo",
+     "texto": "Nos testes do Google, o acerto chegou a 96% com o Gemini 3.1 Pro."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Conhecimento atualizado",
+     "texto": "Supre o que o modelo não aprendeu no treino, como mudanças recentes."
+    }
+   ],
+   "fluxo": [
+    "ADICIONA SKILL",
+    "PEDE O APP",
+    "CÓDIGO CORRETO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+718",
+   "stat_rotulo": "hoje",
+   "total": "6.741",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "obra/superpowers",
+   "repo": "superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "gancho": [
+    "SUA IA PERGUNTA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método completo de desenvolvimento para assistentes de IA que programam, feito de habilidades que eles seguem sozinhos.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Entende antes de agir",
+     "texto": "A IA pergunta o que você quer e mostra o plano em partes curtas."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "CONTA A IDEIA",
+    "APROVA O PLANO",
+    "IA PROGRAMA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "opengraph",
+   "stat": "+712",
+   "stat_rotulo": "hoje",
+   "total": "340.632",
+   "info2": "Shell · desde 10/2025"
+  },
+  {
+   "pos": 7,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que cria filmes de lançamento animados a partir de código, com roteiro, música e exportação.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA escreve o roteiro, anima a arte, corta na música e confere o vídeo."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código para editar",
+     "texto": "Você recebe o filme e o código para mudar o que quiser depois."
+    }
+   ],
+   "fluxo": [
+    "DÁ O BRIEFING",
+    "IA ANIMA",
+    "FILME PRONTO"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+677",
+   "stat_rotulo": "hoje",
+   "total": "4.502",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "aquasecurity/trivy",
+   "repo": "trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "gancho": [
+    "ACHE FALHAS",
+    "ANTES DO ATAQUE"
+   ],
+   "o_que_e": "Um verificador de segurança que procura falhas conhecidas, senhas expostas e configurações erradas em código, imagens Docker e Kubernetes.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Acha segredos expostos",
+     "texto": "Encontra senhas e chaves esquecidas, além de falhas já catalogadas."
+    },
+    {
+     "icone": "download",
+     "titulo": "Instala fácil",
+     "texto": "Dá para instalar pelo Homebrew, rodar no Docker ou baixar o programa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O ALVO",
+    "VÊ AS FALHAS"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+323",
+   "stat_rotulo": "hoje",
+   "total": "41.192",
+   "info2": "Go · desde 04/2019"
+  },
+  {
+   "pos": 9,
+   "nome": "unitycatalog/unitycatalog",
+   "repo": "unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "gancho": [
+    "DADOS E IA",
+    "NUM SÓ CATÁLOGO"
+   ],
+   "o_que_e": "Um catálogo aberto para organizar, controlar e proteger dados, arquivos, modelos de IA e agentes num só lugar.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Vários formatos",
+     "texto": "Aceita Delta Lake, Iceberg, Parquet, JSON, CSV e outros formatos."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Controle e auditoria",
+     "texto": "Governe quem acessa e audite tabelas, arquivos e modelos de IA."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA DADOS",
+    "DEFINE ACESSO",
+    "TUDO AUDITADO"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+68",
+   "stat_rotulo": "hoje",
+   "total": "4.157",
+   "info2": "Java · desde 06/2024"
+  },
+  {
+   "pos": 10,
+   "nome": "NVIDIA/physicsnemo",
+   "repo": "physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "gancho": [
+    "IA QUE SIMULA",
+    "A FÍSICA REAL"
+   ],
+   "o_que_e": "Uma biblioteca aberta da NVIDIA, feita em PyTorch, para treinar modelos de IA que preveem física: clima, aerodinâmica e estruturas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Previsão do tempo",
+     "texto": "Inclui receitas prontas como a StormCast, de previsão regional do tempo."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em GPU NVIDIA",
+     "texto": "Instala com um comando Python e usa placas de vídeo NVIDIA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE RECEITA",
+    "TREINA O MODELO"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+38",
+   "stat_rotulo": "hoje",
+   "total": "3.922",
+   "info2": "Python · desde 01/2023"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

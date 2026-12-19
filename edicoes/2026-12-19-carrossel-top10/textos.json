@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "HABILIDADES PARA IA DOMINAM O DIA",
+  "destaque": "HABILIDADES"
+ },
+ "repos": {
+  "mattpocock/skills": {
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SUA IA CODAR"
+   ],
+   "o_que_e": "Uma coleção de habilidades pequenas e editáveis que um programador usa no dia a dia para guiar assistentes de IA que escrevem código.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Instala em 30 segundos",
+     "texto": "Vira plugin no Claude Code, Codex e GitHub Copilot com um comando."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Funciona com qualquer IA",
+     "texto": "Pequenas e fáceis de adaptar, servem para qualquer modelo de IA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "PEDE A TAREFA",
+    "IA SEGUE MÉTODO"
+   ]
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "gancho": [
+    "CLAUDE CODE",
+    "DO JEITO CERTO?"
+   ],
+   "o_que_e": "Um guia aberto com boas práticas e exemplos para usar o Claude Code, assistente de IA que programa, com subagentes, comandos e habilidades.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Conceito e exemplo",
+     "texto": "Cada recurso tem a explicação e uma implementação para você copiar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Dicas e truques",
+     "texto": "Reúne dicas publicadas por Boris Cherny no X e truques de uso."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "ESCOLHE O TEMA",
+    "USA NO PROJETO"
+   ]
+  },
+  "openai/plugins": {
+   "gancho": [
+    "PLUGINS PRONTOS",
+    "PARA O CODEX"
+   ],
+   "o_que_e": "Uma coleção oficial da OpenAI com exemplos de plugins que ligam o Codex, assistente de IA que programa, ao Figma, ao Notion e a outros.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com Figma e Notion",
+     "texto": "Planeje, pesquise, registre reuniões e traga designs do Figma ao código."
+    },
+    {
+     "icone": "code",
+     "titulo": "Apps iOS, Mac e web",
+     "texto": "Plugins guiam a criação de apps para iPhone, Mac, web e React Native."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE PLUGIN",
+    "LIGA NO CODEX",
+    "IA GANHA FUNÇÃO"
+   ]
+  },
+  "commaai/openpilot": {
+   "gancho": [
+    "SEU CARRO COM",
+    "PILOTO ASSISTIDO"
+   ],
+   "o_que_e": "Um sistema aberto para robótica que melhora a assistência ao motorista em mais de 325 modelos de carros compatíveis.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no comma four",
+     "texto": "Instala no aparelho comma four, ligado ao carro por um chicote próprio."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Mais de 325 carros",
+     "texto": "Tem uma lista pública de modelos de carro compatíveis para conferir."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO CARRO",
+    "COLA A URL",
+    "CARRO ASSISTIDO"
+   ]
+  },
+  "google-gemini/gemini-skills": {
+   "gancho": [
+    "IA QUE CONHECE",
+    "O PRÓPRIO GEMINI"
+   ],
+   "o_que_e": "Uma biblioteca do Google com habilidades que ensinam assistentes de IA a criar apps com o Gemini seguindo as práticas mais recentes.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Código mais certo",
+     "texto": "Nos testes do Google, o acerto chegou a 96% com o Gemini 3.1 Pro."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Conhecimento atualizado",
+     "texto": "Supre o que o modelo não aprendeu no treino, como mudanças recentes."
+    }
+   ],
+   "fluxo": [
+    "ADICIONA SKILL",
+    "PEDE O APP",
+    "CÓDIGO CORRETO"
+   ]
+  },
+  "obra/superpowers": {
+   "gancho": [
+    "SUA IA PERGUNTA",
+    "ANTES DE CODAR"
+   ],
+   "o_que_e": "Um método completo de desenvolvimento para assistentes de IA que programam, feito de habilidades que eles seguem sozinhos.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Entende antes de agir",
+     "texto": "A IA pergunta o que você quer e mostra o plano em partes curtas."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda em vários agentes",
+     "texto": "Funciona no Claude Code, Cursor, Codex, Gemini CLI e outros."
+    }
+   ],
+   "fluxo": [
+    "CONTA A IDEIA",
+    "APROVA O PLANO",
+    "IA PROGRAMA"
+   ]
+  },
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que cria filmes de lançamento animados a partir de código, com roteiro, música e exportação.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA escreve o roteiro, anima a arte, corta na música e confere o vídeo."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código para editar",
+     "texto": "Você recebe o filme e o código para mudar o que quiser depois."
+    }
+   ],
+   "fluxo": [
+    "DÁ O BRIEFING",
+    "IA ANIMA",
+    "FILME PRONTO"
+   ]
+  },
+  "aquasecurity/trivy": {
+   "gancho": [
+    "ACHE FALHAS",
+    "ANTES DO ATAQUE"
+   ],
+   "o_que_e": "Um verificador de segurança que procura falhas conhecidas, senhas expostas e configurações erradas em código, imagens Docker e Kubernetes.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Acha segredos expostos",
+     "texto": "Encontra senhas e chaves esquecidas, além de falhas já catalogadas."
+    },
+    {
+     "icone": "download",
+     "titulo": "Instala fácil",
+     "texto": "Dá para instalar pelo Homebrew, rodar no Docker ou baixar o programa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O ALVO",
+    "VÊ AS FALHAS"
+   ]
+  },
+  "unitycatalog/unitycatalog": {
+   "gancho": [
+    "DADOS E IA",
+    "NUM SÓ CATÁLOGO"
+   ],
+   "o_que_e": "Um catálogo aberto para organizar, controlar e proteger dados, arquivos, modelos de IA e agentes num só lugar.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Vários formatos",
+     "texto": "Aceita Delta Lake, Iceberg, Parquet, JSON, CSV e outros formatos."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Controle e auditoria",
+     "texto": "Governe quem acessa e audite tabelas, arquivos e modelos de IA."
+    }
+   ],
+   "fluxo": [
+    "CADASTRA DADOS",
+    "DEFINE ACESSO",
+    "TUDO AUDITADO"
+   ]
+  },
+  "NVIDIA/physicsnemo": {
+   "gancho": [
+    "IA QUE SIMULA",
+    "A FÍSICA REAL"
+   ],
+   "o_que_e": "Uma biblioteca aberta da NVIDIA, feita em PyTorch, para treinar modelos de IA que preveem física: clima, aerodinâmica e estruturas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Previsão do tempo",
+     "texto": "Inclui receitas prontas como a StormCast, de previsão regional do tempo."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em GPU NVIDIA",
+     "texto": "Instala com um comando Python e usa placas de vídeo NVIDIA."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE RECEITA",
+    "TREINA O MODELO"
+   ]
+  }
+ },
+ "legenda_abertura": "Habilidades para assistentes de IA dominaram o GitHub hoje, com projetos de Google, OpenAI e da comunidade. Passe o carrossel para ver os 10 que mais cresceram no dia. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje: habilidades para IA que programa, um piloto assistido para carros e até IA que simula física. Veja o carrossel no @inema.tech. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

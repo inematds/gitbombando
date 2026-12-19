@@ -1,0 +1,82 @@
+{
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ]
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/root/boris-slider.gif",
+  "tam": [
+   1216,
+   776
+  ]
+ },
+ "openai/plugins": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/openai/plugins",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "commaai/openpilot": {
+  "fonte": "readme",
+  "url": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+  "tam": [
+   1400,
+   740
+  ]
+ },
+ "google-gemini/gemini-skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "obra/superpowers": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/obra/superpowers",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Leonxlnx/cinetic": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+  "tam": [
+   752,
+   423
+  ]
+ },
+ "aquasecurity/trivy": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/trivy-k8s.png",
+  "tam": [
+   1400,
+   593
+  ]
+ },
+ "unitycatalog/unitycatalog": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/unitycatalog/unitycatalog/main/docs/assets/images/uc-hero-with-ontology.png",
+  "tam": [
+   1240,
+   1432
+  ]
+ },
+ "NVIDIA/physicsnemo": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
+  "tam": [
+   1400,
+   830
+  ]
+ }
+}
