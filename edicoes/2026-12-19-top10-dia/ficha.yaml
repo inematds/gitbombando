@@ -1,0 +1,140 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.243: OPENAI FICA PRA TRÁS'
+  destaque: '+1.243'
+  objeto: um troféu dourado gigante rachando ao meio, com faíscas e luz amarela escapando
+    pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: mattpocock/skills · 1,243 stars today
+  - nome: github.com/trending
+    trecho: openai/plugins · 1,136 stars today
+abertura:
+  cena: escritório escuro de madrugada, telas de computador apagadas, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Um programador sozinho passou a OpenAI e o Google hoje no GitHub. Foram mil
+    duzentas e quarenta e três estrelas em um dia.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram seis mil oitocentas e dezoito
+    estrelas. Vou do décimo ao primeiro.
+  numero: '6.818'
+- etapa: repo
+  repo: NVIDIA/physicsnemo
+  desc: 'Kit da NVIDIA que ensina a IA a entender física: clima, vento, até fluxo
+    do sangue.'
+  destaque: NVIDIA
+  numero: '38'
+  fala: 'Em décimo, um projeto da NVIDIA, a gigante dos chips. O PhysicsNeMo é um
+    kit pra i-á entender física: prever o tempo, o vento num carro, até o fluxo do
+    sangue. Ganhou trinta e oito estrelas.'
+- etapa: repo
+  repo: unitycatalog/unitycatalog
+  desc: Arquivo aberto onde empresas organizam e controlam seus dados e suas IAs.
+  destaque: organizam e controlam
+  numero: '68'
+  fala: Nono lugar, o Unity Catalog. Um grande arquivo onde empresas organizam e controlam
+    seus dados e suas inteligências artificiais. Tem apoio de Amazon, Google e Microsoft.
+    Mais sessenta e oito estrelas.
+- etapa: repo
+  repo: aquasecurity/trivy
+  desc: Detetive de segurança que vasculha sistemas atrás de brechas e senhas esquecidas.
+  destaque: brechas
+  numero: '323'
+  fala: Número oito, o Trivy, que não sai do Top dez. Um detetive que vasculha sistemas
+    atrás de brechas e senhas esquecidas antes que alguém mal intencionado ache. São
+    trezentas e vinte e três estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve um lançamento e a IA monta um filme animado, com música e cortes.
+  destaque: filme animado
+  numero: '677'
+  fala: 'Em sétimo, uma estreia: o Cinetic. Você descreve o lançamento do seu produto
+    e a i-á monta um filme animado, com música e cortes. Adeus, editor de vídeo caro?
+    Foram seiscentas e setenta e sete estrelas.'
+- etapa: repo
+  repo: obra/superpowers
+  desc: Método que faz a IA programadora perguntar, planejar e só depois trabalhar.
+  destaque: planejar
+  numero: '712'
+  fala: Sexto, o superpowers, que não sai do Top dez. Ele faz a i-á programadora parar,
+    perguntar o que você quer e trabalhar horas sozinha, seguindo um plano. Hoje,
+    setecentas e doze estrelas.
+- etapa: repo
+  repo: google-gemini/gemini-skills
+  desc: Coleção do Google que ensina a IA Gemini a usar as próprias ferramentas novas.
+  destaque: Google
+  numero: '718'
+  fala: Em quinto, o Google. O Gemini skills ensina a i-á do Google a usar as próprias
+    novidades, pra ela errar menos quando escreve programas. Somou setecentas e dezoito
+    estrelas.
+- etapa: repo
+  repo: commaai/openpilot
+  desc: Programa que melhora o piloto assistido de mais de 300 modelos de carro.
+  destaque: piloto assistido
+  numero: '719'
+  fala: 'Número quatro, e esse impressiona: o openpilot. Um programa que melhora o
+    piloto assistido de mais de trezentos modelos de carro, ajudando a dirigir. Foram
+    setecentas e dezenove estrelas.'
+- etapa: repo
+  repo: openai/plugins
+  desc: Coleção oficial da OpenAI de complementos para o assistente de programação
+    dela.
+  destaque: OpenAI
+  numero: '1.136'
+  fala: E agora o pódio. Terceiro, a OpenAI, dona do ChatGPT, que não sai do Top dez.
+    Complementos oficiais que ligam a i-á dela ao Figma, ao Notion e mais. Hoje, mil
+    cento e trinta e seis estrelas.
+- etapa: repo
+  repo: shanraisshan/claude-code-best-practice
+  desc: Manual com os melhores truques para tirar o máximo do Claude na programação.
+  destaque: melhores truques
+  numero: '1.184'
+  fala: Em segundo, o claude-code best practice, que também não sai do Top dez. Um
+    manual com os melhores truques pra tirar o máximo do Claude, a i-á que programa.
+    Ganhou mil cento e oitenta e quatro estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Habilidades prontas que um programador experiente usa todo dia com a IA.
+  destaque: todo dia
+  numero: '1.243'
+  fala: E o primeiro? O skills, do Matt Pocock. Um homem só. São as habilidades que
+    ele usa todo dia pra programar com i-á sem improviso. Foram mil duzentas e quarenta
+    e três estrelas.
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  mil duzentas e quarenta e três: '1.243'
+  seis mil oitocentas e dezoito: '6.818'
+  trinta e oito: '38'
+  sessenta e oito: '68'
+  trezentas e vinte e três: '323'
+  seiscentas e setenta e sete: '677'
+  setecentas e doze: '712'
+  setecentas e dezoito: '718'
+  setecentas e dezenove: '719'
+  mil cento e trinta e seis: '1.136'
+  mil cento e oitenta e quatro: '1.184'
+  trezentos: '300'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  sozinho: '#FACC15'
+  brechas: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Um programador sozinho passou a OpenAI no GitHub: +1.243 estrelas em um
+    dia'
+  contexto: Top 10 do GitHub de 19/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O skills, do Matt Pocock, liderou com 1.243
+    estrelas, à frente de OpenAI e Google.
+  telegram: O skills, do programador Matt Pocock, ficou em primeiro no GitHub com
+    1.243 estrelas em um dia. A OpenAI ficou em terceiro, o Google em quinto, e um
+    programa que ajuda a dirigir mais de 300 modelos de carro apareceu em quarto.

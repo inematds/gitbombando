@@ -1,0 +1,12 @@
+Um programador sozinho passou a OpenAI no GitHub: +1.243 estrelas em um dia
+
+#1 mattpocock/skills — https://github.com/mattpocock/skills
+#2 shanraisshan/claude-code-best-practice — https://github.com/shanraisshan/claude-code-best-practice
+#3 openai/plugins — https://github.com/openai/plugins
+#4 commaai/openpilot — https://github.com/commaai/openpilot
+#5 google-gemini/gemini-skills — https://github.com/google-gemini/gemini-skills
+#6 obra/superpowers — https://github.com/obra/superpowers
+#7 Leonxlnx/cinetic — https://github.com/Leonxlnx/cinetic
+#8 aquasecurity/trivy — https://github.com/aquasecurity/trivy
+#9 unitycatalog/unitycatalog — https://github.com/unitycatalog/unitycatalog
+#10 NVIDIA/physicsnemo — https://github.com/NVIDIA/physicsnemo

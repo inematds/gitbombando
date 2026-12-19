@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um programador sozinho passou a OpenAI e o Google hoje no GitHub. Foram mil duzentas e quarenta e três estrelas em um dia.",
+  "legenda": "Um programador sozinho passou a OpenAI e o Google hoje no GitHub. Foram 1.243 estrelas em um dia."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram seis mil oitocentas e dezoito estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 6.818 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, um projeto da NVIDIA, a gigante dos chips. O PhysicsNeMo é um kit pra i-á entender física: prever o tempo, o vento num carro, até o fluxo do sangue. Ganhou trinta e oito estrelas.",
+  "legenda": "Em décimo, um projeto da NVIDIA, a gigante dos chips. O PhysicsNeMo é um kit pra i-á entender física: prever o tempo, o vento num carro, até o fluxo do sangue. Ganhou 38 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o Unity Catalog. Um grande arquivo onde empresas organizam e controlam seus dados e suas inteligências artificiais. Tem apoio de Amazon, Google e Microsoft. Mais sessenta e oito estrelas.",
+  "legenda": "Nono lugar, o Unity Catalog. Um grande arquivo onde empresas organizam e controlam seus dados e suas inteligências artificiais. Tem apoio de Amazon, Google e Microsoft. Mais 68 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Número oito, o Trivy, que não sai do Top dez. Um detetive que vasculha sistemas atrás de brechas e senhas esquecidas antes que alguém mal intencionado ache. São trezentas e vinte e três estrelas.",
+  "legenda": "Número oito, o Trivy, que não sai do Top dez. Um detetive que vasculha sistemas atrás de brechas e senhas esquecidas antes que alguém mal intencionado ache. São 323 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, uma estreia: o Cinetic. Você descreve o lançamento do seu produto e a i-á monta um filme animado, com música e cortes. Adeus, editor de vídeo caro? Foram seiscentas e setenta e sete estrelas.",
+  "legenda": "Em sétimo, uma estreia: o Cinetic. Você descreve o lançamento do seu produto e a i-á monta um filme animado, com música e cortes. Adeus, editor de vídeo caro? Foram 677 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o superpowers, que não sai do Top dez. Ele faz a i-á programadora parar, perguntar o que você quer e trabalhar horas sozinha, seguindo um plano. Hoje, setecentas e doze estrelas.",
+  "legenda": "Sexto, o superpowers, que não sai do Top dez. Ele faz a i-á programadora parar, perguntar o que você quer e trabalhar horas sozinha, seguindo um plano. Hoje, 712 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o Google. O Gemini skills ensina a i-á do Google a usar as próprias novidades, pra ela errar menos quando escreve programas. Somou setecentas e dezoito estrelas.",
+  "legenda": "Em quinto, o Google. O Gemini skills ensina a i-á do Google a usar as próprias novidades, pra ela errar menos quando escreve programas. Somou 718 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Número quatro, e esse impressiona: o openpilot. Um programa que melhora o piloto assistido de mais de trezentos modelos de carro, ajudando a dirigir. Foram setecentas e dezenove estrelas.",
+  "legenda": "Número quatro, e esse impressiona: o openpilot. Um programa que melhora o piloto assistido de mais de 300 modelos de carro, ajudando a dirigir. Foram 719 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, a OpenAI, dona do ChatGPT, que não sai do Top dez. Complementos oficiais que ligam a i-á dela ao Figma, ao Notion e mais. Hoje, mil cento e trinta e seis estrelas.",
+  "legenda": "E agora o pódio. Terceiro, a OpenAI, dona do ChatGPT, que não sai do Top dez. Complementos oficiais que ligam a i-á dela ao Figma, ao Notion e mais. Hoje, 1.136 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o claude-code best practice, que também não sai do Top dez. Um manual com os melhores truques pra tirar o máximo do Claude, a i-á que programa. Ganhou mil cento e oitenta e quatro estrelas.",
+  "legenda": "Em segundo, o claude-code best practice, que também não sai do Top dez. Um manual com os melhores truques pra tirar o máximo do Claude, a i-á que programa. Ganhou 1.184 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro? O skills, do Matt Pocock. Um homem só. São as habilidades que ele usa todo dia pra programar com i-á sem improviso. Foram mil duzentas e quarenta e três estrelas.",
+  "legenda": "E o primeiro? O skills, do Matt Pocock. Um homem só. São as habilidades que ele usa todo dia pra programar com i-á sem improviso. Foram 1.243 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
