@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Sem defeitos visíveis: a capa traz TOP 5 DO GITHUB e a manchete correta; estrelas, posições e datas de criação dos 5 cartões e do panorama (53.068) batem com o top10.json; o fecho tem a caixa vermelha e a pílula inema.club; o avatar está presente e sem deformação.",
+ "sugestoes": [
+  "10.79s: o painel de ranking deixa um grande vazio abaixo da lista; dá para aumentar as barras e os nomes e ocupar a área.",
+  "58.34s/65.14s (Argus): o gráfico tem só 2 barras porque a curva tem apenas 2 dias, e fica pobre perto dos outros; um destaque visual de '+75,3%' maior funcionaria melhor.",
+  "17.59s–31.17s: os números grandes dos contadores ficam legíveis, mas os rótulos das barras são minúsculos e não se leem no celular; vale removê-los ou aumentá-los.",
+  "0.05s: o gancho é forte, mas a legenda karaokê sobre o cadeado tem palavras apagadas em cinza pouco contrastantes; vale um contorno mais escuro.",
+  "44.76s (Decepticon): o alerta 'Polêmico: só com autorização' poderia ganhar a cor vermelha (#ff2a1f) para reforçar o aviso."
+ ]
+}
