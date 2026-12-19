@@ -1,0 +1,47 @@
+{
+ "Misakago/langcore-live2d-studio": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/previews/studio-desktop.webp",
+  "tam": [
+   800,
+   500
+  ],
+  "existente": true
+ },
+ "anhao/ai-pose-gallery-zh": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/anhao/ai-pose-gallery-zh/main/docs/preview.jpg",
+  "tam": [
+   1400,
+   971
+  ],
+  "existente": true
+ },
+ "danielwh2/ply2d": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/danielwh2/ply2d/main/media/hero-dark.png",
+  "tam": [
+   1400,
+   472
+  ],
+  "existente": true
+ },
+ "Setups-Works/getfoss": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Setups-Works/getfoss",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "7788dev/PandaTv": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/7788dev/PandaTv/master/docs/screenshots/windows-home-6e8fb8a233.webp",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ }
+}

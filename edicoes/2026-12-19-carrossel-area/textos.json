@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEU ROSTO ANIMA PERSONAGEM NO NAVEGADOR",
+  "destaque": "ROSTO"
+ },
+ "repos": {
+  "Misakago/langcore-live2d-studio": {
+   "gancho": [
+    "SEU ROSTO",
+    "ANIMA A PERSONAGEM"
+   ],
+   "o_que_e": "Um estúdio de animação 2D no navegador em que a personagem segue seu rosto pela câmera: você vira a cabeça, pisca e sorri, e ela imita.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Câmera vira controle",
+     "texto": "A captura do rosto é feita no seu aparelho, sem equipamento extra."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda no navegador",
+     "texto": "Site gratuito aberto ao público, funciona no computador e no celular."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SITE",
+    "LIGA A CÂMERA",
+    "ELA TE IMITA"
+   ]
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "gancho": [
+    "POSE, ROUPA E ROSTO",
+    "PARA SUA IA DESENHAR"
+   ],
+   "o_que_e": "Uma biblioteca de referências de poses, roupas e retratos com um estúdio que monta personagens usando geradores de imagem por IA.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Milhares de referências",
+     "texto": "Poses, roupas e retratos em alta resolução, que podem ser vistos offline."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com várias IAs",
+     "texto": "Conecta ao GPT Image da OpenAI, ao Gemini, ao PixAI e ao ComfyUI."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A POSE",
+    "ESCOLHE A ROUPA",
+    "A IA DESENHA"
+   ]
+  },
+  "danielwh2/ply2d": {
+   "gancho": [
+    "MODELO 3D VIRA",
+    "PIXEL ART"
+   ],
+   "o_que_e": "Uma biblioteca para jogos e sites que transforma modelos 3D em pixel art com efeito de profundidade, desenhada numa tela 2D comum.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Aceita vários formatos",
+     "texto": "Importa arquivos .glb, .obj, .vox, .aseprite e tiras de imagens PNG."
+    },
+    {
+     "icone": "code",
+     "titulo": "Liga com React e Unity",
+     "texto": "Tem adaptadores prontos para React, Godot 4, Phaser 3 e Unity."
+    }
+   ],
+   "fluxo": [
+    "IMPORTA O 3D",
+    "A TELA DESENHA",
+    "SPRITE PRONTO"
+   ]
+  },
+  "Setups-Works/getfoss": {
+   "gancho": [
+    "APPS GRÁTIS E",
+    "ABERTOS NUM LUGAR"
+   ],
+   "o_que_e": "Uma loja no estilo Play Store que reúne aplicativos gratuitos e de código aberto para celular, computador e web, com download direto do autor.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Baixa direto da fonte",
+     "texto": "Cada download leva ao arquivo oficial publicado pelo próprio desenvolvedor."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Todos os sistemas",
+     "texto": "Android, iOS, Windows, macOS, Linux e web, sem precisar criar conta."
+    }
+   ],
+   "fluxo": [
+    "ABRE A LOJA",
+    "ESCOLHE O APP",
+    "BAIXA DO AUTOR"
+   ]
+  },
+  "7788dev/PandaTv": {
+   "gancho": [
+    "UM PLAYER",
+    "EM TODA TELA"
+   ],
+   "o_que_e": "Um player de vídeo gratuito e de código aberto para computador, celular, tablet e TV, com várias fontes de vídeo e comentários na tela ao vivo.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Comentários ao vivo",
+     "texto": "Mensagens coloridas passam sobre o vídeo em tempo real, em todas as versões."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Histórico no aparelho",
+     "texto": "Guarda localmente o que você assistiu, sem depender de conta."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE A FONTE",
+    "ASSISTE"
+   ]
+  }
+ },
+ "legenda_abertura": "Estes são os 5 repositórios que mais crescem no GitHub em desenvolvimento web e apps: de personagem que copia seu rosto pela câmera a loja de apps grátis. Passe o carrossel para ver o que cada um faz. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios que mais crescem no GitHub em desenvolvimento web e apps. Confira no perfil e depois passe no inema.club: está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
