@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "19/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+53.068",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "AGENTES DE IA DOMINAM O GITHUB",
+  "destaque": "AGENTES",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "UMA FROTA DE BOTS",
+    "COM SUA ASSINATURA"
+   ],
+   "o_que_e": "Um app de código aberto que põe vários bots de IA para trabalhar com a sua própria assinatura do Claude Code ou do Codex, no computador ou no celular.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Pede pelo Slack",
+     "texto": "Você pede a correção de um erro no Slack e recebe o trabalho já testado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Divide tarefas grandes",
+     "texto": "Um agente reparte o trabalho entre outros e depois junta os resultados."
+    }
+   ],
+   "fluxo": [
+    "PEDE NO SLACK",
+    "OS BOTS FAZEM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+19.242",
+   "stat_rotulo": "na semana",
+   "total": "195.496",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Ray-lea/Argus",
+   "repo": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "gancho": [
+    "GERENCIADOR DE",
+    "TAREFAS MAIS RÁPIDO"
+   ],
+   "o_que_e": "Um gerenciador de tarefas para Windows, mais rápido que o do sistema, que guarda 30 dias de histórico do uso do seu computador.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Histórico de 30 dias",
+     "texto": "Clique em qualquer momento do gráfico e veja o programa mais pesado."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Temperatura e disco",
+     "texto": "Mostra a temperatura da CPU, o consumo de energia e a saúde do disco."
+    }
+   ],
+   "fluxo": [
+    "ABRE O ARGUS",
+    "VÊ OS PROCESSOS",
+    "FECHA O PESADO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+11.510",
+   "stat_rotulo": "na semana",
+   "total": "26.795",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "UM HACKER DE IA",
+    "PARA TESTAR DEFESAS"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz testes de invasão sozinho, para equipes de segurança que simulam ataques (o chamado red team).",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "Instala como programa de terminal, junto com um pacote pronto do Docker."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Ataque simulado",
+     "texto": "Age como um invasor autônomo para testar a segurança de sistemas."
+    }
+   ],
+   "fluxo": [
+    "SOBE NO DOCKER",
+    "DEFINE O ALVO",
+    "A IA ATACA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+8.898",
+   "stat_rotulo": "na semana",
+   "total": "20.234",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "DietrichGebert/ponytail",
+   "repo": "ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "gancho": [
+    "MENOS CÓDIGO",
+    "MESMA SEGURANÇA"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA, como o Claude Code, que faz a IA escrever só o código que a tarefa precisa, sem cortar testes nem segurança.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Bem menos código",
+     "texto": "Nos testes do autor, o agente escreveu 53% menos código e gastou menos."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "Passou em todas as tarefas de segurança testadas, mesmo com menos código."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO AGENTE",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.072",
+   "stat_rotulo": "na semana",
+   "total": "216.278",
+   "info2": "JavaScript · desde 06/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "mksglu/context-mode",
+   "repo": "context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "gancho": [
+    "MENOS LIXO",
+    "NA MEMÓRIA DA IA"
+   ],
+   "o_que_e": "Um complemento grátis e local que impede os resultados das ferramentas de lotarem a memória de conversa do seu agente de programação com IA.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Funciona com 11 agentes",
+     "texto": "Liga no Claude Code, Codex, Gemini CLI, Copilot CLI e outros agentes."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Dados no seu PC",
+     "texto": "É grátis, roda local e guarda os dados de uso na sua própria máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA GRÁTIS",
+    "A IA TRABALHA",
+    "CONTEXTO LIMPO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+6.346",
+   "stat_rotulo": "na semana",
+   "total": "42.686",
+   "info2": "JavaScript · desde 02/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

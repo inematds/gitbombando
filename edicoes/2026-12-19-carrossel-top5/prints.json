@@ -1,0 +1,42 @@
+{
+ "stablyai/orca": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+  "tam": [
+   1400,
+   876
+  ]
+ },
+ "Ray-lea/Argus": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "DietrichGebert/ponytail": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "mksglu/context-mode": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-dark.png",
+  "tam": [
+   1400,
+   700
+  ]
+ }
+}
