@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA DE GRAÇA",
+  "destaque": "GRAÇA"
+ },
+ "repos": {
+  "Ebony-Vinyl/dsh-our-free-model": {
+   "gancho": [
+    "MODELOS DE IA",
+    "DE GRAÇA?"
+   ],
+   "o_que_e": "Um programa para Windows e Mac que liga seus agentes de IA a modelos gratuitos de várias empresas por uma porta única no seu computador.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala e já usa",
+     "texto": "A versão para Windows já vem pronta e funciona logo depois de instalar."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Mais de 170 provedores",
+     "texto": "Junta contas de várias empresas de IA e ajuda a escolher o modelo."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "LIGA SEU AGENTE",
+    "USA DE GRAÇA"
+   ]
+  },
+  "PopostAI/popost": {
+   "gancho": [
+    "COLA O LINK.",
+    "REFAZ O VIRAL."
+   ],
+   "o_que_e": "Uma ferramenta que recria vídeos e posts virais com agentes de IA: você cola o link do TikTok, Instagram ou YouTube e recebe um projeto editável.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 200 modelos",
+     "texto": "Modelos prontos de vídeos e carrosséis virais para começar rápido."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga com Claude Code",
+     "texto": "Funciona com mais de 20 agentes e roda grátis no seu computador."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA RECRIA",
+    "EDITA E POSTA"
+   ]
+  },
+  "clipy-recorder/clipy": {
+   "gancho": [
+    "GRAVE A TELA.",
+    "A IA ENTENDE."
+   ],
+   "o_que_e": "Um gravador de tela de código aberto: você grava e fala, e agentes como Claude Code e Cursor recebem a transcrição, os momentos-chave e as imagens.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Fala vira texto",
+     "texto": "Sua narração é transcrita e entregue ao agente junto com capturas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Extensão para Chrome",
+     "texto": "Comece pela extensão grátis do Chrome; também há app para Mac e Windows."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A TELA",
+    "FALA O PROBLEMA",
+    "A IA ASSISTE"
+   ]
+  },
+  "DozenTwelve/Papermorph": {
+   "gancho": [
+    "UM LIVRO.",
+    "VIRA AULA ANIMADA."
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma livros e apostilas em aulas narradas, filmes animados e páginas interativas na internet.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Vários formatos",
+     "texto": "Um texto vira documentário, vídeos curtos verticais e história rolável."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Sem servidor",
+     "texto": "Tudo é página estática: sem banco de dados, sem conta, hospeda onde quiser."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O LIVRO",
+    "A IA ADAPTA",
+    "AULA NA WEB"
+   ]
+  },
+  "Pal-AI-Lab/Cortico": {
+   "gancho": [
+    "CRIE UM PERSONAGEM",
+    "QUE NUNCA PARA."
+   ],
+   "o_que_e": "Uma base para criar personagens de IA que ficam ligados o tempo todo, como streamers virtuais, e agem em chats, jogos ao vivo e outros lugares.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Painel em português",
+     "texto": "A interface web tem versão em português do Brasil e mais dez idiomas."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Modelo local ou online",
+     "texto": "Liga a modelos de IA de várias empresas ou rodando no seu computador."
+    }
+   ],
+   "fluxo": [
+    "CRIA A PERSONA",
+    "LIGA OS CANAIS",
+    "O BOT AGE"
+   ]
+  }
+ },
+ "legenda_abertura": "Estes são os 5 repositórios de sistemas de agentes de IA que mais crescem no GitHub agora. Passe o carrossel para ver o que cada um faz e como se usa. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub, de modelos grátis a gravador de tela que a IA entende. Confira no perfil @inema.tds. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

@@ -1,0 +1,46 @@
+{
+ "Ebony-Vinyl/dsh-our-free-model": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Ebony-Vinyl/dsh-our-free-model",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "PopostAI/popost": {
+  "fonte": "readme",
+  "url": "https://static.popost.ai/readme/tim-synchronized-20261215-5a69682f73d6/T01-synchronized.webp",
+  "tam": [
+   576,
+   512
+  ],
+  "existente": true
+ },
+ "clipy-recorder/clipy": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/clipy-recorder/clipy",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "DozenTwelve/Papermorph": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/DozenTwelve/Papermorph/main/img/readme/bookshelf.webp",
+  "tam": [
+   720,
+   1229
+  ],
+  "existente": true
+ },
+ "Pal-AI-Lab/Cortico": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Pal-AI-Lab/Cortico/main/assets/cortina-banner-dark.png",
+  "tam": [
+   800,
+   256
+  ],
+  "existente": true
+ }
+}

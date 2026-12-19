@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "19/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+1.552",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA DE GRAÇA",
+  "destaque": "GRAÇA",
+  "fundo": [
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Ebony-Vinyl/dsh-our-free-model",
+   "repo": "dsh-our-free-model",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "gancho": [
+    "MODELOS DE IA",
+    "DE GRAÇA?"
+   ],
+   "o_que_e": "Um programa para Windows e Mac que liga seus agentes de IA a modelos gratuitos de várias empresas por uma porta única no seu computador.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Instala e já usa",
+     "texto": "A versão para Windows já vem pronta e funciona logo depois de instalar."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Mais de 170 provedores",
+     "texto": "Junta contas de várias empresas de IA e ajuda a escolher o modelo."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "LIGA SEU AGENTE",
+    "USA DE GRAÇA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.163",
+   "stat_rotulo": "por dia",
+   "total": "99.845",
+   "info2": "JavaScript · criado há 86 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "PopostAI/popost",
+   "repo": "popost",
+   "url": "https://github.com/PopostAI/popost",
+   "gancho": [
+    "COLA O LINK.",
+    "REFAZ O VIRAL."
+   ],
+   "o_que_e": "Uma ferramenta que recria vídeos e posts virais com agentes de IA: você cola o link do TikTok, Instagram ou YouTube e recebe um projeto editável.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Mais de 200 modelos",
+     "texto": "Modelos prontos de vídeos e carrosséis virais para começar rápido."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga com Claude Code",
+     "texto": "Funciona com mais de 20 agentes e roda grátis no seu computador."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA RECRIA",
+    "EDITA E POSTA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+186",
+   "stat_rotulo": "por dia",
+   "total": "5.622",
+   "info2": "HTML · criado há 30 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "clipy-recorder/clipy",
+   "repo": "clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "gancho": [
+    "GRAVE A TELA.",
+    "A IA ENTENDE."
+   ],
+   "o_que_e": "Um gravador de tela de código aberto: você grava e fala, e agentes como Claude Code e Cursor recebem a transcrição, os momentos-chave e as imagens.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Fala vira texto",
+     "texto": "Sua narração é transcrita e entregue ao agente junto com capturas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Extensão para Chrome",
+     "texto": "Comece pela extensão grátis do Chrome; também há app para Mac e Windows."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A TELA",
+    "FALA O PROBLEMA",
+    "A IA ASSISTE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+157",
+   "stat_rotulo": "por dia",
+   "total": "4.201",
+   "info2": "Rust · criado há 27 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "DozenTwelve/Papermorph",
+   "repo": "Papermorph",
+   "url": "https://github.com/DozenTwelve/Papermorph",
+   "gancho": [
+    "UM LIVRO.",
+    "VIRA AULA ANIMADA."
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma livros e apostilas em aulas narradas, filmes animados e páginas interativas na internet.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Vários formatos",
+     "texto": "Um texto vira documentário, vídeos curtos verticais e história rolável."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Sem servidor",
+     "texto": "Tudo é página estática: sem banco de dados, sem conta, hospeda onde quiser."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O LIVRO",
+    "A IA ADAPTA",
+    "AULA NA WEB"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+42",
+   "stat_rotulo": "por dia",
+   "total": "3.284",
+   "info2": "JavaScript · criado há 77 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "Pal-AI-Lab/Cortico",
+   "repo": "Cortico",
+   "url": "https://github.com/Pal-AI-Lab/Cortico",
+   "gancho": [
+    "CRIE UM PERSONAGEM",
+    "QUE NUNCA PARA."
+   ],
+   "o_que_e": "Uma base para criar personagens de IA que ficam ligados o tempo todo, como streamers virtuais, e agem em chats, jogos ao vivo e outros lugares.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Painel em português",
+     "texto": "A interface web tem versão em português do Brasil e mais dez idiomas."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Modelo local ou online",
+     "texto": "Liga a modelos de IA de várias empresas ou rodando no seu computador."
+    }
+   ],
+   "fluxo": [
+    "CRIA A PERSONA",
+    "LIGA OS CANAIS",
+    "O BOT AGE"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+4",
+   "stat_rotulo": "por dia",
+   "total": "395",
+   "info2": "TypeScript · criado há 97 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
