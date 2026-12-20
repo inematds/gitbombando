@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete correta; posições, estrelas totais e pílulas 🔥 (5.515, 6.668, 9.188, 11.610, 19.157) batem com o top10.json; avatar e fecho com caixa vermelha e pílula inema.club estão presentes.",
+ "sugestoes": [
+  "10.7s: o contador mostra 52.137 enquanto a legenda já diz 52.138; vale sincronizar para o valor final chegar junto com a fala.",
+  "57.58s/64.28s: o gráfico do Argus tem só 2 barras (curva com 3 dias) e fica pobre perto dos outros; um rótulo como 'repo novo, out/2026' daria contexto.",
+  "0.05–4.0s: a imagem do Windows rachando aparece pequena atrás da manchete; com o raio e os estilhaços mais visíveis, o gancho visual seria mais forte.",
+  "84.37s: o banner INEMA.CLUB é muito carregado e tem letras miúdas ilegíveis no celular; uma versão simplificada leria melhor."
+ ]
+}

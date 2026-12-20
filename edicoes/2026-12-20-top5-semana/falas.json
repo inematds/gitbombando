@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Um programador refez sozinho o gerenciador de tarefas do Windows. E o dele abre quatro vezes mais rápido que o da Microsoft.",
+  "legenda": "Um programador refez sozinho o gerenciador de tarefas do Windows. E o dele abre quatro vezes mais rápido que o da Microsoft."
+ },
+ {
+  "id": "f2",
+  "fala": "Os cinco projetos que mais cresceram no GitHub nesta semana somaram cinquenta e dois mil cento e trinta e oito estrelas. Vou do quinto ao primeiro.",
+  "legenda": "Os cinco projetos que mais cresceram no GitHub nesta semana somaram 52.138 estrelas. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Context Mode. A inteligência artificial que programa se confunde quando lê coisa demais. Esse plugin gratuito filtra tudo no seu próprio computador e entrega só o essencial. Somou cinco mil quinhentas e quinze estrelas.",
+  "legenda": "Em quinto, Context Mode. A inteligência artificial que programa se confunde quando lê coisa demais. Esse plugin gratuito filtra tudo no seu próprio computador e entrega só o essencial. Somou 5.515 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: Ponytail. Ele ensina a sua inteligência artificial a escrever só o necessário, como aquele veterano que resolve em uma linha. Quase metade do código, e mais barato. Ganhou seis mil seiscentas e sessenta e oito estrelas.",
+  "legenda": "Número quatro: Ponytail. Ele ensina a sua inteligência artificial a escrever só o necessário, como aquele veterano que resolve em uma linha. Quase metade do código, e mais barato. Ganhou 6.668 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, Decepticon, um hacker de inteligência artificial que ataca sozinho pra testar defesas. Isso é polêmico, cuidado: só com autorização. Cresceu setenta e nove por cento: nove mil cento e oitenta e oito estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, Decepticon, um hacker de inteligência artificial que ataca sozinho pra testar defesas. Isso é polêmico, cuidado: só com autorização. Cresceu 79%: 9.188 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Medalha de prata: Argus, aquele do começo. Substitui o gerenciador de tarefas do Windows, guarda um mês de histórico e mostra a temperatura do processador. Subiu quase setenta por cento: onze mil seiscentas e dez estrelas.",
+  "legenda": "Medalha de prata: Argus, aquele do começo. Substitui o gerenciador de tarefas do Windows, guarda um mês de histórico e mostra a temperatura do processador. Subiu quase 70%: 11.610 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "E o número um. Orca. Você pede pelo celular, e uma equipe de robôs divide o trabalho e entrega pronto. Usando a assinatura que você já paga. Disparou com dezenove mil cento e cinquenta e sete estrelas.",
+  "legenda": "E o número um. Orca. Você pede pelo celular, e uma equipe de robôs divide o trabalho e entrega pronto. Usando a assinatura que você já paga. Disparou com 19.157 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema ponto club, e lá você aprende a integrar esses projetos no seu dia a dia, em vez de só copiar. Direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no inema.club, e lá você aprende a integrar esses projetos no seu dia a dia, em vez de só copiar. Direto na internet."
+ }
+]
