@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Terceira semana seguida no topo. Quase vinte mil estrelas em sete dias, e ninguém consegue derrubar esse projeto.",
+  "legenda": "Terceira semana seguida no topo. Quase vinte mil estrelas em 7 dias, e ninguém consegue derrubar esse projeto."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram na semana somaram setenta e uma mil e duzentas estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram na semana somaram 71.200 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, World Monitor. Um painel gratuito que mostra o mundo ao vivo num mapa: conflitos, rotas de navios, mercados e o risco de cada país. Ganhou duas mil quinhentas e sessenta e três estrelas.",
+  "legenda": "Em décimo, World Monitor. Um painel gratuito que mostra o mundo ao vivo num mapa: conflitos, rotas de navios, mercados e o risco de cada país. Ganhou 2.563 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, e tem big tech: é da OpenAI. Um kit de extensões que liga a inteligência artificial deles ao Figma, ao Notion e a outros apps. São três mil seiscentas e trinta e quatro estrelas.",
+  "legenda": "Número nove, e tem big tech: é da OpenAI. Um kit de extensões que liga a inteligência artificial deles ao Figma, ao Notion e a outros apps. São 3.634 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, Hermes Agent. Um assistente que lembra das suas preferências, aprende tarefas novas e conversa com você pelo Telegram ou WhatsApp. Somou três mil novecentas e quarenta e quatro estrelas.",
+  "legenda": "Em oitavo, Hermes Agent. Um assistente que lembra das suas preferências, aprende tarefas novas e conversa com você pelo Telegram ou WhatsApp. Somou 3.944 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo lugar, Claude Code Best Practice. Um guia gratuito com os truques pra tirar o máximo do Claude, a inteligência artificial que programa. Mais quatro mil cento e sessenta e seis estrelas.",
+  "legenda": "Sétimo lugar, Claude Code Best Practice. Um guia gratuito com os truques pra tirar o máximo do Claude, a inteligência artificial que programa. Mais 4.166 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Em sexto, Magnitude, que estava no pódio semana passada. Roda inteligência artificial poderosa no computador que você já tem, de graça e sem mandar nada pra fora. Ganhou quatro mil setecentas e cinquenta e cinco estrelas.",
+  "legenda": "Em sexto, Magnitude, que estava no pódio semana passada. Roda inteligência artificial poderosa no computador que você já tem, de graça e sem mandar nada pra fora. Ganhou 4.755 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Context Mode. Impede que a inteligência artificial se afogue em informação inútil. Resultado: ela fica mais rápida e mais barata. Ganhou cinco mil quinhentas e quinze estrelas.",
+  "legenda": "Número cinco, Context Mode. Impede que a inteligência artificial se afogue em informação inútil. Resultado: ela fica mais rápida e mais barata. Ganhou 5.515 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, Ponytail. Faz a inteligência artificial pensar como aquele programador veterano e preguiçoso, que troca cinquenta linhas por uma. Foram seis mil seiscentas e sessenta e oito estrelas.",
+  "legenda": "Em quarto, Ponytail. Faz a inteligência artificial pensar como aquele programador veterano e preguiçoso, que troca cinquenta linhas por uma. Foram 6.668 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Número três, Decepticon. Um hacker de inteligência artificial que invade sistemas sozinho, pra empresas testarem suas defesas. Isso é polêmico, cuidado. São nove mil cento e oitenta e oito estrelas.",
+  "legenda": "E agora o pódio. Número três, Decepticon. Um hacker de inteligência artificial que invade sistemas sozinho, pra empresas testarem suas defesas. Isso é polêmico, cuidado. São 9.188 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, Argus. Um gerenciador de tarefas pro Windows, muito mais rápido que o original. Cresceu quase setenta por cento na semana: onze mil seiscentas e dez estrelas.",
+  "legenda": "Em segundo, Argus. Um gerenciador de tarefas pro Windows, muito mais rápido que o original. Cresceu quase 70% na semana: 11.610 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. Orca. De novo. Ele não sai do top dez. Você pede pelo celular, e um time de robôs de inteligência artificial devolve o trabalho pronto. São dezenove mil cento e cinquenta e sete estrelas.",
+  "legenda": "E o número um. Orca. De novo. Ele não sai do Top 10. Você pede pelo celular, e um time de robôs de inteligência artificial devolve o trabalho pronto. São 19.157 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

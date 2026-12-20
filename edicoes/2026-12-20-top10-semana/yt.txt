@@ -1,0 +1,12 @@
+19.157 estrelas em 7 dias: Orca é o nº 1 do GitHub pela terceira semana seguida
+
+#1 stablyai/orca — https://github.com/stablyai/orca
+#2 Ray-lea/Argus — https://github.com/Ray-lea/Argus
+#3 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#4 DietrichGebert/ponytail — https://github.com/DietrichGebert/ponytail
+#5 mksglu/context-mode — https://github.com/mksglu/context-mode
+#6 magnitudedev/magnitude — https://github.com/magnitudedev/magnitude
+#7 shanraisshan/claude-code-best-practice — https://github.com/shanraisshan/claude-code-best-practice
+#8 NousResearch/hermes-agent — https://github.com/NousResearch/hermes-agent
+#9 openai/plugins — https://github.com/openai/plugins
+#10 koala73/worldmonitor — https://github.com/koala73/worldmonitor

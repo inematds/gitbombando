@@ -1,0 +1,138 @@
+modo: semana
+gancho:
+  tipo: estatistica
+  manchete: +19.157 ESTRELAS EM 7 DIAS
+  destaque: '+19.157'
+  objeto: um troféu dourado pegando fogo em cima de uma tela de celular rachada, com
+    faíscas amarelas explodindo
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: stablyai/orca · 19,157 stars this week
+abertura:
+  cena: sala de controle escura à noite, telas apagadas, só a luz amarela vindo do
+    centro
+partes:
+- etapa: gancho
+  fala: Terceira semana seguida no topo. Quase vinte mil estrelas em sete dias, e
+    ninguém consegue derrubar esse projeto.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram na semana somaram setenta e uma mil e duzentas
+    estrelas. Vou do décimo ao primeiro.
+  numero: '71.200'
+- etapa: repo
+  repo: koala73/worldmonitor
+  desc: 'Painel gratuito que mostra o mundo ao vivo: conflitos, navios, mercados e
+    riscos.'
+  destaque: ao vivo
+  numero: '2.563'
+  fala: 'Em décimo, World Monitor. Um painel gratuito que mostra o mundo ao vivo num
+    mapa: conflitos, rotas de navios, mercados e o risco de cada país. Ganhou duas
+    mil quinhentas e sessenta e três estrelas.'
+- etapa: repo
+  repo: openai/plugins
+  desc: Extensões oficiais da OpenAI que ligam a IA ao Figma, Notion e outros apps.
+  destaque: OpenAI
+  numero: '3.634'
+  fala: 'Número nove, e tem big tech: é da OpenAI. Um kit de extensões que liga a
+    inteligência artificial deles ao Figma, ao Notion e a outros apps. São três mil
+    seiscentas e trinta e quatro estrelas.'
+- etapa: repo
+  repo: NousResearch/hermes-agent
+  desc: Assistente de IA que lembra de você, aprende tarefas e conversa pelo WhatsApp.
+  destaque: lembra de você
+  numero: '3.944'
+  fala: Em oitavo, Hermes Agent. Um assistente que lembra das suas preferências, aprende
+    tarefas novas e conversa com você pelo Telegram ou WhatsApp. Somou três mil novecentas
+    e quarenta e quatro estrelas.
+- etapa: repo
+  repo: shanraisshan/claude-code-best-practice
+  desc: Guia gratuito com os truques pra tirar o máximo do Claude, a IA que programa.
+  destaque: truques
+  numero: '4.166'
+  fala: Sétimo lugar, Claude Code Best Practice. Um guia gratuito com os truques pra
+    tirar o máximo do Claude, a inteligência artificial que programa. Mais quatro
+    mil cento e sessenta e seis estrelas.
+- etapa: repo
+  repo: magnitudedev/magnitude
+  desc: Roda IAs poderosas no computador que você já tem, de graça e com privacidade.
+  destaque: de graça
+  numero: '4.755'
+  fala: Em sexto, Magnitude, que estava no pódio semana passada. Roda inteligência
+    artificial poderosa no computador que você já tem, de graça e sem mandar nada
+    pra fora. Ganhou quatro mil setecentas e cinquenta e cinco estrelas.
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: 'Impede que a IA se afogue em informação inútil: fica mais rápida e mais barata.'
+  destaque: mais barata
+  numero: '5.515'
+  fala: 'Número cinco, Context Mode. Impede que a inteligência artificial se afogue
+    em informação inútil. Resultado: ela fica mais rápida e mais barata. Ganhou cinco
+    mil quinhentas e quinze estrelas.'
+- etapa: repo
+  repo: DietrichGebert/ponytail
+  desc: 'Faz a IA programar como um veterano preguiçoso: menos código, mesmo resultado.'
+  destaque: menos código
+  numero: '6.668'
+  fala: Em quarto, Ponytail. Faz a inteligência artificial pensar como aquele programador
+    veterano e preguiçoso, que troca cinquenta linhas por uma. Foram seis mil seiscentas
+    e sessenta e oito estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'Hacker de IA que invade sistemas sozinho pra testar defesas. Polêmico: cuidado.'
+  destaque: invade sistemas sozinho
+  numero: '9.188'
+  fala: E agora o pódio. Número três, Decepticon. Um hacker de inteligência artificial
+    que invade sistemas sozinho, pra empresas testarem suas defesas. Isso é polêmico,
+    cuidado. São nove mil cento e oitenta e oito estrelas.
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas pro Windows, muito mais rápido e completo que o original.
+  destaque: muito mais rápido
+  numero: '11.610'
+  fala: 'Em segundo, Argus. Um gerenciador de tarefas pro Windows, muito mais rápido
+    que o original. Cresceu quase setenta por cento na semana: onze mil seiscentas
+    e dez estrelas.'
+- etapa: repo
+  repo: stablyai/orca
+  desc: Mande robôs de IA trabalharem pelo celular, com a assinatura que você já tem.
+  destaque: robôs de IA
+  numero: '19.157'
+  fala: E o número um. Orca. De novo. Ele não sai do top dez. Você pede pelo celular,
+    e um time de robôs de inteligência artificial devolve o trabalho pronto. São dezenove
+    mil cento e cinquenta e sete estrelas.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá
+    você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  quase vinte mil: quase 20 mil
+  sete dias: 7 dias
+  setenta e uma mil e duzentas: '71.200'
+  duas mil quinhentas e sessenta e três: '2.563'
+  três mil seiscentas e trinta e quatro: '3.634'
+  três mil novecentas e quarenta e quatro: '3.944'
+  quatro mil cento e sessenta e seis: '4.166'
+  quatro mil setecentas e cinquenta e cinco: '4.755'
+  cinco mil quinhentas e quinze: '5.515'
+  seis mil seiscentas e sessenta e oito: '6.668'
+  nove mil cento e oitenta e oito: '9.188'
+  setenta por cento: 70%
+  onze mil seiscentas e dez: '11.610'
+  dezenove mil cento e cinquenta e sete: '19.157'
+  top dez: Top 10
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: '19.157 estrelas em 7 dias: Orca é o nº 1 do GitHub pela terceira semana
+    seguida'
+  contexto: 'Top 10 da semana no GitHub, do décimo ao primeiro, explicado em português
+    simples. Destaque: o Orca, robôs de IA comandados pelo celular, ganhou 19.157
+    estrelas e segue no topo.'
+  telegram: O Top 10 da semana no GitHub somou 71.200 estrelas. O Orca, robôs de IA
+    que você comanda pelo celular, lidera pela terceira semana com 19.157 estrelas.
+    Tem ainda um gerenciador de tarefas turbinado pro Windows e um hacker de IA polêmico.
