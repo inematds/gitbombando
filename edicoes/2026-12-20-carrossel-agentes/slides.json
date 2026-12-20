@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "20/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+3.948",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "AGENTES DE IA GANHAM TIME PRÓPRIO",
+  "destaque": "TIME",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "DietrichGebert/ponytail",
+   "repo": "ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMA SEGURANÇA?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA como o Claude Code que faz o agente escrever só o código que a tarefa precisa, sem cortar testes nem segurança.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Menos código e custo",
+     "texto": "Nos testes do projeto, gerou menos código, em menos tempo e com custo menor."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "Passou em todas as rodadas das tarefas de segurança testadas no projeto."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A SKILL",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.133",
+   "stat_rotulo": "por dia",
+   "total": "216.957",
+   "info2": "JavaScript · criado há 191 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "affaan-m/ECC",
+   "repo": "ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "MAIS AFIADO"
+   ],
+   "o_que_e": "Um pacote de habilidades, memória e proteções que deixa agentes de programação como Claude Code, Codex e Cursor mais eficientes.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória e habilidades",
+     "texto": "Junta habilidades, instintos e memória para o agente trabalhar melhor."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Codex, Opencode, Cursor e outros."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "USA NO AGENTE",
+    "TRABALHA MELHOR"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+967",
+   "stat_rotulo": "por dia",
+   "total": "325.454",
+   "info2": "JavaScript · criado há 336 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "UMA FROTA DE BOTS",
+    "NO SEU CELULAR?"
+   ],
+   "o_que_e": "Um aplicativo de código aberto para comandar vários robôs de IA com a sua própria assinatura do Claude Code ou Codex, no computador ou no celular.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Pede a correção de um erro no Slack e recebe uma proposta já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os agentes seguem trabalhando mesmo quando seu notebook dorme."
+    }
+   ],
+   "fluxo": [
+    "PEDE AO BOT",
+    "AGENTES DIVIDEM",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+711",
+   "stat_rotulo": "por dia",
+   "total": "197.978",
+   "info2": "TypeScript · criado há 278 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Graphify-Labs/graphify",
+   "repo": "graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "gancho": [
+    "SEU PROJETO VIRA",
+    "UM MAPA"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que transforma código, documentos e PDFs de um projeto num mapa de conexões que você consulta.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Código fica no seu PC",
+     "texto": "O mapa do código é feito no seu computador, sem enviar nada para fora."
+    },
+    {
+     "icone": "search",
+     "titulo": "Cada ligação explicada",
+     "texto": "Mostra o que foi lido direto da fonte e o que foi deduzido pelo programa."
+    }
+   ],
+   "fluxo": [
+    "DIGITA COMANDO",
+    "MAPA É CRIADO",
+    "VOCÊ PERGUNTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+625",
+   "stat_rotulo": "por dia",
+   "total": "163.026",
+   "info2": "Python · criado há 261 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "garrytan/gstack",
+   "repo": "gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "gancho": [
+    "CÓDIGO DA IA",
+    "QUE DÁ PRA CONFIAR"
+   ],
+   "o_que_e": "Um conjunto gratuito de comandos para agentes de programação que revisa o código da IA, testa no navegador e bloqueia comandos perigosos.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Revisão que acha erros",
+     "texto": "Nos testes do projeto, a revisão achou bem mais erros que uma leitura simples."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Trava de segurança",
+     "texto": "Uma proteção que barra comandos que poderiam apagar ou estragar coisas."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE CÓDIGO",
+    "PEDE REVISÃO",
+    "ENVIA COM PROVA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+512",
+   "stat_rotulo": "por dia",
+   "total": "145.076",
+   "info2": "TypeScript · criado há 284 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

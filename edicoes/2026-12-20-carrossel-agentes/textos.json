@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "AGENTES DE IA GANHAM TIME PRÓPRIO",
+  "destaque": "TIME"
+ },
+ "repos": {
+  "DietrichGebert/ponytail": {
+   "gancho": [
+    "MENOS CÓDIGO,",
+    "MESMA SEGURANÇA?"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA como o Claude Code que faz o agente escrever só o código que a tarefa precisa, sem cortar testes nem segurança.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Menos código e custo",
+     "texto": "Nos testes do projeto, gerou menos código, em menos tempo e com custo menor."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Segurança mantida",
+     "texto": "Passou em todas as rodadas das tarefas de segurança testadas no projeto."
+    }
+   ],
+   "fluxo": [
+    "INSTALA A SKILL",
+    "PEDE A TAREFA",
+    "CÓDIGO ENXUTO"
+   ]
+  },
+  "affaan-m/ECC": {
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "MAIS AFIADO"
+   ],
+   "o_que_e": "Um pacote de habilidades, memória e proteções que deixa agentes de programação como Claude Code, Codex e Cursor mais eficientes.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Memória e habilidades",
+     "texto": "Junta habilidades, instintos e memória para o agente trabalhar melhor."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vários agentes",
+     "texto": "Funciona com Claude Code, Codex, Opencode, Cursor e outros."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PLUGIN",
+    "USA NO AGENTE",
+    "TRABALHA MELHOR"
+   ]
+  },
+  "stablyai/orca": {
+   "gancho": [
+    "UMA FROTA DE BOTS",
+    "NO SEU CELULAR?"
+   ],
+   "o_que_e": "Um aplicativo de código aberto para comandar vários robôs de IA com a sua própria assinatura do Claude Code ou Codex, no computador ou no celular.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Pede a correção de um erro no Slack e recebe uma proposta já testada."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Roda em qualquer lugar",
+     "texto": "Os agentes seguem trabalhando mesmo quando seu notebook dorme."
+    }
+   ],
+   "fluxo": [
+    "PEDE AO BOT",
+    "AGENTES DIVIDEM",
+    "VOCÊ REVISA"
+   ]
+  },
+  "Graphify-Labs/graphify": {
+   "gancho": [
+    "SEU PROJETO VIRA",
+    "UM MAPA"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de IA que transforma código, documentos e PDFs de um projeto num mapa de conexões que você consulta.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Código fica no seu PC",
+     "texto": "O mapa do código é feito no seu computador, sem enviar nada para fora."
+    },
+    {
+     "icone": "search",
+     "titulo": "Cada ligação explicada",
+     "texto": "Mostra o que foi lido direto da fonte e o que foi deduzido pelo programa."
+    }
+   ],
+   "fluxo": [
+    "DIGITA COMANDO",
+    "MAPA É CRIADO",
+    "VOCÊ PERGUNTA"
+   ]
+  },
+  "garrytan/gstack": {
+   "gancho": [
+    "CÓDIGO DA IA",
+    "QUE DÁ PRA CONFIAR"
+   ],
+   "o_que_e": "Um conjunto gratuito de comandos para agentes de programação que revisa o código da IA, testa no navegador e bloqueia comandos perigosos.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Revisão que acha erros",
+     "texto": "Nos testes do projeto, a revisão achou bem mais erros que uma leitura simples."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Trava de segurança",
+     "texto": "Uma proteção que barra comandos que poderiam apagar ou estragar coisas."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE CÓDIGO",
+    "PEDE REVISÃO",
+    "ENVIA COM PROVA"
+   ]
+  }
+ },
+ "legenda_abertura": "Os agentes de IA estão ganhando ferramentas próprias para escrever menos, revisar melhor e trabalhar em equipe. Arraste o carrossel e veja os 5 projetos que mais crescem no GitHub nessa área. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 repositórios de agentes de IA que mais crescem no GitHub. Confira no perfil @inema.tds. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
