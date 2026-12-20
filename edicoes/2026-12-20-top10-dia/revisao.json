@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete idêntica à ficha. Posições e pílulas 🔥 de estrelas conferem com o top10.json do #10 ao #1, assim como o total 5.177. O avatar está presente e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "85.14: o cartão do #4 (gemini-skills) já aparece enquanto a legenda ainda diz 'SÃO 382 ESTRELAS.', que é do openpilot; vale ajustar a troca do cartão para depois do fim da fala anterior.",
+  "75.0 e 85.14: o contador do painel de baixo ainda está em 0 com o gráfico quase vazio; começar a animação um pouco antes deixa o quadro menos morto.",
+  "24.29–125.71: os rótulos do gráfico de barras e o nome do repo no topo do painel ficam minúsculos no celular; dá para aumentar a fonte ou tirar os rótulos.",
+  "0.05–4.0: a capa é forte, mas a claquete fica parcialmente escondida pela legenda; subir a legenda ou o objeto daria mais impacto ao gancho."
+ ]
+}

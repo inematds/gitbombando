@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "A i-á agora dirige filmes. E o projeto que faz isso pulou do sétimo pro primeiro lugar do GitHub, com mil trezentas e dezenove estrelas em um dia.",
+  "legenda": "A i-á agora dirige filmes. E o projeto que faz isso pulou do sétimo pro primeiro lugar do GitHub, com 1.319 estrelas em um dia."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram cinco mil cento e setenta e sete estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 5.177 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o OpenHaystack: seu próprio AirTag caseiro, usando a rede de busca da Apple. Bom pra achar a mochila, mas é polêmico: rastrear alguém escondido é crime, cuidado. São cento e vinte e oito estrelas.",
+  "legenda": "Em décimo, o OpenHaystack: seu próprio AirTag caseiro, usando a rede de busca da Apple. Bom pra achar a mochila, mas é polêmico: rastrear alguém escondido é crime, cuidado. São 128 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o Immich. É um Google Fotos que fica na sua casa: guarda fotos e vídeos num computador seu, sem pagar mensalidade. Mais cento e sessenta e cinco estrelas.",
+  "legenda": "Nono lugar, o Immich. É um Google Fotos que fica na sua casa: guarda fotos e vídeos num computador seu, sem pagar mensalidade. Mais 165 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Número oito, o HexStrike. Ele deixa a i-á usar sozinha mais de cento e cinquenta ferramentas de invasão pra testar sistemas. É polêmico: nas mãos erradas vira arma, cuidado. Foram duzentas e noventa e nove estrelas.",
+  "legenda": "Número oito, o HexStrike. Ele deixa a i-á usar sozinha mais de 150 ferramentas de invasão pra testar sistemas. É polêmico: nas mãos erradas vira arma, cuidado. Foram 299 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, a NVIDIA, gigante dos chips, com o PhysicsNeMo. Um kit pra i-á simular o mundo real: tempestades, batida de carro, até o sangue nas veias. Ganhou trezentas e quatro estrelas.",
+  "legenda": "Em sétimo, a NVIDIA, gigante dos chips, com o PhysicsNeMo. Um kit pra i-á simular o mundo real: tempestades, batida de carro, até o sangue nas veias. Ganhou 304 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o Google. O GNM cria cabeças humanas em três dimensões, com expressões, olhos e até língua, a partir de uma foto comum. Somou trezentas e cinquenta e uma estrelas.",
+  "legenda": "Sexto, o Google. O GNM cria cabeças humanas em três dimensões, com expressões, olhos e até língua, a partir de uma foto comum. Somou 351 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o openpilot. Você liga um aparelhinho no carro e ele melhora o piloto assistido de mais de trezentos modelos. O carro te ajuda a dirigir. São trezentas e oitenta e duas estrelas.",
+  "legenda": "Em quinto, o openpilot. Você liga um aparelhinho no carro e ele melhora o piloto assistido de mais de 300 modelos. O carro te ajuda a dirigir. São 382 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Número quatro, mais Google: o Gemini skills, que não sai do Top dez. Ele ensina a i-á do Google a usar as próprias novidades, pra errar menos. Hoje, quatrocentas e sessenta e quatro estrelas.",
+  "legenda": "Número quatro, mais Google: o Gemini skills, que não sai do Top dez. Ele ensina a i-á do Google a usar as próprias novidades, pra errar menos. Hoje, 464 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, o Anarlog. Ele anota suas reuniões sem colocar um robô na chamada, e tudo fica no seu computador. Rival grátis de app pago. Foram quinhentas e noventa e cinco estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o Anarlog. Ele anota suas reuniões sem colocar um robô na chamada, e tudo fica no seu computador. Rival grátis de app pago. Foram 595 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o líder de ontem, que não sai do Top dez: o skills, do Matt Pocock. As habilidades que um programador experiente usa todo dia com a i-á. Ganhou mil cento e setenta estrelas.",
+  "legenda": "Em segundo, o líder de ontem, que não sai do Top dez: o skills, do Matt Pocock. As habilidades que um programador experiente usa todo dia com a i-á. Ganhou 1.170 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro? O Cinetic. Você descreve o lançamento, e a i-á escreve, anima, põe música e corta o filme. Ontem era sétimo. Hoje, mil trezentas e dezenove estrelas.",
+  "legenda": "E o primeiro? O Cinetic. Você descreve o lançamento, e a i-á escreve, anima, põe música e corta o filme. Ontem era sétimo. Hoje, 1.319 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

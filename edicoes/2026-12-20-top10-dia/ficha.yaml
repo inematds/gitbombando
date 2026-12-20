@@ -1,0 +1,145 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.319: IA VIRA DIRETORA DE CINEMA'
+  destaque: '+1.319'
+  objeto: uma claquete de cinema dourada explodindo em faíscas, com rolos de filme
+    pegando fogo ao redor
+  fontes:
+  - nome: github.com/trending
+    trecho: Leonxlnx/cinetic · 1,319 stars today
+  - nome: github.com/trending
+    trecho: mattpocock/skills · 1,170 stars today
+abertura:
+  cena: sala de cinema escura e vazia, poltronas na sombra, só a luz amarela do projetor
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: A i-á agora dirige filmes. E o projeto que faz isso pulou do sétimo pro primeiro
+    lugar do GitHub, com mil trezentas e dezenove estrelas em um dia.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram cinco mil cento e setenta
+    e sete estrelas. Vou do décimo ao primeiro.
+  numero: '5.177'
+- etapa: repo
+  repo: seemoo-lab/openhaystack
+  desc: Rastreador caseiro tipo AirTag que usa a rede de busca da Apple pra achar
+    suas coisas.
+  destaque: AirTag
+  numero: '128'
+  fala: 'Em décimo, o OpenHaystack: seu próprio AirTag caseiro, usando a rede de busca
+    da Apple. Bom pra achar a mochila, mas é polêmico: rastrear alguém escondido é
+    crime, cuidado. São cento e vinte e oito estrelas.'
+- etapa: repo
+  repo: immich-app/immich
+  desc: Um Google Fotos que fica na sua casa, sem mensalidade, guardando fotos e vídeos.
+  destaque: sem mensalidade
+  numero: '165'
+  fala: 'Nono lugar, o Immich. É um Google Fotos que fica na sua casa: guarda fotos
+    e vídeos num computador seu, sem pagar mensalidade. Mais cento e sessenta e cinco
+    estrelas.'
+- etapa: repo
+  repo: 0x4m4/hexstrike-ai
+  desc: Deixa a IA usar sozinha ferramentas de invasão para testar a segurança de
+    sistemas.
+  destaque: invasão
+  numero: '299'
+  fala: 'Número oito, o HexStrike. Ele deixa a i-á usar sozinha mais de cento e cinquenta
+    ferramentas de invasão pra testar sistemas. É polêmico: nas mãos erradas vira
+    arma, cuidado. Foram duzentas e noventa e nove estrelas.'
+- etapa: repo
+  repo: NVIDIA/physicsnemo
+  desc: 'Kit da NVIDIA para a IA simular o mundo real: tempestades, batidas de carro,
+    sangue.'
+  destaque: NVIDIA
+  numero: '304'
+  fala: 'Em sétimo, a NVIDIA, gigante dos chips, com o PhysicsNeMo. Um kit pra i-á
+    simular o mundo real: tempestades, batida de carro, até o sangue nas veias. Ganhou
+    trezentas e quatro estrelas.'
+- etapa: repo
+  repo: google/GNM
+  desc: Projeto do Google que cria cabeças humanas em 3D, com expressões, a partir
+    de uma foto.
+  destaque: cabeças humanas em 3D
+  numero: '351'
+  fala: Sexto, o Google. O GNM cria cabeças humanas em três dimensões, com expressões,
+    olhos e até língua, a partir de uma foto comum. Somou trezentas e cinquenta e
+    uma estrelas.
+- etapa: repo
+  repo: commaai/openpilot
+  desc: Programa que melhora o piloto assistido de mais de 300 modelos de carro.
+  destaque: piloto assistido
+  numero: '382'
+  fala: Em quinto, o openpilot. Você liga um aparelhinho no carro e ele melhora o
+    piloto assistido de mais de trezentos modelos. O carro te ajuda a dirigir. São
+    trezentas e oitenta e duas estrelas.
+- etapa: repo
+  repo: google-gemini/gemini-skills
+  desc: Coleção do Google que ensina a IA Gemini a usar as próprias novidades e errar
+    menos.
+  destaque: Google
+  numero: '464'
+  fala: 'Número quatro, mais Google: o Gemini skills, que não sai do Top dez. Ele
+    ensina a i-á do Google a usar as próprias novidades, pra errar menos. Hoje, quatrocentas
+    e sessenta e quatro estrelas.'
+- etapa: repo
+  repo: fastrepl/anarlog
+  desc: Anota suas reuniões sem robô na chamada e guarda tudo no seu computador, de
+    graça.
+  destaque: sem robô
+  numero: '595'
+  fala: E agora o pódio. Terceiro, o Anarlog. Ele anota suas reuniões sem colocar
+    um robô na chamada, e tudo fica no seu computador. Rival grátis de app pago. Foram
+    quinhentas e noventa e cinco estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Habilidades prontas que um programador experiente usa todo dia com a IA.
+  destaque: todo dia
+  numero: '1.170'
+  fala: 'Em segundo, o líder de ontem, que não sai do Top dez: o skills, do Matt Pocock.
+    As habilidades que um programador experiente usa todo dia com a i-á. Ganhou mil
+    cento e setenta estrelas.'
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve o lançamento e a IA escreve, anima, põe música e corta o filme.
+  destaque: corta o filme
+  numero: '1.319'
+  fala: E o primeiro? O Cinetic. Você descreve o lançamento, e a i-á escreve, anima,
+    põe música e corta o filme. Ontem era sétimo. Hoje, mil trezentas e dezenove estrelas.
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  mil trezentas e dezenove: '1.319'
+  cinco mil cento e setenta e sete: '5.177'
+  cento e vinte e oito: '128'
+  cento e sessenta e cinco: '165'
+  cento e cinquenta: '150'
+  duzentas e noventa e nove: '299'
+  trezentas e quatro: '304'
+  trezentas e cinquenta e uma: '351'
+  trezentas e oitenta e duas: '382'
+  trezentos: '300'
+  quatrocentas e sessenta e quatro: '464'
+  quinhentas e noventa e cinco: '595'
+  mil cento e setenta: '1.170'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  filmes: '#FACC15'
+  polêmico: '#ff2a1f'
+  invasão: '#ff2a1f'
+  crime: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'A IA virou diretora de cinema: +1.319 estrelas em um dia no GitHub'
+  contexto: Top 10 do GitHub de 20/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Cinetic, que faz a IA montar filmes de lançamento,
+    saltou do sétimo ao primeiro lugar com 1.319 estrelas.
+  telegram: O Cinetic, que faz a IA escrever, animar e editar filmes de lançamento,
+    ficou em primeiro no GitHub com 1.319 estrelas em um dia. O Google apareceu duas
+    vezes no Top 10, e um anotador de reuniões grátis ficou em terceiro.
