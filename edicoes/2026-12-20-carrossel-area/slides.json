@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · IA NO SEU PC",
+ "conta": "@inema.tech",
+ "data_br": "20/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "IA NO SEU PC",
+  "numero": "+1.477",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEU PC OBEDECE À SUA VOZ",
+  "destaque": "VOZ",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "saadkamal/opensky",
+   "repo": "opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "gancho": [
+    "FALE COM O PC.",
+    "ELE CLICA SOZINHO."
+   ],
+   "o_que_e": "Um assistente grátis para Mac, Windows e Linux que abre programas, clica, rola e digita no seu computador quando você pede por voz ou texto.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Voz ou texto",
+     "texto": "Você diz o que quer e ele abre apps, aponta botões e digita."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Pode ficar só no seu PC",
+     "texto": "Usa ChatGPT ou Gemini, ou roda sem internet com Ollama e Whisper."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "ELE CLICA",
+    "TAREFA FEITA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.149",
+   "stat_rotulo": "por dia",
+   "total": "6.396",
+   "info2": "JavaScript · criado há 6 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "jesdga95/basalt",
+   "repo": "basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "gancho": [
+    "MODELOS GRANDES",
+    "NA SUA PLACA?"
+   ],
+   "o_que_e": "Um programa que roda modelos de IA de texto no seu computador, feito para placas de vídeo NVIDIA da geração Blackwell.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa a memória do PC",
+     "texto": "O que não cabe na placa de vídeo fica na memória RAM do computador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com outros apps",
+     "texto": "Conversa no mesmo formato da OpenAI e da Anthropic, então apps já se ligam."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE MODELO",
+    "IA RODANDO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+118",
+   "stat_rotulo": "por dia",
+   "total": "8.770",
+   "info2": "C++ · criado há 75 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "EschatiaLabs/localdive",
+   "repo": "localdive",
+   "url": "https://github.com/EschatiaLabs/localdive",
+   "gancho": [
+    "FALE A TAREFA.",
+    "SEM SAIR DO PC."
+   ],
+   "o_que_e": "Um assistente grátis que escuta você, responde e clica na tela usando modelos de IA que rodam no seu próprio Mac, Windows ou Linux.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Tudo local",
+     "texto": "Os modelos rodam no seu computador pelo Ollama, sem mandar nada para fora."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Ferramentas para agentes",
+     "texto": "Dá tela, mouse e voz para Claude, Cursor, Codex e outros assistentes."
+    }
+   ],
+   "fluxo": [
+    "INSTALA OLLAMA",
+    "VOCÊ FALA",
+    "ELE EXECUTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+95",
+   "stat_rotulo": "por dia",
+   "total": "518",
+   "info2": "Python · criado há 5 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "codeWithNitish01/OpenUltron",
+   "repo": "OpenUltron",
+   "url": "https://github.com/codeWithNitish01/OpenUltron",
+   "gancho": [
+    "UM ASSISTENTE",
+    "QUE SÓ OUVE VOCÊ."
+   ],
+   "o_que_e": "Um assistente de voz grátis para Windows que responde em voz alta e, no modo piloto, assume o mouse para fazer tarefas por você.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Reconhece sua voz",
+     "texto": "Com a identificação de voz, ele responde a você e não à TV."
+    },
+    {
+     "icone": "image",
+     "titulo": "Lê sua tela no PC",
+     "texto": "Um modelo de visão local explica a tela e a imagem não sai do PC."
+    }
+   ],
+   "fluxo": [
+    "DIZ ULTRON",
+    "FAZ O PEDIDO",
+    "ELE RESOLVE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+95",
+   "stat_rotulo": "por dia",
+   "total": "2.121",
+   "info2": "Python · criado há 22 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "QazSmartVision-AI/FaceSDK-Android-iOS",
+   "repo": "FaceSDK-Android-iOS",
+   "url": "https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS",
+   "gancho": [
+    "RECONHECER ROSTO",
+    "SEM INTERNET."
+   ],
+   "o_que_e": "Um kit para programadores colocarem detecção e reconhecimento de rosto em apps de Android e iOS, tudo rodando no próprio celular.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Barra rosto falso",
+     "texto": "Percebe um rosto mostrado numa tela, sem pedir para piscar ou virar."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Fica no aparelho",
+     "texto": "Fotos e dados do rosto nunca saem do celular e não precisa de servidor."
+    }
+   ],
+   "fluxo": [
+    "ABRE A CÂMERA",
+    "LÊ O ROSTO",
+    "CONFIRMA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+20",
+   "stat_rotulo": "por dia",
+   "total": "353",
+   "info2": "criado há 18 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

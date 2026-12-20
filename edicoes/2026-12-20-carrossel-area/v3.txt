@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub · modelos de IA rodando no seu computador · 20/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives9 item 5138
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: O FaceSDK-Android-iOS (slide 6) roda no celular, não no PC, e combina pouco com o tema 'IA no seu PC'. Também vale evitar o cartão automático do GitHub com contagem de estrelas desatualizada (mostra 349 contra 353 no rodapé). O fecho tem bastante espaço vazio que poderia ser aproveitado.

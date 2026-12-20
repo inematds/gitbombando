@@ -1,0 +1,42 @@
+{
+ "saadkamal/opensky": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/social.png",
+  "tam": [
+   1280,
+   640
+  ]
+ },
+ "jesdga95/basalt": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
+  "tam": [
+   960,
+   600
+  ]
+ },
+ "EschatiaLabs/localdive": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/EschatiaLabs/localdive/media/demo/v5/en.webp",
+  "tam": [
+   1200,
+   676
+  ]
+ },
+ "codeWithNitish01/OpenUltron": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/codeWithNitish01/OpenUltron/main/assets/pilot-demo.gif",
+  "tam": [
+   600,
+   526
+  ]
+ },
+ "QazSmartVision-AI/FaceSDK-Android-iOS": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/QazSmartVision-AI/FaceSDK-Android-iOS",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
