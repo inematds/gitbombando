@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "20/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+5.177",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "IA QUE DIRIGE FILMES DE LANÇAMENTO",
+  "destaque": "FILMES",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/4.png",
+   "prints/8.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "FILME DE LANÇAMENTO",
+    "FEITO PELA IA?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de código que cria filmes de lançamento com animação: escreve o roteiro, anima, corta na música e confere o vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Filme e código juntos",
+     "texto": "Você recebe o vídeo pronto e o código para mudar o que quiser."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Claude Code e Codex",
+     "texto": "Instala como plugin no Claude Code ou no Codex com poucos comandos."
+    }
+   ],
+   "fluxo": [
+    "MANDA O BRIEF",
+    "A IA ANIMA",
+    "FILME PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.319",
+   "stat_rotulo": "hoje",
+   "total": "5.850",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SUA IA"
+   ],
+   "o_que_e": "Uma coleção de habilidades para assistentes de código que o autor usa todo dia para programar de verdade, pequenas e fáceis de adaptar.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e combináveis",
+     "texto": "Você ajusta cada habilidade ao seu jeito e junta as que quiser."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Funciona em vários",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot como plugin."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "ESCOLHE SKILL",
+    "A IA APLICA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.170",
+   "stat_rotulo": "hoje",
+   "total": "353.369",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "fastrepl/anarlog",
+   "repo": "anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "gancho": [
+    "ATA DE REUNIÃO",
+    "SEM ROBÔ NA CALL"
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões que ouve o áudio do seu computador, transcreve na sua máquina e guarda as notas com você.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas ficam com você",
+     "texto": "Guarda tudo num banco de dados local, sem mandar um bot para a chamada."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Instala no macOS 15 ou mais novo, e tem versões beta para Windows e Linux."
+    }
+   ],
+   "fluxo": [
+    "ABRE A REUNIÃO",
+    "ELE ESCUTA",
+    "NOTAS PRONTAS"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+595",
+   "stat_rotulo": "hoje",
+   "total": "11.294",
+   "info2": "Rust · desde 12/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "google-gemini/gemini-skills",
+   "repo": "gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "gancho": [
+    "IA QUE CONHECE",
+    "O PRÓPRIO GEMINI"
+   ],
+   "o_que_e": "Uma biblioteca do Google com habilidades que ensinam assistentes de IA a criar apps com o Gemini seguindo as práticas mais novas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Conhecimento atualizado",
+     "texto": "Preenche o que o modelo de IA não sabe por ter sido treinado antes."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código mais correto",
+     "texto": "Nos testes do Google, o assistente acertou bem mais o código do Gemini."
+    }
+   ],
+   "fluxo": [
+    "ADICIONA SKILL",
+    "PEDE O APP",
+    "CÓDIGO CERTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+464",
+   "stat_rotulo": "hoje",
+   "total": "7.295",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "commaai/openpilot",
+   "repo": "openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "gancho": [
+    "SEU CARRO COM",
+    "PILOTO ASSISTIDO"
+   ],
+   "o_que_e": "Um sistema operacional para robótica que melhora a assistência ao motorista em centenas de carros compatíveis, usando um aparelho próprio.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Aparelho comma four",
+     "texto": "Roda num aparelho ligado ao carro por um cabo próprio, o chicote."
+    },
+    {
+     "icone": "search",
+     "titulo": "Lista de carros",
+     "texto": "O projeto mantém a lista dos modelos de carro que funcionam com ele."
+    }
+   ],
+   "fluxo": [
+    "LIGA O APARELHO",
+    "INSTALA O LINK",
+    "DIRIGE JUNTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+382",
+   "stat_rotulo": "hoje",
+   "total": "66.309",
+   "info2": "Python · desde 11/2016"
+  },
+  {
+   "pos": 6,
+   "nome": "google/GNM",
+   "repo": "GNM",
+   "url": "https://github.com/google/GNM",
+   "gancho": [
+    "CABEÇA HUMANA",
+    "EM 3D DETALHADO"
+   ],
+   "o_que_e": "Um conjunto aberto do Google de modelos 3D do corpo humano, começando por uma cabeça em alta fidelidade e um estimador a partir de imagem.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Cabeça 3D de precisão",
+     "texto": "O GNM Head representa formato e aparência da cabeça humana em 3D."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Licença Apache 2.0",
+     "texto": "Pode ser usado em projetos pessoais e também comerciais."
+    }
+   ],
+   "fluxo": [
+    "ENVIA A FOTO",
+    "O MODELO AJUSTA",
+    "CABEÇA EM 3D"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+351",
+   "stat_rotulo": "hoje",
+   "total": "3.430",
+   "info2": "Python · desde 03/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "NVIDIA/physicsnemo",
+   "repo": "physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "gancho": [
+    "IA QUE SIMULA",
+    "A FÍSICA REAL"
+   ],
+   "o_que_e": "Uma caixa de ferramentas da NVIDIA em Python para treinar modelos de IA que preveem física: clima, aerodinâmica, calor e estruturas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Previsão do tempo",
+     "texto": "Tem receitas prontas para previsão regional do tempo com IA."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Receitas prontas",
+     "texto": "Traz exemplos de aerodinâmica, batidas de carro e fluxo de ar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PIP",
+    "TREINA O MODELO",
+    "PREVÊ A FÍSICA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+304",
+   "stat_rotulo": "hoje",
+   "total": "4.236",
+   "info2": "Python · desde 01/2023"
+  },
+  {
+   "pos": 8,
+   "nome": "0x4m4/hexstrike-ai",
+   "repo": "hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "gancho": [
+    "SUA IA TESTANDO",
+    "A SEGURANÇA"
+   ],
+   "o_que_e": "Um servidor que conecta assistentes de IA como Claude e GPT a mais de cem ferramentas de segurança para testar falhas de forma automática.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Ferramentas de ataque",
+     "texto": "A IA roda ferramentas de teste de invasão e busca de falhas sozinha."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes de IA",
+     "texto": "Agentes autônomos dividem o trabalho e decidem os próximos passos."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ESCOLHE O ALVO",
+    "LISTA FALHAS"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+299",
+   "stat_rotulo": "hoje",
+   "total": "15.965",
+   "info2": "Python · desde 07/2025"
+  },
+  {
+   "pos": 9,
+   "nome": "immich-app/immich",
+   "repo": "immich",
+   "url": "https://github.com/immich-app/immich",
+   "gancho": [
+    "SEU GOOGLE FOTOS",
+    "NO SEU SERVIDOR"
+   ],
+   "o_que_e": "Um gerenciador de fotos e vídeos que você instala no seu próprio servidor, com app no celular e versão na web.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Backup automático",
+     "texto": "O app do celular envia suas fotos quando você abre o aplicativo."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Fotos sob seu controle",
+     "texto": "Tudo fica guardado no servidor que você mesmo instala e cuida."
+    }
+   ],
+   "fluxo": [
+    "INSTALA SERVIDOR",
+    "ABRE O APP",
+    "FOTOS SALVAS"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+165",
+   "stat_rotulo": "hoje",
+   "total": "122.559",
+   "info2": "TypeScript · desde 02/2022"
+  },
+  {
+   "pos": 10,
+   "nome": "seemoo-lab/openhaystack",
+   "repo": "openhaystack",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "gancho": [
+    "SEU PRÓPRIO",
+    "AIRTAG CASEIRO"
+   ],
+   "o_que_e": "Um app para Mac que cria rastreadores Bluetooth caseiros localizados pela rede Buscar da Apple, para pôr em chaves e mochilas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Acha em qualquer lugar",
+     "texto": "iPhones próximos detectam o rastreador, mesmo sem sinal de celular."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Mac e micro:bit",
+     "texto": "Você só precisa de um Mac e de uma placa micro:bit ou outro Bluetooth."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A PLACA",
+    "PRENDE NO ITEM",
+    "VÊ NO MAPA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+128",
+   "stat_rotulo": "hoje",
+   "total": "15.126",
+   "info2": "Swift · desde 02/2021"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

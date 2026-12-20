@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA QUE DIRIGE FILMES DE LANÇAMENTO",
+  "destaque": "FILMES"
+ },
+ "repos": {
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "FILME DE LANÇAMENTO",
+    "FEITO PELA IA?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de código que cria filmes de lançamento com animação: escreve o roteiro, anima, corta na música e confere o vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Filme e código juntos",
+     "texto": "Você recebe o vídeo pronto e o código para mudar o que quiser."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Claude Code e Codex",
+     "texto": "Instala como plugin no Claude Code ou no Codex com poucos comandos."
+    }
+   ],
+   "fluxo": [
+    "MANDA O BRIEF",
+    "A IA ANIMA",
+    "FILME PRONTO"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "HABILIDADES PRONTAS",
+    "PARA SUA IA"
+   ],
+   "o_que_e": "Uma coleção de habilidades para assistentes de código que o autor usa todo dia para programar de verdade, pequenas e fáceis de adaptar.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e combináveis",
+     "texto": "Você ajusta cada habilidade ao seu jeito e junta as que quiser."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Funciona em vários",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot como plugin."
+    }
+   ],
+   "fluxo": [
+    "INSTALA PLUGIN",
+    "ESCOLHE SKILL",
+    "A IA APLICA"
+   ]
+  },
+  "fastrepl/anarlog": {
+   "gancho": [
+    "ATA DE REUNIÃO",
+    "SEM ROBÔ NA CALL"
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões que ouve o áudio do seu computador, transcreve na sua máquina e guarda as notas com você.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas ficam com você",
+     "texto": "Guarda tudo num banco de dados local, sem mandar um bot para a chamada."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Instala no macOS 15 ou mais novo, e tem versões beta para Windows e Linux."
+    }
+   ],
+   "fluxo": [
+    "ABRE A REUNIÃO",
+    "ELE ESCUTA",
+    "NOTAS PRONTAS"
+   ]
+  },
+  "google-gemini/gemini-skills": {
+   "gancho": [
+    "IA QUE CONHECE",
+    "O PRÓPRIO GEMINI"
+   ],
+   "o_que_e": "Uma biblioteca do Google com habilidades que ensinam assistentes de IA a criar apps com o Gemini seguindo as práticas mais novas.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Conhecimento atualizado",
+     "texto": "Preenche o que o modelo de IA não sabe por ter sido treinado antes."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código mais correto",
+     "texto": "Nos testes do Google, o assistente acertou bem mais o código do Gemini."
+    }
+   ],
+   "fluxo": [
+    "ADICIONA SKILL",
+    "PEDE O APP",
+    "CÓDIGO CERTO"
+   ]
+  },
+  "commaai/openpilot": {
+   "gancho": [
+    "SEU CARRO COM",
+    "PILOTO ASSISTIDO"
+   ],
+   "o_que_e": "Um sistema operacional para robótica que melhora a assistência ao motorista em centenas de carros compatíveis, usando um aparelho próprio.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Aparelho comma four",
+     "texto": "Roda num aparelho ligado ao carro por um cabo próprio, o chicote."
+    },
+    {
+     "icone": "search",
+     "titulo": "Lista de carros",
+     "texto": "O projeto mantém a lista dos modelos de carro que funcionam com ele."
+    }
+   ],
+   "fluxo": [
+    "LIGA O APARELHO",
+    "INSTALA O LINK",
+    "DIRIGE JUNTO"
+   ]
+  },
+  "google/GNM": {
+   "gancho": [
+    "CABEÇA HUMANA",
+    "EM 3D DETALHADO"
+   ],
+   "o_que_e": "Um conjunto aberto do Google de modelos 3D do corpo humano, começando por uma cabeça em alta fidelidade e um estimador a partir de imagem.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Cabeça 3D de precisão",
+     "texto": "O GNM Head representa formato e aparência da cabeça humana em 3D."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Licença Apache 2.0",
+     "texto": "Pode ser usado em projetos pessoais e também comerciais."
+    }
+   ],
+   "fluxo": [
+    "ENVIA A FOTO",
+    "O MODELO AJUSTA",
+    "CABEÇA EM 3D"
+   ]
+  },
+  "NVIDIA/physicsnemo": {
+   "gancho": [
+    "IA QUE SIMULA",
+    "A FÍSICA REAL"
+   ],
+   "o_que_e": "Uma caixa de ferramentas da NVIDIA em Python para treinar modelos de IA que preveem física: clima, aerodinâmica, calor e estruturas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Previsão do tempo",
+     "texto": "Tem receitas prontas para previsão regional do tempo com IA."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Receitas prontas",
+     "texto": "Traz exemplos de aerodinâmica, batidas de carro e fluxo de ar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PIP",
+    "TREINA O MODELO",
+    "PREVÊ A FÍSICA"
+   ]
+  },
+  "0x4m4/hexstrike-ai": {
+   "gancho": [
+    "SUA IA TESTANDO",
+    "A SEGURANÇA"
+   ],
+   "o_que_e": "Um servidor que conecta assistentes de IA como Claude e GPT a mais de cem ferramentas de segurança para testar falhas de forma automática.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Ferramentas de ataque",
+     "texto": "A IA roda ferramentas de teste de invasão e busca de falhas sozinha."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes de IA",
+     "texto": "Agentes autônomos dividem o trabalho e decidem os próximos passos."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ESCOLHE O ALVO",
+    "LISTA FALHAS"
+   ]
+  },
+  "immich-app/immich": {
+   "gancho": [
+    "SEU GOOGLE FOTOS",
+    "NO SEU SERVIDOR"
+   ],
+   "o_que_e": "Um gerenciador de fotos e vídeos que você instala no seu próprio servidor, com app no celular e versão na web.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Backup automático",
+     "texto": "O app do celular envia suas fotos quando você abre o aplicativo."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Fotos sob seu controle",
+     "texto": "Tudo fica guardado no servidor que você mesmo instala e cuida."
+    }
+   ],
+   "fluxo": [
+    "INSTALA SERVIDOR",
+    "ABRE O APP",
+    "FOTOS SALVAS"
+   ]
+  },
+  "seemoo-lab/openhaystack": {
+   "gancho": [
+    "SEU PRÓPRIO",
+    "AIRTAG CASEIRO"
+   ],
+   "o_que_e": "Um app para Mac que cria rastreadores Bluetooth caseiros localizados pela rede Buscar da Apple, para pôr em chaves e mochilas.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Acha em qualquer lugar",
+     "texto": "iPhones próximos detectam o rastreador, mesmo sem sinal de celular."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Mac e micro:bit",
+     "texto": "Você só precisa de um Mac e de uma placa micro:bit ou outro Bluetooth."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A PLACA",
+    "PRENDE NO ITEM",
+    "VÊ NO MAPA"
+   ]
+  }
+ },
+ "legenda_abertura": "Hoje o GitHub foi dominado por habilidades para assistentes de IA, de filmes de lançamento a notas de reunião sem robô na chamada. Passa o carrossel para ver os 10 projetos que mais cresceram no dia. E no inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje: IA que dirige filme de lançamento, ata de reunião local e até AirTag caseiro. Confira o carrossel no @inema.tech. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

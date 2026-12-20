@@ -1,0 +1,91 @@
+{
+ "Leonxlnx/cinetic": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+  "tam": [
+   752,
+   423
+  ],
+  "existente": true
+ },
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ],
+  "existente": true
+ },
+ "fastrepl/anarlog": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+  "tam": [
+   900,
+   570
+  ],
+  "existente": true
+ },
+ "google-gemini/gemini-skills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "commaai/openpilot": {
+  "fonte": "readme",
+  "url": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772",
+  "tam": [
+   1400,
+   740
+  ],
+  "existente": true
+ },
+ "google/GNM": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/teaser_heads_cropped.gif",
+  "tam": [
+   950,
+   450
+  ],
+  "existente": true
+ },
+ "NVIDIA/physicsnemo": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
+  "tam": [
+   1400,
+   830
+  ],
+  "existente": true
+ },
+ "0x4m4/hexstrike-ai": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/0x4m4/hexstrike-ai",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "immich-app/immich": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/immich-app/immich/main/design/immich-screenshots.png",
+  "tam": [
+   1400,
+   869
+  ],
+  "existente": true
+ },
+ "seemoo-lab/openhaystack": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/seemoo-lab/openhaystack/main/Resources/OpenHaystack-Screenshot.png",
+  "tam": [
+   1400,
+   807
+  ],
+  "existente": true
+ }
+}
