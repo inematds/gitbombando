@@ -1,0 +1,95 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: +1.149 POR DIA COPIANDO A OPENAI
+  destaque: '+1.149'
+  objeto: um notebook dourado rachando ao meio, com um cursor de mouse gigante saindo
+    pela tela e raios de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: saadkamal/opensky · 1.149 estrelas por dia desde a criação · criado em
+      14/12/2026
+abertura:
+  cena: escritório escuro à noite, um computador sozinho com o mouse se mexendo, só
+    a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: A OpenAI criou uma inteligência artificial que mexe no seu computador sozinha.
+    Em menos de uma semana, uma cópia gratuita já ganha mil cento e quarenta e nove
+    estrelas por dia.
+- etapa: panorama
+  fala: No Top cinco de inteligência artificial rodando no seu computador, os cinco
+    projetos somam mil quatrocentas e setenta e sete estrelas por dia desde que nasceram.
+    Vou do quinto ao primeiro.
+  numero: '1.477'
+- etapa: repo
+  repo: QazSmartVision-AI/FaceSDK-Android-iOS
+  desc: Kit que reconhece rostos no celular, sem internet, e detecta foto falsa.
+  destaque: sem internet
+  numero: '20'
+  fala: Em quinto, Face SDK. Um kit que reconhece rostos no celular, sem internet,
+    e ainda percebe quando alguém tenta enganar mostrando uma foto na tela. Reconhecimento
+    facial é polêmico, cuidado com a privacidade. Vinte estrelas por dia.
+- etapa: repo
+  repo: codeWithNitish01/OpenUltron
+  desc: Assistente de voz grátis pro PC que só obedece a sua voz e assume o mouse.
+  destaque: só obedece a sua voz
+  numero: '95'
+  fala: Número quatro, OpenUltron. Um assistente de voz grátis pro seu PC, estilo
+    Jarvis do cinema. Ele reconhece a sua voz, ignora a televisão e até assume o mouse
+    pra fazer tarefas. Noventa e cinco estrelas por dia.
+- etapa: repo
+  repo: EschatiaLabs/localdive
+  desc: Você fala com o computador e ele faz a tarefa, tudo rodando na sua máquina.
+  destaque: na sua máquina
+  numero: '95'
+  fala: 'E agora o pódio. Bronze pro localdive. Você fala com o computador e ele faz
+    a tarefa: escuta, responde, aponta e clica. Tudo rodando na sua máquina, sem mandar
+    nada pra fora. Também noventa e cinco estrelas por dia.'
+- etapa: repo
+  repo: jesdga95/basalt
+  desc: Motor que roda IAs gigantes no seu PC, feito pras placas NVIDIA mais novas.
+  destaque: IAs gigantes
+  numero: '118'
+  fala: Prata pro Basalt. É um motor que roda inteligências artificiais enormes direto
+    no seu PC, feito pras placas de vídeo mais novas da NVIDIA. Sem nuvem, sem mensalidade.
+    Cento e dezoito estrelas por dia.
+- etapa: repo
+  repo: saadkamal/opensky
+  desc: 'Alternativa grátis ao Skydive da OpenAI: controla seu computador pela voz.'
+  destaque: pela voz
+  numero: '1.149'
+  fala: 'E o primeiro lugar é o OpenSky. Você manda pela voz e ele controla o computador:
+    abre programas, clica, digita. É a alternativa gratuita ao Skydive da OpenAI,
+    e pode rodar até sem internet. Mil cento e quarenta e nove estrelas por dia.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  mil cento e quarenta e nove: '1.149'
+  Mil cento e quarenta e nove: '1.149'
+  mil quatrocentas e setenta e sete: '1.477'
+  Cento e dezoito: '118'
+  noventa e cinco: '95'
+  Noventa e cinco: '95'
+  Vinte: '20'
+  Top cinco: Top 5
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: '1.149 estrelas por dia: a cópia grátis da IA da OpenAI que mexe no seu
+    PC | Top 5'
+  contexto: O Top 5 do GitHub de IA rodando no seu computador em 20/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O líder, OpenSky, controla o computador pela
+    voz como alternativa gratuita ao Skydive da OpenAI e soma 1.149 estrelas por dia
+    desde a criação.
+  telegram: 'IA no seu PC: o OpenSky lidera com 1.149 estrelas por dia, uma alternativa
+    gratuita ao Skydive da OpenAI que controla o computador pela voz. Logo atrás,
+    o Basalt, que roda IAs enormes em placas NVIDIA, sem nuvem.'

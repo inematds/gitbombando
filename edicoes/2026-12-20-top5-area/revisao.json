@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 8,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e manchete igual ao gancho; posições, estrelas e ganhos por dia batem com o top10.json; avatar presente; fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "11.05–18.1s: o gráfico ocupa só o topo e deixa um grande vazio embaixo; dá para ampliar as barras e os nomes, que ficam pequenos perto da barra gigante do opensky.",
+  "25.15–81.55s: os cartões têm muito espaço vazio entre a pílula 🔥 e o painel de baixo; o número +N por dia poderia ser maior no cartão.",
+  "25.15s: o alerta de privacidade do FaceSDK só aparece na legenda; um selo 'polêmico' no cartão reforçaria a mensagem.",
+  "88.6s: a pílula inema.club só entra por volta dos 95s; ela poderia aparecer junto com a caixa vermelha.",
+  "Impacto: o gancho 'cópia grátis da OpenAI' com +1.149 é forte; a virada no #1 com o salto de 118 para 1.149 poderia ganhar um destaque visual extra."
+ ]
+}
