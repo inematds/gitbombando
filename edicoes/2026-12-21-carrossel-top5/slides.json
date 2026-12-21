@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "21/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+37.588",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "IA HACKER LIDERA COM WINDOWS",
+  "destaque": "HACKER",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Ray-lea/Argus",
+   "repo": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "gancho": [
+    "SEU WINDOWS",
+    "MAIS RÁPIDO DE VER"
+   ],
+   "o_que_e": "Um gerenciador de tarefas moderno para Windows que abre mais rápido que o do sistema e guarda o histórico de uso do computador.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Histórico de 30 dias",
+     "texto": "Clique em qualquer momento do gráfico e veja o processo mais pesado."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Temperatura e disco",
+     "texto": "Mostra temperatura da CPU, consumo e saúde do disco, que o Windows esconde."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ARGUS",
+    "ABRE O PAINEL",
+    "VÊ O QUE PESA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+11.319",
+   "stat_rotulo": "na semana",
+   "total": "30.242",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "UMA IA HACKER",
+    "TESTANDO VOCÊ?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz sozinho testes de invasão, simulando um ataque para achar falhas de segurança.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Teste de invasão",
+     "texto": "Age como uma equipe de ataque para revelar falhas antes dos invasores."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "Vem como programa de terminal, instalado com Docker em poucos passos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE O ALVO",
+    "IA ATACA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+9.491",
+   "stat_rotulo": "na semana",
+   "total": "21.397",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COMO ENGENHEIRA"
+   ],
+   "o_que_e": "Uma coleção de habilidades para agentes de IA que programam, usadas no dia a dia por um engenheiro experiente.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e ajustáveis",
+     "texto": "Cada habilidade é curta, fácil de adaptar e combina com as outras."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot em segundos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACK",
+    "PEDE A TAREFA",
+    "IA SEGUE O PLANO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+7.773",
+   "stat_rotulo": "na semana",
+   "total": "354.227",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "magnitudedev/magnitude",
+   "repo": "magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "gancho": [
+    "IA PESADA NO",
+    "SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa gratuito que divide modelos de IA entre placa de vídeo, memória e SSD para rodar em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda em qualquer máquina",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga em um clique",
+     "texto": "Conecta ao assistente que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "ESCOLHE MODELO",
+    "IA NO SEU PC"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+4.510",
+   "stat_rotulo": "na semana",
+   "total": "23.588",
+   "info2": "Rust · desde 06/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "shanraisshan/claude-code-best-practice",
+   "repo": "claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "gancho": [
+    "CLAUDE CODE",
+    "DO JEITO CERTO"
+   ],
+   "o_que_e": "Um guia aberto de boas práticas do Claude Code, com exemplos de agentes, comandos e habilidades para programar com IA.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Conceitos explicados",
+     "texto": "Mostra subagentes, comandos, habilidades e fluxos de trabalho."
+    },
+    {
+     "icone": "code",
+     "titulo": "Exemplos prontos",
+     "texto": "Cada conceito tem uma implementação de exemplo para você copiar."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "COPIA EXEMPLO",
+    "APLICA NO CÓDIGO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+4.495",
+   "stat_rotulo": "na semana",
+   "total": "74.603",
+   "info2": "HTML · desde 10/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

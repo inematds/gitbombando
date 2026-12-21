@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "IA HACKER LIDERA COM WINDOWS",
+  "destaque": "HACKER"
+ },
+ "repos": {
+  "Ray-lea/Argus": {
+   "gancho": [
+    "SEU WINDOWS",
+    "MAIS RÁPIDO DE VER"
+   ],
+   "o_que_e": "Um gerenciador de tarefas moderno para Windows que abre mais rápido que o do sistema e guarda o histórico de uso do computador.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Histórico de 30 dias",
+     "texto": "Clique em qualquer momento do gráfico e veja o processo mais pesado."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Temperatura e disco",
+     "texto": "Mostra temperatura da CPU, consumo e saúde do disco, que o Windows esconde."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ARGUS",
+    "ABRE O PAINEL",
+    "VÊ O QUE PESA"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "UMA IA HACKER",
+    "TESTANDO VOCÊ?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que faz sozinho testes de invasão, simulando um ataque para achar falhas de segurança.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Teste de invasão",
+     "texto": "Age como uma equipe de ataque para revelar falhas antes dos invasores."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "Vem como programa de terminal, instalado com Docker em poucos passos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE O ALVO",
+    "IA ATACA"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COMO ENGENHEIRA"
+   ],
+   "o_que_e": "Uma coleção de habilidades para agentes de IA que programam, usadas no dia a dia por um engenheiro experiente.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e ajustáveis",
+     "texto": "Cada habilidade é curta, fácil de adaptar e combina com as outras."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários assistentes",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot em segundos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PACK",
+    "PEDE A TAREFA",
+    "IA SEGUE O PLANO"
+   ]
+  },
+  "magnitudedev/magnitude": {
+   "gancho": [
+    "IA PESADA NO",
+    "SEU PC COMUM"
+   ],
+   "o_que_e": "Um programa gratuito que divide modelos de IA entre placa de vídeo, memória e SSD para rodar em Macs e PCs comuns.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda em qualquer máquina",
+     "texto": "Funciona em Apple Silicon, NVIDIA, AMD, Intel ou só no processador."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga em um clique",
+     "texto": "Conecta ao assistente que você já usa, como Codex e OpenCode."
+    }
+   ],
+   "fluxo": [
+    "BAIXA",
+    "ESCOLHE MODELO",
+    "IA NO SEU PC"
+   ]
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "gancho": [
+    "CLAUDE CODE",
+    "DO JEITO CERTO"
+   ],
+   "o_que_e": "Um guia aberto de boas práticas do Claude Code, com exemplos de agentes, comandos e habilidades para programar com IA.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Conceitos explicados",
+     "texto": "Mostra subagentes, comandos, habilidades e fluxos de trabalho."
+    },
+    {
+     "icone": "code",
+     "titulo": "Exemplos prontos",
+     "texto": "Cada conceito tem uma implementação de exemplo para você copiar."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "COPIA EXEMPLO",
+    "APLICA NO CÓDIGO"
+   ]
+  }
+ },
+ "legenda_abertura": "Os cinco projetos que mais cresceram no GitHub nesta semana vão de um gerenciador de tarefas para Windows a uma IA que testa a segurança sozinha. Passe o carrossel e veja o que cada um faz.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: confira no carrossel o que cada projeto faz. No inema.club está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
