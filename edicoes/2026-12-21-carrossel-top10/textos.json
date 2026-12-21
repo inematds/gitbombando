@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "IA LOCAL DOMINA O GITHUB HOJE",
+  "destaque": "LOCAL"
+ },
+ "repos": {
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de código que cria filmes de lançamento e animações a partir de um briefing, com roteiro, música e o código do vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao vídeo",
+     "texto": "Escreve o roteiro, anima as artes, corta na música e confere a exportação."
+    },
+    {
+     "icone": "code",
+     "titulo": "Liga no Claude Code",
+     "texto": "Instala como plugin no Claude Code e no Codex, e o vídeo vem com código."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE O BRIEF",
+    "A IA ANIMA",
+    "FILME PRONTO"
+   ]
+  },
+  "google/GNM": {
+   "gancho": [
+    "CABEÇAS HUMANAS",
+    "EM 3D DO GOOGLE"
+   ],
+   "o_que_e": "Um conjunto aberto do Google de modelos 3D do corpo humano, começando por um modelo detalhado da cabeça e uma ferramenta que estima o rosto a partir de imagem.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Cabeça 3D detalhada",
+     "texto": "O GNM Head representa formato e aparência da cabeça humana em alta fidelidade."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Uso comercial liberado",
+     "texto": "Licença Apache 2.0, que permite usar em projetos pessoais e comerciais."
+    }
+   ],
+   "fluxo": [
+    "ENVIA A IMAGEM",
+    "O MODELO AJUSTA",
+    "ROSTO EM 3D"
+   ]
+  },
+  "immich-app/immich": {
+   "gancho": [
+    "SEU GOOGLE FOTOS",
+    "NO SEU SERVIDOR"
+   ],
+   "o_que_e": "Um gerenciador de fotos e vídeos que você instala no seu próprio servidor, com aplicativo de celular e versão web, como alternativa ao Google Fotos.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Backup automático",
+     "texto": "O app do celular envia suas fotos e vídeos sozinho quando você abre."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Web e celular",
+     "texto": "Veja e envie fotos pelo navegador ou pelo app, com demonstração online."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "LIGA O APP",
+    "FOTOS SALVAS"
+   ]
+  },
+  "debpalash/VoiceStudio": {
+   "gancho": [
+    "CLONAR SUA VOZ",
+    "SEM SAIR DO PC?"
+   ],
+   "o_que_e": "Um estúdio de voz com IA que roda no seu aparelho: clona vozes, dubla vídeos, transcreve e narra audiolivros, como alternativa aberta ao ElevenLabs.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Clona e cria vozes",
+     "texto": "Gera fala a partir de uma gravação ou de uma voz descrita em palavras."
+    },
+    {
+     "icone": "video",
+     "titulo": "Dublagem de vídeo",
+     "texto": "Traduz e dubla vídeos com a fala no tempo do original, em 646 idiomas."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A VOZ",
+    "ESCOLHE O TEXTO",
+    "ÁUDIO PRONTO"
+   ]
+  },
+  "sickn33/agentic-awesome-skills": {
+   "gancho": [
+    "MILHARES DE TRUQUES",
+    "PARA SUA IA"
+   ],
+   "o_que_e": "Uma biblioteca com milhares de habilidades prontas para assistentes de código como Claude Code, Codex, Cursor e Gemini, cada uma ensinando uma tarefa.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Catálogo por tema",
+     "texto": "Mais de 3.882 habilidades, de revisar código a planejar banco de dados."
+    },
+    {
+     "icone": "search",
+     "titulo": "Busca dentro do chat",
+     "texto": "Pergunte qual habilidade usar e compare opções sem sair da conversa."
+    }
+   ],
+   "fluxo": [
+    "BUSCA A SKILL",
+    "INSTALA",
+    "A IA EXECUTA"
+   ]
+  },
+  "fastrepl/anarlog": {
+   "gancho": [
+    "ATA DE REUNIÃO",
+    "SEM ROBÔ NA CALL"
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões que ouve o áudio do seu computador, transcreve na sua máquina e guarda tudo localmente, sem robô entrando na chamada.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas ficam com você",
+     "texto": "Transcreve no seu computador e salva num banco de dados local SQLite."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Roda no macOS 15 ou mais novo, com versões beta para Windows e Linux."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "ENTRA NA CALL",
+    "NOTAS PRONTAS"
+   ]
+  },
+  "openhackai/OpenHack": {
+   "gancho": [
+    "ACHAR FALHAS",
+    "ANTES DO HACKER?"
+   ],
+   "o_que_e": "Um scanner de segurança com IA que revisa o código e testa sites em funcionamento que você tem autorização para testar, mostrando as falhas com prova.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Falha com prova",
+     "texto": "Cada falha confirmada vem com uma demonstração para você rodar."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta, tudo local",
+     "texto": "Histórico e resultados ficam no seu computador, sem precisar de cadastro."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ALVO",
+    "LIGA A IA",
+    "VÊ AS FALHAS"
+   ]
+  },
+  "google-research/harness2": {
+   "gancho": [
+    "AGENTES DE IA",
+    "QUE SE MELHORAM"
+   ],
+   "o_que_e": "Uma estrutura do Google Research que ajusta sozinha as instruções, ferramentas e memória em volta de um modelo de IA para ele resolver tarefas melhor.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Ganho nos testes",
+     "texto": "Melhorou os modelos GLM-5 e Gemini 3.5 Flash em três testes profissionais."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Liga com OpenCode",
+     "texto": "Funciona com os assistentes OpenCode e Codex, em paralelo ou em sequência."
+    }
+   ],
+   "fluxo": [
+    "PROPÕE AJUSTES",
+    "TESTA",
+    "GUARDA O MELHOR"
+   ]
+  },
+  "HiveForensics-AI/knolo-core": {
+   "gancho": [
+    "AGENTES DE IA",
+    "TROCANDO SABER"
+   ],
+   "o_que_e": "Uma estrutura aberta para agentes de IA compartilharem conhecimento: ele vira um arquivo portátil que outro agente abre e confere se é o mesmo.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Saber num arquivo",
+     "texto": "Empacota o conhecimento num arquivo que outro agente abre na máquina dele."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Confere a origem",
+     "texto": "Cada consulta gera um recibo para checar qual conhecimento foi usado."
+    }
+   ],
+   "fluxo": [
+    "EMPACOTA",
+    "COMPARTILHA",
+    "OUTRO CONFERE"
+   ]
+  },
+  "antirez/ds4": {
+   "gancho": [
+    "DEEPSEEK GRANDE",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um programa enxuto do criador do Redis para rodar modelos de IA grandes, como DeepSeek V4, GLM e Qwen, em computadores que você pode ter em casa.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Mac e placas NVIDIA",
+     "texto": "Roda em Macs com muita memória, placas NVIDIA e chips AMD compatíveis."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários modelos",
+     "texto": "Suporta DeepSeek V4, Mistral 5, GLM 5 e Qwen, inclusive com imagens."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "RODA LOCAL",
+    "CONVERSA"
+   ]
+  }
+ },
+ "legenda_abertura": "Hoje o GitHub ficou cheio de IA rodando no seu próprio computador: voz, fotos, reuniões e até modelos gigantes. Passe o carrossel e veja os 10 projetos que mais ganharam estrelas no dia. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje, com muita IA local: clonagem de voz, notas de reunião e modelos grandes no seu PC. Confira o carrossel no @inema.tech. No inema.club está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

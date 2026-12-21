@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "21/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+6.488",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "IA LOCAL DOMINA O GITHUB HOJE",
+  "destaque": "LOCAL",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/8.png",
+   "prints/7.png",
+   "prints/9.png",
+   "prints/10.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA?"
+   ],
+   "o_que_e": "Uma habilidade para assistentes de código que cria filmes de lançamento e animações a partir de um briefing, com roteiro, música e o código do vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao vídeo",
+     "texto": "Escreve o roteiro, anima as artes, corta na música e confere a exportação."
+    },
+    {
+     "icone": "code",
+     "titulo": "Liga no Claude Code",
+     "texto": "Instala como plugin no Claude Code e no Codex, e o vídeo vem com código."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE O BRIEF",
+    "A IA ANIMA",
+    "FILME PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.369",
+   "stat_rotulo": "hoje",
+   "total": "7.733",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "google/GNM",
+   "repo": "GNM",
+   "url": "https://github.com/google/GNM",
+   "gancho": [
+    "CABEÇAS HUMANAS",
+    "EM 3D DO GOOGLE"
+   ],
+   "o_que_e": "Um conjunto aberto do Google de modelos 3D do corpo humano, começando por um modelo detalhado da cabeça e uma ferramenta que estima o rosto a partir de imagem.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Cabeça 3D detalhada",
+     "texto": "O GNM Head representa formato e aparência da cabeça humana em alta fidelidade."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Uso comercial liberado",
+     "texto": "Licença Apache 2.0, que permite usar em projetos pessoais e comerciais."
+    }
+   ],
+   "fluxo": [
+    "ENVIA A IMAGEM",
+    "O MODELO AJUSTA",
+    "ROSTO EM 3D"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.240",
+   "stat_rotulo": "hoje",
+   "total": "5.153",
+   "info2": "Python · desde 03/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "immich-app/immich",
+   "repo": "immich",
+   "url": "https://github.com/immich-app/immich",
+   "gancho": [
+    "SEU GOOGLE FOTOS",
+    "NO SEU SERVIDOR"
+   ],
+   "o_que_e": "Um gerenciador de fotos e vídeos que você instala no seu próprio servidor, com aplicativo de celular e versão web, como alternativa ao Google Fotos.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Backup automático",
+     "texto": "O app do celular envia suas fotos e vídeos sozinho quando você abre."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Web e celular",
+     "texto": "Veja e envie fotos pelo navegador ou pelo app, com demonstração online."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "LIGA O APP",
+    "FOTOS SALVAS"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+682",
+   "stat_rotulo": "hoje",
+   "total": "123.310",
+   "info2": "TypeScript · desde 02/2022"
+  },
+  {
+   "pos": 4,
+   "nome": "debpalash/VoiceStudio",
+   "repo": "VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "gancho": [
+    "CLONAR SUA VOZ",
+    "SEM SAIR DO PC?"
+   ],
+   "o_que_e": "Um estúdio de voz com IA que roda no seu aparelho: clona vozes, dubla vídeos, transcreve e narra audiolivros, como alternativa aberta ao ElevenLabs.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Clona e cria vozes",
+     "texto": "Gera fala a partir de uma gravação ou de uma voz descrita em palavras."
+    },
+    {
+     "icone": "video",
+     "titulo": "Dublagem de vídeo",
+     "texto": "Traduz e dubla vídeos com a fala no tempo do original, em 646 idiomas."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A VOZ",
+    "ESCOLHE O TEXTO",
+    "ÁUDIO PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+659",
+   "stat_rotulo": "hoje",
+   "total": "132.212",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "sickn33/agentic-awesome-skills",
+   "repo": "agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "gancho": [
+    "MILHARES DE TRUQUES",
+    "PARA SUA IA"
+   ],
+   "o_que_e": "Uma biblioteca com milhares de habilidades prontas para assistentes de código como Claude Code, Codex, Cursor e Gemini, cada uma ensinando uma tarefa.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Catálogo por tema",
+     "texto": "Mais de 3.882 habilidades, de revisar código a planejar banco de dados."
+    },
+    {
+     "icone": "search",
+     "titulo": "Busca dentro do chat",
+     "texto": "Pergunte qual habilidade usar e compare opções sem sair da conversa."
+    }
+   ],
+   "fluxo": [
+    "BUSCA A SKILL",
+    "INSTALA",
+    "A IA EXECUTA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+613",
+   "stat_rotulo": "hoje",
+   "total": "53.100",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "fastrepl/anarlog",
+   "repo": "anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "gancho": [
+    "ATA DE REUNIÃO",
+    "SEM ROBÔ NA CALL"
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões que ouve o áudio do seu computador, transcreve na sua máquina e guarda tudo localmente, sem robô entrando na chamada.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas ficam com você",
+     "texto": "Transcreve no seu computador e salva num banco de dados local SQLite."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Roda no macOS 15 ou mais novo, com versões beta para Windows e Linux."
+    }
+   ],
+   "fluxo": [
+    "ABRE O APP",
+    "ENTRA NA CALL",
+    "NOTAS PRONTAS"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+533",
+   "stat_rotulo": "hoje",
+   "total": "12.080",
+   "info2": "Rust · desde 12/2024"
+  },
+  {
+   "pos": 7,
+   "nome": "openhackai/OpenHack",
+   "repo": "OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "gancho": [
+    "ACHAR FALHAS",
+    "ANTES DO HACKER?"
+   ],
+   "o_que_e": "Um scanner de segurança com IA que revisa o código e testa sites em funcionamento que você tem autorização para testar, mostrando as falhas com prova.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Falha com prova",
+     "texto": "Cada falha confirmada vem com uma demonstração para você rodar."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem conta, tudo local",
+     "texto": "Histórico e resultados ficam no seu computador, sem precisar de cadastro."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O ALVO",
+    "LIGA A IA",
+    "VÊ AS FALHAS"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "opengraph",
+   "stat": "+511",
+   "stat_rotulo": "hoje",
+   "total": "3.427",
+   "info2": "TypeScript · desde 05/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "google-research/harness2",
+   "repo": "harness2",
+   "url": "https://github.com/google-research/harness2",
+   "gancho": [
+    "AGENTES DE IA",
+    "QUE SE MELHORAM"
+   ],
+   "o_que_e": "Uma estrutura do Google Research que ajusta sozinha as instruções, ferramentas e memória em volta de um modelo de IA para ele resolver tarefas melhor.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Ganho nos testes",
+     "texto": "Melhorou os modelos GLM-5 e Gemini 3.5 Flash em três testes profissionais."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Liga com OpenCode",
+     "texto": "Funciona com os assistentes OpenCode e Codex, em paralelo ou em sequência."
+    }
+   ],
+   "fluxo": [
+    "PROPÕE AJUSTES",
+    "TESTA",
+    "GUARDA O MELHOR"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+352",
+   "stat_rotulo": "hoje",
+   "total": "31.401",
+   "info2": "Python · desde 10/2026"
+  },
+  {
+   "pos": 9,
+   "nome": "HiveForensics-AI/knolo-core",
+   "repo": "knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "gancho": [
+    "AGENTES DE IA",
+    "TROCANDO SABER"
+   ],
+   "o_que_e": "Uma estrutura aberta para agentes de IA compartilharem conhecimento: ele vira um arquivo portátil que outro agente abre e confere se é o mesmo.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Saber num arquivo",
+     "texto": "Empacota o conhecimento num arquivo que outro agente abre na máquina dele."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Confere a origem",
+     "texto": "Cada consulta gera um recibo para checar qual conhecimento foi usado."
+    }
+   ],
+   "fluxo": [
+    "EMPACOTA",
+    "COMPARTILHA",
+    "OUTRO CONFERE"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+327",
+   "stat_rotulo": "hoje",
+   "total": "1.044",
+   "info2": "JavaScript · desde 08/2025"
+  },
+  {
+   "pos": 10,
+   "nome": "antirez/ds4",
+   "repo": "ds4",
+   "url": "https://github.com/antirez/ds4",
+   "gancho": [
+    "DEEPSEEK GRANDE",
+    "NO SEU PC"
+   ],
+   "o_que_e": "Um programa enxuto do criador do Redis para rodar modelos de IA grandes, como DeepSeek V4, GLM e Qwen, em computadores que você pode ter em casa.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Mac e placas NVIDIA",
+     "texto": "Roda em Macs com muita memória, placas NVIDIA e chips AMD compatíveis."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários modelos",
+     "texto": "Suporta DeepSeek V4, Mistral 5, GLM 5 e Qwen, inclusive com imagens."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "RODA LOCAL",
+    "CONVERSA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "opengraph",
+   "stat": "+202",
+   "stat_rotulo": "hoje",
+   "total": "25.167",
+   "info2": "C · desde 05/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
