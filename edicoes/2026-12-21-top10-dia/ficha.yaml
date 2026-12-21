@@ -1,0 +1,140 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.369: IA CINEASTA SEGURA O TRONO'
+  destaque: '+1.369'
+  objeto: uma claquete de cinema dourada sobre um trono rachado, soltando faíscas
+    e raios de luz amarela
+  fontes:
+  - nome: github.com/trending
+    trecho: Leonxlnx/cinetic · 1,369 stars today
+  - nome: github.com/trending
+    trecho: google/GNM · 1,240 stars today
+abertura:
+  cena: estúdio de cinema escuro à noite, câmeras e refletores apagados, só a luz
+    amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: A i-á que dirige filmes não larga o trono. Pelo segundo dia seguido, ela é
+    a número um do GitHub. E hoje ganhou ainda mais estrelas que ontem.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram seis mil quatrocentas e oitenta
+    e oito estrelas. Vou do décimo ao primeiro.
+  numero: '6.488'
+- etapa: repo
+  repo: antirez/ds4
+  desc: Roda inteligências artificiais gigantes no seu próprio computador, sem pagar
+    nuvem.
+  destaque: seu próprio computador
+  numero: '202'
+  fala: Em décimo, o DwarfStar. Ele faz inteligências artificiais gigantes rodarem
+    no seu próprio computador, sem pagar nuvem nenhuma. Foram duzentas e duas estrelas.
+- etapa: repo
+  repo: HiveForensics-AI/knolo-core
+  desc: Deixa uma IA passar o que sabe para outra, num pacote que dá para conferir.
+  destaque: dá para conferir
+  numero: '327'
+  fala: 'Nono lugar, o Knolo. Ele deixa uma i-á passar o que sabe pra outra, num pacote
+    que dá pra conferir. Cresceu quase metade num dia só: trezentas e vinte e sete
+    estrelas.'
+- etapa: repo
+  repo: google-research/harness2
+  desc: Kit da pesquisa do Google que faz a IA melhorar sozinha o jeito de trabalhar.
+  destaque: Google
+  numero: '352'
+  fala: 'Número oito, o Google, pelo braço de pesquisa: o Harness dois. Um kit que
+    faz a i-á melhorar sozinha o próprio jeito de trabalhar. Somou trezentas e cinquenta
+    e duas estrelas.'
+- etapa: repo
+  repo: openhackai/OpenHack
+  desc: Usa IA para caçar falhas de segurança em sites e programas, como um hacker.
+  destaque: falhas de segurança
+  numero: '511'
+  fala: 'Em sétimo, o OpenHack. Ele usa i-á pra caçar falhas de segurança em sites
+    e programas, como um hacker. Isso é polêmico: só teste o que é seu, cuidado. Foram
+    quinhentas e onze estrelas.'
+- etapa: repo
+  repo: fastrepl/anarlog
+  desc: Anota suas reuniões sem robô na chamada e guarda tudo no seu computador, de
+    graça.
+  destaque: sem robô
+  numero: '533'
+  fala: Sexto, o Anarlog, que ontem estava no pódio. Ele anota suas reuniões sem colocar
+    robô na chamada e guarda tudo no seu computador. Mais quinhentas e trinta e três
+    estrelas.
+- etapa: repo
+  repo: sickn33/agentic-awesome-skills
+  desc: Biblioteca com quase 4 mil habilidades prontas para sua IA trabalhar melhor.
+  destaque: habilidades prontas
+  numero: '613'
+  fala: Em quinto, o Agentic Awesome Skills. Uma biblioteca com quase quatro mil habilidades
+    prontas pra sua i-á programar melhor. Ganhou seiscentas e treze estrelas.
+- etapa: repo
+  repo: debpalash/VoiceStudio
+  desc: Clona voz, dubla vídeo e narra audiolivro no seu computador, de graça.
+  destaque: de graça
+  numero: '659'
+  fala: 'Número quatro, o VoiceStudio. Ele clona voz, dubla vídeo e narra audiolivro,
+    tudo no seu computador, de graça. Rival de serviço pago. É polêmico: clonar voz
+    alheia, cuidado. Foram seiscentas e cinquenta e nove estrelas.'
+- etapa: repo
+  repo: immich-app/immich
+  desc: Um Google Fotos que fica na sua casa, sem mensalidade, guardando fotos e vídeos.
+  destaque: sem mensalidade
+  numero: '682'
+  fala: 'E agora o pódio. Terceiro, o Immich. É um Google Fotos que fica na sua casa:
+    guarda fotos e vídeos num computador seu, sem mensalidade. Ganhou seiscentas e
+    oitenta e duas estrelas.'
+- etapa: repo
+  repo: google/GNM
+  desc: Projeto do Google que cria cabeças humanas em 3D a partir de uma foto comum.
+  destaque: cabeças humanas em 3D
+  numero: '1.240'
+  fala: Em segundo, o Google, com o GNM. Ele cria cabeças humanas em três dimensões
+    a partir de uma foto, com olhos, dentes e até língua. Ontem era sexto. Hoje, mil
+    duzentas e quarenta estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve o lançamento e a IA escreve, anima, põe música e corta o filme.
+  destaque: corta o filme
+  numero: '1.369'
+  fala: E o primeiro? De novo ele. O Cinetic, que não sai do Top dez. Você descreve,
+    e a i-á escreve, anima, põe música e edita o filme. Hoje, mil trezentas e sessenta
+    e nove estrelas.
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  seis mil quatrocentas e oitenta e oito: '6.488'
+  duzentas e duas: '202'
+  trezentas e vinte e sete: '327'
+  trezentas e cinquenta e duas: '352'
+  quinhentas e onze: '511'
+  quinhentas e trinta e três: '533'
+  seiscentas e treze: '613'
+  seiscentas e cinquenta e nove: '659'
+  seiscentas e oitenta e duas: '682'
+  mil duzentas e quarenta: '1.240'
+  mil trezentas e sessenta e nove: '1.369'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  trono: '#FACC15'
+  filmes: '#FACC15'
+  polêmico: '#ff2a1f'
+  hacker: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'A IA cineasta segura o trono: +1.369 estrelas em um dia no GitHub'
+  contexto: Top 10 do GitHub de 21/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Cinetic, que faz a IA montar filmes, ficou
+    em primeiro pelo segundo dia seguido, com 1.369 estrelas.
+  telegram: O Cinetic, que faz a IA escrever, animar e editar filmes, segue em primeiro
+    no GitHub com 1.369 estrelas em um dia. O Google aparece duas vezes no Top 10,
+    com cabeças humanas em 3D em segundo lugar. E um Google Fotos caseiro, sem mensalidade,
+    fechou o pódio.

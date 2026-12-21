@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "A i-á que dirige filmes não larga o trono. Pelo segundo dia seguido, ela é a número um do GitHub. E hoje ganhou ainda mais estrelas que ontem.",
+  "legenda": "A i-á que dirige filmes não larga o trono. Pelo segundo dia seguido, ela é a número um do GitHub. E hoje ganhou ainda mais estrelas que ontem."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram seis mil quatrocentas e oitenta e oito estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 6.488 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o DwarfStar. Ele faz inteligências artificiais gigantes rodarem no seu próprio computador, sem pagar nuvem nenhuma. Foram duzentas e duas estrelas.",
+  "legenda": "Em décimo, o DwarfStar. Ele faz inteligências artificiais gigantes rodarem no seu próprio computador, sem pagar nuvem nenhuma. Foram 202 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, o Knolo. Ele deixa uma i-á passar o que sabe pra outra, num pacote que dá pra conferir. Cresceu quase metade num dia só: trezentas e vinte e sete estrelas.",
+  "legenda": "Nono lugar, o Knolo. Ele deixa uma i-á passar o que sabe pra outra, num pacote que dá pra conferir. Cresceu quase metade num dia só: 327 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Número oito, o Google, pelo braço de pesquisa: o Harness dois. Um kit que faz a i-á melhorar sozinha o próprio jeito de trabalhar. Somou trezentas e cinquenta e duas estrelas.",
+  "legenda": "Número oito, o Google, pelo braço de pesquisa: o Harness dois. Um kit que faz a i-á melhorar sozinha o próprio jeito de trabalhar. Somou 352 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, o OpenHack. Ele usa i-á pra caçar falhas de segurança em sites e programas, como um hacker. Isso é polêmico: só teste o que é seu, cuidado. Foram quinhentas e onze estrelas.",
+  "legenda": "Em sétimo, o OpenHack. Ele usa i-á pra caçar falhas de segurança em sites e programas, como um hacker. Isso é polêmico: só teste o que é seu, cuidado. Foram 511 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o Anarlog, que ontem estava no pódio. Ele anota suas reuniões sem colocar robô na chamada e guarda tudo no seu computador. Mais quinhentas e trinta e três estrelas.",
+  "legenda": "Sexto, o Anarlog, que ontem estava no pódio. Ele anota suas reuniões sem colocar robô na chamada e guarda tudo no seu computador. Mais 533 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o Agentic Awesome Skills. Uma biblioteca com quase quatro mil habilidades prontas pra sua i-á programar melhor. Ganhou seiscentas e treze estrelas.",
+  "legenda": "Em quinto, o Agentic Awesome Skills. Uma biblioteca com quase quatro mil habilidades prontas pra sua i-á programar melhor. Ganhou 613 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Número quatro, o VoiceStudio. Ele clona voz, dubla vídeo e narra audiolivro, tudo no seu computador, de graça. Rival de serviço pago. É polêmico: clonar voz alheia, cuidado. Foram seiscentas e cinquenta e nove estrelas.",
+  "legenda": "Número quatro, o VoiceStudio. Ele clona voz, dubla vídeo e narra audiolivro, tudo no seu computador, de graça. Rival de serviço pago. É polêmico: clonar voz alheia, cuidado. Foram 659 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, o Immich. É um Google Fotos que fica na sua casa: guarda fotos e vídeos num computador seu, sem mensalidade. Ganhou seiscentas e oitenta e duas estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o Immich. É um Google Fotos que fica na sua casa: guarda fotos e vídeos num computador seu, sem mensalidade. Ganhou 682 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o Google, com o GNM. Ele cria cabeças humanas em três dimensões a partir de uma foto, com olhos, dentes e até língua. Ontem era sexto. Hoje, mil duzentas e quarenta estrelas.",
+  "legenda": "Em segundo, o Google, com o GNM. Ele cria cabeças humanas em três dimensões a partir de uma foto, com olhos, dentes e até língua. Ontem era sexto. Hoje, 1.240 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro? De novo ele. O Cinetic, que não sai do Top dez. Você descreve, e a i-á escreve, anima, põe música e edita o filme. Hoje, mil trezentas e sessenta e nove estrelas.",
+  "legenda": "E o primeiro? De novo ele. O Cinetic, que não sai do Top dez. Você descreve, e a i-á escreve, anima, põe música e edita o filme. Hoje, 1.369 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

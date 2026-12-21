@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete idêntica à ficha. Pílulas 🔥, estrelas totais e posições batem com o top10.json. Avatar presente e fecho com caixa vermelha e inema.club; os contadores baixos (481, 36, 5, 1.355) são a animação prevista.",
+ "sugestoes": [
+  "23.26 s: na troca do #10 para o #9, o 'lo-core' e o 'HiveForensics-AI' aparecem por cima do 'ds4/antirez' e o painel de baixo fica vazio; vale suavizar a transição.",
+  "13.63 s: no gráfico do panorama, os nomes e as barras ficam pequenos para o celular; dá para aumentar a fonte dos nomes.",
+  "Quadros do painel de baixo (32.89 a 119.54 s): os rótulos dos eixos do gráfico horário ficam ilegíveis; o número grande sozinho já basta ou os rótulos podem ser maiores.",
+  "0.05 s: a capa é forte, mas poderia destacar 'pelo 2º dia seguido' para dar mais motivo de parar.",
+  "IMPACTO 7: o gancho do trono funciona; os cartões do meio (#9 a #5) são parecidos e descritivos, e um contraste visual ou uma curiosidade rápida manteria mais gente até o #1."
+ ]
+}
