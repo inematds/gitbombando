@@ -1,0 +1,106 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: ESTILO DE 100 CANAIS, CUSTO ZERO
+  destaque: ZERO
+  objeto: uma claquete de cinema dourada explodindo ao sair da tela de um notebook,
+    com estilhaços e raios de luz amarela
+  fontes:
+  - nome: github.com/doorlessai/explainer-video
+    trecho: Recreate the visual styles of 100+ viral YouTube channels in pure code
+abertura:
+  cena: estúdio de vídeo abandonado à noite, câmeras e refletores apagados no escuro,
+    só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Recriaram o estilo de mais de cem canais famosos do YouTube. E soltaram tudo
+    de graça na internet.
+- etapa: panorama
+  fala: Esses são os cinco destaques de Claude Code, MCP e skills, as ferramentas
+    que dão superpoderes pra IA. Juntos, eles ganham em média novecentas e noventa
+    e oito estrelas por dia desde que nasceram. Vou do quinto ao primeiro.
+  numero: '998'
+- etapa: repo
+  repo: FrigadeHQ/yogurt
+  desc: Anota e resume suas reuniões com IA, sem robô na chamada e sem o áudio sair
+    do computador.
+  destaque: sem robô na chamada
+  numero: '125'
+  fala: Em quinto, Yogurt. Ele grava a reunião, transcreve e faz o resumo, sem nenhum
+    robô entrando na chamada. E o áudio fica no seu computador. É grátis e nem pede
+    conta. São cento e vinte e cinco estrelas por dia.
+- etapa: repo
+  repo: rustyardorg/rustyard
+  desc: Loja de aplicativos gratuita que mostra alternativas abertas aos programas
+    que você já usa.
+  destaque: alternativas abertas
+  numero: '144'
+  fala: 'Número quatro, Rustyard, com só oito dias de vida. É uma loja de aplicativos
+    gratuita: você digita o programa que já usa, e ela mostra um substituto aberto
+    e avisa o que ainda falta nele. Média de cento e quarenta e quatro estrelas por
+    dia.'
+- etapa: repo
+  repo: pierridotite/mobile-agent-testers
+  desc: Vinte IAs usam seu aplicativo em vinte celulares simulados e contam o que
+    está quebrado.
+  destaque: o que está quebrado
+  numero: '146'
+  fala: E agora o pódio. Bronze pro Mobile Agent Testers. Vinte inteligências artificiais
+    mexem no seu aplicativo como gente de verdade, em vinte celulares simulados, e
+    entregam a lista de defeitos com fotos da tela. Cento e quarenta e seis estrelas
+    por dia.
+- etapa: repo
+  repo: PopostAI/popost
+  desc: Cole o link de um post ou vídeo viral e a IA monta a sua versão, pronta para
+    editar.
+  destaque: a sua versão
+  numero: '256'
+  fala: 'A prata é do Popost. Você cola o link de um vídeo ou post que viralizou,
+    e a IA monta a sua versão, com tudo editável. Só cuidado: inspiração é uma coisa,
+    copiar o trabalho dos outros é outra. Ganha duzentas e cinquenta e seis estrelas
+    por dia.'
+- etapa: repo
+  repo: doorlessai/explainer-video
+  desc: Você faz um pedido, escolhe o estilo e a IA monta um vídeo com voz, legenda
+    e som.
+  destaque: voz, legenda e som
+  numero: '327'
+  fala: 'E o primeiro lugar muda o jogo. Explainer Video. Você faz um pedido, escolhe
+    o estilo, e sai um vídeo com voz, legenda e som. Sem pagar gerador de vídeo: a
+    IA desenha tudo com código. Trezentas e vinte e sete estrelas por dia. Em apenas
+    dezesseis dias.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  mais de cem: mais de 100
+  novecentas e noventa e oito: '998'
+  cento e vinte e cinco: '125'
+  cento e quarenta e quatro: '144'
+  cento e quarenta e seis: '146'
+  Cento e quarenta e seis: '146'
+  duzentas e cinquenta e seis: '256'
+  trezentas e vinte e sete: '327'
+  Trezentas e vinte e sete: '327'
+cores:
+  graça: '#FACC15'
+  grátis: '#FACC15'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Estilo de 100 canais do YouTube, de graça: o projeto que ganha 327 estrelas
+    por dia'
+  contexto: O Top 5 do GitHub em Claude Code, MCP e skills de 22/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O destaque é o Explainer Video, que recria
+    em código o estilo visual de mais de 100 canais do YouTube e ganha em média 327
+    estrelas por dia desde a criação.
+  telegram: 'O que mais cresce no GitHub em Claude Code, MCP e skills: o Explainer
+    Video, que cria vídeos no estilo de mais de 100 canais do YouTube sem pagar gerador
+    de vídeo, com média de 327 estrelas por dia desde a criação. Logo atrás vem o
+    Popost, que monta a sua versão de posts virais. E tem até um anotador de reuniões
+    que guarda o áudio só no seu computador.'

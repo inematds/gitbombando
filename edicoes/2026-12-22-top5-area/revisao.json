@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete igual à ficha, posições e pílulas 🔥 batem com o top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "q02-q03 (2,2-4,0 s): com o zoom, o topo do \"TOP 5\" encosta na barra do cabeçalho e fica levemente coberto; descer o título ou reduzir o zoom",
+  "q00-q03 (0-4 s): a manchete \"ESTILO DE 100 CANAIS, CUSTO ZERO\" não diz que são canais do YouTube nem que o assunto é criar vídeo; citar YouTube deixaria a chamada mais forte",
+  "q04-q05 (11,7-19,4 s): o gráfico ocupa só a metade de cima do painel e sobra um vazio grande embaixo; com 5 projetos, usar barras e nomes maiores",
+  "q06-q14 (27-89 s): o cartão de cada projeto fica parado por cerca de 15 s só com texto; mostrar print ou demonstração do projeto, sobretudo os estilos de vídeo do #1, seguraria mais a atenção",
+  "q13-q14 (81,0-88,7 s): a descrição do #1 não cita os mais de 100 estilos de canais do YouTube prometidos na capa; repetir isso no cartão fecharia a promessa"
+ ]
+}
