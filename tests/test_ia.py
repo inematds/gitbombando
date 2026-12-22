@@ -1,4 +1,5 @@
 """Teste de contratos reais do fluxo, sem rede, geração de mídia ou publicação."""
+import re
 import copy
 import importlib.util
 import io
@@ -144,7 +145,7 @@ class ContratosIA(unittest.TestCase):
         self.assertEqual(net.call_count, 1)
 
     def test_configurar_preserva_documentacao_com_hash_e_comentario_inline(self):
-        texto = (R/'auto/ia.yaml').read_text().replace('\n    esforco: low\n', '\n    esforco: low # ajuste simples\n', 1)
+        texto = re.sub(r'(\n  roteiro:\n(?:    .*\n)*?    esforco: \S+)\n', r'\1 # ajuste simples\n', (R/'auto/ia.yaml').read_text(), count=1)
         self.path.write_text(texto)
         comentarios = [l.lstrip() for l in texto.splitlines() if l.lstrip().startswith('#')]
         with patch.object(sys, 'argv', ['ia', 'configurar', 'roteiro', '--esforco', 'high',

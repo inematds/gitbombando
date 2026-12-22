@@ -19,10 +19,10 @@ INEMA.DEV no Telegram. É para quem quer saber o que está bombando em tecnologi
 ## Controle de IA por etapa
 
 O motor, modelo e esforço de cada etapa ficam em `auto/ia.yaml`, exclusivos deste projeto.
-Veja com `./ia ver`; altere, por exemplo, com `./ia configurar roteiro --modelo claude-opus-5-5 --esforco medium`.
+Veja com `./ia ver`; altere, por exemplo, com `./ia configurar roteiro --modelo TOPO --esforco TOPO` (nível do `modelos.env`; ID completo também vale).
 Para trocar texto/visão para Codex: `./ia configurar roteiro --tipo assinatura --motor codex --modelo gpt-6.1-sol --esforco medium`.
 Confira com `./ia validar` (sem chamadas de IA). Instruções e limites: [auto/IA.md](auto/IA.md).
-As cinco opções estão documentadas com `#` no próprio YAML: assinaturas Claude/Codex e APIs Anthropic/OpenAI/OpenRouter. A **API Anthropic está ativa nos crons para texto e revisão**, conforme autorização do Nei; OpenAI/OpenRouter seguem desativadas. Capa permanece Codex; Metricool usa Codex por assinatura/MCP (Claude também pode ser selecionado). Os testes reais de roteiro passaram com API Anthropic e assinatura Codex; detalhes em [auto/IA.md](auto/IA.md).
+As cinco opções estão documentadas com `#` no próprio YAML: assinaturas Claude/Codex e APIs Anthropic/OpenAI/OpenRouter. Desde 22/12/2026, **texto e revisão rodam no Claude pela assinatura**, com modelo e esforço lidos dos níveis do `~/.config/inema/modelos.env` (`EXECUTOR` para texto e filtro, `TOPO` para as revisões); nenhuma etapa usa API. Capa permanece Codex; Metricool usa Codex por assinatura/MCP (Claude também pode ser selecionado). Os testes reais de roteiro passaram com API Anthropic e assinatura Codex; detalhes em [auto/IA.md](auto/IA.md).
 
 ## 📖 Guia de uso
 

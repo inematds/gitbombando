@@ -1,6 +1,6 @@
 # IA independente por etapa — gitbombando 1.7.1
 
-A configuração está em `auto/ia.yaml`, dentro deste repositório. Não usa o modelo ou o esforço dos terminais nem o arquivo central modelos.env. Cada chamada lê a configuração atual e registra os valores utilizados na pasta da edição, em `ia-execucoes.jsonl` (sem chave e sem prompt). Não é necessário reiniciar timers ou serviços: a próxima chamada usa a alteração. Uma chamada em andamento termina com a configuração que já recebeu.
+A configuração está em `auto/ia.yaml`, dentro deste repositório. Não usa o modelo ou o esforço dos terminais; `modelo`/`esforco` aceitam um nível (`SUPER`, `TOPO`, `EXECUTOR`, `MENOR`), lido do central `~/.config/inema/modelos.env`, ou um valor fixo. Cada chamada lê a configuração atual e registra os valores utilizados na pasta da edição, em `ia-execucoes.jsonl` (sem chave e sem prompt). Não é necessário reiniciar timers ou serviços: a próxima chamada usa a alteração. Uma chamada em andamento termina com a configuração que já recebeu.
 
 ## Ver e alterar sem mexer em código
 
@@ -38,7 +38,7 @@ Os dois carrosséis compartilham as etapas carrossel_*. Os modos dia/semana/mês
 - `timeout`: limite em segundos, de 1 a 3600.
 - `max_tokens`: teto de saída na API. Não representa um teto de gasto em dólares. Roteiro e textos podem fazer até duas tentativas para corrigir validação; a consulta da agenda também tenta até duas vezes. Publicação não tem repetição automática pelo executor.
 
-A configuração atual usa API Anthropic com Opus 5.5/low para escrita e filtro; Opus 5.5/medium para revisão. Metricool mantém Claude por assinatura com Opus 5.5/low; gpt-6.1-sol/medium para capa. Claude e Codex CLI têm as chaves e seletores de modelo/esforço herdados removidos do ambiente. Modelo/esforço são passados por flags explícitas; o login e os conectores existentes permanecem disponíveis. Nenhum adaptador troca automaticamente para um serviço pago.
+Configuração atual (22/12/2026): Claude por assinatura no nível `EXECUTOR` para roteiro, filtro e textos e no nível `TOPO` para as duas revisões; Codex por assinatura no nível `EXECUTOR` para capa e Metricool. Nenhuma etapa usa API. As seções datadas de 15/11 abaixo são histórico. Claude e Codex CLI têm as chaves e seletores de modelo/esforço herdados removidos do ambiente. Modelo/esforço são passados por flags explícitas; o login e os conectores existentes permanecem disponíveis. Nenhum adaptador troca automaticamente para um serviço pago.
 
 ## APIs diretas (Anthropic ativa; OpenAI/OpenRouter desativadas)
 

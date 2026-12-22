@@ -54,7 +54,9 @@
 # API OpenAI e API OpenRouter: implementadas e testadas com respostas simuladas;
 # nenhuma chamada real/autorização de consumo para esses dois serviços.
 # Depois dos testes, Nei autorizou ativar Anthropic nos crons: configuração abaixo.
-# Operação atual: texto/revisão na API Anthropic; capa no Codex; Metricool no Codex/MCP.
+# 22/12/2026 (Nei): "passa essas 5 etapas para a assinatura" + "usa as variáveis de modelos".
+# NÍVEIS: modelo/esforco = SUPER|TOPO|EXECUTOR|MENOR leem ~/.config/inema/modelos.env.
+# Operação atual: texto/revisão no Claude por assinatura (níveis); capa no Codex; Metricool no Codex/MCP.
 versao: 1
 api:
   autorizada: true
@@ -82,10 +84,10 @@ api:
 etapas:
   # VÍDEO: gerar a ficha YAML. Aceita as cinco opções documentadas acima.
   roteiro:
-    tipo: "api"
-    motor: "anthropic"
-    modelo: claude-opus-5-5
-    esforco: low
+    tipo: "assinatura"
+    motor: "claude"
+    modelo: EXECUTOR
+    esforco: EXECUTOR
     timeout: 1800
     max_tokens: 12000
   # IMAGEM: manter sempre no Codex pela assinatura, conforme pedido do Nei.
@@ -97,34 +99,34 @@ etapas:
     timeout: 1800
   # VÍDEO: modelo com visão para conferir os quadros.
   revisao_video:
-    tipo: "api"
-    motor: "anthropic"
-    modelo: claude-opus-5-5
-    esforco: medium
+    tipo: "assinatura"
+    motor: "claude"
+    modelo: TOPO
+    esforco: TOPO
     timeout: 900
     max_tokens: 6000
   # CARROSSEL: selecionar projetos compatíveis com a área do dia.
   carrossel_filtro:
-    tipo: "api"
-    motor: "anthropic"
-    modelo: claude-opus-5-5
-    esforco: low
+    tipo: "assinatura"
+    motor: "claude"
+    modelo: EXECUTOR
+    esforco: EXECUTOR
     timeout: 300
     max_tokens: 4000
   # CARROSSEL: escrever textos dos slides.
   carrossel_textos:
-    tipo: "api"
-    motor: "anthropic"
-    modelo: claude-opus-5-5
-    esforco: low
+    tipo: "assinatura"
+    motor: "claude"
+    modelo: EXECUTOR
+    esforco: EXECUTOR
     timeout: 1800
     max_tokens: 14000
   # CARROSSEL: modelo com visão para revisar slides.
   carrossel_revisao:
-    tipo: "api"
-    motor: "anthropic"
-    modelo: claude-opus-5-5
-    esforco: medium
+    tipo: "assinatura"
+    motor: "claude"
+    modelo: TOPO
+    esforco: TOPO
     timeout: 900
     max_tokens: 6000
   # METRICOOL: conferir intervalo de 1 hora entre posts (exige conector MCP).
