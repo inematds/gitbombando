@@ -1,0 +1,14 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas, pílulas 🔥 e posições iguais ao top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "quadros 1–3 (1.2–4.0 s): o TOP 5 cresce com o zoom e cobre a linha 'INEMA · BOMBANDO NO GITHUB' e encosta no selo vermelho; descer o título ou limitar o zoom",
+  "quadros 0–3 (0.05–4.0 s): a legenda passa por cima do cadeado iluminado e perde contraste; pôr uma faixa escura atrás",
+  "quadros 9–10 (47.0–54.17 s): os rótulos das barras do skills se encavalam e as barras parecem iguais; abreviar (355 mil) ou mostrar o ganho por dia",
+  "quadros 11–12 (61.33–68.5 s): os rótulos das barras do Decepticon também se encostam; mostrar só o primeiro e o último valor",
+  "quadro 4 (11.17 s): o ranking já entrega o 1º lugar antes da contagem regressiva; esconder o nome do #1 seguraria mais gente até o fim",
+  "quadro 4 (11.17 s): sobra um vazio grande abaixo da lista de 5; aumentar as linhas para ocupar o espaço",
+  "IMPACTO 7: o gancho do hacker é forte, mas os cartões do #5 ao #1 repetem o mesmo layout parado; um print ou demo de cada projeto daria mais ritmo"
+ ]
+}

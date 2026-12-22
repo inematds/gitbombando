@@ -1,0 +1,97 @@
+modo: semana
+gancho:
+  tipo: noticia
+  manchete: HACKER DE IA SOLTO DE GRAÇA
+  destaque: HACKER
+  objeto: um cadeado dourado gigante se partindo ao meio, com raios de luz amarela
+    e estilhaços de metal saindo da rachadura
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: BitterSecurity/Decepticon · 8,514 stars this week
+  - nome: github.com/BitterSecurity/Decepticon
+    trecho: Autonomous Hacking Agent for Red Team
+abertura:
+  cena: corredor escuro de um cofre de banco à noite, com telas apagadas nas paredes
+    e só uma luz amarela forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Um hacker de inteligência artificial, que ataca sozinho, está de graça na
+    internet. E ganhou mais de oito mil estrelas em uma semana.
+- etapa: panorama
+  fala: Ele nem foi o primeiro colocado. Juntos, os cinco campeões da semana no GitHub
+    somaram trinta e oito mil seiscentas e vinte e seis estrelas. Vem comigo, do quinto
+    ao primeiro.
+  numero: '38.626'
+- etapa: repo
+  repo: shanraisshan/claude-code-best-practice
+  desc: Guia grátis com dicas e exemplos para usar melhor a IA que programa.
+  destaque: dicas e exemplos
+  numero: '4.857'
+  fala: Em quinto, Claude Code Best Practice. Sabe quando você pede uma coisa para
+    a inteligência artificial e sai outra? Esse guia gratuito reúne dicas e exemplos
+    para o Claude programar direito. Levou quatro mil oitocentas e cinquenta e sete
+    estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve a ideia e a IA monta um vídeo de lançamento, com animação e
+    música.
+  destaque: monta um vídeo
+  numero: '6.203'
+  fala: 'Número quatro: Cinetic. Você descreve a ideia, e a sua inteligência artificial
+    monta um vídeo de lançamento, com roteiro, animação e música. O projeto quase
+    triplicou de tamanho em sete dias. Foram mais seis mil duzentas e três estrelas.'
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Instruções prontas de um programador veterano para a IA trabalhar com método.
+  destaque: Instruções prontas
+  numero: '7.815'
+  fala: 'Agora esquenta: chegamos ao pódio. O bronze é do Skills. O programador Matt
+    Pocock abriu as instruções que ele usa todo dia para a inteligência artificial
+    trabalhar com método. Você instala e adapta. Ganhou sete mil oitocentas e quinze
+    estrelas.'
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'Hacker de IA que ataca sozinho para achar falhas. Polêmico: só com autorização.'
+  destaque: Polêmico
+  numero: '8.514'
+  fala: 'Em segundo, o tal hacker: Decepticon. Ele simula ataques sozinho, para uma
+    empresa achar as falhas antes dos criminosos. É polêmico, cuidado: usar sem autorização
+    é crime. Recebeu oito mil quinhentas e quatorze estrelas.'
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas para Windows que mostra o que está pesando no seu PC.
+  destaque: o que está pesando
+  numero: '11.237'
+  fala: 'E o primeiro lugar é dele: Argus. Seu Windows travou e você não sabe o culpado?
+    Ele mostra qual programa está pesando agora, e até o que pesou dias atrás. É gratuito.
+    Foram onze mil duzentas e trinta e sete estrelas. O gerenciador da Microsoft que
+    se cuide.'
+- etapa: comentario
+  fala: E aí, qual desses você vai testar primeiro? Me conta nos comentários. Tá tudo
+    no inema ponto club, e lá você aprende a integrar esses projetos, em vez de só
+    copiar. É direto na internet.
+trocas:
+  trinta e oito mil seiscentas e vinte e seis: '38.626'
+  quatro mil oitocentas e cinquenta e sete: '4.857'
+  seis mil duzentas e três: '6.203'
+  sete mil oitocentas e quinze: '7.815'
+  oito mil quinhentas e quatorze: '8.514'
+  onze mil duzentas e trinta e sete: '11.237'
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: Hacker de IA grátis assusta o GitHub, mas o nº 1 levou 11.237 estrelas
+  contexto: O Top 5 do GitHub da semana de 22/12/2026, do quinto ao primeiro, sem
+    jargão. O destaque é o Decepticon, hacker de IA que ataca sozinho para testar
+    defesas, e o líder é o Argus, gerenciador de tarefas para Windows, com 11.237
+    estrelas na semana.
+  telegram: 'Um hacker de IA que ataca sozinho para testar defesas ganhou 8.514 estrelas
+    na semana e ficou em segundo. O primeiro lugar é do Argus, com 11.237: ele mostra
+    o que está pesando no seu Windows, agora e dias atrás. E o Cinetic, que monta
+    vídeos com IA, quase triplicou de tamanho.'
