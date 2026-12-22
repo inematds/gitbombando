@@ -1,0 +1,82 @@
+{
+ "Leonxlnx/cinetic": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+  "tam": [
+   752,
+   423
+  ]
+ },
+ "google/GNM": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_head_teaser.gif",
+  "tam": [
+   600,
+   256
+  ]
+ },
+ "debpalash/VoiceStudio": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/media/electron/voice-cloning.webp",
+  "tam": [
+   1400,
+   972
+  ]
+ },
+ "openhackai/OpenHack": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "fastrepl/anarlog": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+  "tam": [
+   900,
+   570
+  ]
+ },
+ "sickn33/agentic-awesome-skills": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/79fe60fd-2096-4e0d-81ad-b8159612f976",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "NVIDIA/garak": {
+  "fonte": "readme",
+  "url": "https://i.imgur.com/8Dxf45N.png",
+  "tam": [
+   1227,
+   531
+  ]
+ },
+ "affaan-m/ECC": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/assets/hero.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "MengTo/Skills": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/MengTo/Skills/main/assets/landing-page-skills.gif",
+  "tam": [
+   736,
+   414
+  ]
+ },
+ "HiveForensics-AI/knolo-core": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

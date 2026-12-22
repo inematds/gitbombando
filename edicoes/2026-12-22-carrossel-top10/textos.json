@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "A IA AGORA DIRIGE SEU FILME",
+  "destaque": "FILME"
+ },
+ "repos": {
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "PEÇA UM FILME",
+    "AO SEU AGENTE DE IA"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu assistente de programação com IA a criar vídeos animados de lançamento, demonstração ou explicação.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "Ajuda a escrever o roteiro, animar a arte e cortar no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Você recebe o código",
+     "texto": "Além do filme pronto, você fica com o código para mudar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DÁ O BRIEFING",
+    "RECEBE O FILME"
+   ]
+  },
+  "google/GNM": {
+   "gancho": [
+    "O CORPO HUMANO",
+    "EM UM MODELO 3D"
+   ],
+   "o_que_e": "Um conjunto aberto de modelos 3D do Google que representam a cabeça e, em prévia, o corpo humano inteiro, para computação gráfica e IA.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Cabeça, corpo e mãos",
+     "texto": "A cabeça sai em alta fidelidade; o corpo com as mãos chega em prévia."
+    },
+    {
+     "icone": "download",
+     "titulo": "Uso comercial liberado",
+     "texto": "A licença Apache 2.0 permite usar em projetos pessoais e comerciais."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "PEGA O MODELO",
+    "CRIA EM 3D"
+   ]
+  },
+  "debpalash/VoiceStudio": {
+   "gancho": [
+    "CLONE E DUBLE VOZES",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um estúdio de voz com IA, de código aberto, que clona vozes, dubla vídeos, transcreve áudios e narra audiolivros em 646 idiomas.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Dublagem no tempo certo",
+     "texto": "Traduz o vídeo e encaixa a fala no tempo do original."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda no seu aparelho",
+     "texto": "Você escolhe os modelos de voz e baixa só os que precisar."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A VOZ",
+    "ESCREVE O TEXTO",
+    "OUVE O ÁUDIO"
+   ]
+  },
+  "openhackai/OpenHack": {
+   "gancho": [
+    "ACHE AS FALHAS",
+    "ANTES DOS OUTROS"
+   ],
+   "o_que_e": "Um verificador de segurança com IA que roda na sua máquina, revisa o código do seu projeto e testa sites que você tem autorização para testar.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Falha com prova",
+     "texto": "Cada falha confirmada vem com um teste para você ver o problema."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem criar conta",
+     "texto": "O histórico fica na sua máquina; a IA escolhida lê trechos do código."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "ESCOLHE O ALVO",
+    "VÊ AS FALHAS"
+   ]
+  },
+  "fastrepl/anarlog": {
+   "gancho": [
+    "ATA DA REUNIÃO",
+    "SEM ROBÔ NA SALA"
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões que escuta o áudio do seu aparelho e faz as anotações sem colocar um robô na chamada.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Notas na sua máquina",
+     "texto": "As anotações ficam num banco de dados local, no seu computador."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "No Mac já dá para instalar; Windows e Linux estão em versão de teste."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "FAZ A REUNIÃO",
+    "LÊ AS NOTAS"
+   ]
+  },
+  "sickn33/agentic-awesome-skills": {
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "COM NOVAS FUNÇÕES"
+   ],
+   "o_que_e": "Uma biblioteca com mais de 3.899 habilidades prontas: arquivos de instruções que ensinam assistentes de IA a fazer tarefas passo a passo.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca dentro do chat",
+     "texto": "Você acha e compara habilidades sem sair da conversa com a IA."
+    },
+    {
+     "icone": "link",
+     "titulo": "Funciona com várias IAs",
+     "texto": "Serve para Claude Code, Codex, Cursor e Gemini."
+    }
+   ],
+   "fluxo": [
+    "BUSCA A TAREFA",
+    "INSTALA",
+    "A IA EXECUTA"
+   ]
+  },
+  "NVIDIA/garak": {
+   "gancho": [
+    "SUA IA É SEGURA?",
+    "TESTE ANTES."
+   ],
+   "o_que_e": "Um programa gratuito da NVIDIA que testa se um sistema de IA pode ser levado a falhar, vazar dados ou dar respostas erradas.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Mais de 190 testes",
+     "texto": "Procura invenção de fatos, vazamento de dados e conteúdo tóxico."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Testa modelo ou app",
+     "texto": "Avalia desde um modelo puro até um aplicativo completo com proteções."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "RODA OS TESTES",
+    "VÊ AS FALHAS"
+   ]
+  },
+  "affaan-m/ECC": {
+   "gancho": [
+    "SUA IA DE CÓDIGO",
+    "COM MEMÓRIA"
+   ],
+   "o_que_e": "Um pacote de habilidades, memória e segurança para assistentes de programação com IA, como Claude Code, Codex e Cursor.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Pesquisa antes de criar",
+     "texto": "Orienta a IA a pesquisar primeiro e só depois escrever o código."
+    },
+    {
+     "icone": "code",
+     "titulo": "Grátis e aberto",
+     "texto": "O código é aberto; o plano pago é para repositórios privados."
+    }
+   ],
+   "fluxo": [
+    "ABRE O CLAUDE",
+    "INSTALA O ECC",
+    "PEDE A TAREFA"
+   ]
+  },
+  "MengTo/Skills": {
+   "gancho": [
+    "SITES COM EFEITO 3D",
+    "FEITOS COM IA"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas para a IA criar páginas com animações e cenas 3D, tiradas dos sites, jogos e filmes do próprio autor.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Exemplos para abrir",
+     "texto": "Cada página de exemplo mostra como foi feita e quais instruções usou."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Efeitos prontos",
+     "texto": "Tem chuva nos botões, tinta que surge com o mouse e mapas interativos."
+    }
+   ],
+   "fluxo": [
+    "VÊ O EXEMPLO",
+    "ENTREGA À IA",
+    "PÁGINA PRONTA"
+   ]
+  },
+  "HiveForensics-AI/knolo-core": {
+   "gancho": [
+    "AGENTES DE IA",
+    "TROCANDO SABER"
+   ],
+   "o_que_e": "Um sistema aberto para agentes de IA compartilharem conhecimento: um empacota a informação num arquivo e o outro abre na própria máquina.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Arquivo conferível",
+     "texto": "O próximo agente confere se o arquivo é o mesmo que foi indicado."
+    },
+    {
+     "icone": "database",
+     "titulo": "Consulta com recibo",
+     "texto": "Cada busca gera um recibo que ajuda a mostrar o que foi usado."
+    }
+   ],
+   "fluxo": [
+    "EMPACOTA",
+    "CONFERE",
+    "CONSULTA"
+   ]
+  }
+ },
+ "legenda_abertura": "Quer pedir um filme à IA, dublar um vídeo no seu computador ou sair da reunião com as notas prontas? Passe o carrossel e veja os projetos que mais ganharam estrelas hoje no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Qual destes projetos resolveria um problema seu hoje? O carrossel mostra os que mais ganharam estrelas no GitHub, de filmes feitos com IA a testes de segurança. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
