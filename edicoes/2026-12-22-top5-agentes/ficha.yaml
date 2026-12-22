@@ -1,0 +1,101 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: 'IA CONTRA IA: SÓ UMA VENCE'
+  destaque: VENCE
+  objeto: dois punhos de robô dourados se chocando com violência, metal rachando e
+    faíscas amarelas explodindo no centro
+  fontes:
+  - nome: github.com/chen9965/shift
+    trecho: Run competing patches in parallel, design tests independently
+abertura:
+  cena: ringue de luta vazio à noite, arquibancada no escuro, só um facho de luz amarela
+    no centro
+partes:
+- etapa: gancho
+  fala: Dois robôs de IA brigam pra consertar o mesmo erro. Um terceiro cria a prova,
+    sem ver a resposta de nenhum deles.
+- etapa: panorama
+  fala: Esse é o Top cinco dos sistemas de agentes de IA, aqueles que fazem a tarefa
+    por você. Juntos, eles ganham cento e quarenta e sete estrelas por dia, em média,
+    desde que nasceram. Vou do quinto ao primeiro.
+  numero: '147'
+- etapa: repo
+  repo: didilili/mianstack
+  desc: Banco gratuito de perguntas reais de entrevista para programadores e vagas
+    de IA, em chinês.
+  destaque: perguntas reais de entrevista
+  numero: '6'
+  fala: Em quinto, MianStack. Um banco gratuito com perguntas reais de entrevista
+    de emprego pra programador, separadas por empresa. Está em chinês, mas mostra
+    o que as empresas andam cobrando sobre IA. São seis estrelas por dia.
+- etapa: repo
+  repo: arxhr007/lxask
+  desc: Você pede em inglês simples e a IA escreve o comando do Linux, sem internet
+    e sem conta.
+  destaque: sem internet e sem conta
+  numero: '7'
+  fala: 'Número quatro, LX Ask. Esqueceu o comando do Linux? Você escreve o que quer
+    e a IA responde com o comando. Roda no seu computador, sem nuvem e sem conta:
+    a pergunta não sai da sua máquina. Ganha sete estrelas por dia.'
+- etapa: repo
+  repo: oss-invisible/playwright_mcp
+  desc: Navegador para a IA usar sites como uma pessoa, sem ser barrada como robô.
+    Polêmico.
+  destaque: sem ser barrada como robô
+  numero: '7'
+  fala: 'E agora o pódio, que já começa polêmico. O Invisible Playwright promete deixar
+    a IA navegar sem os sites perceberem que é um robô. Também faz sete estrelas por
+    dia. Cuidado: isso pode violar as regras dos sites e bloquear a sua conta.'
+- etapa: repo
+  repo: reacher-z/Awesome-REA
+  desc: Coleção de ferramentas e estudos para desmontar sites, jogos e apps e entender
+    como funcionam.
+  destaque: desmontar sites, jogos e apps
+  numero: '63'
+  fala: 'A prata dá um salto: sessenta e três estrelas por dia. O Awesome REA reúne
+    ferramentas e estudos pra desmontar sites, jogos e aplicativos e descobrir como
+    funcionam por dentro. Serve pra aprender e achar falhas, mas só mexa no que você
+    tem permissão.'
+- etapa: repo
+  repo: chen9965/shift
+  desc: Põe robôs de IA para disputar o mesmo conserto de código e compara quem fez
+    melhor.
+  destaque: disputar o mesmo conserto
+  numero: '64'
+  fala: 'E o primeiro lugar, por uma estrela de diferença, é o Shift. É ele que põe
+    a IA pra competir com ela mesma: duas tentativas, uma prova independente e um
+    juiz que compara tudo. São sessenta e quatro estrelas por dia. A IA agora tem
+    concorrente: ela mesma.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  cento e quarenta e sete: '147'
+  sessenta e quatro: '64'
+  sessenta e três: '63'
+  Top cinco: Top 5
+  sete: '7'
+  seis: '6'
+cores:
+  bombando: '#FACC15'
+  polêmico: '#ff2a1f'
+  Cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'IA contra IA: o projeto que ganha 64 estrelas por dia lidera o Top 5 de
+    agentes'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA, do quinto ao primeiro,
+    explicado sem jargão e medido em estrelas por dia desde a criação. O destaque
+    é o Shift, que põe robôs de IA para disputar o mesmo conserto de código e ganha
+    em média 64 estrelas por dia.
+  telegram: 'O que mais cresce em sistemas de agentes de IA no GitHub: o Shift, que
+    põe a IA para competir com ela mesma no mesmo conserto, lidera com média de 64
+    estrelas por dia desde a criação. Logo atrás, com 63, vem uma coleção para entender
+    sites, jogos e apps por dentro. E um alerta: um navegador que promete esconder
+    dos sites que o visitante é um robô também entrou no pódio.'

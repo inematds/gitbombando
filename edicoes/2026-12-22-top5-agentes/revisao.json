@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas, cartões com posições e estrelas iguais ao top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club; nenhum defeito visível nos 18 quadros.",
+ "sugestoes": [
+  "Quadros 0–3 (0.05–4.0s): a legenda cai sobre os punhos dourados e a parte ainda não falada, em cinza, quase some; pôr uma faixa escura atrás.",
+  "Quadros 2–3 (2.2–4.0s): o zoom leva o TOP 5 a encostar no cabeçalho e nas bordas; reduzir o zoom final.",
+  "Quadro 4 (11.55s): o gráfico ocupa só a metade de cima do painel, com nomes e números pequenos; aumentar as linhas para preencher o vazio.",
+  "Quadros 5–14 (19.11–87.1s): todos os projetos usam o mesmo cartão parado por cerca de 15 s; incluir um print ou demonstração de cada projeto para segurar a atenção.",
+  "Quadros 13–14 (79.55–87.1s): o #1 tem o mesmo visual dos outros; mostrar a disputa entre os dois robôs prometida na capa.",
+  "Quadros 7–8 (34.22–41.77s): a descrição do lxask diz 'em inglês simples', mas a fala não avisa que o pedido é em inglês; vale dizer isso na narração."
+ ]
+}

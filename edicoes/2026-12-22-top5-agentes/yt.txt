@@ -1,0 +1,7 @@
+IA contra IA: o projeto que ganha 64 estrelas por dia lidera o Top 5 de agentes
+
+#1 chen9965/shift — https://github.com/chen9965/shift
+#2 reacher-z/Awesome-REA — https://github.com/reacher-z/Awesome-REA
+#3 oss-invisible/playwright_mcp — https://github.com/oss-invisible/playwright_mcp
+#4 arxhr007/lxask — https://github.com/arxhr007/lxask
+#5 didilili/mianstack — https://github.com/didilili/mianstack

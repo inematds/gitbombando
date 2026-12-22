@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Dois robôs de IA brigam pra consertar o mesmo erro. Um terceiro cria a prova, sem ver a resposta de nenhum deles.",
+  "legenda": "Dois robôs de IA brigam pra consertar o mesmo erro. Um terceiro cria a prova, sem ver a resposta de nenhum deles."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco dos sistemas de agentes de IA, aqueles que fazem a tarefa por você. Juntos, eles ganham cento e quarenta e sete estrelas por dia, em média, desde que nasceram. Vou do quinto ao primeiro.",
+  "legenda": "Esse é o Top 5 dos sistemas de agentes de IA, aqueles que fazem a tarefa por você. Juntos, eles ganham 147 estrelas por dia, em média, desde que nasceram. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, MianStack. Um banco gratuito com perguntas reais de entrevista de emprego pra programador, separadas por empresa. Está em chinês, mas mostra o que as empresas andam cobrando sobre IA. São seis estrelas por dia.",
+  "legenda": "Em quinto, MianStack. Um banco gratuito com perguntas reais de entrevista de emprego pra programador, separadas por empresa. Está em chinês, mas mostra o que as empresas andam cobrando sobre IA. São 6 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, LX Ask. Esqueceu o comando do Linux? Você escreve o que quer e a IA responde com o comando. Roda no seu computador, sem nuvem e sem conta: a pergunta não sai da sua máquina. Ganha sete estrelas por dia.",
+  "legenda": "Número quatro, LX Ask. Esqueceu o comando do Linux? Você escreve o que quer e a IA responde com o comando. Roda no seu computador, sem nuvem e sem conta: a pergunta não sai da sua máquina. Ganha 7 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio, que já começa polêmico. O Invisible Playwright promete deixar a IA navegar sem os sites perceberem que é um robô. Também faz sete estrelas por dia. Cuidado: isso pode violar as regras dos sites e bloquear a sua conta.",
+  "legenda": "E agora o pódio, que já começa polêmico. O Invisible Playwright promete deixar a IA navegar sem os sites perceberem que é um robô. Também faz 7 estrelas por dia. Cuidado: isso pode violar as regras dos sites e bloquear a sua conta."
+ },
+ {
+  "id": "f6",
+  "fala": "A prata dá um salto: sessenta e três estrelas por dia. O Awesome REA reúne ferramentas e estudos pra desmontar sites, jogos e aplicativos e descobrir como funcionam por dentro. Serve pra aprender e achar falhas, mas só mexa no que você tem permissão.",
+  "legenda": "A prata dá um salto: 63 estrelas por dia. O Awesome REA reúne ferramentas e estudos pra desmontar sites, jogos e aplicativos e descobrir como funcionam por dentro. Serve pra aprender e achar falhas, mas só mexa no que você tem permissão."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar, por uma estrela de diferença, é o Shift. É ele que põe a IA pra competir com ela mesma: duas tentativas, uma prova independente e um juiz que compara tudo. São sessenta e quatro estrelas por dia. A IA agora tem concorrente: ela mesma.",
+  "legenda": "E o primeiro lugar, por uma estrela de diferença, é o Shift. É ele que põe a IA pra competir com ela mesma: duas tentativas, uma prova independente e um juiz que compara tudo. São 64 estrelas por dia. A IA agora tem concorrente: ela mesma."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
