@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · CLAUDE CODE E MCP",
+ "conta": "@inema.tech",
+ "data_br": "22/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "CLAUDE CODE E MCP",
+  "numero": "+998",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "O CLAUDE CODE AGORA FAZ VÍDEO",
+  "destaque": "VÍDEO",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "doorlessai/explainer-video",
+   "repo": "explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "gancho": [
+    "VÍDEO EXPLICATIVO",
+    "COM UM SÓ PEDIDO"
+   ],
+   "o_que_e": "Uma skill (pacote de instruções para a IA) que cria vídeos explicativos no estilo de canais famosos do YouTube, usando código em vez de gerador de vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Sai com voz e legenda",
+     "texto": "Você recebe um vídeo em Full HD com narração, legendas e som."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Mais de 100 estilos",
+     "texto": "Há modelos inspirados em canais como Vox, Kurzgesagt e 3Blue1Brown."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "ESCOLHE ESTILO",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+327",
+   "stat_rotulo": "por dia",
+   "total": "5.239",
+   "info2": "HTML · criado há 16 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "PopostAI/popost",
+   "repo": "popost",
+   "url": "https://github.com/PopostAI/popost",
+   "gancho": [
+    "VIU UM POST VIRAL?",
+    "REFAÇA DO SEU JEITO"
+   ],
+   "o_que_e": "Um projeto que refaz vídeos e posts virais com agentes de IA: você cola o link da rede social e recebe uma versão que dá para editar.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Aceita várias redes",
+     "texto": "Funciona com links do Instagram, TikTok, YouTube, LinkedIn e outras."
+    },
+    {
+     "icone": "image",
+     "titulo": "Vídeo e carrossel",
+     "texto": "Traz mais de 200 modelos prontos e é grátis para rodar no seu computador."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA REFAZ",
+    "VOCÊ EDITA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+256",
+   "stat_rotulo": "por dia",
+   "total": "8.513",
+   "info2": "TypeScript · criado há 33 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "pierridotite/mobile-agent-testers",
+   "repo": "mobile-agent-testers",
+   "url": "https://github.com/pierridotite/mobile-agent-testers",
+   "gancho": [
+    "TESTE SEU APP",
+    "COM 20 CELULARES"
+   ],
+   "o_que_e": "Um grupo de testadores de IA que usa seu aplicativo de celular como gente de verdade e avisa o que está quebrado, mal traduzido ou fora do lugar.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "20 testadores de IA",
+     "texto": "Cada um é um agente do Claude Code com seu próprio celular simulado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "iPhone e Android juntos",
+     "texto": "Os testes rodam ao mesmo tempo nas máquinas gratuitas do GitHub."
+    }
+   ],
+   "fluxo": [
+    "CONECTA O APP",
+    "A IA TESTA",
+    "VOCÊ VÊ FALHAS"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+146",
+   "stat_rotulo": "por dia",
+   "total": "5.211",
+   "info2": "Python · criado há 36 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "rustyardorg/rustyard",
+   "repo": "rustyard",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "gancho": [
+    "TROQUE SEUS APPS",
+    "POR OPÇÕES EM RUST"
+   ],
+   "o_que_e": "Uma loja de aplicativos gratuita só com programas escritos em Rust, uma linguagem de programação. Você busca, instala e atualiza tudo por ela.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca pelo que você usa",
+     "texto": "Digite VS Code ou TeamViewer e veja as opções e o que ainda falta nelas."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Download conferido",
+     "texto": "Cada arquivo é verificado antes de instalar no Windows, Mac ou Linux."
+    }
+   ],
+   "fluxo": [
+    "BUSCA O APP",
+    "COMPARA OPÇÕES",
+    "INSTALA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+144",
+   "stat_rotulo": "por dia",
+   "total": "1.146",
+   "info2": "Rust · criado há 8 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "FrigadeHQ/yogurt",
+   "repo": "yogurt",
+   "url": "https://github.com/FrigadeHQ/yogurt",
+   "gancho": [
+    "ATA DE REUNIÃO",
+    "SEM ROBÔ NA CALL"
+   ],
+   "o_que_e": "Um aplicativo que grava suas reuniões, transforma a fala em texto e faz o resumo no seu próprio computador, sem robô entrando na chamada.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Fica no seu computador",
+     "texto": "Grava, transcreve e resume aí mesmo, sem você precisar criar conta."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Texto enquanto você fala",
+     "texto": "A transcrição sai ao vivo, e você também pode ditar em outros programas."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A REUNIÃO",
+    "VIRA TEXTO",
+    "SAI O RESUMO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+125",
+   "stat_rotulo": "por dia",
+   "total": "5.194",
+   "info2": "TypeScript · criado há 42 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

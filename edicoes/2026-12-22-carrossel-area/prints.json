@@ -1,0 +1,42 @@
+{
+ "doorlessai/explainer-video": {
+  "fonte": "readme",
+  "url": "https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "PopostAI/popost": {
+  "fonte": "readme",
+  "url": "https://static.popost.ai/readme/tim-synchronized-20261215-5a69682f73d6/T01-synchronized.webp",
+  "tam": [
+   576,
+   512
+  ]
+ },
+ "pierridotite/mobile-agent-testers": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/pierridotite/mobile-agent-testers/main/assets/launch-video.gif",
+  "tam": [
+   1024,
+   576
+  ]
+ },
+ "rustyardorg/rustyard": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/rustyardorg/rustyard/main/docs/assets/hero.png",
+  "tam": [
+   1280,
+   640
+  ]
+ },
+ "FrigadeHQ/yogurt": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/0d5ea4bd-7c03-4f00-9da4-a591dcf5c482",
+  "tam": [
+   1400,
+   788
+  ]
+ }
+}

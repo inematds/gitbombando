@@ -1,0 +1,9 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 4, o print do mobile-agent-testers pegou o início da animação: só aparece o título em inglês no topo e o resto está em branco; capturar um quadro do meio do GIF, com os celulares na tela. No slide 5, o selo de estrelas encosta no logo Rustyard.",
+ "prints_ruins": [
+  "pierridotite/mobile-agent-testers"
+ ]
+}

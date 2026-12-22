@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "O CLAUDE CODE AGORA FAZ VÍDEO",
+  "destaque": "VÍDEO"
+ },
+ "repos": {
+  "doorlessai/explainer-video": {
+   "gancho": [
+    "VÍDEO EXPLICATIVO",
+    "COM UM SÓ PEDIDO"
+   ],
+   "o_que_e": "Uma skill (pacote de instruções para a IA) que cria vídeos explicativos no estilo de canais famosos do YouTube, usando código em vez de gerador de vídeo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Sai com voz e legenda",
+     "texto": "Você recebe um vídeo em Full HD com narração, legendas e som."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Mais de 100 estilos",
+     "texto": "Há modelos inspirados em canais como Vox, Kurzgesagt e 3Blue1Brown."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "ESCOLHE ESTILO",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "PopostAI/popost": {
+   "gancho": [
+    "VIU UM POST VIRAL?",
+    "REFAÇA DO SEU JEITO"
+   ],
+   "o_que_e": "Um projeto que refaz vídeos e posts virais com agentes de IA: você cola o link da rede social e recebe uma versão que dá para editar.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Aceita várias redes",
+     "texto": "Funciona com links do Instagram, TikTok, YouTube, LinkedIn e outras."
+    },
+    {
+     "icone": "image",
+     "titulo": "Vídeo e carrossel",
+     "texto": "Traz mais de 200 modelos prontos e é grátis para rodar no seu computador."
+    }
+   ],
+   "fluxo": [
+    "COLA O LINK",
+    "A IA REFAZ",
+    "VOCÊ EDITA"
+   ]
+  },
+  "pierridotite/mobile-agent-testers": {
+   "gancho": [
+    "TESTE SEU APP",
+    "COM 20 CELULARES"
+   ],
+   "o_que_e": "Um grupo de testadores de IA que usa seu aplicativo de celular como gente de verdade e avisa o que está quebrado, mal traduzido ou fora do lugar.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "20 testadores de IA",
+     "texto": "Cada um é um agente do Claude Code com seu próprio celular simulado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "iPhone e Android juntos",
+     "texto": "Os testes rodam ao mesmo tempo nas máquinas gratuitas do GitHub."
+    }
+   ],
+   "fluxo": [
+    "CONECTA O APP",
+    "A IA TESTA",
+    "VOCÊ VÊ FALHAS"
+   ]
+  },
+  "rustyardorg/rustyard": {
+   "gancho": [
+    "TROQUE SEUS APPS",
+    "POR OPÇÕES EM RUST"
+   ],
+   "o_que_e": "Uma loja de aplicativos gratuita só com programas escritos em Rust, uma linguagem de programação. Você busca, instala e atualiza tudo por ela.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca pelo que você usa",
+     "texto": "Digite VS Code ou TeamViewer e veja as opções e o que ainda falta nelas."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Download conferido",
+     "texto": "Cada arquivo é verificado antes de instalar no Windows, Mac ou Linux."
+    }
+   ],
+   "fluxo": [
+    "BUSCA O APP",
+    "COMPARA OPÇÕES",
+    "INSTALA"
+   ]
+  },
+  "FrigadeHQ/yogurt": {
+   "gancho": [
+    "ATA DE REUNIÃO",
+    "SEM ROBÔ NA CALL"
+   ],
+   "o_que_e": "Um aplicativo que grava suas reuniões, transforma a fala em texto e faz o resumo no seu próprio computador, sem robô entrando na chamada.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Fica no seu computador",
+     "texto": "Grava, transcreve e resume aí mesmo, sem você precisar criar conta."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Texto enquanto você fala",
+     "texto": "A transcrição sai ao vivo, e você também pode ditar em outros programas."
+    }
+   ],
+   "fluxo": [
+    "GRAVA A REUNIÃO",
+    "VIRA TEXTO",
+    "SAI O RESUMO"
+   ]
+  }
+ },
+ "legenda_abertura": "Você ainda edita vídeo, testa aplicativo e anota reunião na mão? Passe o carrossel e veja os projetos de Claude Code, MCP e skills que mais crescem no GitHub. Está tudo lá no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Qual destes projetos resolveria um problema seu hoje: criar vídeo, refazer um post, testar aplicativo, trocar de programa ou anotar reunião? Veja no carrossel o que cada um faz e como se usa. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
