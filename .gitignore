@@ -27,3 +27,6 @@ edicoes/*/avatar-antes-*/
 # 26/11/2026: vídeo dentro de subpasta de edição e backups de antes de mudança
 edicoes/**/*.mp4
 *.antes-*
+
+# anotações de sessão: só nesta máquina, o repositório é público (Nei, 22/12/2026)
+/handoffs/
