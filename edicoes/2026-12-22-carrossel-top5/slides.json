@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "22/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+38.626",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "A IA JÁ TESTA ATÉ INVASÃO",
+  "destaque": "INVASÃO",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Ray-lea/Argus",
+   "repo": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "gancho": [
+    "SEU PC TRAVOU?",
+    "ACHE O CULPADO."
+   ],
+   "o_que_e": "Um gerenciador de tarefas para Windows que mostra o que cada programa consome e guarda o histórico para você consultar depois.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Guarda 30 dias de histórico e mostra o que mais pesava em cada momento."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Arquivo preso?",
+     "texto": "Arraste o arquivo para a janela e veja qual programa está usando."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ARGUS",
+    "VÊ OS PROCESSOS",
+    "FECHA O VILÃO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+11.237",
+   "stat_rotulo": "na semana",
+   "total": "32.100",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "TESTAR A DEFESA",
+    "COM UM AGENTE DE IA?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que simula ataques por conta própria, feito para equipes que testam a segurança de sistemas com autorização.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "A versão atual é um programa de terminal que funciona junto com o Docker."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código aberto",
+     "texto": "Você pode ler o código e acompanhar no projeto o que ainda vai ser lançado."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ABRE O TERMINAL",
+    "TESTA A DEFESA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+8.514",
+   "stat_rotulo": "na semana",
+   "total": "22.227",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COM MAIS MÉTODO."
+   ],
+   "o_que_e": "Uma coleção de instruções prontas que ensinam agentes de IA a programar com método, criada por um engenheiro que usa todas no dia a dia.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga no que você usa",
+     "texto": "Tem instalação para Claude Code, Codex e GitHub Copilot."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Fácil de adaptar",
+     "texto": "São instruções pequenas, que você combina e muda do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "INSTALA",
+    "USA E ADAPTA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+7.815",
+   "stat_rotulo": "na semana",
+   "total": "355.048",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA SUA IA."
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu agente de IA a criar vídeos animados de lançamento, demonstração ou explicação a partir de um pedido.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "Ajuda a IA a escrever o roteiro, animar e cortar no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o vídeo e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A IDEIA",
+    "RECEBE O VÍDEO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+6.203",
+   "stat_rotulo": "na semana",
+   "total": "9.756",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "shanraisshan/claude-code-best-practice",
+   "repo": "claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "gancho": [
+    "USA CLAUDE CODE?",
+    "APRENDA O MÉTODO."
+   ],
+   "o_que_e": "Um guia de boas práticas do Claude Code, a ferramenta de programação com IA da Anthropic, com explicações, exemplos e dicas de uso.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Conceito por conceito",
+     "texto": "Separa agentes, comandos e habilidades, com um guia para cada recurso."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Exemplos no projeto",
+     "texto": "Mostra a prática aplicada e em qual pasta fica cada recurso."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "VÊ O EXEMPLO",
+    "APLICA NO SEU"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+4.857",
+   "stat_rotulo": "na semana",
+   "total": "74.980",
+   "info2": "HTML · desde 10/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

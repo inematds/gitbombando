@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 5 do GitHub na semana · 22/12/2026
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives12 item 5305
+7 slides · revisor: aprovado
+🟥 SUGESTÃO: Encurtar o gancho do slide 5 para caber em duas linhas (com três, o rodapé encosta na borda de baixo), tirar o selo de estrelas de cima do print (cobre o nome Decepticon e parte do texto no slide 6) e preencher o vazio do slide final com dono/repo de cada projeto.
