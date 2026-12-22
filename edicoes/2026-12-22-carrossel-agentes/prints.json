@@ -1,0 +1,46 @@
+{
+ "chen9965/shift": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/chen9965/shift/main/assets/images/ui-diff.png",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "reacher-z/Awesome-REA": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/reacher-z/Awesome-REA",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "oss-invisible/playwright_mcp": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/oss-invisible/playwright_mcp",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "arxhr007/lxask": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/arxhr007/lxask",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "didilili/mianstack": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/didilili/mianstack/main/assets/readme/mianstack-overview.png",
+  "tam": [
+   1400,
+   700
+  ],
+  "existente": true
+ }
+}

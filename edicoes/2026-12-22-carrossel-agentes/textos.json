@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA COMPETE PARA CONSERTAR CÓDIGO",
+  "destaque": "COMPETE"
+ },
+ "repos": {
+  "chen9965/shift": {
+   "gancho": [
+    "UM ERRO NO CÓDIGO.",
+    "VÁRIOS CONSERTOS."
+   ],
+   "o_que_e": "Um programa de código aberto em que a IA cria dois consertos para o mesmo erro de código, testa os dois e compara os resultados.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Testes independentes",
+     "texto": "Quem cria os testes não vê os consertos, só o que o código precisa fazer."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Liga no que você usa",
+     "texto": "Funciona com Claude Code, Codex ou direto no terminal do computador."
+    }
+   ],
+   "fluxo": [
+    "APONTA O ERRO",
+    "A IA DISPUTA",
+    "COMPARA TUDO"
+   ]
+  },
+  "reacher-z/Awesome-REA": {
+   "gancho": [
+    "DESMONTAR UM APP",
+    "PARA ENTENDER?"
+   ],
+   "o_que_e": "Uma coleção de ferramentas, estudos de caso e pesquisas sobre engenharia reversa: desmontar sites, jogos e apps para entender como funcionam.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca no site",
+     "texto": "Você pesquisa ferramentas, casos e artigos direto no site do projeto."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vai além dos apps",
+     "texto": "Também cobre jogos, programas e o software interno de aparelhos."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SITE",
+    "BUSCA O TEMA",
+    "ESTUDA O CASO"
+   ]
+  },
+  "oss-invisible/playwright_mcp": {
+   "gancho": [
+    "A IA NAVEGA",
+    "NA WEB POR VOCÊ."
+   ],
+   "o_que_e": "Um navegador Firefox que o seu assistente de IA controla para usar sites por você, feito para não ser detectado por bloqueios contra robôs.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Liga no seu assistente",
+     "texto": "Tem instalação pronta para Claude Code, Codex e Gemini."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Você vê tudo ao vivo",
+     "texto": "Na tela própria, a conversa fica à esquerda e o navegador à direita."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "A IA NAVEGA"
+   ]
+  },
+  "arxhr007/lxask": {
+   "gancho": [
+    "ESQUECEU O COMANDO?",
+    "É SÓ PERGUNTAR."
+   ],
+   "o_que_e": "Um assistente para Linux que roda no seu computador: você escreve o que quer fazer e ele responde com o comando para usar no terminal.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Funciona sem internet",
+     "texto": "Nada do que você pergunta sai da máquina, e não precisa criar conta."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Roda em máquina simples",
+     "texto": "Ocupa cerca de 1 GB e dispensa placa de vídeo para responder."
+    }
+   ],
+   "fluxo": [
+    "DIGITA O PEDIDO",
+    "APERTA CTRL+G",
+    "VEM O COMANDO"
+   ]
+  },
+  "didilili/mianstack": {
+   "gancho": [
+    "ENTREVISTA DE TI?",
+    "TREINE ANTES."
+   ],
+   "o_que_e": "Um banco de perguntas de entrevista para programadores, em chinês, com respostas explicadas sobre programação, bancos de dados e agentes de IA.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Perguntas reais",
+     "texto": "Mostra quais empresas fizeram cada pergunta e quantos relatos a citam."
+    },
+    {
+     "icone": "database",
+     "titulo": "Respostas explicadas",
+     "texto": "São mais de 600 respostas de referência, com as fontes citadas no texto."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O TEMA",
+    "ABRE A QUESTÃO",
+    "VÊ A RESPOSTA"
+   ]
+  }
+ },
+ "legenda_abertura": "Você já pensou em pôr a IA para criar dois consertos do mesmo erro e comparar os resultados? Passe o carrossel e conheça os 5 projetos de sistemas de agentes de IA que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 projetos de sistemas de agentes de IA que mais crescem no GitHub: tem IA que compara consertos de código, navega na web e lembra comandos do Linux para você. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
