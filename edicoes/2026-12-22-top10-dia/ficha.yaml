@@ -1,0 +1,142 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: '+1.926: NEM O GOOGLE SEGUROU'
+  destaque: '+1.926'
+  objeto: uma claquete de cinema dourada pegando fogo, partindo ao meio um troféu
+    de cristal, com estilhaços e raios de luz amarela
+  fontes:
+  - nome: github.com/trending
+    trecho: Leonxlnx/cinetic · 1,926 stars today
+  - nome: github.com/trending
+    trecho: google/GNM · 1,839 stars today
+abertura:
+  cena: estúdio de cinema escuro à noite, refletores apagados e fumaça no chão, só
+    a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: O Google veio com tudo pra tomar o primeiro lugar do GitHub. E perdeu por
+    menos de cem estrelas. Quem segurou o gigante foi uma i-á que faz filmes.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram dez mil trezentas e cinquenta
+    e cinco estrelas. Vou do décimo ao primeiro.
+  numero: '10.355'
+- etapa: repo
+  repo: HiveForensics-AI/knolo-core
+  desc: Empacota o que uma IA sabe num arquivo que outra IA pode abrir e conferir.
+  destaque: outra IA pode abrir
+  numero: '471'
+  fala: 'Em décimo, o Knolo. Ele empacota o que uma i-á sabe num arquivo que outra
+    pode abrir e conferir. Cresceu mais da metade num dia só: quatrocentas e setenta
+    e uma estrelas.'
+- etapa: repo
+  repo: MengTo/Skills
+  desc: Receitas prontas para a sua IA criar sites, jogos e cenas em 3D bonitos.
+  destaque: Receitas prontas
+  numero: '505'
+  fala: 'Nono lugar, estreia no ranking: o Skills, do MengTo. São receitas prontas
+    pra sua i-á criar sites bonitos, jogos e cenas animadas. Levou quinhentas e cinco
+    estrelas.'
+- etapa: repo
+  repo: affaan-m/ECC
+  desc: Ensina a IA que programa a planejar, testar e revisar o próprio trabalho.
+  destaque: revisar o próprio trabalho
+  numero: '616'
+  fala: Número oito, o ECC, que não sai do Top dez. Ele ensina a i-á que programa
+    a planejar antes, testar e revisar o próprio trabalho. Mais seiscentas e dezesseis
+    estrelas.
+- etapa: repo
+  repo: NVIDIA/garak
+  desc: Ferramenta da NVIDIA que testa se uma IA inventa, vaza dados ou pode ser enganada.
+  destaque: vaza dados
+  numero: '678'
+  fala: 'Em sétimo, uma gigante: a NVIDIA, com o Garak. Ele provoca uma i-á de propósito
+    pra ver se ela inventa, vaza dados ou cai em golpe. Foram seiscentas e setenta
+    e oito estrelas.'
+- etapa: repo
+  repo: sickn33/agentic-awesome-skills
+  desc: Biblioteca com quase 4 mil habilidades prontas para instalar na sua IA.
+  destaque: habilidades prontas
+  numero: '753'
+  fala: 'Sexto, o Agentic Awesome Skills. É uma biblioteca com quase quatro mil habilidades:
+    você escolhe uma, instala, e a sua i-á já sabe o caminho. Ganhou setecentas e
+    cinquenta e três estrelas.'
+- etapa: repo
+  repo: fastrepl/anarlog
+  desc: Anota suas reuniões sem robô na chamada e guarda as notas no seu computador.
+  destaque: sem robô
+  numero: '793'
+  fala: Em quinto, o Anarlog, outro que não sai do Top dez. Ele anota a sua reunião
+    sem nenhum robô entrar na chamada, e as notas ficam no seu computador. Somou setecentas
+    e noventa e três estrelas.
+- etapa: repo
+  repo: openhackai/OpenHack
+  desc: Usa IA para achar falhas de segurança em sites e programas antes dos invasores.
+  destaque: falhas de segurança
+  numero: '1.134'
+  fala: 'Número quatro, o OpenHack. A i-á ataca um site pra achar as falhas antes
+    dos invasores. Isso é polêmico, cuidado: só vale com autorização. Foram mil cento
+    e trinta e quatro estrelas.'
+- etapa: repo
+  repo: debpalash/VoiceStudio
+  desc: Clona voz, dubla vídeo e narra audiolivro em 646 idiomas, no seu computador.
+  destaque: 646 idiomas
+  numero: '1.640'
+  fala: E agora o pódio. Terceiro, o VoiceStudio. Clona voz, dubla vídeo e narra livro
+    em seiscentos e quarenta e seis idiomas, de graça. Só use voz com permissão, cuidado.
+    Ganhou mil seiscentas e quarenta estrelas.
+- etapa: repo
+  repo: google/GNM
+  desc: Projeto do Google que recria a cabeça e agora o corpo humano em 3D.
+  destaque: corpo humano em 3D
+  numero: '1.839'
+  fala: Em segundo, o Google, com o GNM. Ele já recriava a cabeça humana em três dimensões,
+    com dentes e até língua. Agora mostrou o corpo inteiro. Levou mil oitocentas e
+    trinta e nove estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve a ideia e a IA escreve, anima, põe música e monta o filme.
+  destaque: monta o filme
+  numero: '1.926'
+  fala: E o primeiro? Terceiro dia seguido no topo. O Cinetic. Você conta a ideia,
+    e a i-á escreve o roteiro, anima e corta no ritmo da música. Hoje, mil novecentas
+    e vinte e seis estrelas. Nem o Google segurou.
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  dez mil trezentas e cinquenta e cinco: '10.355'
+  quatrocentas e setenta e uma: '471'
+  quinhentas e cinco: '505'
+  seiscentas e dezesseis: '616'
+  seiscentas e setenta e oito: '678'
+  setecentas e cinquenta e três: '753'
+  setecentas e noventa e três: '793'
+  mil cento e trinta e quatro: '1.134'
+  seiscentos e quarenta e seis: '646'
+  mil seiscentas e quarenta: '1.640'
+  mil oitocentas e trinta e nove: '1.839'
+  mil novecentas e vinte e seis: '1.926'
+cores:
+  bombando: '#FACC15'
+  pódio: '#FACC15'
+  topo: '#FACC15'
+  filmes: '#FACC15'
+  polêmico: '#ff2a1f'
+  invasores: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Nem o Google segurou: a IA que faz filmes ganhou +1.926 estrelas em um
+    dia'
+  contexto: Top 10 do GitHub de 22/12/2026, do décimo ao primeiro, com os projetos
+    que mais ganharam estrelas no dia. O Cinetic, que faz a IA montar filmes, ficou
+    em primeiro pelo terceiro dia seguido, com 1.926 estrelas, logo à frente do Google.
+  telegram: O Cinetic, que faz a IA escrever, animar e montar filmes, segurou o primeiro
+    lugar pelo terceiro dia seguido, com 1.926 estrelas. O Google chegou perto, com
+    1.839, depois de mostrar o corpo humano inteiro em 3D. E o VoiceStudio, que clona
+    voz e dubla vídeo no seu computador, fechou o pódio.

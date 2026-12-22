@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "O Google veio com tudo pra tomar o primeiro lugar do GitHub. E perdeu por menos de cem estrelas. Quem segurou o gigante foi uma i-á que faz filmes.",
+  "legenda": "O Google veio com tudo pra tomar o primeiro lugar do GitHub. E perdeu por menos de cem estrelas. Quem segurou o gigante foi uma i-á que faz filmes."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram dez mil trezentas e cinquenta e cinco estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 10.355 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, o Knolo. Ele empacota o que uma i-á sabe num arquivo que outra pode abrir e conferir. Cresceu mais da metade num dia só: quatrocentas e setenta e uma estrelas.",
+  "legenda": "Em décimo, o Knolo. Ele empacota o que uma i-á sabe num arquivo que outra pode abrir e conferir. Cresceu mais da metade num dia só: 471 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Nono lugar, estreia no ranking: o Skills, do MengTo. São receitas prontas pra sua i-á criar sites bonitos, jogos e cenas animadas. Levou quinhentas e cinco estrelas.",
+  "legenda": "Nono lugar, estreia no ranking: o Skills, do MengTo. São receitas prontas pra sua i-á criar sites bonitos, jogos e cenas animadas. Levou 505 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Número oito, o ECC, que não sai do Top dez. Ele ensina a i-á que programa a planejar antes, testar e revisar o próprio trabalho. Mais seiscentas e dezesseis estrelas.",
+  "legenda": "Número oito, o ECC, que não sai do Top dez. Ele ensina a i-á que programa a planejar antes, testar e revisar o próprio trabalho. Mais 616 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, uma gigante: a NVIDIA, com o Garak. Ele provoca uma i-á de propósito pra ver se ela inventa, vaza dados ou cai em golpe. Foram seiscentas e setenta e oito estrelas.",
+  "legenda": "Em sétimo, uma gigante: a NVIDIA, com o Garak. Ele provoca uma i-á de propósito pra ver se ela inventa, vaza dados ou cai em golpe. Foram 678 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, o Agentic Awesome Skills. É uma biblioteca com quase quatro mil habilidades: você escolhe uma, instala, e a sua i-á já sabe o caminho. Ganhou setecentas e cinquenta e três estrelas.",
+  "legenda": "Sexto, o Agentic Awesome Skills. É uma biblioteca com quase quatro mil habilidades: você escolhe uma, instala, e a sua i-á já sabe o caminho. Ganhou 753 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Em quinto, o Anarlog, outro que não sai do Top dez. Ele anota a sua reunião sem nenhum robô entrar na chamada, e as notas ficam no seu computador. Somou setecentas e noventa e três estrelas.",
+  "legenda": "Em quinto, o Anarlog, outro que não sai do Top dez. Ele anota a sua reunião sem nenhum robô entrar na chamada, e as notas ficam no seu computador. Somou 793 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Número quatro, o OpenHack. A i-á ataca um site pra achar as falhas antes dos invasores. Isso é polêmico, cuidado: só vale com autorização. Foram mil cento e trinta e quatro estrelas.",
+  "legenda": "Número quatro, o OpenHack. A i-á ataca um site pra achar as falhas antes dos invasores. Isso é polêmico, cuidado: só vale com autorização. Foram 1.134 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Terceiro, o VoiceStudio. Clona voz, dubla vídeo e narra livro em seiscentos e quarenta e seis idiomas, de graça. Só use voz com permissão, cuidado. Ganhou mil seiscentas e quarenta estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o VoiceStudio. Clona voz, dubla vídeo e narra livro em 646 idiomas, de graça. Só use voz com permissão, cuidado. Ganhou 1.640 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, o Google, com o GNM. Ele já recriava a cabeça humana em três dimensões, com dentes e até língua. Agora mostrou o corpo inteiro. Levou mil oitocentas e trinta e nove estrelas.",
+  "legenda": "Em segundo, o Google, com o GNM. Ele já recriava a cabeça humana em três dimensões, com dentes e até língua. Agora mostrou o corpo inteiro. Levou 1.839 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro? Terceiro dia seguido no topo. O Cinetic. Você conta a ideia, e a i-á escreve o roteiro, anima e corta no ritmo da música. Hoje, mil novecentas e vinte e seis estrelas. Nem o Google segurou.",
+  "legenda": "E o primeiro? Terceiro dia seguido no topo. O Cinetic. Você conta a ideia, e a i-á escreve o roteiro, anima e corta no ritmo da música. Hoje, 1.926 estrelas. Nem o Google segurou."
+ },
+ {
+  "id": "f13",
+  "fala": "E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

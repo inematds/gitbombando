@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete legíveis e iguais à ficha, posições e pílulas de estrelas batem com o top10.json, avatar presente e fecho completo com a caixa vermelha e inema.club.",
+ "sugestoes": [
+  "0,05–4,0 s: a legenda cai sobre a claquete e as palavras ainda não faladas quase somem no fundo dourado; uma faixa escura atrás resolveria",
+  "0,05 s: a manchete '+1.926: NEM O GOOGLE SEGUROU' não diz o que é o número nem que é uma IA que faz filmes; citar 'IA que faz filmes' na capa prenderia mais quem não conhece o GitHub",
+  "43,97 s (#8 ECC): a fala diz que ele 'não sai do Top dez', mas o histórico só registra 17 a 19/11; melhor dizer 'de volta ao Top dez'",
+  "23,99–123,91 s: os dez cartões repetem o mesmo layout por cerca de 100 s; um print ou demo do projeto, ao menos no pódio, daria mais ritmo",
+  "23,99–123,91 s: os rótulos de hora e valores do gráfico de barras são pequenos demais para ler no celular; destacar só o pico",
+  "133,91 s: a arte do INEMA.CLUB tem textos miúdos ilegíveis no celular; uma versão mais simples funcionaria melhor"
+ ]
+}
