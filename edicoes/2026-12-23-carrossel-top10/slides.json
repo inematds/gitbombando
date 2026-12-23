@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "23/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+12.849",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "A IA JÁ USA O COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "NVIDIA/NOCA",
+   "repo": "NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "gancho": [
+    "A IA USA O PC",
+    "NO SEU LUGAR."
+   ],
+   "o_que_e": "Um kit experimental da NVIDIA para pesquisar agentes de IA que usam programas, navegador e terminal em uma máquina isolada.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Agente isolado",
+     "texto": "O agente roda numa área protegida, com limites de arquivos e de rede."
+    },
+    {
+     "icone": "search",
+     "titulo": "Tudo registrado",
+     "texto": "Você confere as ações gravadas, as aprovações e o resultado da tarefa."
+    }
+   ],
+   "fluxo": [
+    "DÁ A TAREFA",
+    "A IA EXECUTA",
+    "VOCÊ CONFERE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+2.518",
+   "stat_rotulo": "hoje",
+   "total": "9.882",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "google/GNM",
+   "repo": "GNM",
+   "url": "https://github.com/google/GNM",
+   "gancho": [
+    "CORPO HUMANO EM 3D",
+    "ABERTO PELO GOOGLE."
+   ],
+   "o_que_e": "Um conjunto aberto de modelos 3D do Google que representa a forma da cabeça e, em prévia, do corpo humano inteiro com as mãos.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Uso comercial liberado",
+     "texto": "A licença Apache 2.0 vale para projetos comerciais e não comerciais."
+    },
+    {
+     "icone": "image",
+     "titulo": "Lê a cabeça na imagem",
+     "texto": "A parte de previsão estima a cabeça em 3D com a visão de uma só câmera."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "USA O MODELO",
+    "CRIA EM 3D"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+2.312",
+   "stat_rotulo": "hoje",
+   "total": "8.632",
+   "info2": "Python · desde 03/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA SUA IA."
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que programam: você descreve o vídeo e ela ajuda no roteiro, na animação e no corte com a música.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "O código fica com você",
+     "texto": "Você recebe o filme pronto e também o código para mudar o que quiser."
+    },
+    {
+     "icone": "download",
+     "titulo": "Claude Code e Codex",
+     "texto": "Tem plugin para os dois e também dá para instalar a habilidade avulsa."
+    }
+   ],
+   "fluxo": [
+    "PEDE O VÍDEO",
+    "A IA ANIMA",
+    "FILME PRONTO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+1.949",
+   "stat_rotulo": "hoje",
+   "total": "10.980",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "openhackai/OpenHack",
+   "repo": "OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "gancho": [
+    "SEU CÓDIGO TEM",
+    "FALHA ESCONDIDA?"
+   ],
+   "o_que_e": "Um verificador de segurança com IA que roda no seu computador, lê o código e testa aplicativos web que você tem autorização para testar.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Prova em cada achado",
+     "texto": "Falha confirmada vem com um teste para você mesmo rodar e conferir."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem criar conta",
+     "texto": "Histórico e achados ficam na sua máquina; a IA escolhida lê os trechos."
+    }
+   ],
+   "fluxo": [
+    "LIGA SUA IA",
+    "ESCOLHE O ALVO",
+    "VÊ AS FALHAS"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.089",
+   "stat_rotulo": "hoje",
+   "total": "5.341",
+   "info2": "TypeScript · desde 05/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "NVIDIA/garak",
+   "repo": "garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "gancho": [
+    "SUA IA PODE FALHAR?",
+    "TESTE ANTES."
+   ],
+   "o_que_e": "Um programa gratuito da NVIDIA que testa modelos e aplicativos de IA para descobrir se eles inventam, vazam dados ou são enganados.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Mais de 190 testes",
+     "texto": "Procura invenções, vazamento de dados, desinformação e outras fraquezas."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Do modelo ao aplicativo",
+     "texto": "Testa o modelo puro ou o aplicativo inteiro, com suas proteções."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A IA",
+    "RODA OS TESTES",
+    "ACHA AS FALHAS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+1.025",
+   "stat_rotulo": "hoje",
+   "total": "12.702",
+   "info2": "Python · desde 05/2023"
+  },
+  {
+   "pos": 6,
+   "nome": "MengTo/Skills",
+   "repo": "Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "gancho": [
+    "SITES COM EFEITO 3D",
+    "PEDINDO PARA A IA."
+   ],
+   "o_que_e": "Uma coleção de instruções prontas para agentes de IA criarem páginas, jogos e filmes, tiradas dos trabalhos do próprio autor.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Efeitos prontos",
+     "texto": "Tem chuva nos botões, tinta que aparece com o mouse e mapas interativos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Funciona no seu agente",
+     "texto": "Entregue o arquivo ao Codex, ao Claude Code ou ao Cursor e peça a página."
+    }
+   ],
+   "fluxo": [
+    "VÊ O EXEMPLO",
+    "PEGA O ARQUIVO",
+    "PEDE A PÁGINA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+920",
+   "stat_rotulo": "hoje",
+   "total": "13.378",
+   "info2": "HTML · desde 02/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "HKUDS/Vibe-Trading",
+   "repo": "Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "gancho": [
+    "TESTE SUA ESTRATÉGIA",
+    "ANTES DE INVESTIR."
+   ],
+   "o_que_e": "Um agente de IA para estudar o mercado financeiro: você pergunta numa conversa, consulta preços e testa estratégias com dados do passado.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Preços na conversa",
+     "texto": "O gráfico diário mostra a fonte, as datas e os preços de fechamento."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Busca no histórico",
+     "texto": "Você acha uma resposta antiga mesmo sem lembrar o título da conversa."
+    }
+   ],
+   "fluxo": [
+    "FAZ A PERGUNTA",
+    "A IA TESTA",
+    "LÊ O RELATÓRIO"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+838",
+   "stat_rotulo": "hoje",
+   "total": "42.765",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "sickn33/agentic-awesome-skills",
+   "repo": "agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "gancho": [
+    "SUA IA APRENDE",
+    "UMA TAREFA NOVA."
+   ],
+   "o_que_e": "Uma biblioteca com milhares de instruções prontas que ensinam agentes de IA a fazer tarefas, de revisar código a planejar bancos de dados.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca dentro do chat",
+     "texto": "Você pergunta qual instrução usar e compara opções sem sair da conversa."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com várias IAs",
+     "texto": "As instruções servem para Claude Code, Codex, Cursor e Gemini."
+    }
+   ],
+   "fluxo": [
+    "BUSCA O TEMA",
+    "INSTALA",
+    "A IA SEGUE"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+828",
+   "stat_rotulo": "hoje",
+   "total": "54.447",
+   "info2": "Python · desde 01/2026"
+  },
+  {
+   "pos": 9,
+   "nome": "fastrepl/anarlog",
+   "repo": "anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "gancho": [
+    "REUNIÃO ANOTADA",
+    "SEM ROBÔ NA SALA."
+   ],
+   "o_que_e": "Um bloco de notas com IA, de código aberto, que ouve o áudio do computador e anota suas reuniões sem colocar um robô na chamada.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas no seu computador",
+     "texto": "As notas ficam na sua máquina, e a transcrição também pode ser feita nela."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Instala no Mac; as versões para Windows e Linux ainda estão em teste."
+    }
+   ],
+   "fluxo": [
+    "ABRE A REUNIÃO",
+    "ELE ESCUTA",
+    "NOTAS PRONTAS"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+802",
+   "stat_rotulo": "hoje",
+   "total": "13.496",
+   "info2": "Rust · desde 12/2024"
+  },
+  {
+   "pos": 10,
+   "nome": "deepseek-ai/3FS",
+   "repo": "3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "gancho": [
+    "MILHARES DE DISCOS.",
+    "UM SÓ ARMAZENAMENTO"
+   ],
+   "o_que_e": "Um sistema de arquivos da DeepSeek que junta os discos de muitos servidores num espaço só, feito para treinar e rodar modelos de IA.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Feito para IA",
+     "texto": "Foi criado para a carga pesada de treinar modelos e colocá-los em uso."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Arquivos como sempre",
+     "texto": "Os programas usam arquivos comuns, sem aprender um jeito novo de guardar."
+    }
+   ],
+   "fluxo": [
+    "JUNTA OS DISCOS",
+    "GUARDA OS DADOS",
+    "TREINA A IA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+568",
+   "stat_rotulo": "hoje",
+   "total": "12.358",
+   "info2": "C++ · desde 02/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
