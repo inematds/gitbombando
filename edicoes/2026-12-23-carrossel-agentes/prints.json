@@ -1,0 +1,42 @@
+{
+ "paperclipai/paperclip": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/773bdfb2-6d1e-4e30-8c5f-3487d5b70c8f",
+  "tam": [
+   1280,
+   800
+  ]
+ },
+ "OpenMontageInc/OpenMontage": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/ab604493-4a7c-4d84-86b5-3d11afe96b3b",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "mvanhorn/last30days-skill": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "HKUDS/DeepTutor": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/web-dev/overview.png",
+  "tam": [
+   1400,
+   857
+  ]
+ },
+ "HKUDS/Vibe-Trading": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/technology-finance.png",
+  "tam": [
+   1400,
+   619
+  ]
+ }
+}

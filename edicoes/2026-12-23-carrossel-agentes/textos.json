@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA AGORA TRABALHA EM EQUIPE",
+  "destaque": "EQUIPE"
+ },
+ "repos": {
+  "paperclipai/paperclip": {
+   "gancho": [
+    "MONTE UMA EMPRESA",
+    "COM AGENTES DE IA"
+   ],
+   "o_que_e": "Um painel de código aberto para comandar uma equipe de agentes de IA: você define a meta, distribui os cargos e acompanha o trabalho.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Custos à vista",
+     "texto": "Você define orçamentos e acompanha tarefas e gastos no mesmo painel."
+    },
+    {
+     "icone": "link",
+     "titulo": "Traga seus agentes",
+     "texto": "Funciona com Claude Code, Codex, Cursor, Gemini CLI e OpenClaw."
+    }
+   ],
+   "fluxo": [
+    "DEFINA A META",
+    "MONTE O TIME",
+    "APROVE E RODE"
+   ]
+  },
+  "OpenMontageInc/OpenMontage": {
+   "gancho": [
+    "DESCREVA O VÍDEO.",
+    "A IA PRODUZ."
+   ],
+   "o_que_e": "Um sistema de código aberto que transforma um pedido em linguagem comum em vídeo completo, do roteiro à narração e à edição final.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao final",
+     "texto": "O agente cuida da pesquisa, do roteiro, das imagens e da edição."
+    },
+    {
+     "icone": "download",
+     "titulo": "Dois jeitos de usar",
+     "texto": "Baixe o aplicativo para computador ou instale você mesmo o projeto."
+    }
+   ],
+   "fluxo": [
+    "DESCREVA",
+    "A IA PRODUZ",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "mvanhorn/last30days-skill": {
+   "gancho": [
+    "DESCUBRA O QUE",
+    "O POVO COMENTA"
+   ],
+   "o_que_e": "Uma habilidade que você instala no seu agente de IA para pesquisar qualquer assunto em redes como Reddit, X, YouTube e TikTok.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "O público dá o peso",
+     "texto": "A busca considera votos, curtidas e visualizações, não editores."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Começa sem configurar",
+     "texto": "Reddit e GitHub funcionam na hora; um assistente libera X e YouTube."
+    }
+   ],
+   "fluxo": [
+    "INSTALE",
+    "PEÇA O TEMA",
+    "VEJA O RESUMO"
+   ]
+  },
+  "HKUDS/DeepTutor": {
+   "gancho": [
+    "ESTUDE COM UM",
+    "TUTOR DE IA SÓ SEU"
+   ],
+   "o_que_e": "Um tutor de IA de código aberto que oferece ensino personalizado para a vida toda e trabalha com os seus materiais de estudo.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Seu material entra",
+     "texto": "Você importa textos em PDF ou Markdown para os cadernos de estudo."
+    },
+    {
+     "icone": "search",
+     "titulo": "Confira a fonte",
+     "texto": "Dá para visualizar os arquivos em PDF que o tutor cita na resposta."
+    }
+   ],
+   "fluxo": [
+    "IMPORTE O PDF",
+    "PERGUNTE",
+    "VEJA A FONTE"
+   ]
+  },
+  "HKUDS/Vibe-Trading": {
+   "gancho": [
+    "TESTE A ESTRATÉGIA",
+    "ANTES DE INVESTIR"
+   ],
+   "o_que_e": "Um agente de IA pessoal para estudar o mercado financeiro: você conversa, consulta preços e testa estratégias com dados do passado.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Preços na conversa",
+     "texto": "O gráfico mostra a fonte, as datas e os preços de fechamento."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Ache o que já viu",
+     "texto": "Busque uma resposta antiga pelo texto, mesmo sem lembrar o título."
+    }
+   ],
+   "fluxo": [
+    "FAÇA A PERGUNTA",
+    "TESTE A IDEIA",
+    "LEIA O RELATO"
+   ]
+  }
+ },
+ "legenda_abertura": "E se você tivesse uma equipe de agentes de IA para tocar projetos, produzir vídeos, pesquisar e estudar com você? Passe o carrossel e conheça os projetos de agentes que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os sistemas de agentes de IA que mais crescem no GitHub: tem painel para comandar agentes, produção de vídeo, pesquisa nas redes, tutor de estudos e teste de estratégias de investimento. Veja qual deles resolve um problema seu. Está tudo no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
