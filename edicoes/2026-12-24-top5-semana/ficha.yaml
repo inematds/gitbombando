@@ -1,0 +1,97 @@
+modo: semana
+gancho:
+  tipo: contrario
+  manchete: 'O WINDOWS NÃO MOSTRA: +11.651 ESTRELAS'
+  destaque: '+11.651'
+  objeto: um olho mecânico dourado gigante rompendo a tela de um computador de dentro
+    para fora, com cacos de vidro voando e raios de luz amarela saindo das rachaduras
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: Ray-lea/Argus · 11,651 stars this week
+  - nome: github.com/Ray-lea/Argus
+    trecho: A modern task manager for Windows, built with Rust and GPUI Kit
+abertura:
+  cena: quarto escuro de madrugada, com uma mesa de trabalho em silhueta e só a luz
+    amarela forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Tem coisa do seu computador que o gerenciador do Windows não te mostra. Um
+    programa gratuito mostra, e ganhou mais de onze mil estrelas em uma semana.
+- etapa: panorama
+  fala: 'E olha o tamanho da onda: os cinco projetos que mais cresceram na semana
+    no GitHub somaram trinta e oito mil quinhentas e noventa e duas estrelas. Vou
+    do quinto ao primeiro.'
+  numero: '38.592'
+- etapa: repo
+  repo: shanraisshan/claude-code-best-practice
+  desc: Guia grátis com dicas e exemplos para criar programas com a ajuda da IA.
+  destaque: dicas e exemplos
+  numero: '4.733'
+  fala: Em quinto, Claude Code Best Practice. Sabe quando você pede uma coisa para
+    a inteligência artificial e vem outra? Este guia gratuito reúne dicas e exemplos
+    para criar programas com o Claude. Ganhou quatro mil setecentas e trinta e três
+    estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: 'IA que simula ataques hackers para testar defesas. Polêmico: só com autorização.'
+  destaque: Polêmico
+  numero: '5.794'
+  fala: 'Número quatro: Decepticon. Aqui o hacker é uma inteligência artificial, que
+    simula ataques sozinha para testar as defesas de uma empresa. Isso é polêmico,
+    cuidado: só vale com autorização. Foram cinco mil setecentas e noventa e quatro
+    estrelas.'
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Instruções prontas de um programador experiente para a IA trabalhar com método.
+  destaque: Instruções prontas
+  numero: '7.195'
+  fala: Agora começa o pódio. O bronze é do Skills. O programador Matt Pocock abriu,
+    de graça, as instruções que usa todo dia com a inteligência artificial. Você pega
+    o método pronto e adapta ao seu jeito. Mais sete mil cento e noventa e cinco estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve a ideia e a sua IA monta um vídeo de lançamento animado.
+  destaque: vídeo de lançamento
+  numero: '9.219'
+  fala: 'Em segundo, o que mais acelerou: Cinetic. Ele mais que quadruplicou de tamanho
+    em uma semana. Você descreve a ideia, e a sua inteligência artificial ajuda no
+    roteiro, anima e corta no ritmo da música. Recebeu nove mil duzentas e dezenove
+    estrelas.'
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas grátis que mostra o que está pesando no seu Windows.
+  destaque: o que está pesando
+  numero: '11.651'
+  fala: 'E o número um é ele: Argus. O computador travou? Ele mostra qual programa
+    está pesando, guarda trinta dias de histórico e revela até a saúde do disco. Foram
+    onze mil seiscentas e cinquenta e uma estrelas. O nome vem do gigante de cem olhos.'
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Me conta nos comentários. Tá tudo
+    no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de
+    só copiar. E é direto na internet.
+trocas:
+  trinta e oito mil quinhentas e noventa e duas: '38.592'
+  quatro mil setecentas e trinta e três: '4.733'
+  cinco mil setecentas e noventa e quatro: '5.794'
+  sete mil cento e noventa e cinco: '7.195'
+  nove mil duzentas e dezenove: '9.219'
+  onze mil seiscentas e cinquenta e uma: '11.651'
+cores:
+  bombando: '#FACC15'
+  polêmico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'O que o Windows não te mostra: programa grátis ganha 11.651 estrelas na
+    semana'
+  contexto: O Top 5 do GitHub da semana de 24/12/2026, do quinto ao primeiro, sem
+    jargão. O destaque é o Argus, gerenciador de tarefas gratuito para Windows, que
+    liderou com 11.651 estrelas na semana.
+  telegram: 'O Argus, gerenciador de tarefas gratuito para Windows, liderou a semana
+    no GitHub com 11.651 estrelas: ele mostra o que está pesando no seu computador
+    e guarda 30 dias de histórico. Em segundo, o Cinetic, que cria vídeos de lançamento
+    com IA, mais que quadruplicou de tamanho. O polêmico Decepticon, IA que simula
+    ataques para testar defesas, ficou em quarto.'

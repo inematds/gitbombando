@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete legível e igual à ficha, números das pílulas conferem com o top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a manchete 'O WINDOWS NÃO MOSTRA: +11.651 ESTRELAS' junta duas ideias e pode soar como se o Windows escondesse as estrelas; deixar claro que é um programa grátis que mostra o que o Windows não mostra",
+  "0.05–4.0 s: o TOP 5 encosta na linha 'INEMA · BOMBANDO NO GITHUB' e na pílula vermelha do alto; descer um pouco o título",
+  "0.05–4.0 s: a legenda passa por cima do olho dourado e as palavras ainda não faladas quase somem; pôr uma faixa escura atrás",
+  "19.04–56.65 s: nos gráficos do #5, #4 e #3 as barras têm quase a mesma altura e os rótulos se encostam; mostrar o ganho por dia ou cortar a base do eixo para o crescimento aparecer",
+  "19.04–86.74 s: os cartões repetem o mesmo layout e ficam parados por uns 15 s cada; incluir um print ou uma cena do projeto, principalmente do Argus no #1",
+  "94.26 s: a arte do INEMA.CLUB tem muito texto miúdo, ilegível no celular; usar uma versão mais simples"
+ ]
+}

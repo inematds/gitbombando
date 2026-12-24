@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Tem coisa do seu computador que o gerenciador do Windows não te mostra. Um programa gratuito mostra, e ganhou mais de onze mil estrelas em uma semana.",
+  "legenda": "Tem coisa do seu computador que o gerenciador do Windows não te mostra. Um programa gratuito mostra, e ganhou mais de onze mil estrelas em uma semana."
+ },
+ {
+  "id": "f2",
+  "fala": "E olha o tamanho da onda: os cinco projetos que mais cresceram na semana no GitHub somaram trinta e oito mil quinhentas e noventa e duas estrelas. Vou do quinto ao primeiro.",
+  "legenda": "E olha o tamanho da onda: os cinco projetos que mais cresceram na semana no GitHub somaram 38.592 estrelas. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Claude Code Best Practice. Sabe quando você pede uma coisa para a inteligência artificial e vem outra? Este guia gratuito reúne dicas e exemplos para criar programas com o Claude. Ganhou quatro mil setecentas e trinta e três estrelas.",
+  "legenda": "Em quinto, Claude Code Best Practice. Sabe quando você pede uma coisa para a inteligência artificial e vem outra? Este guia gratuito reúne dicas e exemplos para criar programas com o Claude. Ganhou 4.733 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: Decepticon. Aqui o hacker é uma inteligência artificial, que simula ataques sozinha para testar as defesas de uma empresa. Isso é polêmico, cuidado: só vale com autorização. Foram cinco mil setecentas e noventa e quatro estrelas.",
+  "legenda": "Número quatro: Decepticon. Aqui o hacker é uma inteligência artificial, que simula ataques sozinha para testar as defesas de uma empresa. Isso é polêmico, cuidado: só vale com autorização. Foram 5.794 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Agora começa o pódio. O bronze é do Skills. O programador Matt Pocock abriu, de graça, as instruções que usa todo dia com a inteligência artificial. Você pega o método pronto e adapta ao seu jeito. Mais sete mil cento e noventa e cinco estrelas.",
+  "legenda": "Agora começa o pódio. O bronze é do Skills. O programador Matt Pocock abriu, de graça, as instruções que usa todo dia com a inteligência artificial. Você pega o método pronto e adapta ao seu jeito. Mais 7.195 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em segundo, o que mais acelerou: Cinetic. Ele mais que quadruplicou de tamanho em uma semana. Você descreve a ideia, e a sua inteligência artificial ajuda no roteiro, anima e corta no ritmo da música. Recebeu nove mil duzentas e dezenove estrelas.",
+  "legenda": "Em segundo, o que mais acelerou: Cinetic. Ele mais que quadruplicou de tamanho em uma semana. Você descreve a ideia, e a sua inteligência artificial ajuda no roteiro, anima e corta no ritmo da música. Recebeu 9.219 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "E o número um é ele: Argus. O computador travou? Ele mostra qual programa está pesando, guarda trinta dias de histórico e revela até a saúde do disco. Foram onze mil seiscentas e cinquenta e uma estrelas. O nome vem do gigante de cem olhos.",
+  "legenda": "E o número um é ele: Argus. O computador travou? Ele mostra qual programa está pesando, guarda trinta dias de histórico e revela até a saúde do disco. Foram 11.651 estrelas. O nome vem do gigante de cem olhos."
+ },
+ {
+  "id": "f8",
+  "fala": "E você, qual desses vai testar primeiro? Me conta nos comentários. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Me conta nos comentários. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet."
+ }
+]
