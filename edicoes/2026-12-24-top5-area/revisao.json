@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete legíveis e iguais à ficha, números das pílulas batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "26.61 s a 86.89 s: o destaque amarelo corta a parte de baixo do texto branco (\"nada importante sumir\", \"com autorização\"); descer o traço ou escurecer a letra para ler melhor",
+  "11.54 s e 19.07 s: o gráfico ocupa só a metade de cima e deixa um vazio grande embaixo; com 5 projetos, aumentar as barras e os nomes",
+  "19.07 s: o painel mostra 715 estrelas sem dizer que é a soma dos 5; escrever \"somados, por dia\"",
+  "41.68 s e 49.21 s: o alerta de página não oficial do nsa-ghidra aparece no mesmo amarelo dos outros cartões; usar vermelho ou um selo de cuidado daria mais força",
+  "79.36 s e 86.89 s: a fala do grupo de Telegram em comum entre o #1 e o #3 é o ponto mais curioso e não aparece no cartão; mostrar isso na tela seguraria mais quem assiste",
+  "109.5 s: o comentário de exemplo \"eu fico com o #5\" não explica o motivo; algo como \"só confio no #5, e você?\" puxaria mais resposta"
+ ]
+}

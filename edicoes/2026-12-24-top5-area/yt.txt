@@ -1,0 +1,7 @@
+Caça falhas em sites e ganha 468 estrelas por dia: dá pra confiar?
+
+#1 khang99kl/ai-pentest — https://github.com/khang99kl/ai-pentest
+#2 JoasASantos/artex-arsenal-kit — https://github.com/JoasASantos/artex-arsenal-kit
+#3 binkljinokef/rea — https://github.com/binkljinokef/rea
+#4 dedimendoza/nsa-ghidra — https://github.com/dedimendoza/nsa-ghidra
+#5 zuhairhalawa/AdvisoryGuard — https://github.com/zuhairhalawa/AdvisoryGuard

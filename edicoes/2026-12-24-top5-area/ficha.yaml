@@ -1,0 +1,104 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: 1.166 ESTRELAS EM 2 DIAS. CONFIAR?
+  destaque: '1.166'
+  objeto: um cadeado dourado gigante explodindo, com estilhaços em chamas e raios
+    de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/khang99kl/ai-pentest
+    trecho: 1166 estrelas no total, projeto criado em 22/12/2026
+abertura:
+  cena: sala escura de servidores à noite, corredores vazios e telas apagadas, só
+    a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Uma ferramenta que caça falhas em sites nasceu faz só dois dias e já explodiu
+    no GitHub. Mas fama rápida não é prova de segurança. Olha isso antes de baixar.
+- etapa: panorama
+  fala: Esse é o Top cinco de segurança digital. Juntos, os cinco ganham em média
+    setecentas e quinze estrelas por dia desde que nasceram. Vou do quinto ao primeiro,
+    e tem alerta no caminho.
+  numero: '715'
+- etapa: repo
+  repo: zuhairhalawa/AdvisoryGuard
+  desc: Confere avisos de falhas de segurança antes de publicar, para nada importante
+    sumir.
+  destaque: nada importante sumir
+  numero: '21'
+  fala: Em quinto, Advisory Guard. Quando alguém acha uma falha num programa, publica
+    um aviso. Ele confere se nada importante sumiu desse texto antes de ir pro ar.
+    Pra você, isso significa alerta mais confiável. São vinte e uma estrelas por dia.
+- etapa: repo
+  repo: dedimendoza/nsa-ghidra
+  desc: 'Usa o nome do Ghidra, programa da NSA. Atenção: não parece ser a página oficial.'
+  destaque: não parece ser a página oficial
+  numero: '27'
+  fala: 'Número quatro, NSA Ghidra. O Ghidra é um programa da agência de espionagem
+    americana que mostra outros programas por dentro. Mas cuidado: esta página é de
+    um perfil desconhecido e não parece oficial. Não baixe por ali. Vinte e sete estrelas
+    por dia.'
+- etapa: repo
+  repo: binkljinokef/rea
+  desc: Promete ajudar a sua IA a entender como um aplicativo, jogo ou site funciona
+    por dentro.
+  destaque: funciona por dentro
+  numero: '89'
+  fala: E agora o pódio. O bronze é do Rea. Gostou de uma função num aplicativo? Ele
+    promete ajudar a sua IA a olhar lá dentro e explicar como aquilo funciona. Mas
+    é novinho, então vá com calma. Oitenta e nove estrelas por dia.
+- etapa: repo
+  repo: JoasASantos/artex-arsenal-kit
+  desc: Pacote de ferramentas extras para o Artex, sistema que testa invasões com
+    autorização.
+  destaque: com autorização
+  numero: '110'
+  fala: 'A prata vai pro Artex Arsenal Kit. É um pacote com vinte e nove ferramentas
+    extras pro Artex, um sistema que testa invasões quase sozinho. Isso é polêmico:
+    só vale com autorização por escrito. Cento e dez estrelas por dia.'
+- etapa: repo
+  repo: khang99kl/ai-pentest
+  desc: Procura falhas em sites e entrega um relatório pronto. Só para sites seus
+    ou autorizados.
+  destaque: relatório pronto
+  numero: '468'
+  fala: 'E o primeiro lugar pede calma. AI Pentest. Ele procura falhas em sites e
+    entrega um relatório pronto. Só use com autorização. Detalhe estranho: ele divulga
+    o mesmo grupo de Telegram do terceiro lugar. Quatrocentas e sessenta e oito estrelas
+    por dia.'
+- etapa: comentario
+  fala: E você, confiaria em qual desses cinco? Me conta aqui embaixo. Tá tudo no
+    inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Top cinco: Top 5
+  setecentas e quinze: '715'
+  vinte e uma: '21'
+  Vinte e sete: '27'
+  Oitenta e nove: '89'
+  vinte e nove: '29'
+  Cento e dez: '110'
+  Quatrocentas e sessenta e oito: '468'
+cores:
+  explodiu: '#FACC15'
+  confiável: '#FACC15'
+  alerta: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  polêmico: '#ff2a1f'
+  estranho: '#ff2a1f'
+cta:
+  a: EM QUAL VOCÊ CONFIARIA? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'eu fico com o #5 🔒'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Caça falhas em sites e ganha 468 estrelas por dia: dá pra confiar?'
+  contexto: O Top 5 do GitHub em segurança digital de 24/12/2026, do quinto ao primeiro,
+    explicado sem jargão e com alertas. O destaque é o AI Pentest, ferramenta que
+    procura falhas em sites autorizados e ganha em média 468 estrelas por dia desde
+    a criação.
+  telegram: 'O que mais cresce no GitHub em segurança digital: o AI Pentest, que procura
+    falhas em sites autorizados, com média de 468 estrelas por dia desde a criação.
+    Fica o alerta: ele tem só dois dias de vida, e estrela não é garantia de segurança.
+    E o quarto colocado usa o nome do Ghidra, da NSA, mas não parece ser a página
+    oficial, então não baixe por ali.'

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma ferramenta que caça falhas em sites nasceu faz só dois dias e já explodiu no GitHub. Mas fama rápida não é prova de segurança. Olha isso antes de baixar.",
+  "legenda": "Uma ferramenta que caça falhas em sites nasceu faz só dois dias e já explodiu no GitHub. Mas fama rápida não é prova de segurança. Olha isso antes de baixar."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco de segurança digital. Juntos, os cinco ganham em média setecentas e quinze estrelas por dia desde que nasceram. Vou do quinto ao primeiro, e tem alerta no caminho.",
+  "legenda": "Esse é o Top 5 de segurança digital. Juntos, os cinco ganham em média 715 estrelas por dia desde que nasceram. Vou do quinto ao primeiro, e tem alerta no caminho."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Advisory Guard. Quando alguém acha uma falha num programa, publica um aviso. Ele confere se nada importante sumiu desse texto antes de ir pro ar. Pra você, isso significa alerta mais confiável. São vinte e uma estrelas por dia.",
+  "legenda": "Em quinto, Advisory Guard. Quando alguém acha uma falha num programa, publica um aviso. Ele confere se nada importante sumiu desse texto antes de ir pro ar. Pra você, isso significa alerta mais confiável. São 21 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, NSA Ghidra. O Ghidra é um programa da agência de espionagem americana que mostra outros programas por dentro. Mas cuidado: esta página é de um perfil desconhecido e não parece oficial. Não baixe por ali. Vinte e sete estrelas por dia.",
+  "legenda": "Número quatro, NSA Ghidra. O Ghidra é um programa da agência de espionagem americana que mostra outros programas por dentro. Mas cuidado: esta página é de um perfil desconhecido e não parece oficial. Não baixe por ali. 27 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. O bronze é do Rea. Gostou de uma função num aplicativo? Ele promete ajudar a sua IA a olhar lá dentro e explicar como aquilo funciona. Mas é novinho, então vá com calma. Oitenta e nove estrelas por dia.",
+  "legenda": "E agora o pódio. O bronze é do Rea. Gostou de uma função num aplicativo? Ele promete ajudar a sua IA a olhar lá dentro e explicar como aquilo funciona. Mas é novinho, então vá com calma. 89 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "A prata vai pro Artex Arsenal Kit. É um pacote com vinte e nove ferramentas extras pro Artex, um sistema que testa invasões quase sozinho. Isso é polêmico: só vale com autorização por escrito. Cento e dez estrelas por dia.",
+  "legenda": "A prata vai pro Artex Arsenal Kit. É um pacote com 29 ferramentas extras pro Artex, um sistema que testa invasões quase sozinho. Isso é polêmico: só vale com autorização por escrito. 110 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar pede calma. AI Pentest. Ele procura falhas em sites e entrega um relatório pronto. Só use com autorização. Detalhe estranho: ele divulga o mesmo grupo de Telegram do terceiro lugar. Quatrocentas e sessenta e oito estrelas por dia.",
+  "legenda": "E o primeiro lugar pede calma. AI Pentest. Ele procura falhas em sites e entrega um relatório pronto. Só use com autorização. Detalhe estranho: ele divulga o mesmo grupo de Telegram do terceiro lugar. 468 estrelas por dia."
+ },
+ {
+  "id": "f8",
+  "fala": "E você, confiaria em qual desses cinco? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "E você, confiaria em qual desses cinco? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
