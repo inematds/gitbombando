@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEU AGENTE DE IA JÁ MODELA",
+  "destaque": "MODELA"
+ },
+ "repos": {
+  "Bndrwe/bob": {
+   "gancho": [
+    "PEÇA UMA CENA 3D.",
+    "A IA MODELA."
+   ],
+   "o_que_e": "Um programa de modelagem, luz e imagem 3D feito para agentes de IA: você diz o que quer e recebe o modelo, a imagem ou o vídeo.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Um arquivo só",
+     "texto": "Tem pouco mais de 1 MB e não exige instalar mais nada junto."
+    },
+    {
+     "icone": "image",
+     "titulo": "Imagem realista",
+     "texto": "Simula luz de janela, vidro, metal, pelo, neve, chuva e neblina."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "A IA MODELA",
+    "CENA PRONTA"
+   ]
+  },
+  "thom-heinrich/piratecontextprotocol": {
+   "gancho": [
+    "LIGUE A IA AOS APPS",
+    "SÓ COM UM LINK"
+   ],
+   "o_que_e": "Um protocolo aberto que deixa agentes de IA usarem aplicativos por links comuns da internet. Você decide o que cada link permite ler ou mudar.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Você define o acesso",
+     "texto": "Cada link mostra só os dados e as ações que você liberou para a IA."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Teste sem cadastro",
+     "texto": "O site abre um espaço grátis de 60 minutos para usar com dados de teste."
+    }
+   ],
+   "fluxo": [
+    "ABRE O ESPAÇO",
+    "COLA NO CHAT",
+    "A IA ACESSA"
+   ]
+  },
+  "inclusionAI/AntOmniEvo": {
+   "gancho": [
+    "SEU AGENTE ERROU?",
+    "ELE SE CORRIGE."
+   ],
+   "o_que_e": "Um sistema que melhora agentes de IA em ciclos: ele lê as falhas, reescreve os arquivos de instrução e código e entrega a versão otimizada.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende com as falhas",
+     "texto": "Um agente lê o que deu errado e edita os arquivos como uma pessoa faria."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vai além dos agentes",
+     "texto": "Serve para instruções, fluxos de trabalho e até um algoritmo sem IA."
+    }
+   ],
+   "fluxo": [
+    "DEFINE A META",
+    "A IA AJUSTA",
+    "VERSÃO MELHOR"
+   ]
+  },
+  "Yhoanes/antigravity-android": {
+   "gancho": [
+    "PROGRAME COM IA",
+    "DIRETO NO CELULAR"
+   ],
+   "o_que_e": "Um aplicativo que leva o Google Antigravity, ambiente em que agentes de IA programam, para celulares e tablets Android.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no Android",
+     "texto": "Funciona do Android 7 em diante, em aparelhos com processador ARM64."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Modo de voz ao vivo",
+     "texto": "Além da voz, você escolhe qual modelo de IA planeja e qual executa."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "FAZ O PEDIDO",
+    "A IA PROGRAMA"
+   ]
+  },
+  "RayVelez27/instalanding.ai": {
+   "gancho": [
+    "SUA PÁGINA PRONTA",
+    "EM UM ARQUIVO SÓ"
+   ],
+   "o_que_e": "Uma biblioteca grátis e aberta de páginas de apresentação prontas, cada uma em um único arquivo, para você copiar e adaptar ou entregar à sua IA.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Nada para instalar",
+     "texto": "O arquivo abre direto do seu computador, com visual e código juntos."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Pedido pronto para a IA",
+     "texto": "Cada página traz a instrução para um agente montar a mesma de uma vez."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE",
+    "COPIA",
+    "ADAPTA"
+   ]
+  }
+ },
+ "legenda_abertura": "E se o seu agente de IA criasse cenas 3D, acessasse seus aplicativos por um link e ainda corrigisse as próprias falhas? Passe o carrossel e conheça os projetos de agentes que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os projetos de agentes de IA que mais crescem no GitHub: tem cena 3D feita por pedido, programação no celular e página pronta em um arquivo só. Veja qual deles resolve algo no seu dia. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

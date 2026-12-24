@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "24/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+854",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEU AGENTE DE IA JÁ MODELA",
+  "destaque": "MODELA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Bndrwe/bob",
+   "repo": "bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "gancho": [
+    "PEÇA UMA CENA 3D.",
+    "A IA MODELA."
+   ],
+   "o_que_e": "Um programa de modelagem, luz e imagem 3D feito para agentes de IA: você diz o que quer e recebe o modelo, a imagem ou o vídeo.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Um arquivo só",
+     "texto": "Tem pouco mais de 1 MB e não exige instalar mais nada junto."
+    },
+    {
+     "icone": "image",
+     "titulo": "Imagem realista",
+     "texto": "Simula luz de janela, vidro, metal, pelo, neve, chuva e neblina."
+    }
+   ],
+   "fluxo": [
+    "VOCÊ PEDE",
+    "A IA MODELA",
+    "CENA PRONTA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+660",
+   "stat_rotulo": "por dia",
+   "total": "3.715",
+   "info2": "Python · criado há 6 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "thom-heinrich/piratecontextprotocol",
+   "repo": "piratecontextprotocol",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "gancho": [
+    "LIGUE A IA AOS APPS",
+    "SÓ COM UM LINK"
+   ],
+   "o_que_e": "Um protocolo aberto que deixa agentes de IA usarem aplicativos por links comuns da internet. Você decide o que cada link permite ler ou mudar.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Você define o acesso",
+     "texto": "Cada link mostra só os dados e as ações que você liberou para a IA."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Teste sem cadastro",
+     "texto": "O site abre um espaço grátis de 60 minutos para usar com dados de teste."
+    }
+   ],
+   "fluxo": [
+    "ABRE O ESPAÇO",
+    "COLA NO CHAT",
+    "A IA ACESSA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+171",
+   "stat_rotulo": "por dia",
+   "total": "682",
+   "info2": "Python · criado há 4 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "inclusionAI/AntOmniEvo",
+   "repo": "AntOmniEvo",
+   "url": "https://github.com/inclusionAI/AntOmniEvo",
+   "gancho": [
+    "SEU AGENTE ERROU?",
+    "ELE SE CORRIGE."
+   ],
+   "o_que_e": "Um sistema que melhora agentes de IA em ciclos: ele lê as falhas, reescreve os arquivos de instrução e código e entrega a versão otimizada.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Aprende com as falhas",
+     "texto": "Um agente lê o que deu errado e edita os arquivos como uma pessoa faria."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Vai além dos agentes",
+     "texto": "Serve para instruções, fluxos de trabalho e até um algoritmo sem IA."
+    }
+   ],
+   "fluxo": [
+    "DEFINE A META",
+    "A IA AJUSTA",
+    "VERSÃO MELHOR"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+12",
+   "stat_rotulo": "por dia",
+   "total": "1.231",
+   "info2": "Python · criado há 100 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "Yhoanes/antigravity-android",
+   "repo": "antigravity-android",
+   "url": "https://github.com/Yhoanes/antigravity-android",
+   "gancho": [
+    "PROGRAME COM IA",
+    "DIRETO NO CELULAR"
+   ],
+   "o_que_e": "Um aplicativo que leva o Google Antigravity, ambiente em que agentes de IA programam, para celulares e tablets Android.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda no Android",
+     "texto": "Funciona do Android 7 em diante, em aparelhos com processador ARM64."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Modo de voz ao vivo",
+     "texto": "Além da voz, você escolhe qual modelo de IA planeja e qual executa."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "FAZ O PEDIDO",
+    "A IA PROGRAMA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7",
+   "stat_rotulo": "por dia",
+   "total": "320",
+   "info2": "JavaScript · criado há 44 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "RayVelez27/instalanding.ai",
+   "repo": "instalanding.ai",
+   "url": "https://github.com/RayVelez27/instalanding.ai",
+   "gancho": [
+    "SUA PÁGINA PRONTA",
+    "EM UM ARQUIVO SÓ"
+   ],
+   "o_que_e": "Uma biblioteca grátis e aberta de páginas de apresentação prontas, cada uma em um único arquivo, para você copiar e adaptar ou entregar à sua IA.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Nada para instalar",
+     "texto": "O arquivo abre direto do seu computador, com visual e código juntos."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Pedido pronto para a IA",
+     "texto": "Cada página traz a instrução para um agente montar a mesma de uma vez."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE",
+    "COPIA",
+    "ADAPTA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+4",
+   "stat_rotulo": "por dia",
+   "total": "310",
+   "info2": "HTML · criado há 77 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "Bndrwe/bob": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Bndrwe/bob/main/bench/results/figures/summary.png",
+  "tam": [
+   1400,
+   1258
+  ]
+ },
+ "thom-heinrich/piratecontextprotocol": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-Dashboard.png",
+  "tam": [
+   1400,
+   1187
+  ]
+ },
+ "inclusionAI/AntOmniEvo": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/inclusionAI/AntOmniEvo",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Yhoanes/antigravity-android": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android/main/docs/assets/hero_home.jpg",
+  "tam": [
+   1400,
+   2240
+  ]
+ },
+ "RayVelez27/instalanding.ai": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/RayVelez27/instalanding.ai/main/assets/preview.png",
+  "tam": [
+   1200,
+   630
+  ]
+ }
+}
