@@ -1,0 +1,46 @@
+{
+ "Leonxlnx/taste-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2.6/launch/tracewell.webp",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ },
+ "coreyhaines31/marketingskills": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/coreyhaines31/marketingskills",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "sickn33/agentic-awesome-skills": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/79fe60fd-2096-4e0d-81ad-b8159612f976",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "HKUDS/nanobot": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HKUDS/nanobot/preview/images/nanobot-demo-v11.webp",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "alchaincyf/nuwa-skill": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/alchaincyf/nuwa-skill",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

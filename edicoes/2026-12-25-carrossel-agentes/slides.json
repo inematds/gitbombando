@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tds",
+ "data_br": "25/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+1.103",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SUA IA APRENDE UM OFÍCIO NOVO",
+  "destaque": "OFÍCIO",
+  "fundo": [
+   "prints/1.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/2.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Leonxlnx/taste-skill",
+   "repo": "taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "gancho": [
+    "SITE FEITO POR IA",
+    "SEM CARA DE IA"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina o seu assistente de código a criar sites, portfólios e painéis com direção de arte, sem visual genérico.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Do pedido à página",
+     "texto": "Você manda a ideia e as imagens; ele escolhe o layout e escreve os textos."
+    },
+    {
+     "icone": "search",
+     "titulo": "Confere o resultado",
+     "texto": "Depois de montar a página, ele abre o navegador e checa como ficou."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE O SITE",
+    "IA MONTA E VÊ"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+432",
+   "stat_rotulo": "por dia",
+   "total": "133.443",
+   "info2": "JavaScript · criado há 309 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "coreyhaines31/marketingskills",
+   "repo": "marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "gancho": [
+    "SEU MARKETING",
+    "COM AJUDA DA IA"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas que ensina assistentes de IA a fazer tarefas de marketing, como escrever textos de venda e analisar dados.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Do texto à análise",
+     "texto": "Cobre textos de venda, busca no Google, conversão e análise de dados."
+    },
+    {
+     "icone": "link",
+     "titulo": "Usa o que você já tem",
+     "texto": "Funciona com Claude Code, Codex, Cursor, Windsurf e outros assistentes."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "IA EXECUTA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+199",
+   "stat_rotulo": "por dia",
+   "total": "68.389",
+   "info2": "JavaScript · criado há 344 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "sickn33/agentic-awesome-skills",
+   "repo": "agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "gancho": [
+    "SUA IA NÃO SABE?",
+    "PEGUE A INSTRUÇÃO"
+   ],
+   "o_que_e": "Uma biblioteca com milhares de instruções prontas para assistentes de código. Cada uma ensina a IA a fazer uma tarefa sempre do mesmo jeito.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Busca na conversa",
+     "texto": "Você pergunta qual instrução usar e compara as opções sem sair do chat."
+    },
+    {
+     "icone": "download",
+     "titulo": "Instala só o que quer",
+     "texto": "Navegue pelo catálogo por assunto e instale apenas o que vai usar."
+    }
+   ],
+   "fluxo": [
+    "DIZ A TAREFA",
+    "COMPARA OPÇÕES",
+    "INSTALA E USA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+160",
+   "stat_rotulo": "por dia",
+   "total": "55.004",
+   "info2": "Python · criado há 345 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "HKUDS/nanobot",
+   "repo": "nanobot",
+   "url": "https://github.com/HKUDS/nanobot",
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "NA SUA MÁQUINA"
+   ],
+   "o_que_e": "Um agente pessoal de IA, leve e de código aberto, que você instala no seu computador e usa pelo navegador, pelo terminal ou por apps de conversa.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Várias conversas juntas",
+     "texto": "Mantém conversas em paralelo sem precisar de um programa pesado."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Você escolhe a IA",
+     "texto": "Liga com um serviço na nuvem, uma assinatura ou um modelo local."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "LIGA UMA IA",
+    "CONVERSA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+156",
+   "stat_rotulo": "por dia",
+   "total": "50.994",
+   "info2": "Python · criado há 327 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "alchaincyf/nuwa-skill",
+   "repo": "nuwa-skill",
+   "url": "https://github.com/alchaincyf/nuwa-skill",
+   "gancho": [
+    "PEÇA CONSELHO",
+    "AO JEITO DE JOBS"
+   ],
+   "o_que_e": "Um pacote de instruções que pesquisa como uma pessoa pensa e transforma isso num conselheiro de IA, com o modo de decidir e de falar dela.",
+   "beneficios": [
+    {
+     "icone": "brain",
+     "titulo": "Basta digitar um nome",
+     "texto": "Ele pesquisa a pessoa, extrai o modo de pensar e valida o resultado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Roda em vários lugares",
+     "texto": "Funciona no Claude Code, Codex, Cursor, Gemini CLI e outros programas."
+    }
+   ],
+   "fluxo": [
+    "DIGITA O NOME",
+    "A IA PESQUISA",
+    "PEDE CONSELHO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+156",
+   "stat_rotulo": "por dia",
+   "total": "41.225",
+   "info2": "Python · criado há 264 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
