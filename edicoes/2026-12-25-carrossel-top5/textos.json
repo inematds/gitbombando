@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEU PC MOSTRA TUDO QUE ESCONDIA",
+  "destaque": "TUDO"
+ },
+ "repos": {
+  "Ray-lea/Argus": {
+   "gancho": [
+    "SEU PC TRAVOU?",
+    "VEJA O CULPADO."
+   ],
+   "o_que_e": "Um gerenciador de tarefas moderno para Windows. Ele mostra o que cada programa consome e guarda o histórico para você consultar depois.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Guarda 30 dias de histórico e mostra o que mais pesava em cada momento."
+    },
+    {
+     "icone": "search",
+     "titulo": "Acha o arquivo preso",
+     "texto": "Arraste um arquivo para a janela e veja qual programa está usando ele."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ARGUS",
+    "ABRE O GRÁFICO",
+    "ACHA O CULPADO"
+   ]
+  },
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "PEÇA UM VÍDEO.",
+    "A IA ANIMA."
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu agente de IA a criar vídeos animados de lançamento, do roteiro à revisão do arquivo final.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA escreve o roteiro, anima a arte e corta no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o filme e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE O VÍDEO",
+    "RECEBE O FILME"
+   ]
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "gancho": [
+    "USE O CLAUDE CODE",
+    "DO JEITO CERTO."
+   ],
+   "o_que_e": "Um guia de boas práticas do Claude Code, o assistente de programação da Anthropic, com explicações, dicas e exemplos já montados.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Conceitos organizados",
+     "texto": "Explica agentes, comandos e skills, e mostra onde fica cada arquivo."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Exemplos no projeto",
+     "texto": "Traz implementações e um fluxo completo para você estudar e adaptar."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "VÊ O EXEMPLO",
+    "ADAPTA AO SEU"
+   ]
+  },
+  "fastrepl/anarlog": {
+   "gancho": [
+    "REUNIÃO ANOTADA",
+    "SEM ROBÔ NA SALA."
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões, de código aberto. Ele ouve o áudio do seu computador e guarda as notas na sua máquina.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas no seu PC",
+     "texto": "Pode transcrever na sua máquina e salva tudo em um banco de dados local."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Funciona no macOS 15 ou mais novo; Windows e Linux estão em teste."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "FAZ A REUNIÃO",
+    "LÊ AS NOTAS"
+   ]
+  },
+  "anomalyco/rune": {
+   "gancho": [
+    "UM CÓDIGO SÓ.",
+    "APP EM TODA TELA."
+   ],
+   "o_que_e": "Uma base pronta para criar a parte visual de aplicativos na linguagem Rust, que funcionam no computador, no celular e na web.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Roda em seis lugares",
+     "texto": "Atende macOS, Windows, Linux, iOS, Android e também a web."
+    },
+    {
+     "icone": "bot",
+     "titulo": "A IA confere a tela",
+     "texto": "Seu agente gera imagens do app e testa os botões sem abrir a janela."
+    }
+   ],
+   "fluxo": [
+    "PASSA O LINK",
+    "PEDE O APP",
+    "A IA TESTA"
+   ]
+  }
+ },
+ "legenda_abertura": "Do computador que mostra quem está pesando à reunião anotada sem robô na chamada: estes são os 5 projetos que mais ganharam estrelas na semana no GitHub. Passe o carrossel e veja o que cada um faz por você. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com o Top 5 da semana no GitHub: gerenciador de tarefas, vídeo feito por IA, guia do Claude Code, notas de reunião e base para criar apps. Veja qual deles resolve um problema seu. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

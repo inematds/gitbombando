@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "25/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+32.362",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "SEU PC MOSTRA TUDO QUE ESCONDIA",
+  "destaque": "TUDO",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Ray-lea/Argus",
+   "repo": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "gancho": [
+    "SEU PC TRAVOU?",
+    "VEJA O CULPADO."
+   ],
+   "o_que_e": "Um gerenciador de tarefas moderno para Windows. Ele mostra o que cada programa consome e guarda o histórico para você consultar depois.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Guarda 30 dias de histórico e mostra o que mais pesava em cada momento."
+    },
+    {
+     "icone": "search",
+     "titulo": "Acha o arquivo preso",
+     "texto": "Arraste um arquivo para a janela e veja qual programa está usando ele."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ARGUS",
+    "ABRE O GRÁFICO",
+    "ACHA O CULPADO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+11.887",
+   "stat_rotulo": "na semana",
+   "total": "36.758",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "PEÇA UM VÍDEO.",
+    "A IA ANIMA."
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu agente de IA a criar vídeos animados de lançamento, do roteiro à revisão do arquivo final.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA escreve o roteiro, anima a arte e corta no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o filme e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE O VÍDEO",
+    "RECEBE O FILME"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+9.476",
+   "stat_rotulo": "na semana",
+   "total": "12.601",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "shanraisshan/claude-code-best-practice",
+   "repo": "claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "gancho": [
+    "USE O CLAUDE CODE",
+    "DO JEITO CERTO."
+   ],
+   "o_que_e": "Um guia de boas práticas do Claude Code, o assistente de programação da Anthropic, com explicações, dicas e exemplos já montados.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Conceitos organizados",
+     "texto": "Explica agentes, comandos e skills, e mostra onde fica cada arquivo."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Exemplos no projeto",
+     "texto": "Traz implementações e um fluxo completo para você estudar e adaptar."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "VÊ O EXEMPLO",
+    "ADAPTA AO SEU"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+3.798",
+   "stat_rotulo": "na semana",
+   "total": "75.793",
+   "info2": "HTML · desde 10/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "fastrepl/anarlog",
+   "repo": "anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "gancho": [
+    "REUNIÃO ANOTADA",
+    "SEM ROBÔ NA SALA."
+   ],
+   "o_que_e": "Um bloco de notas com IA para reuniões, de código aberto. Ele ouve o áudio do seu computador e guarda as notas na sua máquina.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas no seu PC",
+     "texto": "Pode transcrever na sua máquina e salva tudo em um banco de dados local."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Funciona no macOS 15 ou mais novo; Windows e Linux estão em teste."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "FAZ A REUNIÃO",
+    "LÊ AS NOTAS"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+3.757",
+   "stat_rotulo": "na semana",
+   "total": "14.383",
+   "info2": "Rust · desde 12/2024"
+  },
+  {
+   "pos": 5,
+   "nome": "anomalyco/rune",
+   "repo": "rune",
+   "url": "https://github.com/anomalyco/rune",
+   "gancho": [
+    "UM CÓDIGO SÓ.",
+    "APP EM TODA TELA."
+   ],
+   "o_que_e": "Uma base pronta para criar a parte visual de aplicativos na linguagem Rust, que funcionam no computador, no celular e na web.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Roda em seis lugares",
+     "texto": "Atende macOS, Windows, Linux, iOS, Android e também a web."
+    },
+    {
+     "icone": "bot",
+     "titulo": "A IA confere a tela",
+     "texto": "Seu agente gera imagens do app e testa os botões sem abrir a janela."
+    }
+   ],
+   "fluxo": [
+    "PASSA O LINK",
+    "PEDE O APP",
+    "A IA TESTA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+3.444",
+   "stat_rotulo": "na semana",
+   "total": "14.565",
+   "info2": "Rust · desde 10/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

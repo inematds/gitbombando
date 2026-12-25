@@ -1,0 +1,42 @@
+{
+ "Ray-lea/Argus": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "Leonxlnx/cinetic": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+  "tam": [
+   752,
+   423
+  ]
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/root/boris-slider.gif",
+  "tam": [
+   1216,
+   776
+  ]
+ },
+ "fastrepl/anarlog": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+  "tam": [
+   900,
+   570
+  ]
+ },
+ "anomalyco/rune": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
+  "tam": [
+   1400,
+   788
+  ]
+ }
+}
