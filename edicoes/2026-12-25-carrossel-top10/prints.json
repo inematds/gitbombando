@@ -1,0 +1,91 @@
+{
+ "stablyai/orca": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+  "tam": [
+   1400,
+   965
+  ],
+  "existente": true
+ },
+ "NVIDIA/NOCA": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/e2138b01-bcf1-4cb4-9120-080ea8edf0b7",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "pingdotgg/t3code": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pingdotgg/t3code",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "kalil0321/reverse-api-engineer": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+  "tam": [
+   1400,
+   704
+  ],
+  "existente": true
+ },
+ "google-gemini/demolab": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "hacksider/Deep-Live-Cam": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/media/demo.gif",
+  "tam": [
+   600,
+   338
+  ],
+  "existente": true
+ },
+ "alibaba/open-code-review": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/imgs/benchmark-en.png",
+  "tam": [
+   1400,
+   825
+  ],
+  "existente": true
+ },
+ "anthropics/sandbox-runtime": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/anthropics/sandbox-runtime",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "earendil-works/pi": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/earendil-works/pi",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

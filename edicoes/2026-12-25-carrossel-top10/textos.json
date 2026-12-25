@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "SEUS AGENTES DE IA NO CELULAR",
+  "destaque": "CELULAR"
+ },
+ "repos": {
+  "stablyai/orca": {
+   "gancho": [
+    "VÁRIOS AGENTES DE IA",
+    "NUMA TELA SÓ"
+   ],
+   "o_que_e": "Um aplicativo de código aberto que reúne vários agentes de IA, como Claude Code e Codex, para programar no computador, no celular ou numa máquina remota.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Um robô corrige o erro e devolve o código testado para você revisar."
+    },
+    {
+     "icone": "link",
+     "titulo": "Usa a sua assinatura",
+     "texto": "Funciona com o Claude Code ou o Codex que você já tem."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ORCA",
+    "PEDE A TAREFA",
+    "REVISA TUDO"
+   ]
+  },
+  "NVIDIA/NOCA": {
+   "gancho": [
+    "A IA USA O PC",
+    "E VOCÊ CONFERE TUDO"
+   ],
+   "o_que_e": "Um kit experimental da NVIDIA para pesquisar agentes de IA que usam programas, navegador e terminal em computadores isolados.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Ações registradas",
+     "texto": "Você confere as permissões, cada ação gravada e o resultado da tarefa."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Várias máquinas",
+     "texto": "De um só terminal, você roda tarefas em vários computadores ao mesmo tempo."
+    }
+   ],
+   "fluxo": [
+    "PREPARA O ALVO",
+    "RODA A TAREFA",
+    "VÊ AS AÇÕES"
+   ]
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "gancho": [
+    "TELAS BONITAS",
+    "SEM SER DESIGNER?"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina a sua IA de programação a criar telas de sites e aplicativos com visual profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Sistema visual pronto",
+     "texto": "A IA analisa o seu projeto e monta um guia visual completo em segundos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Site e celular",
+     "texto": "Ajuda a criar páginas de entrada de sites e telas de celular."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "VISUAL PRONTO"
+   ]
+  },
+  "pingdotgg/t3code": {
+   "gancho": [
+    "PROGRAME COM IA",
+    "DIRETO DO CELULAR"
+   ],
+   "o_que_e": "Um painel de código aberto para comandar, do computador ou do celular, os agentes de IA que programam na sua máquina.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Sem revenda de uso",
+     "texto": "Ele usa as assinaturas em que você já entrou, como Claude Code e Codex."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Troca no meio",
+     "texto": "Mude de modelo na mesma conversa ou deixe o Claude passar tarefa ao Codex."
+    }
+   ],
+   "fluxo": [
+    "ABRE A CONVERSA",
+    "APROVA NO CEL",
+    "ENVIA O CÓDIGO"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "DADOS DE UM SITE,",
+    "SEM COPIAR À MÃO"
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site busca os dados e escreve um programa que faz esses mesmos pedidos sozinho.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "A IA pode navegar",
+     "texto": "Você navega pelo site ou deixa um agente de IA fazer isso no seu lugar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código em 10 linguagens",
+     "texto": "O programa pode sair em Python, JavaScript, Java, PHP e outras."
+    }
+   ],
+   "fluxo": [
+    "INDICA O SITE",
+    "A IA OBSERVA",
+    "CÓDIGO PRONTO"
+   ]
+  },
+  "google-gemini/demolab": {
+   "gancho": [
+    "A IA CRIA SITES",
+    "COM MAIS CAPRICHO"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas da equipe do Gemini que ensina agentes de IA a criar sites, aplicativos e demonstrações.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Pesquisa com fontes",
+     "texto": "Vários agentes pesquisam juntos e entregam um relatório com as fontes."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Sites com profundidade",
+     "texto": "Cria páginas em que as camadas da imagem se movem conforme você rola."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O GUIA",
+    "PEDE À IA",
+    "SITE PRONTO"
+   ]
+  },
+  "hacksider/Deep-Live-Cam": {
+   "gancho": [
+    "TROCA DE ROSTO",
+    "AO VIVO, COM 1 FOTO"
+   ],
+   "o_que_e": "Um programa que troca o rosto em vídeos ou na webcam em tempo real a partir de uma única foto. Use só com autorização da pessoa.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Uma foto basta",
+     "texto": "Com uma única imagem e um clique, ele faz a troca de rosto no vídeo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Uso com consentimento",
+     "texto": "O projeto pede autorização da pessoa e aviso claro de que é montagem."
+    }
+   ],
+   "fluxo": [
+    "PEDE PERMISSÃO",
+    "ESCOLHE A FOTO",
+    "AVISA QUE É IA"
+   ]
+  },
+  "alibaba/open-code-review": {
+   "gancho": [
+    "A IA REVISA CÓDIGO",
+    "LINHA POR LINHA"
+   ],
+   "o_que_e": "Um programa de terminal criado no Alibaba que usa IA para ler mudanças no código e apontar problemas na linha exata.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Lê além da mudança",
+     "texto": "O agente consulta outros arquivos do projeto para entender o contexto."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Acha falhas conhecidas",
+     "texto": "Traz regras prontas para falhas de segurança em várias linguagens."
+    }
+   ],
+   "fluxo": [
+    "LIGA UM MODELO",
+    "LÊ AS MUDANÇAS",
+    "VÊ OS AVISOS"
+   ]
+  },
+  "anthropics/sandbox-runtime": {
+   "gancho": [
+    "DEIXE A IA AGIR",
+    "SEM ABRIR TUDO"
+   ],
+   "o_que_e": "Uma ferramenta da Anthropic que limita quais arquivos e sites um programa ou agente de IA pode acessar no seu computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Arquivos protegidos",
+     "texto": "Bloqueia a leitura de arquivos sensíveis, como as suas chaves de acesso."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Internet sob controle",
+     "texto": "Só passam os sites da lista permitida; os outros ficam bloqueados."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE LIMITES",
+    "RODA PROTEGIDO"
+   ]
+  },
+  "earendil-works/pi": {
+   "gancho": [
+    "UM AGENTE DE IA",
+    "DO SEU JEITO"
+   ],
+   "o_que_e": "Um agente de IA enxuto para programar pelo terminal, que você adapta com extensões, comandos prontos e temas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Cresce com você",
+     "texto": "Peça ao próprio Pi para criar o recurso que falta ou instale um pacote."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no Windows também",
+     "texto": "Você instala com um comando no terminal, e há opção para Windows."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PI",
+    "PEDE A TAREFA",
+    "ADAPTA A VOCÊ"
+   ]
+  }
+ },
+ "legenda_abertura": "Quer deixar a IA programando e acompanhar tudo pelo celular? Passe o carrossel e conheça os projetos que mais ganharam estrelas hoje no GitHub. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com o Top 10 do dia no GitHub: agentes de IA que você comanda do celular, revisão de código e proteção para o seu computador. Veja qual resolve um problema seu. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

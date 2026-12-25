@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "25/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+10.303",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "SEUS AGENTES DE IA NO CELULAR",
+  "destaque": "CELULAR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/4.png",
+   "prints/6.png",
+   "prints/9.png",
+   "prints/10.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "stablyai/orca",
+   "repo": "orca",
+   "url": "https://github.com/stablyai/orca",
+   "gancho": [
+    "VÁRIOS AGENTES DE IA",
+    "NUMA TELA SÓ"
+   ],
+   "o_que_e": "Um aplicativo de código aberto que reúne vários agentes de IA, como Claude Code e Codex, para programar no computador, no celular ou numa máquina remota.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Peça pelo Slack",
+     "texto": "Um robô corrige o erro e devolve o código testado para você revisar."
+    },
+    {
+     "icone": "link",
+     "titulo": "Usa a sua assinatura",
+     "texto": "Funciona com o Claude Code ou o Codex que você já tem."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O ORCA",
+    "PEDE A TAREFA",
+    "REVISA TUDO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+3.035",
+   "stat_rotulo": "hoje",
+   "total": "212.368",
+   "info2": "TypeScript · desde 03/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "NVIDIA/NOCA",
+   "repo": "NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "gancho": [
+    "A IA USA O PC",
+    "E VOCÊ CONFERE TUDO"
+   ],
+   "o_que_e": "Um kit experimental da NVIDIA para pesquisar agentes de IA que usam programas, navegador e terminal em computadores isolados.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Ações registradas",
+     "texto": "Você confere as permissões, cada ação gravada e o resultado da tarefa."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Várias máquinas",
+     "texto": "De um só terminal, você roda tarefas em vários computadores ao mesmo tempo."
+    }
+   ],
+   "fluxo": [
+    "PREPARA O ALVO",
+    "RODA A TAREFA",
+    "VÊ AS AÇÕES"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.669",
+   "stat_rotulo": "hoje",
+   "total": "12.697",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "repo": "ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "gancho": [
+    "TELAS BONITAS",
+    "SEM SER DESIGNER?"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina a sua IA de programação a criar telas de sites e aplicativos com visual profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Sistema visual pronto",
+     "texto": "A IA analisa o seu projeto e monta um guia visual completo em segundos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Site e celular",
+     "texto": "Ajuda a criar páginas de entrada de sites e telas de celular."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "VISUAL PRONTO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+1.251",
+   "stat_rotulo": "hoje",
+   "total": "170.924",
+   "info2": "Python · desde 11/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "pingdotgg/t3code",
+   "repo": "t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "gancho": [
+    "PROGRAME COM IA",
+    "DIRETO DO CELULAR"
+   ],
+   "o_que_e": "Um painel de código aberto para comandar, do computador ou do celular, os agentes de IA que programam na sua máquina.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Sem revenda de uso",
+     "texto": "Ele usa as assinaturas em que você já entrou, como Claude Code e Codex."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Troca no meio",
+     "texto": "Mude de modelo na mesma conversa ou deixe o Claude passar tarefa ao Codex."
+    }
+   ],
+   "fluxo": [
+    "ABRE A CONVERSA",
+    "APROVA NO CEL",
+    "ENVIA O CÓDIGO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.051",
+   "stat_rotulo": "hoje",
+   "total": "111.484",
+   "info2": "TypeScript · desde 02/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "kalil0321/reverse-api-engineer",
+   "repo": "reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "gancho": [
+    "DADOS DE UM SITE,",
+    "SEM COPIAR À MÃO"
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site busca os dados e escreve um programa que faz esses mesmos pedidos sozinho.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "A IA pode navegar",
+     "texto": "Você navega pelo site ou deixa um agente de IA fazer isso no seu lugar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código em 10 linguagens",
+     "texto": "O programa pode sair em Python, JavaScript, Java, PHP e outras."
+    }
+   ],
+   "fluxo": [
+    "INDICA O SITE",
+    "A IA OBSERVA",
+    "CÓDIGO PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+986",
+   "stat_rotulo": "hoje",
+   "total": "10.673",
+   "info2": "Python · desde 12/2025"
+  },
+  {
+   "pos": 6,
+   "nome": "google-gemini/demolab",
+   "repo": "demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "gancho": [
+    "A IA CRIA SITES",
+    "COM MAIS CAPRICHO"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas da equipe do Gemini que ensina agentes de IA a criar sites, aplicativos e demonstrações.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Pesquisa com fontes",
+     "texto": "Vários agentes pesquisam juntos e entregam um relatório com as fontes."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Sites com profundidade",
+     "texto": "Cria páginas em que as camadas da imagem se movem conforme você rola."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O GUIA",
+    "PEDE À IA",
+    "SITE PRONTO"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "opengraph",
+   "stat": "+560",
+   "stat_rotulo": "hoje",
+   "total": "9.736",
+   "info2": "JavaScript · desde 10/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "hacksider/Deep-Live-Cam",
+   "repo": "Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "gancho": [
+    "TROCA DE ROSTO",
+    "AO VIVO, COM 1 FOTO"
+   ],
+   "o_que_e": "Um programa que troca o rosto em vídeos ou na webcam em tempo real a partir de uma única foto. Use só com autorização da pessoa.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Uma foto basta",
+     "texto": "Com uma única imagem e um clique, ele faz a troca de rosto no vídeo."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Uso com consentimento",
+     "texto": "O projeto pede autorização da pessoa e aviso claro de que é montagem."
+    }
+   ],
+   "fluxo": [
+    "PEDE PERMISSÃO",
+    "ESCOLHE A FOTO",
+    "AVISA QUE É IA"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+450",
+   "stat_rotulo": "hoje",
+   "total": "102.255",
+   "info2": "Python · desde 09/2023"
+  },
+  {
+   "pos": 8,
+   "nome": "alibaba/open-code-review",
+   "repo": "open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "gancho": [
+    "A IA REVISA CÓDIGO",
+    "LINHA POR LINHA"
+   ],
+   "o_que_e": "Um programa de terminal criado no Alibaba que usa IA para ler mudanças no código e apontar problemas na linha exata.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Lê além da mudança",
+     "texto": "O agente consulta outros arquivos do projeto para entender o contexto."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Acha falhas conhecidas",
+     "texto": "Traz regras prontas para falhas de segurança em várias linguagens."
+    }
+   ],
+   "fluxo": [
+    "LIGA UM MODELO",
+    "LÊ AS MUDANÇAS",
+    "VÊ OS AVISOS"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+444",
+   "stat_rotulo": "hoje",
+   "total": "61.045",
+   "info2": "Go · desde 05/2026"
+  },
+  {
+   "pos": 9,
+   "nome": "anthropics/sandbox-runtime",
+   "repo": "sandbox-runtime",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "gancho": [
+    "DEIXE A IA AGIR",
+    "SEM ABRIR TUDO"
+   ],
+   "o_que_e": "Uma ferramenta da Anthropic que limita quais arquivos e sites um programa ou agente de IA pode acessar no seu computador.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Arquivos protegidos",
+     "texto": "Bloqueia a leitura de arquivos sensíveis, como as suas chaves de acesso."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Internet sob controle",
+     "texto": "Só passam os sites da lista permitida; os outros ficam bloqueados."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE LIMITES",
+    "RODA PROTEGIDO"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+435",
+   "stat_rotulo": "hoje",
+   "total": "8.547",
+   "info2": "TypeScript · desde 10/2025"
+  },
+  {
+   "pos": 10,
+   "nome": "earendil-works/pi",
+   "repo": "pi",
+   "url": "https://github.com/earendil-works/pi",
+   "gancho": [
+    "UM AGENTE DE IA",
+    "DO SEU JEITO"
+   ],
+   "o_que_e": "Um agente de IA enxuto para programar pelo terminal, que você adapta com extensões, comandos prontos e temas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Cresce com você",
+     "texto": "Peça ao próprio Pi para criar o recurso que falta ou instale um pacote."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no Windows também",
+     "texto": "Você instala com um comando no terminal, e há opção para Windows."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O PI",
+    "PEDE A TAREFA",
+    "ADAPTA A VOCÊ"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "opengraph",
+   "stat": "+422",
+   "stat_rotulo": "hoje",
+   "total": "129.592",
+   "info2": "TypeScript · desde 08/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
