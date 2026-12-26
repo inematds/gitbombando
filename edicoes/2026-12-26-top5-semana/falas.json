@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "O Google colocou uma cabeça humana digital na internet, de graça. Tem pele, olhos, dentes e até língua.",
+  "legenda": "O Google colocou uma cabeça humana digital na internet, de graça. Tem pele, olhos, dentes e até língua."
+ },
+ {
+  "id": "f2",
+  "fala": "E esse é só um dos cinco projetos que mais cresceram na semana no GitHub. Juntos, eles somaram trinta e sete mil setecentas e vinte e seis estrelas. Vamos do quinto ao primeiro.",
+  "legenda": "E esse é só um dos cinco projetos que mais cresceram na semana no GitHub. Juntos, eles somaram 37.726 estrelas. Vamos do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Anarlog. Sabe quando a reunião acaba e ninguém lembra o que ficou combinado? Ele ouve o som do computador e anota, sem robô na chamada. Só avise todo mundo antes. Ganhou quatro mil cento e sessenta e nove estrelas.",
+  "legenda": "Em quinto, Anarlog. Sabe quando a reunião acaba e ninguém lembra o que ficou combinado? Ele ouve o som do computador e anota, sem robô na chamada. Só avise todo mundo antes. Ganhou 4.169 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: Reverse API Engineer. Você mostra um site, e a inteligência artificial cria um programa que busca as informações dele. Tipo preços e vagas de emprego. Mas cuidado: respeite as regras de cada site. Mais quatro mil novecentas e setenta e oito estrelas.",
+  "legenda": "Número quatro: Reverse API Engineer. Você mostra um site, e a inteligência artificial cria um programa que busca as informações dele. Tipo preços e vagas de emprego. Mas cuidado: respeite as regras de cada site. Mais 4.978 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, a tal cabeça do Google: GNM. É um molde em três dimensões, base para criar personagens digitais. Nesta semana, saiu também a prévia do corpo inteiro. Mais que quadruplicou, com sete mil setecentas e sessenta e sete estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, a tal cabeça do Google: GNM. É um molde em três dimensões, base para criar personagens digitais. Nesta semana, saiu também a prévia do corpo inteiro. Mais que quadruplicou, com 7.767 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "O segundo lugar mexe com quem vive de vídeo: Cinetic. Você descreve a ideia, e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Mais que triplicou em uma semana: foram nove mil trezentas e seis estrelas.",
+  "legenda": "O segundo lugar mexe com quem vive de vídeo: Cinetic. Você descreve a ideia, e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Mais que triplicou em uma semana: foram 9.306 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "E ninguém derruba o número um: Argus. Seu computador travou ontem e você não sabe por quê? No Windows, ele volta no tempo e mostra qual programa estava pesando. Guarda trinta dias de histórico. Levou onze mil quinhentas e seis estrelas. O culpado não escapa.",
+  "legenda": "E ninguém derruba o número um: Argus. Seu computador travou ontem e você não sabe por quê? No Windows, ele volta no tempo e mostra qual programa estava pesando. Guarda trinta dias de histórico. Levou 11.506 estrelas. O culpado não escapa."
+ },
+ {
+  "id": "f8",
+  "fala": "E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet.",
+  "legenda": "E você, qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet."
+ }
+]

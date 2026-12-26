@@ -1,0 +1,99 @@
+modo: semana
+gancho:
+  tipo: noticia
+  manchete: GOOGLE LIBEROU UM HUMANO DIGITAL
+  destaque: HUMANO
+  objeto: uma cabeça humana dourada feita de malha digital, sem identidade, rachando
+    ao meio, com raios de luz amarela escapando pelas rachaduras e estilhaços voando
+  fontes:
+  - nome: github.com/google/GNM
+    trecho: head and face geometry with controllable skin, eyeballs, teeth, and tongue
+  - nome: github.com/trending?since=weekly
+    trecho: google/GNM · 7,767 stars this week
+abertura:
+  cena: laboratório escuro à noite, telas apagadas em silhueta, só a luz amarela forte
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: O Google colocou uma cabeça humana digital na internet, de graça. Tem pele,
+    olhos, dentes e até língua.
+- etapa: panorama
+  fala: E esse é só um dos cinco projetos que mais cresceram na semana no GitHub.
+    Juntos, eles somaram trinta e sete mil setecentas e vinte e seis estrelas. Vamos
+    do quinto ao primeiro.
+  numero: '37.726'
+- etapa: repo
+  repo: fastrepl/anarlog
+  desc: Bloco de notas com IA que anota suas reuniões e guarda tudo no seu computador.
+  destaque: guarda tudo no seu computador
+  numero: '4.169'
+  fala: Em quinto, Anarlog. Sabe quando a reunião acaba e ninguém lembra o que ficou
+    combinado? Ele ouve o som do computador e anota, sem robô na chamada. Só avise
+    todo mundo antes. Ganhou quatro mil cento e sessenta e nove estrelas.
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Você mostra um site e a IA cria um programa que busca as informações dele.
+  destaque: busca as informações
+  numero: '4.978'
+  fala: 'Número quatro: Reverse API Engineer. Você mostra um site, e a inteligência
+    artificial cria um programa que busca as informações dele. Tipo preços e vagas
+    de emprego. Mas cuidado: respeite as regras de cada site. Mais quatro mil novecentas
+    e setenta e oito estrelas.'
+- etapa: repo
+  repo: google/GNM
+  desc: Modelo digital do Google que recria cabeça e corpo humanos em três dimensões.
+  destaque: cabeça e corpo humanos
+  numero: '7.767'
+  fala: 'E agora o pódio. Em terceiro, a tal cabeça do Google: GNM. É um molde em
+    três dimensões, base para criar personagens digitais. Nesta semana, saiu também
+    a prévia do corpo inteiro. Mais que quadruplicou, com sete mil setecentas e sessenta
+    e sete estrelas.'
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve a ideia e a sua IA monta um vídeo animado, do roteiro ao corte.
+  destaque: vídeo animado
+  numero: '9.306'
+  fala: 'O segundo lugar mexe com quem vive de vídeo: Cinetic. Você descreve a ideia,
+    e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música.
+    Mais que triplicou em uma semana: foram nove mil trezentas e seis estrelas.'
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas grátis que mostra o que está pesando no seu Windows.
+  destaque: o que está pesando
+  numero: '11.506'
+  fala: 'E ninguém derruba o número um: Argus. Seu computador travou ontem e você
+    não sabe por quê? No Windows, ele volta no tempo e mostra qual programa estava
+    pesando. Guarda trinta dias de histórico. Levou onze mil quinhentas e seis estrelas.
+    O culpado não escapa.'
+- etapa: comentario
+  fala: E você, qual desses vai testar primeiro? Tá tudo no inema ponto club, mas
+    lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na
+    internet.
+trocas:
+  trinta e sete mil setecentas e vinte e seis: '37.726'
+  quatro mil cento e sessenta e nove: '4.169'
+  quatro mil novecentas e setenta e oito: '4.978'
+  sete mil setecentas e sessenta e sete: '7.767'
+  nove mil trezentas e seis: '9.306'
+  onze mil quinhentas e seis: '11.506'
+cores:
+  quadruplicou: '#FACC15'
+  triplicou: '#FACC15'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: Google liberou um humano digital, mas o 1º lugar ganhou 11.506 estrelas
+    na semana
+  contexto: O Top 5 do GitHub da semana de 26/12/2026, do quinto ao primeiro, sem
+    jargão. Os destaques são o GNM, modelo digital de cabeça e corpo humanos do Google,
+    e o Argus, gerenciador de tarefas gratuito para Windows que liderou com 11.506
+    estrelas na semana.
+  telegram: 'O Argus, gerenciador de tarefas gratuito para Windows, segue em primeiro
+    no GitHub, com 11.506 estrelas na semana: ele mostra o que pesou no seu computador,
+    até dias atrás. O GNM, do Google, recria cabeça e corpo humanos em três dimensões
+    e mais que quadruplicou de tamanho. E o Cinetic, que cria vídeos animados com
+    a ajuda da IA, mais que triplicou.'

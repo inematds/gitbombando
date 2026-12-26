@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas, posições e pílulas 🔥 iguais ao top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0,05–4,0 s: a legenda passa sobre a cabeça dourada e disputa atenção com a arte; uma faixa escura atrás dela ajudaria a leitura",
+  "18,71–84,93 s: os rótulos e valores das barras do gráfico estão minúsculos para celular; mostrar só o primeiro e o último valor, em letra maior",
+  "26,07–84,93 s: os cartões repetem o mesmo layout e ficam parados por muito tempo; um print ou demo do projeto (Argus, Cinetic, GNM) seguraria melhor quem assiste",
+  "48,14–55,5 s: o GNM é o gancho da capa, mas o cartão só mostra o logo do Google; trazer a cabeça 3D de volta aqui cumpriria a promessa"
+ ]
+}
