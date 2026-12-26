@@ -1,0 +1,12 @@
+Seu celular manda no computador: +2.375 estrelas em 1 dia no Top 10 do GitHub
+
+#1 ccch1mneyyy/dsh-Go — https://github.com/ccch1mneyyy/dsh-Go
+#2 nextlevelbuilder/ui-ux-pro-max-skill — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+#3 kalil0321/reverse-api-engineer — https://github.com/kalil0321/reverse-api-engineer
+#4 pingdotgg/t3code — https://github.com/pingdotgg/t3code
+#5 google-gemini/demolab — https://github.com/google-gemini/demolab
+#6 alibaba/open-code-review — https://github.com/alibaba/open-code-review
+#7 thesysdev/openui — https://github.com/thesysdev/openui
+#8 armanlife/arman-vpn-client — https://github.com/armanlife/arman-vpn-client
+#9 pydantic/monty — https://github.com/pydantic/monty
+#10 Gamer92000/echo-dot-assist — https://github.com/Gamer92000/echo-dot-assist

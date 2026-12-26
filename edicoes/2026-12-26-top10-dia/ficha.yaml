@@ -1,0 +1,148 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: 'SEU CELULAR VIROU CHEFE: +2.375 ESTRELAS'
+  destaque: '+2.375'
+  objeto: um celular gigante com uma coroa dourada pegando fogo, a tela rachando e
+    raios de luz amarela atingindo um notebook caído na frente dele
+  fontes:
+  - nome: github.com/trending
+    trecho: ccch1mneyyy/dsh-Go · 2,375 stars today
+abertura:
+  cena: quarto escuro de madrugada, cabos e telas apagadas no fundo, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Seu celular agora manda no seu computador. E quem faz o trabalho é a inteligência
+    artificial. Mais de duas mil estrelas em um único dia.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram nove mil setecentas e trinta
+    estrelas. Vou do décimo ao primeiro.
+  numero: '9.730'
+- etapa: repo
+  repo: Gamer92000/echo-dot-assist
+  desc: Tira a Alexa de aparelhos Echo antigos e põe no lugar um assistente de voz
+    da sua casa.
+  destaque: Tira a Alexa
+  numero: '281'
+  fala: 'Em décimo, Echo Dot Assist. Ele arranca a Alexa do aparelho antigo e põe
+    um assistente que não fala com a Amazon. Cuidado: a instalação pode inutilizar
+    o aparelho. Duzentas e oitenta e uma estrelas.'
+- etapa: repo
+  repo: pydantic/monty
+  desc: Área isolada onde o código escrito pela IA roda sem mexer nos seus arquivos.
+  destaque: sem mexer nos seus arquivos
+  numero: '294'
+  fala: Número nove, Monty. A IA escreveu um código e você não confia? Ele roda tudo
+    numa área isolada, sem acesso aos seus arquivos nem à internet, a não ser que
+    você libere. Duzentas e noventa e quatro estrelas.
+- etapa: repo
+  repo: armanlife/arman-vpn-client
+  desc: VPN gratuita e não oficial que usa a sua conta do Firefox no celular e no
+    computador.
+  destaque: não oficial
+  numero: '340'
+  fala: 'Oitavo, Arman VPN. Uma conexão protegida e grátis, que usa a sua conta do
+    Firefox. Atenção: não é oficial, a dona do Firefox não assina embaixo. Pense bem
+    antes de entrar com a sua conta. Trezentas e quarenta estrelas.'
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com gráficos, tabelas e formulários, em vez de só texto.
+  destaque: gráficos, tabelas e formulários
+  numero: '354'
+  fala: Em sétimo, de volta ao Top Dez, OpenUI. Cansou de resposta em textão? Com
+    ele, a IA responde com gráfico, tabela e formulário prontos pra usar. Trezentas
+    e cinquenta e quatro estrelas.
+- etapa: repo
+  repo: alibaba/open-code-review
+  desc: Revisor de IA nascido na Alibaba que aponta em que linha do programa está
+    o defeito.
+  destaque: em que linha
+  numero: '469'
+  fala: Sexto lugar, Open Code Review, da chinesa Alibaba. Esse não sai do Top Dez.
+    É um fiscal que lê o programa e mostra em que linha está o defeito. Quatrocentas
+    e sessenta e nove estrelas.
+- etapa: repo
+  repo: google-gemini/demolab
+  desc: Receitas do time do Gemini, do Google, para a IA pesquisar a fundo e criar
+    sites bonitos.
+  destaque: do Google
+  numero: '870'
+  fala: Número cinco, e é do Google. O DemoLab entrega de graça as receitas do time
+    do Gemini pra IA pesquisar a fundo, mostrar as fontes e criar sites bonitos. Oitocentas
+    e setenta estrelas.
+- etapa: repo
+  repo: pingdotgg/t3code
+  desc: Um só lugar para comandar o Claude, o Codex e outras IAs, no computador ou
+    no celular.
+  destaque: Um só lugar
+  numero: '1.281'
+  fala: Em quarto, T três Code, outro que não sai do Top Dez. Ele junta o Claude,
+    o Codex e outros ajudantes num lugar só, com as assinaturas que você já tem. Mil
+    duzentas e oitenta e uma estrelas.
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Navega num site, aprende como ele funciona e cria um programa que busca os
+    dados.
+  destaque: busca os dados
+  numero: '1.504'
+  fala: E agora o pódio. Bronze pro Reverse API Engineer, que subiu do quinto lugar.
+    Ele navega num site, aprende como funciona e cria um programa que busca os dados.
+    Respeite as regras de cada site. Mil quinhentas e quatro estrelas.
+- etapa: repo
+  repo: nextlevelbuilder/ui-ux-pro-max-skill
+  desc: Ensina a IA a escolher estilo, cores e estrutura para um site com cara profissional.
+  destaque: cara profissional
+  numero: '1.962'
+  fala: Prata pro UI UX Pro Max, terceiro dia seguido no pódio. Conte qual é o seu
+    negócio, e a IA aprende a montar um site com cara de profissional. Será que o
+    designer sente o baque? Mil novecentas e sessenta e duas estrelas.
+- etapa: repo
+  repo: ccch1mneyyy/dsh-Go
+  desc: Aplicativo que roda ajudantes de IA no celular e ainda comanda o seu computador
+    de longe.
+  destaque: comanda o seu computador
+  numero: '2.375'
+  fala: E o primeiro lugar é estreante. D S H Go. Ele põe vários ajudantes de IA no
+    seu bolso. Rodam no próprio celular ou comandam o seu computador de longe. Duas
+    mil trezentas e setenta e cinco estrelas. O escritório agora cabe na mão.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  Duas mil trezentas e setenta e cinco: '2.375'
+  Mil novecentas e sessenta e duas: '1.962'
+  Mil quinhentas e quatro: '1.504'
+  Mil duzentas e oitenta e uma: '1.281'
+  nove mil setecentas e trinta: '9.730'
+  Oitocentas e setenta: '870'
+  Quatrocentas e sessenta e nove: '469'
+  Trezentas e cinquenta e quatro: '354'
+  Trezentas e quarenta: '340'
+  Duzentas e noventa e quatro: '294'
+  Duzentas e oitenta e uma: '281'
+  Top Dez: Top 10
+  T três Code: T3 Code
+  D S H Go: dsh-Go
+cores:
+  celular: '#FACC15'
+  pódio: '#FACC15'
+  Cuidado: '#ff2a1f'
+  Atenção: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Seu celular manda no computador: +2.375 estrelas em 1 dia no Top 10 do
+    GitHub'
+  contexto: O Top 10 do GitHub de 26/12/2026, do décimo ao primeiro, explicado sem
+    jargão. O estreante dsh-Go, que roda ajudantes de IA no celular e comanda o computador
+    de longe, liderou com 2.375 estrelas em um dia.
+  telegram: 'O que bombou hoje no GitHub: o estreante dsh-Go, que põe ajudantes de
+    IA no celular e comanda o computador de longe, ganhou 2.375 estrelas em um dia.
+    O UI UX Pro Max ficou em segundo, ensinando a IA a montar sites com cara profissional.
+    E um projeto que tira a Alexa de aparelhos Echo antigos também entrou no Top 10,
+    com alerta: a instalação pode inutilizar o aparelho.'

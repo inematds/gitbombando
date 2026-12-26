@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Seu celular agora manda no seu computador. E quem faz o trabalho é a inteligência artificial. Mais de duas mil estrelas em um único dia.",
+  "legenda": "Seu celular agora manda no seu computador. E quem faz o trabalho é a inteligência artificial. Mais de duas mil estrelas em um único dia."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram nove mil setecentas e trinta estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 9.730 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, Echo Dot Assist. Ele arranca a Alexa do aparelho antigo e põe um assistente que não fala com a Amazon. Cuidado: a instalação pode inutilizar o aparelho. Duzentas e oitenta e uma estrelas.",
+  "legenda": "Em décimo, Echo Dot Assist. Ele arranca a Alexa do aparelho antigo e põe um assistente que não fala com a Amazon. Cuidado: a instalação pode inutilizar o aparelho. 281 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Monty. A IA escreveu um código e você não confia? Ele roda tudo numa área isolada, sem acesso aos seus arquivos nem à internet, a não ser que você libere. Duzentas e noventa e quatro estrelas.",
+  "legenda": "Número nove, Monty. A IA escreveu um código e você não confia? Ele roda tudo numa área isolada, sem acesso aos seus arquivos nem à internet, a não ser que você libere. 294 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo, Arman VPN. Uma conexão protegida e grátis, que usa a sua conta do Firefox. Atenção: não é oficial, a dona do Firefox não assina embaixo. Pense bem antes de entrar com a sua conta. Trezentas e quarenta estrelas.",
+  "legenda": "Oitavo, Arman VPN. Uma conexão protegida e grátis, que usa a sua conta do Firefox. Atenção: não é oficial, a dona do Firefox não assina embaixo. Pense bem antes de entrar com a sua conta. 340 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, de volta ao Top Dez, OpenUI. Cansou de resposta em textão? Com ele, a IA responde com gráfico, tabela e formulário prontos pra usar. Trezentas e cinquenta e quatro estrelas.",
+  "legenda": "Em sétimo, de volta ao Top 10, OpenUI. Cansou de resposta em textão? Com ele, a IA responde com gráfico, tabela e formulário prontos pra usar. 354 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto lugar, Open Code Review, da chinesa Alibaba. Esse não sai do Top Dez. É um fiscal que lê o programa e mostra em que linha está o defeito. Quatrocentas e sessenta e nove estrelas.",
+  "legenda": "Sexto lugar, Open Code Review, da chinesa Alibaba. Esse não sai do Top 10. É um fiscal que lê o programa e mostra em que linha está o defeito. 469 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, e é do Google. O DemoLab entrega de graça as receitas do time do Gemini pra IA pesquisar a fundo, mostrar as fontes e criar sites bonitos. Oitocentas e setenta estrelas.",
+  "legenda": "Número cinco, e é do Google. O DemoLab entrega de graça as receitas do time do Gemini pra IA pesquisar a fundo, mostrar as fontes e criar sites bonitos. 870 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, T três Code, outro que não sai do Top Dez. Ele junta o Claude, o Codex e outros ajudantes num lugar só, com as assinaturas que você já tem. Mil duzentas e oitenta e uma estrelas.",
+  "legenda": "Em quarto, T3 Code, outro que não sai do Top 10. Ele junta o Claude, o Codex e outros ajudantes num lugar só, com as assinaturas que você já tem. 1.281 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pro Reverse API Engineer, que subiu do quinto lugar. Ele navega num site, aprende como funciona e cria um programa que busca os dados. Respeite as regras de cada site. Mil quinhentas e quatro estrelas.",
+  "legenda": "E agora o pódio. Bronze pro Reverse API Engineer, que subiu do quinto lugar. Ele navega num site, aprende como funciona e cria um programa que busca os dados. Respeite as regras de cada site. 1.504 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro UI UX Pro Max, terceiro dia seguido no pódio. Conte qual é o seu negócio, e a IA aprende a montar um site com cara de profissional. Será que o designer sente o baque? Mil novecentas e sessenta e duas estrelas.",
+  "legenda": "Prata pro UI UX Pro Max, terceiro dia seguido no pódio. Conte qual é o seu negócio, e a IA aprende a montar um site com cara de profissional. Será que o designer sente o baque? 1.962 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro lugar é estreante. D S H Go. Ele põe vários ajudantes de IA no seu bolso. Rodam no próprio celular ou comandam o seu computador de longe. Duas mil trezentas e setenta e cinco estrelas. O escritório agora cabe na mão.",
+  "legenda": "E o primeiro lugar é estreante. dsh-Go. Ele põe vários ajudantes de IA no seu bolso. Rodam no próprio celular ou comandam o seu computador de longe. 2.375 estrelas. O escritório agora cabe na mão."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
