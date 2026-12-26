@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "No slide 7 (open-code-review), trocar a tabela escura e ilegível por um print do terminal com o comentário na linha do código; e tirar o selo de estrelas de cima do logo nos cartões do GitHub (slides 5 e 8).",
+ "prints_ruins": []
+}

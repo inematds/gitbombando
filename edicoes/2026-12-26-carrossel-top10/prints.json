@@ -1,0 +1,91 @@
+{
+ "ccch1mneyyy/dsh-Go": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-dark.webp",
+  "tam": [
+   1400,
+   700
+  ],
+  "existente": true
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "kalil0321/reverse-api-engineer": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+  "tam": [
+   1400,
+   704
+  ],
+  "existente": true
+ },
+ "pingdotgg/t3code": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pingdotgg/t3code",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "google-gemini/demolab": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "alibaba/open-code-review": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/imgs/benchmark-en.png",
+  "tam": [
+   1400,
+   825
+  ],
+  "existente": true
+ },
+ "thesysdev/openui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/thesysdev/openui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "armanlife/arman-vpn-client": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/docs/screenshots/main.webp",
+  "tam": [
+   1400,
+   875
+  ],
+  "existente": true
+ },
+ "pydantic/monty": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pydantic/monty",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "Gamer92000/echo-dot-assist": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Gamer92000/echo-dot-assist",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ }
+}

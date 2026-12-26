@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "SEUS AGENTES DE IA NO BOLSO",
+  "destaque": "BOLSO"
+ },
+ "repos": {
+  "ccch1mneyyy/dsh-Go": {
+   "gancho": [
+    "AGENTES DE IA",
+    "DENTRO DO CELULAR"
+   ],
+   "o_que_e": "Um aplicativo que reúne vários agentes de IA, como DeepSeek Harness, Claude Code e Codex, para você conversar com eles no celular ou no computador.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Vários agentes juntos",
+     "texto": "Você troca entre Claude Code, Codex e Gemini CLI na mesma tela."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Trabalho em equipe",
+     "texto": "Agentes de máquinas diferentes dividem tarefas em um quadro comum."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "LIGA O AGENTE",
+    "PEDE A TAREFA"
+   ]
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "gancho": [
+    "SITE FEITO COM IA",
+    "E COM BOM DESIGN"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina design ao seu assistente de IA, para ele criar telas de sites e aplicativos com aparência profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Design sob medida",
+     "texto": "Analisa o seu projeto e gera um guia visual completo em segundos."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Várias plataformas",
+     "texto": "Ajuda a criar telas para plataformas diferentes, como web e celular."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "RECEBE O VISUAL"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "DADOS DE UM SITE",
+    "SEM COPIAR À MÃO"
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site busca os dados dele e escreve um programa pronto para você buscar as mesmas informações.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Você ou a IA navega",
+     "texto": "Você abre o site ou deixa um agente de IA navegar no seu lugar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código pronto",
+     "texto": "Entrega o programa em Python, JavaScript, Go, Java e outras linguagens."
+    }
+   ],
+   "fluxo": [
+    "INDICA O SITE",
+    "A IA OBSERVA",
+    "CÓDIGO PRONTO"
+   ]
+  },
+  "pingdotgg/t3code": {
+   "gancho": [
+    "COMEÇA NO PC,",
+    "APROVA NO CELULAR"
+   ],
+   "o_que_e": "Um painel de código aberto para comandar, do computador ou do celular, os agentes de IA que programam na sua máquina.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Usa sua assinatura",
+     "texto": "Funciona com os agentes em que você já entrou, sem revender uso de IA."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Agentes que cooperam",
+     "texto": "Você troca de modelo no meio da conversa e o Claude passa tarefa ao Codex."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ABRE A CONVERSA",
+    "APROVA DE LONGE"
+   ]
+  },
+  "google-gemini/demolab": {
+   "gancho": [
+    "AS RECEITAS DE IA",
+    "DO TIME DO GEMINI"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas, feita pela equipe do Gemini, que ensina seu agente de IA a criar sites, demonstrações e pesquisas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Pesquisa com fontes",
+     "texto": "Vários agentes pesquisam em paralelo e montam um relatório com citações."
+    },
+    {
+     "icone": "image",
+     "titulo": "Sites com profundidade",
+     "texto": "Uma das receitas cria páginas em camadas que se movem com a rolagem."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A SKILL",
+    "PASSA AO AGENTE",
+    "VÊ O RESULTADO"
+   ]
+  },
+  "alibaba/open-code-review": {
+   "gancho": [
+    "ERRO NO CÓDIGO?",
+    "A IA MOSTRA A LINHA"
+   ],
+   "o_que_e": "Um programa de terminal que usa IA para revisar código e comentar os problemas na linha exata. Ele nasceu como ferramenta interna do Alibaba.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Olha o projeto todo",
+     "texto": "Lê arquivos completos e busca contexto, não só o trecho alterado."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Regras de segurança",
+     "texto": "Já vem com regras para achar falhas conhecidas, como SQL injection."
+    }
+   ],
+   "fluxo": [
+    "LIGA O MODELO",
+    "RODA A REVISÃO",
+    "LÊ OS AVISOS"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELAS PRONTAS"
+   ],
+   "o_que_e": "Um padrão aberto para a IA responder com gráficos, formulários e tabelas na tela, em vez de devolver só texto.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Peças prontas",
+     "texto": "Traz gráficos, formulários e tabelas que você pode usar ou adaptar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Vai para o chat",
+     "texto": "Mostra mensagens interativas no Slack, Discord, Telegram e WhatsApp."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA RESPONDE",
+    "A TELA APARECE"
+   ]
+  },
+  "armanlife/arman-vpn-client": {
+   "gancho": [
+    "VPN GRÁTIS",
+    "COM CONTA FIREFOX"
+   ],
+   "o_que_e": "Um aplicativo de VPN gratuito e não oficial que usa sua conta Firefox para levar sua conexão pelos servidores da Mozilla.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "50 GB por mês",
+     "texto": "É a cota gratuita de cada conta Firefox, e o aplicativo não tem anúncios."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Você escolhe o país",
+     "texto": "Teste a velocidade dos servidores ou deixe o app escolher o melhor."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "ENTRA NA CONTA",
+    "LIGA A VPN"
+   ]
+  },
+  "pydantic/monty": {
+   "gancho": [
+    "A IA FEZ O CÓDIGO?",
+    "RODE ISOLADO"
+   ],
+   "o_que_e": "Um ambiente isolado e de código aberto para rodar programas em Python escritos por IA sem dar a eles acesso livre ao seu computador.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Acesso só ao permitido",
+     "texto": "O código não vê seus arquivos nem a rede, só o que você liberar."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Abre num instante",
+     "texto": "Com o sistema já ativo, um novo ambiente abre em menos de 1 milissegundo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PASSA O CÓDIGO",
+    "RODA ISOLADO"
+   ]
+  },
+  "Gamer92000/echo-dot-assist": {
+   "gancho": [
+    "SEU ECHO ANTIGO",
+    "SEM A ALEXA"
+   ],
+   "o_que_e": "Um projeto que troca a Alexa de alguns Echo antigos pelo Home Assistant, sistema de casa inteligente. A instalação é arriscada e pode inutilizar o aparelho.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Ainda ouve de longe",
+     "texto": "Mantém o tratamento de microfone da Amazon e escuta você pela sala."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem nuvem da Amazon",
+     "texto": "O aparelho conversa com o Home Assistant dentro da sua casa."
+    }
+   ],
+   "fluxo": [
+    "CONFERE O MODELO",
+    "TROCA O SISTEMA",
+    "FALA COM A CASA"
+   ]
+  }
+ },
+ "legenda_abertura": "Você já pensou em comandar seus agentes de IA pelo celular? Passe o carrossel e veja os 10 projetos que mais ganharam estrelas hoje no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os 10 projetos que mais ganharam estrelas hoje no GitHub, de agentes de IA no celular a um Echo antigo sem Alexa. Veja qual deles resolve um problema seu. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
