@@ -1,0 +1,42 @@
+{
+ "nitheeshdr/getfoss": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/nitheeshdr/getfoss",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "wzc520pyfm/open-intelligent-ui": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/wzc520pyfm/open-intelligent-ui/main/docs/images/dashboard.png",
+  "tam": [
+   1400,
+   1904
+  ]
+ },
+ "flohoeller/affectui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/flohoeller/affectui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "OpenTodoApp/OpenTodo": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/mobile-today-dark.webp",
+  "tam": [
+   585,
+   1170
+  ]
+ },
+ "ovis-sh/ovis": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ovis-sh/ovis/main/docs/media/readme/desktop-and-phone.webp",
+  "tam": [
+   1400,
+   486
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEUS AGENTES DE IA NO CELULAR",
+  "destaque": "CELULAR"
+ },
+ "repos": {
+  "nitheeshdr/getfoss": {
+   "gancho": [
+    "APPS GRÁTIS",
+    "NUM LUGAR SÓ"
+   ],
+   "o_que_e": "Uma loja de aplicativos gratuitos e de código aberto, no estilo da Play Store, para celular, computador e navegador.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Direto do autor",
+     "texto": "O download vem da página oficial do desenvolvedor no GitHub."
+    },
+    {
+     "icone": "search",
+     "titulo": "Busca por aparelho",
+     "texto": "Você navega por sistema e vê ícones e telas antes de baixar, sem criar conta."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SITE",
+    "ESCOLHE O APP",
+    "BAIXA GRÁTIS"
+   ]
+  },
+  "wzc520pyfm/open-intelligent-ui": {
+   "gancho": [
+    "A IA MONTA A TELA",
+    "ENQUANTO RESPONDE"
+   ],
+   "o_que_e": "Uma ferramenta de código aberto para criar aplicativos em que a própria IA desenha a tela na hora, sem depender de peças prontas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Visual sob medida",
+     "texto": "A IA decide o formato da tela em vez de escolher num catálogo fixo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Troca de tema fácil",
+     "texto": "As regras de design ficam num arquivo: trocou o arquivo, mudou o visual."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O VISUAL",
+    "A IA ESCREVE",
+    "TELA AO VIVO"
+   ]
+  },
+  "flohoeller/affectui": {
+   "gancho": [
+    "MOSTRE NA TELA",
+    "O QUE A IA FAZ"
+   ],
+   "o_que_e": "Uma coleção de peças visuais prontas para montar aplicativos com agentes de IA, os assistentes que executam tarefas por você.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Feita para agentes",
+     "texto": "Tem peças para mostrar as ações da IA e as decisões que esperam por você."
+    },
+    {
+     "icone": "code",
+     "titulo": "O código fica com você",
+     "texto": "Cada peça é um arquivo só. Há muitas grátis e algumas na versão paga."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "INSTALA NO APP",
+    "ADAPTA E USA"
+   ]
+  },
+  "OpenTodoApp/OpenTodo": {
+   "gancho": [
+    "SUAS TAREFAS",
+    "SEM MENSALIDADE"
+   ],
+   "o_que_e": "Um aplicativo de tarefas gratuito e de código aberto que você instala no seu próprio servidor e usa no celular e no computador.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Funciona sem internet",
+     "texto": "Cada aparelho guarda uma cópia das tarefas e sincroniza quando a rede volta."
+    },
+    {
+     "icone": "link",
+     "titulo": "Listas em conjunto",
+     "texto": "Você divide listas com a família ou a equipe, e os dados ficam com você."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ANOTA A TAREFA",
+    "SINCRONIZA"
+   ]
+  },
+  "ovis-sh/ovis": {
+   "gancho": [
+    "SEU AGENTE DE IA",
+    "NA PALMA DA MÃO"
+   ],
+   "o_que_e": "Um aplicativo para conversar, pelo celular ou navegador, com os agentes de IA que programam no seu computador.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Resposta com um toque",
+     "texto": "O agente fez uma pergunta? Você responde pelo celular, com um toque."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Liga com os principais",
+     "texto": "Conversa com Claude Code, Codex e outros agentes que rodam no seu computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "ABRE NO CELULAR",
+    "RESPONDE"
+   ]
+  }
+ },
+ "legenda_abertura": "Já pensou em responder pelo celular ao agente de IA que está programando no seu computador? Passe para o lado e conheça os projetos de desenvolvimento web e apps que mais crescem no GitHub. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os projetos de desenvolvimento web e apps que mais crescem no GitHub: tem loja de apps gratuitos, lista de tarefas sem mensalidade e agentes de IA no celular. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
