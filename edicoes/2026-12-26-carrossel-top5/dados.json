@@ -1,0 +1,117 @@
+{
+ "tipo": "top5",
+ "dia": "2026-12-26",
+ "itens": [
+  {
+   "pos": 1,
+   "nome": "Ray-lea/Argus",
+   "dono": "Ray-lea",
+   "repo": "Argus",
+   "descricao_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "linguagem": "Rust",
+   "estrelas_periodo": 11506,
+   "estrelas_total": 37985,
+   "criado_em": "2026-10-12T12:11:07Z",
+   "url": "https://github.com/Ray-lea/Argus",
+   "topicos": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows",
+    "windows-11"
+   ],
+   "readme": "# Argus\n**快速、现代、信息丰富的 Windows 任务管理器**\n[ ](https://github.com/Ray-lea/Argus/releases)\n[ ](https://github.com/Ray-lea/Argus/releases)\n[ -0078D4)](#-系统要求)\n[ ](LICENSE)\n   赞助商  ·  成为赞助商 \n[特性](#-特性) · [对比](#-与系统任务管理器对比) · [下载](#-下载) · [文档](#-文档) · [交流与反馈](#-交流与反馈)\nArgus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。\n## ⚡ 与系统任务管理器对比\n| | Argus | 系统任务管理器 |\n| --- | --- | --- |\n| 页面切换与排序 | 28–52 ms | 127–871 ms |\n| 冷启动 | 739 ms | 2970 ms |\n| 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 |\n| 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 |\n| 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 |\n表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见[与系统任务管理器对比](docs/start/comparison.md)。\n## ✨ 特性\n       进程 ：按应用、进程树、列表或分布查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 \n       性能 ：CPU 每核心、频率、温度与功耗，网络速率，以及内存、磁盘（SMART）与显卡详情 \n       历史回溯 ：选择时间范围后单击曲线上的任意时刻，查看当时最忙的进程 \n       文件占用 ：将文件或文件夹拖入窗口，列出占用它的进程 \n       右键调整 ：设置优先级、开启效率模式，或添加规则在每次启动时应用 \n       连接与端口 ：按端口查找连接及所属进程，可直接断开 \n       AI 访问 ：本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项，默认关闭（ 使用说明 ） \n  服务与启动项  启停、删除服务，修改启动类型；启用、禁用或删除启动项。启动页包含非系统计划任务，可按位置筛选。 \n  托盘与监控  托盘图标实时显示 CPU 占用，桌面监控与任务栏监控常驻显示读数； Ctrl + Alt + Esc  随时显示或隐藏窗口 \n  替换任务管理器  可 替换系统任务管理器 并响应  Ctrl + Shift + Esc ；可运行新任务、重新启动资源管理器。运行新任务时可选择五种运行身份。 \n  外观与语言  Mica 材质，跟随系统强调色与深浅主题；支持 15 种界面语言 \n  应用内更新  稳定版与测试版通道，后台下载，可查看更新说明 \n  权限与隐私  标准权限即可查看全部进程；特权服务与",
+   "desc_pt": ""
+  },
+  {
+   "pos": 2,
+   "nome": "Leonxlnx/cinetic",
+   "dono": "Leonxlnx",
+   "repo": "cinetic",
+   "descricao_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "linguagem": "TypeScript",
+   "estrelas_periodo": 9306,
+   "estrelas_total": 13310,
+   "criado_em": "2026-09-28T22:57:22Z",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "topicos": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "readme": "Watch with sound   · 60 seconds · 1080p60 ·\n   Captions  ·\n   Credits \n**Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n   Install Studio  ·\n   Try the edit  ·\n   Study the cut  ·\n   Field guide \n## Install Studio\nChoose one installation method. For the standalone skill, run this in your terminal.\n```sh\nnpx skills add Leonxlnx/cinetic --skill cinetic-studio\n```\nOr copy [`skills/cinetic-studio`](skills/cinetic-studio) into your agent’s skills directory. The [v3 download](https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0) contains the same folder as a ZIP and a `.skill` file. Pick one. Keep the folder name and contents intact.\n### Codex and Claude Code plugins\nBoth plugins include Studio and the [Cinetic 2 Remotion kit](docs/setup.md). For new films, ask your agent to use Cinetic Studio. Existing projects can continue using `cinetic`.\n**Codex CLI** · Run these commands in your terminal.\n```sh\ncodex plugin marketplace add Leonxlnx/cinetic\ncodex plugin add cinetic@cinetic\n```\n**Claude Code** · Run these commands one at a time inside Claude Code.\n```text\n/plugin marketplace add Leonxlnx/cinetic\n/plugin install cinetic@cinetic\n```\n### Rendering ",
+   "desc_pt": ""
+  },
+  {
+   "pos": 3,
+   "nome": "google/GNM",
+   "dono": "google",
+   "repo": "GNM",
+   "descricao_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "linguagem": "Python",
+   "estrelas_periodo": 7767,
+   "estrelas_total": 9987,
+   "criado_em": "2026-03-23T14:54:38Z",
+   "url": "https://github.com/google/GNM",
+   "topicos": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "readme": "GNM: Generative aNthropometric Model and Ecosystem \n  [  🌐 Project Webpage  ]\nWelcome to the **GNM Ecosystem** repository. GNM - pronounced as genome\n(/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most\naccurate and complete 3D parametric human model.\n3D Morphable Models (3DMMs) are widely used across computer vision, computer\ngraphics, and generative AI for representing human geometry and appearance. GNM\nintroduces a state-of-the-art family of parametric statistical human models and\nits associated perception stack.\nOur roadmap includes releasing a comprehensive suite of statistical models\ncomplemented by perception and analysis technology. Our open-source release\ncurrently includes **GNM Shape** (**GNM Head**, our high-fidelity statistical 3D\nmodel of the human head, and a preview of **GNM Body**, our unified 3D model of\nthe full human body, head, and hands) and **GNM Head Prediction**, our monocular\ninference and fitting suite.\nThe ecosystem is released under the Apache 2.0 permissive license suitable for\nboth non-commercial and commercial applications.\n## News\n  - [2026-12-21]: 🧍🏃🧘 We are proud to release a preview of the human body model! Check it out on our [webpage](https://google.github.io/GNM/body/index.html) and start building now with the [GNM Body guide](gnm/shape/README_BODY.md)!\n  - [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to [GNM Prediction](gnm/prediction/README.md), the very first release in",
+   "desc_pt": ""
+  },
+  {
+   "pos": 4,
+   "nome": "kalil0321/reverse-api-engineer",
+   "dono": "kalil0321",
+   "repo": "reverse-api-engineer",
+   "descricao_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "linguagem": "Python",
+   "estrelas_periodo": 4978,
+   "estrelas_total": 12091,
+   "criado_em": "2025-12-23T14:04:45Z",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "topicos": [],
+   "readme": "[ ](https://www.greptile.com/?utm_source=oss_badge&utm_medium=readme&utm_campaign=greptile_for_open_source)\n# Reverse API Engineer\n> **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.\n   Agent mode \n---\n## How it works\n1. You give it a website and a goal (\"fetch all Apple jobs\").\n2. A browser visits the site, either driven by you or by an AI agent.\n3. Network traffic is captured to a HAR file.\n4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.\n## RAE Desktop preview\nWatch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.\n[ ](https://reverseapi.dev/demo/desktop-dark.mp4)\n[Watch the full-resolution demo (46 seconds, 4.8 MB)](https://reverseapi.dev/demo/desktop-dark.mp4)\n## Install\n```bash\nuv tool install reverse-api-engineer   # or: pip install reverse-api-engineer\n```\nThe secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels",
+   "desc_pt": ""
+  },
+  {
+   "pos": 5,
+   "nome": "fastrepl/anarlog",
+   "dono": "fastrepl",
+   "repo": "anarlog",
+   "descricao_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "linguagem": "Rust",
+   "estrelas_periodo": 4169,
+   "estrelas_total": 14571,
+   "criado_em": "2024-12-09T02:51:21Z",
+   "url": "https://github.com/fastrepl/anarlog",
+   "topicos": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+   ],
+   "readme": "anarlog \n  The local-first, open-source AI notepad for meetings.  \n     Website \n    &nbsp;•&nbsp;\n     Download \n    &nbsp;•&nbsp;\n     Docs \n    &nbsp;•&nbsp;\n     EU &amp; GDPR \n    &nbsp;•&nbsp;\n     Security \n    &nbsp;•&nbsp;\n     Discord \n    &nbsp;•&nbsp;\n     r/anarlog \n    &nbsp;•&nbsp;\n     @anarlogapp \nOn macOS 15 or later:\n```bash\nbrew install --cask anarlog\n```\nOn Windows 10 or 11, x64 (beta), in PowerShell:\n```powershell\nwinget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget\nwinget install --id XPDLN196NKSW10 --source msstore\n```\nThe first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.\nOn Linux (beta), copy the commands for [Debian and Ubuntu](#apt-repository-debian-and-ubuntu), [Arch Linux](#arch-linux), or [another distribution](#other-linux-distributions).\nWindows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is under [Install](#install).\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\nIf anarlog fits how you work, [star the repository](https://github.com/fastrepl/anarlog). It helps other people find it.\n## Install\n| Platform                                            | How to install                                      ",
+   "desc_pt": ""
+  }
+ ],
+ "soma": 37726,
+ "fonte": "github.com/trending"
+}

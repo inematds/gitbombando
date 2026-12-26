@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SUA REUNIÃO ANOTADA SEM ROBÔ NENHUM",
+  "destaque": "REUNIÃO"
+ },
+ "repos": {
+  "Ray-lea/Argus": {
+   "gancho": [
+    "SEU PC TRAVOU?",
+    "VEJA O CULPADO."
+   ],
+   "o_que_e": "Um gerenciador de tarefas para Windows, rápido e moderno, que mostra o que está pesando no computador agora e também nos últimos dias.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Guarda 30 dias de histórico e mostra o programa que mais pesou na hora."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Arquivo preso?",
+     "texto": "Arraste o arquivo para a janela e veja qual programa está usando ele."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E ABRE",
+    "ACHA O CULPADO",
+    "ENCERRA"
+   ]
+  },
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA?"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu assistente de código, como o Claude Code, a criar vídeos animados de lançamento e de produto.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "Ajuda a IA a escrever o roteiro, animar a arte e cortar no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o filme pronto e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE O FILME",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "google/GNM": {
+   "gancho": [
+    "CRIE CABEÇAS EM 3D",
+    "COM BASE DO GOOGLE"
+   ],
+   "o_que_e": "Um conjunto de modelos 3D do corpo humano, aberto pelo Google, que começa pela cabeça e já traz uma prévia do corpo inteiro com as mãos.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Cabeça e corpo",
+     "texto": "Traz a cabeça em alta fidelidade e uma prévia do corpo inteiro com mãos."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Uso comercial liberado",
+     "texto": "A licença Apache 2.0 serve para estudo e também para projeto comercial."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "SEGUE O GUIA",
+    "USA NO PROJETO"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "PEGUE DADOS DO SITE",
+    "SEM COPIAR À MÃO"
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site busca os próprios dados e escreve um programa pronto para você buscar esses dados de novo.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "A IA navega por você",
+     "texto": "Você diz o objetivo e navega no site, ou deixa um agente de IA navegar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Em várias linguagens",
+     "texto": "Escreve o programa em Python, JavaScript, Go, Java, PHP e outras."
+    }
+   ],
+   "fluxo": [
+    "INDICA O SITE",
+    "A IA NAVEGA",
+    "CÓDIGO PRONTO"
+   ]
+  },
+  "fastrepl/anarlog": {
+   "gancho": [
+    "REUNIÃO ANOTADA",
+    "SEM ROBÔ NA SALA"
+   ],
+   "o_que_e": "Um bloco de notas com IA, de código aberto, que anota suas reuniões ouvindo o áudio do computador, sem colocar um robô na chamada.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Notas no seu PC",
+     "texto": "Pode transcrever na sua máquina e guarda as notas num banco de dados local."
+    },
+    {
+     "icone": "download",
+     "titulo": "Mac, Windows e Linux",
+     "texto": "Roda no macOS 15 ou mais novo; Windows e Linux estão em versão beta."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "FAZ A REUNIÃO",
+    "LÊ AS NOTAS"
+   ]
+  }
+ },
+ "legenda_abertura": "Sua reunião anotada sem robô na chamada, o programa que trava seu PC descoberto e um vídeo de lançamento feito com IA: veja no carrossel os 5 projetos que mais ganharam estrelas na semana no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: tem bloco de notas com IA para reuniões, gerenciador de tarefas para Windows e modelos 3D do corpo humano abertos pelo Google. Passe pelo carrossel e escolha qual testar primeiro. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
