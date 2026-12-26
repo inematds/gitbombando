@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas e legíveis, posições e números dos cartões batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "0,05–4,0 s: a legenda cai sobre a etiqueta clara e as palavras ainda não faladas ('DE PAGAR', 'UMA LOJA') quase somem; pôr uma faixa escura atrás da legenda",
+  "0,05 s: a etiqueta aparece quase inteira e pouco se lê como preço rasgado; um 'R$' cortado ao meio deixaria a ideia da loja sem preço imediata",
+  "11,7–19,4 s: o ranking fica parado por cerca de 8 s e já mostra o getfoss em primeiro, o que tira o suspense da contagem; esconder o nome do #1 ou revelar as barras aos poucos",
+  "11,7–19,4 s: sobra um vazio grande entre as barras e a legenda; barras e nomes maiores ocupariam melhor a tela",
+  "27–89 s: os cartões têm só texto e foto do dono; um print ou demonstração de cada projeto (a loja do GetFoss, a tela desenhada pela IA) seguraria mais quem não é técnico",
+  "96–104 s: o banner do inema.club tem texto miúdo demais para ler no celular; usar uma versão mais simples"
+ ]
+}

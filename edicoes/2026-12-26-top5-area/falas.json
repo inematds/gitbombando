@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Cansou de pagar por aplicativo? Abriram uma loja onde todos são gratuitos. Ela tem só dezenove dias de vida e já juntou mil e duzentas estrelas no GitHub.",
+  "legenda": "Cansou de pagar por aplicativo? Abriram uma loja onde todos são gratuitos. Ela tem só 19 dias de vida e já juntou 1.200 estrelas no GitHub."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco de desenvolvimento web e apps. Juntos, os cinco ganham em média cento e oitenta e nove estrelas por dia desde que nasceram. Vou do quinto ao primeiro, e o primeiro é a tal loja.",
+  "legenda": "Esse é o Top 5 de desenvolvimento web e apps. Juntos, os cinco ganham em média 189 estrelas por dia desde que nasceram. Vou do quinto ao primeiro, e o primeiro é a tal loja."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Ovis. Você deixa a IA programando no computador e sai de casa. Se ela tiver uma dúvida, você responde pelo celular, com um toque. Funciona com Claude Code e Codex. São vinte e cinco estrelas por dia.",
+  "legenda": "Em quinto, Ovis. Você deixa a IA programando no computador e sai de casa. Se ela tiver uma dúvida, você responde pelo celular, com um toque. Funciona com Claude Code e Codex. São 25 estrelas por dia."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, OpenTodo. Uma lista de tarefas gratuita, que funciona até sem internet e dá pra dividir com a família. Você instala no seu próprio servidor, e os dados ficam com você. Ganha vinte e seis estrelas por dia.",
+  "legenda": "Número quatro, OpenTodo. Uma lista de tarefas gratuita, que funciona até sem internet e dá pra dividir com a família. Você instala no seu próprio servidor, e os dados ficam com você. Ganha 26 estrelas por dia."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. O bronze é do Affect UI. São peças prontas pra montar telas que mostram o que a IA está fazendo e quando ela precisa do seu sim. Tem muita coisa grátis, mas uma parte é paga. Média de trinta estrelas por dia.",
+  "legenda": "E agora o pódio. O bronze é do Affect UI. São peças prontas pra montar telas que mostram o que a IA está fazendo e quando ela precisa do seu sim. Tem muita coisa grátis, mas uma parte é paga. Média de 30 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "A prata vai pro Open Intelligent UI. Aqui a IA não escolhe uma tela pronta: ela desenha tudo na hora, com botões, gráficos e movimento. Imagine um aplicativo que se monta conforme o seu pedido. Quarenta e seis estrelas por dia.",
+  "legenda": "A prata vai pro Open Intelligent UI. Aqui a IA não escolhe uma tela pronta: ela desenha tudo na hora, com botões, gráficos e movimento. Imagine um aplicativo que se monta conforme o seu pedido. 46 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar é a loja sem preço. GetFoss. Tem aplicativo pra Android, iPhone, Windows e Mac, e você baixa sem criar conta. O arquivo vem direto de quem fez, então confira o autor antes de instalar. Sessenta e duas estrelas por dia.",
+  "legenda": "E o primeiro lugar é a loja sem preço. GetFoss. Tem aplicativo pra Android, iPhone, Windows e Mac, e você baixa sem criar conta. O arquivo vem direto de quem fez, então confira o autor antes de instalar. 62 estrelas por dia."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual aplicativo pago você trocaria por um gratuito? E qual desses vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual aplicativo pago você trocaria por um gratuito? E qual desses vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

@@ -1,0 +1,101 @@
+modo: area
+gancho:
+  tipo: estatistica
+  manchete: 1.200 ESTRELAS PELA LOJA SEM PREÇO
+  destaque: '1.200'
+  objeto: uma etiqueta de preço gigante rasgando ao meio e explodindo em raios de
+    luz amarela, com pedaços de papel e faíscas douradas voando
+  fontes:
+  - nome: github.com/nitheeshdr/getfoss
+    trecho: 1200 estrelas no total, projeto criado em 07/12/2026
+abertura:
+  cena: corredor de loja abandonada à noite, prateleiras vazias no escuro, só a luz
+    amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Cansou de pagar por aplicativo? Abriram uma loja onde todos são gratuitos.
+    Ela tem só dezenove dias de vida e já juntou mil e duzentas estrelas no GitHub.
+- etapa: panorama
+  fala: Esse é o Top cinco de desenvolvimento web e apps. Juntos, os cinco ganham
+    em média cento e oitenta e nove estrelas por dia desde que nasceram. Vou do quinto
+    ao primeiro, e o primeiro é a tal loja.
+  numero: '189'
+- etapa: repo
+  repo: ovis-sh/ovis
+  desc: Converse pelo celular com os robôs de IA que estão trabalhando no seu computador.
+  destaque: pelo celular
+  numero: '25'
+  fala: Em quinto, Ovis. Você deixa a IA programando no computador e sai de casa.
+    Se ela tiver uma dúvida, você responde pelo celular, com um toque. Funciona com
+    Claude Code e Codex. São vinte e cinco estrelas por dia.
+- etapa: repo
+  repo: OpenTodoApp/OpenTodo
+  desc: Lista de tarefas gratuita que funciona sem internet e guarda os dados com
+    você.
+  destaque: funciona sem internet
+  numero: '26'
+  fala: Número quatro, OpenTodo. Uma lista de tarefas gratuita, que funciona até sem
+    internet e dá pra dividir com a família. Você instala no seu próprio servidor,
+    e os dados ficam com você. Ganha vinte e seis estrelas por dia.
+- etapa: repo
+  repo: flohoeller/affectui
+  desc: Peças de tela prontas para mostrar o que a IA está fazendo e pedir a sua aprovação.
+  destaque: o que a IA está fazendo
+  numero: '30'
+  fala: E agora o pódio. O bronze é do Affect UI. São peças prontas pra montar telas
+    que mostram o que a IA está fazendo e quando ela precisa do seu sim. Tem muita
+    coisa grátis, mas uma parte é paga. Média de trinta estrelas por dia.
+- etapa: repo
+  repo: wzc520pyfm/open-intelligent-ui
+  desc: A IA desenha a tela inteira na hora, sem depender de um catálogo de peças
+    prontas.
+  destaque: desenha a tela inteira
+  numero: '46'
+  fala: 'A prata vai pro Open Intelligent UI. Aqui a IA não escolhe uma tela pronta:
+    ela desenha tudo na hora, com botões, gráficos e movimento. Imagine um aplicativo
+    que se monta conforme o seu pedido. Quarenta e seis estrelas por dia.'
+- etapa: repo
+  repo: nitheeshdr/getfoss
+  desc: Loja de aplicativos gratuitos e abertos para celular, computador e internet.
+  destaque: aplicativos gratuitos
+  numero: '62'
+  fala: E o primeiro lugar é a loja sem preço. GetFoss. Tem aplicativo pra Android,
+    iPhone, Windows e Mac, e você baixa sem criar conta. O arquivo vem direto de quem
+    fez, então confira o autor antes de instalar. Sessenta e duas estrelas por dia.
+- etapa: comentario
+  fala: Qual aplicativo pago você trocaria por um gratuito? E qual desses vai testar
+    primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos
+    em vez de só copiar, e direto na internet.
+trocas:
+  Top cinco: Top 5
+  dezenove dias: 19 dias
+  mil e duzentas: '1.200'
+  cento e oitenta e nove: '189'
+  vinte e cinco: '25'
+  vinte e seis: '26'
+  trinta: '30'
+  Quarenta e seis: '46'
+  Sessenta e duas: '62'
+cores:
+  gratuitos: '#FACC15'
+  gratuita: '#FACC15'
+  loja: '#FACC15'
+  paga: '#ff2a1f'
+  confira: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 📲'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: A loja de apps onde tudo é grátis ganha 62 estrelas por dia no GitHub
+  contexto: O Top 5 do GitHub em desenvolvimento web e apps de 26/12/2026, do quinto
+    ao primeiro, explicado sem jargão. O destaque é o GetFoss, uma loja de aplicativos
+    gratuitos e de código aberto para celular e computador, que ganha em média 62
+    estrelas por dia desde a criação.
+  telegram: 'O que mais cresce no GitHub em desenvolvimento web e apps: o GetFoss,
+    uma loja só de aplicativos gratuitos e abertos, com média de 62 estrelas por dia
+    desde a criação. Na lista também tem uma IA que desenha a tela inteira na hora
+    e uma lista de tarefas gratuita que funciona sem internet. Um cuidado: na loja,
+    o arquivo vem direto de quem criou o aplicativo, então confira o autor antes de
+    instalar.'
