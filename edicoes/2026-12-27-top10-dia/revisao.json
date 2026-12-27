@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete corretas, os dez cartões com posição e estrelas iguais ao top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0,05–4,0 s: a legenda cai sobre a arte dourada da capa, logo abaixo da manchete, e a parte cinza quase some; pôr uma faixa escura atrás ou descer a legenda.",
+  "2,2–4,0 s: o zoom da capa leva TOP 10 e a manchete até a borda da tela; reduzir o zoom final para manter margem.",
+  "14,56–130,71 s: os rótulos de hora e os valores das barras ficam minúsculos no celular; mostrar só o pico e aumentar a fonte.",
+  "14,56–130,71 s: sobra um vão preto entre as pílulas e a legenda em todos os cartões; usar o espaço para um print do projeto ou um gráfico maior.",
+  "120,15 s: o #1 tem o mesmo visual dos outros cartões; dar um destaque próprio de ouro ao primeiro lugar.",
+  "IMPACTO: a manchete prende, mas os dez cartões repetem o mesmo layout por quase dois minutos; variar o visual no meio ajudaria a segurar até o fim."
+ ]
+}

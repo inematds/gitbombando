@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "A inteligência artificial agora entra num site, descobre como ele funciona e sai de lá com os dados. Mais de mil e trezentas estrelas em um único dia.",
+  "legenda": "A inteligência artificial agora entra num site, descobre como ele funciona e sai de lá com os dados. Mais de mil e trezentas estrelas em um único dia."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram oito mil seiscentas e sessenta e sete estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 8.667 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, Claude Code Action, da Anthropic. Você chama o Claude na conversa do projeto, e ele tira dúvidas, revisa e até conserta o programa. Duzentas e cinquenta e três estrelas.",
+  "legenda": "Em décimo, Claude Code Action, da Anthropic. Você chama o Claude na conversa do projeto, e ele tira dúvidas, revisa e até conserta o programa. 253 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Open Code Review, da chinesa Alibaba. Esse não sai do Top Dez. É um fiscal que lê o programa e aponta a linha do erro. Quatrocentas e trinta e três estrelas.",
+  "legenda": "Número nove, Open Code Review, da chinesa Alibaba. Esse não sai do Top 10. É um fiscal que lê o programa e aponta a linha do erro. 433 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo, Agent Sprite Forge. Já sonhou em criar um videogame? Descreva o personagem, e a IA desenha, anima e monta até um jogo que abre no navegador. Quinhentas e doze estrelas.",
+  "legenda": "Oitavo, Agent Sprite Forge. Já sonhou em criar um videogame? Descreva o personagem, e a IA desenha, anima e monta até um jogo que abre no navegador. 512 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, o Google, que também não sai do Top Dez. O DemoLab dá de graça as receitas do time do Gemini pra IA pesquisar a fundo e criar sites caprichados. Setecentas e quarenta estrelas.",
+  "legenda": "Em sétimo, o Google, que também não sai do Top 10. O DemoLab dá de graça as receitas do time do Gemini pra IA pesquisar a fundo e criar sites caprichados. 740 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto lugar, estreia do Future A G I. Quando a IA erra, quem percebe? Ele vigia cada passo, testa com clientes simulados e ajuda a corrigir a falha. Novecentas e seis estrelas.",
+  "legenda": "Sexto lugar, estreia do Future AGI. Quando a IA erra, quem percebe? Ele vigia cada passo, testa com clientes simulados e ajuda a corrigir a falha. 906 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, o mais estranho do dia: Video Museum, um museu chinês de vídeos que quase sumiram da internet. Cuidado: o autor avisa que quem tem epilepsia ou doença do coração não deve abrir. Novecentas e trinta estrelas.",
+  "legenda": "Número cinco, o mais estranho do dia: Video Museum, um museu chinês de vídeos que quase sumiram da internet. Cuidado: o autor avisa que quem tem epilepsia ou doença do coração não deve abrir. 930 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, OpenUI, outro que não sai do Top Dez. Chega de textão. Com ele, a IA responde com gráfico, tabela e formulário na tela. Novecentas e trinta e oito estrelas.",
+  "legenda": "Em quarto, OpenUI, outro que não sai do Top 10. Chega de textão. Com ele, a IA responde com gráfico, tabela e formulário na tela. 938 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pro estreante Horizon. Ele junta notícias de vários cantos, corta as repetidas e entrega um resumo do dia do seu jeito. Mil duzentas e setenta e seis estrelas.",
+  "legenda": "E agora o pódio. Bronze pro estreante Horizon. Ele junta notícias de vários cantos, corta as repetidas e entrega um resumo do dia do seu jeito. 1.276 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro UI UX Pro Max, quarto dia seguido no pódio. Ele ensina a IA a escolher cores, estilo e estrutura de um site com cara de profissional. De graça. Mil duzentas e noventa e nove estrelas.",
+  "legenda": "Prata pro UI UX Pro Max, quarto dia seguido no pódio. Ele ensina a IA a escolher cores, estilo e estrutura de um site com cara de profissional. De graça. 1.299 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro lugar não sai do Top Dez: ontem bronze, hoje ouro. Reverse API Engineer. Você diz o que quer de um site, e a IA navega e escreve um programa que busca os dados. Respeite as regras de cada site. Mil trezentas e oitenta estrelas. Virou livro aberto.",
+  "legenda": "E o primeiro lugar não sai do Top 10: ontem bronze, hoje ouro. Reverse API Engineer. Você diz o que quer de um site, e a IA navega e escreve um programa que busca os dados. Respeite as regras de cada site. 1.380 estrelas. Virou livro aberto."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

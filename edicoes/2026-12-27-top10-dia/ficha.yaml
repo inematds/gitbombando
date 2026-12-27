@@ -1,0 +1,145 @@
+modo: dia
+gancho:
+  tipo: estatistica
+  manchete: 'A IA DESMONTA SITES: +1.380 ESTRELAS'
+  destaque: '+1.380'
+  objeto: uma janela de navegador gigante de vidro rachando ao meio, com engrenagens
+    douradas e raios de luz amarela explodindo de dentro dela
+  fontes:
+  - nome: github.com/trending
+    trecho: kalil0321/reverse-api-engineer · 1,380 stars today
+abertura:
+  cena: oficina escura de madrugada, ferramentas e cabos na sombra, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: A inteligência artificial agora entra num site, descobre como ele funciona
+    e sai de lá com os dados. Mais de mil e trezentas estrelas em um único dia.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram oito mil seiscentas e sessenta
+    e sete estrelas. Vou do décimo ao primeiro.
+  numero: '8.667'
+- etapa: repo
+  repo: anthropics/claude-code-action
+  desc: Põe o Claude dentro do GitHub para tirar dúvidas, revisar e consertar programas.
+  destaque: revisar e consertar
+  numero: '253'
+  fala: Em décimo, Claude Code Action, da Anthropic. Você chama o Claude na conversa
+    do projeto, e ele tira dúvidas, revisa e até conserta o programa. Duzentas e cinquenta
+    e três estrelas.
+- etapa: repo
+  repo: alibaba/open-code-review
+  desc: Revisor de IA nascido na Alibaba que aponta em que linha do programa está
+    o defeito.
+  destaque: em que linha
+  numero: '433'
+  fala: Número nove, Open Code Review, da chinesa Alibaba. Esse não sai do Top Dez.
+    É um fiscal que lê o programa e aponta a linha do erro. Quatrocentas e trinta
+    e três estrelas.
+- etapa: repo
+  repo: 0x0funky/agent-sprite-forge
+  desc: Transforma um pedido em personagens, mapas e até jogos 2D que abrem no navegador.
+  destaque: até jogos 2D
+  numero: '512'
+  fala: Oitavo, Agent Sprite Forge. Já sonhou em criar um videogame? Descreva o personagem,
+    e a IA desenha, anima e monta até um jogo que abre no navegador. Quinhentas e
+    doze estrelas.
+- etapa: repo
+  repo: google-gemini/demolab
+  desc: Receitas do time do Gemini, do Google, para a IA pesquisar a fundo e criar
+    sites bonitos.
+  destaque: do Google
+  numero: '740'
+  fala: Em sétimo, o Google, que também não sai do Top Dez. O DemoLab dá de graça
+    as receitas do time do Gemini pra IA pesquisar a fundo e criar sites caprichados.
+    Setecentas e quarenta estrelas.
+- etapa: repo
+  repo: future-agi/future-agi
+  desc: Vigia os ajudantes de IA, mostra onde erraram e testa o conserto antes de
+    ir ao ar.
+  destaque: mostra onde erraram
+  numero: '906'
+  fala: Sexto lugar, estreia do Future A G I. Quando a IA erra, quem percebe? Ele
+    vigia cada passo, testa com clientes simulados e ajuda a corrigir a falha. Novecentas
+    e seis estrelas.
+- etapa: repo
+  repo: RxinnotRstar/Rxinns-video-museum
+  desc: Museu chinês que guarda vídeos famosos que quase sumiram da internet.
+  destaque: quase sumiram
+  numero: '930'
+  fala: 'Número cinco, o mais estranho do dia: Video Museum, um museu chinês de vídeos
+    que quase sumiram da internet. Cuidado: o autor avisa que quem tem epilepsia ou
+    doença do coração não deve abrir. Novecentas e trinta estrelas.'
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com gráficos, tabelas e formulários, em vez de só texto.
+  destaque: gráficos, tabelas e formulários
+  numero: '938'
+  fala: Em quarto, OpenUI, outro que não sai do Top Dez. Chega de textão. Com ele,
+    a IA responde com gráfico, tabela e formulário na tela. Novecentas e trinta e
+    oito estrelas.
+- etapa: repo
+  repo: Thysrael/Horizon
+  desc: Radar de notícias com IA que junta suas fontes e entrega um resumo por dia.
+  destaque: um resumo por dia
+  numero: '1.276'
+  fala: E agora o pódio. Bronze pro estreante Horizon. Ele junta notícias de vários
+    cantos, corta as repetidas e entrega um resumo do dia do seu jeito. Mil duzentas
+    e setenta e seis estrelas.
+- etapa: repo
+  repo: nextlevelbuilder/ui-ux-pro-max-skill
+  desc: Ensina a IA a escolher estilo, cores e estrutura para um site com cara profissional.
+  destaque: cara profissional
+  numero: '1.299'
+  fala: Prata pro UI UX Pro Max, quarto dia seguido no pódio. Ele ensina a IA a escolher
+    cores, estilo e estrutura de um site com cara de profissional. De graça. Mil duzentas
+    e noventa e nove estrelas.
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Navega num site, aprende como ele funciona e cria um programa que busca os
+    dados.
+  destaque: busca os dados
+  numero: '1.380'
+  fala: 'E o primeiro lugar não sai do Top Dez: ontem bronze, hoje ouro. Reverse API
+    Engineer. Você diz o que quer de um site, e a IA navega e escreve um programa
+    que busca os dados. Respeite as regras de cada site. Mil trezentas e oitenta estrelas.
+    Virou livro aberto.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  oito mil seiscentas e sessenta e sete: '8.667'
+  Mil trezentas e oitenta: '1.380'
+  Mil duzentas e noventa e nove: '1.299'
+  Mil duzentas e setenta e seis: '1.276'
+  Novecentas e trinta e oito: '938'
+  Novecentas e trinta: '930'
+  Novecentas e seis: '906'
+  Setecentas e quarenta: '740'
+  Quinhentas e doze: '512'
+  Quatrocentas e trinta e três: '433'
+  Duzentas e cinquenta e três: '253'
+  Top Dez: Top 10
+  Future A G I: Future AGI
+cores:
+  dados: '#FACC15'
+  pódio: '#FACC15'
+  ouro: '#FACC15'
+  Cuidado: '#ff2a1f'
+  Respeite: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'A IA desmonta sites e busca os dados: +1.380 estrelas em 1 dia no GitHub'
+  contexto: O Top 10 do GitHub de 27/12/2026, do décimo ao primeiro, explicado sem
+    jargão. O Reverse API Engineer, que navega num site e cria um programa que busca
+    os dados, saiu do bronze para o primeiro lugar com 1.380 estrelas em um dia.
+  telegram: 'O que bombou hoje no GitHub: o Reverse API Engineer, que aprende como
+    um site funciona e cria um programa que busca os dados, ganhou 1.380 estrelas
+    em um dia e tomou o primeiro lugar. O estreante Horizon, um radar de notícias
+    com IA, já chegou no pódio. E o mais estranho do dia é um museu chinês de vídeos
+    que quase sumiram da internet.'

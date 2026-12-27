@@ -1,0 +1,12 @@
+A IA desmonta sites e busca os dados: +1.380 estrelas em 1 dia no GitHub
+
+#1 kalil0321/reverse-api-engineer — https://github.com/kalil0321/reverse-api-engineer
+#2 nextlevelbuilder/ui-ux-pro-max-skill — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+#3 Thysrael/Horizon — https://github.com/Thysrael/Horizon
+#4 thesysdev/openui — https://github.com/thesysdev/openui
+#5 RxinnotRstar/Rxinns-video-museum — https://github.com/RxinnotRstar/Rxinns-video-museum
+#6 future-agi/future-agi — https://github.com/future-agi/future-agi
+#7 google-gemini/demolab — https://github.com/google-gemini/demolab
+#8 0x0funky/agent-sprite-forge — https://github.com/0x0funky/agent-sprite-forge
+#9 alibaba/open-code-review — https://github.com/alibaba/open-code-review
+#10 anthropics/claude-code-action — https://github.com/anthropics/claude-code-action
