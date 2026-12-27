@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Seu computador travou? O gráfico do Windows só mostra o último minuto. Um programa de graça guarda trinta dias, e explodiu no GitHub.",
+  "legenda": "Seu computador travou? O gráfico do Windows só mostra o último minuto. Um programa de graça guarda trinta dias, e explodiu no GitHub."
+ },
+ {
+  "id": "f2",
+  "fala": "Ele está entre os cinco projetos que mais cresceram na semana. Juntos, eles ganharam trinta e sete mil oitocentas e noventa e cinco estrelas. Vou do quinto ao primeiro.",
+  "legenda": "Ele está entre os cinco projetos que mais cresceram na semana. Juntos, eles ganharam 37.895 estrelas. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Anarlog. Você presta atenção na reunião, e ele faz as anotações. Ouve o som do computador, sem robô entrando na chamada, e guarda as notas na sua máquina. Só avise todo mundo antes. Foram três mil oitocentas e vinte e sete estrelas.",
+  "legenda": "Em quinto, Anarlog. Você presta atenção na reunião, e ele faz as anotações. Ouve o som do computador, sem robô entrando na chamada, e guarda as notas na sua máquina. Só avise todo mundo antes. Foram 3.827 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: Reverse API Engineer. Cansou de copiar informação de site na mão? A inteligência artificial visita a página e cria um programa que busca tudo. Cuidado: respeite as regras de cada site. Quase dobrou, com mais seis mil cento e sessenta e quatro estrelas.",
+  "legenda": "Número quatro: Reverse API Engineer. Cansou de copiar informação de site na mão? A inteligência artificial visita a página e cria um programa que busca tudo. Cuidado: respeite as regras de cada site. Quase dobrou, com mais 6.164 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, um projeto do Google: GNM. É um molde digital de gente, com pele, olhos, dentes e até língua, base para criar personagens em três dimensões. Quadruplicou em uma semana, com mais sete mil setecentas e sessenta e quatro estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, um projeto do Google: GNM. É um molde digital de gente, com pele, olhos, dentes e até língua, base para criar personagens em três dimensões. Quadruplicou em uma semana, com mais 7.764 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em segundo, um susto para quem edita vídeo: Cinetic. Você conta a ideia, e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Mais que dobrou de tamanho: foram oito mil oitocentas e sete estrelas na semana.",
+  "legenda": "Em segundo, um susto para quem edita vídeo: Cinetic. Você conta a ideia, e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Mais que dobrou de tamanho: foram 8.807 estrelas na semana."
+ },
+ {
+  "id": "f7",
+  "fala": "E o número um, que não larga o topo: Argus. É um gerenciador de tarefas para Windows. Você volta no tempo, clica na hora da travada e vê qual programa estava pesando. Levou onze mil trezentas e trinta e três estrelas. Achou o culpado.",
+  "legenda": "E o número um, que não larga o topo: Argus. É um gerenciador de tarefas para Windows. Você volta no tempo, clica na hora da travada e vê qual programa estava pesando. Levou 11.333 estrelas. Achou o culpado."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet."
+ }
+]

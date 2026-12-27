@@ -1,0 +1,96 @@
+modo: semana
+gancho:
+  tipo: contrario
+  manchete: +11.333 ESTRELAS DESAFIANDO O WINDOWS
+  destaque: '+11.333'
+  objeto: um monitor de computador antigo, sem marca, rachando ao meio, com raios
+    de luz amarela escapando pelas rachaduras e estilhaços de vidro voando
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: Ray-lea/Argus · 11,333 stars this week
+  - nome: github.com/Ray-lea/Argus
+    trecho: 默认保留 30 天 · 性能页曲线显示最近 60 秒
+abertura:
+  cena: escritório escuro à noite, mesas e cadeiras em silhueta, só a luz amarela
+    forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Seu computador travou? O gráfico do Windows só mostra o último minuto. Um
+    programa de graça guarda trinta dias, e explodiu no GitHub.
+- etapa: panorama
+  fala: Ele está entre os cinco projetos que mais cresceram na semana. Juntos, eles
+    ganharam trinta e sete mil oitocentas e noventa e cinco estrelas. Vou do quinto
+    ao primeiro.
+  numero: '37.895'
+- etapa: repo
+  repo: fastrepl/anarlog
+  desc: Bloco de notas com IA que anota suas reuniões e guarda as notas no seu computador.
+  destaque: anota suas reuniões
+  numero: '3.827'
+  fala: Em quinto, Anarlog. Você presta atenção na reunião, e ele faz as anotações.
+    Ouve o som do computador, sem robô entrando na chamada, e guarda as notas na sua
+    máquina. Só avise todo mundo antes. Foram três mil oitocentas e vinte e sete estrelas.
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: A IA visita um site e cria um programa que busca as informações dele pra você.
+  destaque: busca as informações
+  numero: '6.164'
+  fala: 'Número quatro: Reverse API Engineer. Cansou de copiar informação de site
+    na mão? A inteligência artificial visita a página e cria um programa que busca
+    tudo. Cuidado: respeite as regras de cada site. Quase dobrou, com mais seis mil
+    cento e sessenta e quatro estrelas.'
+- etapa: repo
+  repo: google/GNM
+  desc: Molde digital de gente feito pelo Google, base para criar personagens em 3D.
+  destaque: Molde digital de gente
+  numero: '7.764'
+  fala: 'E agora o pódio. Em terceiro, um projeto do Google: GNM. É um molde digital
+    de gente, com pele, olhos, dentes e até língua, base para criar personagens em
+    três dimensões. Quadruplicou em uma semana, com mais sete mil setecentas e sessenta
+    e quatro estrelas.'
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você conta a ideia e a sua IA cria um vídeo animado, do roteiro ao corte.
+  destaque: vídeo animado
+  numero: '8.807'
+  fala: 'Em segundo, um susto para quem edita vídeo: Cinetic. Você conta a ideia,
+    e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música.
+    Mais que dobrou de tamanho: foram oito mil oitocentas e sete estrelas na semana.'
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas grátis para Windows que guarda 30 dias de histórico.
+  destaque: 30 dias de histórico
+  numero: '11.333'
+  fala: 'E o número um, que não larga o topo: Argus. É um gerenciador de tarefas para
+    Windows. Você volta no tempo, clica na hora da travada e vê qual programa estava
+    pesando. Levou onze mil trezentas e trinta e três estrelas. Achou o culpado.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto
+    club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é
+    direto na internet.
+trocas:
+  trinta e sete mil oitocentas e noventa e cinco: '37.895'
+  três mil oitocentas e vinte e sete: '3.827'
+  seis mil cento e sessenta e quatro: '6.164'
+  sete mil setecentas e sessenta e quatro: '7.764'
+  oito mil oitocentas e sete: '8.807'
+  onze mil trezentas e trinta e três: '11.333'
+cores:
+  explodiu: '#FACC15'
+  quadruplicou: '#FACC15'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Windows mostra 1 minuto, este grátis guarda 30 dias: +11.333 estrelas na
+    semana'
+  contexto: O Top 5 do GitHub da semana de 27/12/2026, do quinto ao primeiro, sem
+    jargão. O destaque é o Argus, gerenciador de tarefas gratuito para Windows que
+    guarda 30 dias de histórico e liderou com 11.333 estrelas na semana.
+  telegram: 'O Argus segue em primeiro no GitHub, com 11.333 estrelas na semana: ele
+    guarda 30 dias de histórico e mostra qual programa pesou no seu Windows. O Cinetic,
+    que cria vídeos animados com a ajuda da IA, mais que dobrou de tamanho. E o GNM,
+    molde digital de gente feito pelo Google, quadruplicou.'

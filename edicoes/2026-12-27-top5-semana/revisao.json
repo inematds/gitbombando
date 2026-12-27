@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete legível e igual à ficha, números das pílulas batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a capa fica praticamente igual por 4 s; mostrar a tela do Argus ou o contraste '1 minuto × 30 dias' logo no começo prenderia mais.",
+  "0.05 s: a manchete '+11.333 estrelas desafiando o Windows' não diz o benefício; algo como 'seu PC travou? descubra o culpado' falaria com a dor de quem vê.",
+  "19–86 s: os valores em cima das barras do gráfico estão minúsculos e encostados uns nos outros; mostrar só o primeiro e o último.",
+  "19–86 s: cada cartão fica cerca de 15 s quase parado e com área vazia no meio; um print ou demonstração do projeto daria ritmo.",
+  "34–41 s: o gráfico do #4 é 'antes × agora' e os outros são por dia; vale padronizar quando houver retratos do período inteiro.",
+  "94 s: a arte do INEMA.CLUB tem textos pequenos demais para ler no celular; simplificar."
+ ]
+}
