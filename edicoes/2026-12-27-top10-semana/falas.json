@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "O Windows passou vergonha esta semana. Um programa gratuito refez uma peça dele e ganhou mais de onze mil estrelas em sete dias.",
+  "legenda": "O Windows passou vergonha esta semana. Um programa gratuito refez uma peça dele e ganhou mais de 11 mil estrelas em 7 dias."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram na semana somaram cinquenta e quatro mil duzentas e quatro estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram na semana somaram 54.204 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, Deep Live Cam. Troca o rosto de alguém ao vivo, na câmera, com uma única foto. Isso é polêmico, cuidado: desconfie até de chamada de vídeo. Ganhou duas mil setecentas e oitenta e duas estrelas.",
+  "legenda": "Em décimo, Deep Live Cam. Troca o rosto de alguém ao vivo, na câmera, com uma única foto. Isso é polêmico, cuidado: desconfie até de chamada de vídeo. Ganhou 2.782 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, e tem big tech: Garak, da NVIDIA. Ele provoca uma inteligência artificial pra ver se ela mente, vaza dados ou cai em truques. São duas mil oitocentas e onze estrelas.",
+  "legenda": "Número nove, e tem big tech: Garak, da NVIDIA. Ele provoca uma inteligência artificial pra ver se ela mente, vaza dados ou cai em truques. São 2.811 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Em oitavo, Agentic Awesome Skills. Uma biblioteca gratuita com quase quatro mil habilidades prontas pra ensinar à sua inteligência artificial. Somou três mil trezentas e noventa e duas estrelas.",
+  "legenda": "Em oitavo, Agentic Awesome Skills. Uma biblioteca gratuita com quase 4 mil habilidades prontas pra ensinar à sua inteligência artificial. Somou 3.392 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Sétimo lugar, Vibe Trading. Um assistente que pesquisa empresas e testa estratégias de investimento com dados do passado. Só não confunda com lucro garantido. Mais três mil quinhentas e oitenta e seis estrelas.",
+  "legenda": "Sétimo lugar, Vibe Trading. Um assistente que pesquisa empresas e testa estratégias de investimento com dados do passado. Só não confunda com lucro garantido. Mais 3.586 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Em sexto, OpenHack. A inteligência artificial procura brechas no seu site ou programa antes que um invasor encontre. Cuidado: só vale testar com autorização. Foram três mil setecentas e trinta e oito estrelas.",
+  "legenda": "Em sexto, OpenHack. A inteligência artificial procura brechas no seu site ou programa antes que um invasor encontre. Cuidado: só vale testar com autorização. Foram 3.738 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Anarlog. Ele anota a reunião por você, sem colocar robô na chamada, e guarda as notas no seu computador. Ganhou três mil oitocentas e vinte e sete estrelas.",
+  "legenda": "Número cinco, Anarlog. Ele anota a reunião por você, sem colocar robô na chamada, e guarda as notas no seu computador. Ganhou 3.827 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, Reverse API Engineer. A inteligência artificial navega num site, entende como ele funciona e cria um programa que busca os dados pra você. São seis mil cento e sessenta e quatro estrelas.",
+  "legenda": "Em quarto, Reverse API Engineer. A inteligência artificial navega num site, entende como ele funciona e cria um programa que busca os dados pra você. São 6.164 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Número três, GNM, do Google. Um modelo do corpo humano em três dimensões, com rosto, mãos e até língua, pra criar pessoas digitais. Quase quadruplicou de tamanho: mais sete mil setecentas e sessenta e quatro estrelas.",
+  "legenda": "E agora o pódio. Número três, GNM, do Google. Um modelo do corpo humano em três dimensões, com rosto, mãos e até língua, pra criar pessoas digitais. Quase quadruplicou de tamanho: mais 7.764 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Em segundo, Cinetic. Você descreve a ideia, e a inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Vídeo de lançamento sem abrir um editor. Foram oito mil oitocentas e sete estrelas.",
+  "legenda": "Em segundo, Cinetic. Você descreve a ideia, e a inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Vídeo de lançamento sem abrir um editor. Foram 8.807 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o número um. Argus. Semana passada era o segundo, agora tomou o trono. Um gerenciador de tarefas que abre mais rápido que o do Windows e mostra qual programa pesou na sua máquina. São onze mil trezentas e trinta e três estrelas.",
+  "legenda": "E o número um. Argus. Semana passada era o segundo, agora tomou o trono. Um gerenciador de tarefas que abre mais rápido que o do Windows e mostra qual programa pesou na sua máquina. São 11.333 estrelas."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

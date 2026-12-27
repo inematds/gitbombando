@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete corretas, números das pílulas iguais aos do top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "45.93s e 56.42s: os rótulos em cima das barras do gráfico (#8 e #7) se encostam e não dá para ler; mostrar só o primeiro e o último valor",
+  "35.45s: o gráfico do garak começa em 21/12 e sobe só cerca de 1.476, menos que os +2.811 do cartão; usar 'antes × agora' quando faltar dia no período",
+  "35.45s a 98.35s: barras de total quase iguais escondem o crescimento; começar o eixo perto do menor valor ou mostrar o ganho por dia",
+  "0.05s a 4.0s: a legenda cai sobre a arte da janela e a parte ainda não falada, em cinza, quase some; pôr uma faixa escura atrás",
+  "4.0s: a capa fica igual por pelo menos 4 s; um zoom ou os cacos em movimento seguraria melhor quem está rolando o feed",
+  "129.8s: o cartão do #1 é igual aos outros; um destaque próprio (troféu, brilho ou a tela do Argus) daria mais peso ao final"
+ ]
+}

@@ -1,0 +1,12 @@
+11.333 estrelas em 7 dias: o programa grátis que desafia o Windows
+
+#1 Ray-lea/Argus — https://github.com/Ray-lea/Argus
+#2 Leonxlnx/cinetic — https://github.com/Leonxlnx/cinetic
+#3 google/GNM — https://github.com/google/GNM
+#4 kalil0321/reverse-api-engineer — https://github.com/kalil0321/reverse-api-engineer
+#5 fastrepl/anarlog — https://github.com/fastrepl/anarlog
+#6 openhackai/OpenHack — https://github.com/openhackai/OpenHack
+#7 HKUDS/Vibe-Trading — https://github.com/HKUDS/Vibe-Trading
+#8 sickn33/agentic-awesome-skills — https://github.com/sickn33/agentic-awesome-skills
+#9 NVIDIA/garak — https://github.com/NVIDIA/garak
+#10 hacksider/Deep-Live-Cam — https://github.com/hacksider/Deep-Live-Cam
