@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SUA REUNIÃO ANOTADA SEM ROBÔ",
+  "destaque": "REUNIÃO"
+ },
+ "repos": {
+  "Ray-lea/Argus": {
+   "gancho": [
+    "SEU PC TRAVOU?",
+    "VEJA O CULPADO."
+   ],
+   "o_que_e": "Um gerenciador de tarefas para Windows que mostra o que cada programa consome e guarda o histórico para você ver o que pesou antes.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Guarda 30 dias de uso e mostra o programa mais ocupado em cada momento."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Arquivo preso?",
+     "texto": "Arraste o arquivo para a janela e veja qual programa está usando."
+    }
+   ],
+   "fluxo": [
+    "ABRE O ARGUS",
+    "ACHA O CULPADO",
+    "ENCERRA"
+   ]
+  },
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina o seu agente de IA a criar vídeos animados de lançamento, do roteiro à conferência final.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA escreve o roteiro, anima a arte e corta no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o filme e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PASSA A IDEIA",
+    "RECEBE O FILME"
+   ]
+  },
+  "google/GNM": {
+   "gancho": [
+    "O CORPO HUMANO",
+    "EM 3D E ABERTO"
+   ],
+   "o_que_e": "Um conjunto de modelos 3D do corpo humano, aberto pelo Google, com cabeça detalhada e uma prévia do corpo inteiro com as mãos.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Da imagem ao 3D",
+     "texto": "Inclui uma ferramenta que ajusta a cabeça 3D usando uma só câmera."
+    },
+    {
+     "icone": "download",
+     "titulo": "Uso comercial liberado",
+     "texto": "A licença Apache 2.0 permite usar em projetos pessoais e comerciais."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "SEGUE O GUIA",
+    "CRIA EM 3D"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "DADOS DE UM SITE",
+    "SEM COPIAR À MÃO"
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site busca os dados e escreve um código pronto para você buscar esses mesmos dados.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Você ou a IA navega",
+     "texto": "Abra o site você mesmo ou deixe um agente de IA navegar no seu lugar."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código em 10 linguagens",
+     "texto": "Gera o código em Python, JavaScript, Java, PHP, Go e outras linguagens."
+    }
+   ],
+   "fluxo": [
+    "INDICA O SITE",
+    "A IA OBSERVA",
+    "CÓDIGO PRONTO"
+   ]
+  },
+  "fastrepl/anarlog": {
+   "gancho": [
+    "REUNIÃO ANOTADA",
+    "SEM ROBÔ NA SALA"
+   ],
+   "o_que_e": "Um bloco de notas com IA que anota suas reuniões ouvindo o áudio do computador, sem colocar um robô na chamada.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Notas no seu PC",
+     "texto": "As anotações ficam guardadas em um banco de dados no seu computador."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Transcrição local",
+     "texto": "Pode transformar a fala em texto na sua própria máquina."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "FAZ A REUNIÃO",
+    "LÊ AS NOTAS"
+   ]
+  }
+ },
+ "legenda_abertura": "Você ainda anota reunião à mão ou fica sem saber o que travou o seu PC? Os 5 projetos que mais ganharam estrelas na semana no GitHub resolvem isso e mais: passe o carrossel e veja o que cada um faz. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: reunião anotada sem robô na chamada, vídeo de lançamento feito com IA, corpo humano em 3D e mais. Veja o carrossel e escolha qual testar primeiro. Está tudo no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
