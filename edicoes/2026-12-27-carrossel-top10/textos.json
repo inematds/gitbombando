@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "QUALQUER SITE VIRA CÓDIGO PRONTO",
+  "destaque": "CÓDIGO"
+ },
+ "repos": {
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "PUXAR DADOS DE SITE",
+    "SEM COPIAR À MÃO"
+   ],
+   "o_que_e": "Um programa que observa a navegação num site e escreve o código que busca os mesmos dados direto, sem você copiar nada à mão.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Grava a navegação",
+     "texto": "Você navega ou deixa um agente de IA navegar, e ele registra o tráfego."
+    },
+    {
+     "icone": "code",
+     "titulo": "Código em 10 linguagens",
+     "texto": "Escreve em Python, JavaScript, Go, Java, PHP e outras linguagens."
+    }
+   ],
+   "fluxo": [
+    "DIZ O SITE",
+    "A IA NAVEGA",
+    "CÓDIGO PRONTO"
+   ]
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "gancho": [
+    "TELA COM CARA",
+    "DE PROFISSIONAL"
+   ],
+   "o_que_e": "Um pacote de instruções de design que ajuda assistentes como Claude Code e Codex a criar telas de sites e aplicativos com visual profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Design sob medida",
+     "texto": "Analisa o seu projeto e monta um sistema de design completo em segundos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga no seu assistente",
+     "texto": "Feito para Claude Code, Codex, Cursor, Copilot, Windsurf e outros."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "DESIGN PRONTO"
+   ]
+  },
+  "Thysrael/Horizon": {
+   "gancho": [
+    "SÓ A NOTÍCIA",
+    "QUE IMPORTA"
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta fontes espalhadas, tira o que é repetido e entrega um resumo diário em inglês e chinês.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Filtra o excesso",
+     "texto": "Separa o que vale a leitura e traz contexto e discussão da comunidade."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chega até você",
+     "texto": "O resumo pode chegar por e-mail, WeChat ou Feishu, um app de trabalho."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE GOSTA",
+    "A IA FILTRA",
+    "RESUMO DO DIA"
+   ]
+  },
+  "thesysdev/openui": {
+   "gancho": [
+    "A IA RESPONDE",
+    "COM TELA PRONTA"
+   ],
+   "o_que_e": "Um padrão aberto para a IA responder com gráficos, formulários e tabelas na tela, em vez de devolver só texto.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Peças prontas",
+     "texto": "Traz gráficos, formulários, tabelas e layouts para usar ou adaptar."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Funciona no chat",
+     "texto": "Mostra mensagens interativas no Slack, Discord, Telegram e WhatsApp."
+    }
+   ],
+   "fluxo": [
+    "DEFINE AS PEÇAS",
+    "A IA MONTA",
+    "TELA NA HORA"
+   ]
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+   "gancho": [
+    "VÍDEOS PERDIDOS",
+    "DA INTERNET"
+   ],
+   "o_que_e": "Um acervo de vídeos que viraram meme na internet e hoje são difíceis de achar, com uma página em chinês para assistir no navegador.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Abre no navegador",
+     "texto": "Você escolhe o vídeo no índice e assiste; alguns formatos podem falhar."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Atenção antes de abrir",
+     "texto": "O autor avisa: não abra se tiver epilepsia fotossensível ou for cardíaco."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SITE",
+    "ESCOLHE O VÍDEO",
+    "ASSISTE"
+   ]
+  },
+  "future-agi/future-agi": {
+   "gancho": [
+    "SEU AGENTE ERROU?",
+    "DESCUBRA ONDE"
+   ],
+   "o_que_e": "Uma plataforma de código aberto que acompanha agentes de IA, mostra onde eles erraram e ajuda a testar a correção antes de ela ir ao ar.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Testa com simulação",
+     "texto": "Cria usuários simulados que conversam com o seu agente por texto e voz."
+    },
+    {
+     "icone": "database",
+     "titulo": "Nuvem ou seu servidor",
+     "texto": "Comece grátis na nuvem ou instale a plataforma no seu próprio servidor."
+    }
+   ],
+   "fluxo": [
+    "LIGA O AGENTE",
+    "VÊ OS ERROS",
+    "TESTA E CORRIGE"
+   ]
+  },
+  "google-gemini/demolab": {
+   "gancho": [
+    "SITE QUE SE MOVE",
+    "ENQUANTO VOCÊ ROLA"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas da equipe do Gemini que ensina agentes de IA a criar sites, demonstrações interativas e pesquisas.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Sites com profundidade",
+     "texto": "Cria páginas com camadas em 4K que se movem conforme você rola a tela."
+    },
+    {
+     "icone": "search",
+     "titulo": "Pesquisa com fontes",
+     "texto": "Vários agentes buscam ao mesmo tempo, conferem e citam as fontes."
+    }
+   ],
+   "fluxo": [
+    "PEGA A RECEITA",
+    "PEDE AO AGENTE",
+    "VÊ O RESULTADO"
+   ]
+  },
+  "0x0funky/agent-sprite-forge": {
+   "gancho": [
+    "DESCREVA O HERÓI.",
+    "JOGUE COM ELE."
+   ],
+   "o_que_e": "Um conjunto de instruções para agentes de IA que transforma um pedido em arte de jogo 2D: personagens, movimentos, mapas e até jogos.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Uma imagem, várias ações",
+     "texto": "Você aprova um desenho e recebe as animações do personagem prontas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Jogo no navegador",
+     "texto": "Monta batalha de chefe, jogo de plataforma e mapa para explorar."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "APROVA A ARTE",
+    "PERSONAGEM ANDA"
+   ]
+  },
+  "alibaba/open-code-review": {
+   "gancho": [
+    "ERRO NO CÓDIGO?",
+    "A IA MOSTRA A LINHA"
+   ],
+   "o_que_e": "Um programa de terminal criado no Alibaba que usa IA para revisar código e comentar os problemas na linha exata em que aparecem.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Acha falha de segurança",
+     "texto": "Traz regras prontas para brechas conhecidas, em várias linguagens."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Lê o projeto em volta",
+     "texto": "Consulta outros arquivos para entender o contexto antes de comentar."
+    }
+   ],
+   "fluxo": [
+    "CONECTA A IA",
+    "RODA A REVISÃO",
+    "VÊ OS ERROS"
+   ]
+  },
+  "anthropics/claude-code-action": {
+   "gancho": [
+    "CHAME O @CLAUDE",
+    "DENTRO DO GITHUB"
+   ],
+   "o_que_e": "Uma automação da Anthropic que põe o Claude Code dentro do GitHub para responder perguntas, revisar mudanças e escrever código.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Responde na conversa",
+     "texto": "Você cita @claude num comentário e ele responde ali mesmo, no GitHub."
+    },
+    {
+     "icone": "code",
+     "titulo": "Revisa e escreve código",
+     "texto": "Sugere melhorias, faz correções simples e cria até funções novas."
+    }
+   ],
+   "fluxo": [
+    "CITA O @CLAUDE",
+    "ELE TRABALHA",
+    "VOCÊ CONFERE"
+   ]
+  }
+ },
+ "legenda_abertura": "Você ainda copia dados de site à mão? O projeto que mais ganhou estrelas hoje no GitHub escreve o código que faz isso por você, e o carrossel mostra os outros nove do dia. Está tudo no inema.club, grátis e direto na internet: lá você aprende a integrar esses projetos em vez de só copiar os repositórios.",
+ "telegram": "Saiu o carrossel com os 10 projetos que mais ganharam estrelas hoje no GitHub: tem site que vira código, radar de notícias com IA e arte de jogo feita por pedido. Passe os slides e veja qual resolve um problema seu. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
