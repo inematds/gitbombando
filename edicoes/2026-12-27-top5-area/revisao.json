@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa correta, números das pílulas e do ranking batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "q00 (0,05 s): a manchete '3 SUSPEITOS NO TOP 5' repete o 'TOP 5' logo acima e não diz o risco; algo como '3 SUSPEITOS: NÃO BAIXE' seria mais forte",
+  "q00–q03 (0–4 s): a legenda cobre a caixa rachando, e a luz vermelha de ameaça quase não aparece; subir o objeto ou baixar a legenda",
+  "q04–q05 (12–20 s): o ranking mostra os 3 suspeitos iguais aos outros; marcar em vermelho llamabot, llama-cpp e llama-stack reforçaria o alerta e a curiosidade",
+  "q07–q12 (37–78 s): os cartões dos suspeitos têm o mesmo visual dos projetos confiáveis; um selo vermelho 'SUSPEITO' deixaria o aviso claro até sem som",
+  "q07–q12 (37–78 s): faltou mostrar a prova na tela, como 'criados em 22/12', '0 forks' e 436/438/439 estrelas lado a lado",
+  "q06–q14 (28–95 s): sobra área vazia entre as pílulas e a legenda, e o cartão fica parado por muito tempo; um print do repositório ou um gráfico ali daria mais ritmo"
+ ]
+}

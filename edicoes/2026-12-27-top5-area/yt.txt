@@ -1,0 +1,7 @@
+3 suspeitos no Top 5 de IA no PC, e o número 1 ganha 140 estrelas por dia
+
+#1 OnlyTerp/TerpPilot — https://github.com/OnlyTerp/TerpPilot
+#2 Madisonkoc/llamabot — https://github.com/Madisonkoc/llamabot
+#3 rainworks1989/llama-cpp — https://github.com/rainworks1989/llama-cpp
+#4 ramonw18/llama-stack — https://github.com/ramonw18/llama-stack
+#5 ZackO2o/WenFeng — https://github.com/ZackO2o/WenFeng

@@ -1,0 +1,103 @@
+modo: area
+gancho:
+  tipo: perda
+  manchete: 3 SUSPEITOS NO TOP 5
+  destaque: SUSPEITOS
+  objeto: uma caixa de presente dourada rachando ao meio, com luz vermelha ameaçadora
+    e faíscas escapando de dentro
+  fontes:
+  - nome: github.com/topics
+    trecho: 3 projetos criados em 22/12/2026, com 439, 438 e 436 estrelas e zero forks
+abertura:
+  cena: escritório escuro à noite, um computador ligado sozinho, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Cuidado antes de baixar inteligência artificial no seu computador. Três projetos
+    que estão bombando no GitHub nasceram no mesmo dia e têm cara de armadilha.
+- etapa: panorama
+  fala: Esse é o Top cinco de modelos de IA rodando no seu computador. Juntos, eles
+    ganham em média quinhentas e quinze estrelas por dia desde a criação. Vou do quinto
+    ao primeiro, e mostro onde mora o perigo.
+  numero: '515'
+- etapa: repo
+  repo: ZackO2o/WenFeng
+  desc: Motor que roda uma IA gigante em quatro máquinas da NVIDIA, sem depender da
+    nuvem.
+  destaque: IA gigante
+  numero: '86'
+  fala: Em quinto, WenFeng. Ele roda uma versão gigante do DeepSeek fora da nuvem,
+    ligando quatro supercomputadores de mesa da NVIDIA. Não é pro seu notebook, mas
+    mostra pra onde a coisa vai. São oitenta e seis estrelas por dia.
+- etapa: repo
+  repo: ramonw18/llama-stack
+  desc: Diz juntar várias IAs num lugar só, mas tem sinais de cópia suspeita. Não
+    baixe.
+  destaque: cópia suspeita
+  numero: '96'
+  fala: Número quatro, e aqui acende o alerta. Llama Stack. O nome é de um projeto
+    conhecido, que nasceu na Meta, mas esta página é de outra conta, criada há cinco
+    dias. Ganha noventa e seis estrelas por dia, e ninguém fez uma cópia pra mexer.
+    Estranho.
+- etapa: repo
+  repo: rainworks1989/llama-cpp
+  desc: Usa o nome de um programa famoso de IA local, mas está em outra conta. Desconfie.
+  destaque: Desconfie
+  fala: E agora o pódio, com outro suspeito. Llama Cpp usa o nome de um dos programas
+    mais famosos pra rodar IA em casa. Só que o original mora em outro endereço. Esta
+    página nasceu no mesmo dia da anterior, com o texto no mesmo molde e um botão
+    pra instalar.
+- etapa: repo
+  repo: Madisonkoc/llamabot
+  desc: Promete um robô de conversa no seu PC, mas repete o molde dos outros suspeitos.
+  destaque: outros suspeitos
+  numero: '97'
+  fala: A prata é do Llamabot, que promete um robô de conversa no seu computador.
+    Mesmo dia, mesmo molde, quase o mesmo total de estrelas. Noventa e sete estrelas
+    por dia não provam nada, porque estrela pode ser comprada. Eu não instalaria nenhum
+    dos três projetos.
+- etapa: repo
+  repo: OnlyTerp/TerpPilot
+  desc: Assistente de voz gratuito que usa os programas do seu computador com você.
+  destaque: Assistente de voz
+  numero: '140'
+  fala: E o primeiro lugar? Você fala, e o computador faz. TerpPilot aperta os botões
+    dos programas por você, e pede o seu sim antes de enviar, comprar ou apagar. Ainda
+    está no começo, e com IA da nuvem seus dados saem do PC. Média de cento e quarenta
+    estrelas por dia.
+- etapa: comentario
+  fala: Você confere quem é o autor antes de instalar um programa? E deixaria uma
+    IA mexer no seu computador? Tá tudo no inema ponto club, mas lá você aprende a
+    integrar esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  Top cinco: Top 5
+  quinhentas e quinze: '515'
+  oitenta e seis: '86'
+  noventa e seis: '96'
+  Noventa e sete: '97'
+  cento e quarenta: '140'
+cores:
+  bombando: '#FACC15'
+  primeiro: '#FACC15'
+  Cuidado: '#ff2a1f'
+  armadilha: '#ff2a1f'
+  perigo: '#ff2a1f'
+  alerta: '#ff2a1f'
+  suspeito: '#ff2a1f'
+cta:
+  a: VOCÊ CAIRIA NESSA? 👇
+  b: comenta aqui embaixo
+  comentario: vou conferir o autor antes 👀
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 3 suspeitos no Top 5 de IA no PC, e o número 1 ganha 140 estrelas por dia
+  contexto: 'O Top 5 do GitHub em modelos de IA rodando no seu computador, de 27/12/2026,
+    com um alerta: três dos cinco projetos têm sinais de página falsa e não devem
+    ser instalados. O destaque é o TerpPilot, assistente de voz gratuito que usa os
+    programas do computador com você e ganha em média 140 estrelas por dia desde a
+    criação.'
+  telegram: 'O que mais cresce no GitHub em IA no seu computador: o TerpPilot, assistente
+    de voz que usa os programas do PC com você, com média de 140 estrelas por dia
+    desde a criação. Atenção: llamabot (Madisonkoc), llama-cpp (rainworks1989) e llama-stack
+    (ramonw18) nasceram no mesmo dia, com textos no mesmo molde e quase o mesmo número
+    de estrelas. Têm sinais de página falsa: não baixe nem instale.'
