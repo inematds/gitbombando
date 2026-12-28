@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete corretas, os dez cartões batem com o top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "2.2s e 4.0s: o zoom da capa leva TOP 10 e DO GITHUB até encostar nas bordas; reduzir o zoom final para manter margem.",
+  "0.05s a 4.0s: a legenda cai sobre o cadeado e os raios claros da arte; uma faixa escura atrás melhoraria a leitura.",
+  "14.48s em diante: os rótulos de valores e horas do gráfico ficam minúsculos no celular; mostrar só o pico e menos horas, em corpo maior.",
+  "24.96s: o nome no logo da NVIDIA some no fundo escuro do avatar; usar fundo claro atrás da foto do dono.",
+  "98.31s: o Everything é a promessa da capa, mas a descrição diz só 'programas famosos'; citar Office e Photoshop no cartão reforçaria o gancho.",
+  "14.48s a 129.74s: os dez cartões repetem o mesmo layout por cerca de 2 minutos; um print ou demonstração do projeto no pódio ajudaria a segurar até o fim."
+ ]
+}

@@ -1,0 +1,147 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: OFFICE E PHOTOSHOP REFEITOS DE GRAÇA
+  destaque: GRAÇA
+  objeto: um cadeado dourado gigante explodindo em pedaços, com raios de luz amarela
+    e janelas de programas de computador sem marca voando de dentro dele
+  fontes:
+  - nome: github.com/trending
+    trecho: HeyPuter/everything · 1,529 stars today
+  - nome: github.com/HeyPuter/everything
+    trecho: From Office to Slack and Photoshop to AutoCAD, we are recreating free,
+      open-source alternatives
+abertura:
+  cena: cofre escuro de madrugada, paredes de metal na sombra, só a luz amarela vindo
+    do centro
+partes:
+- etapa: gancho
+  fala: Você paga por programa de computador? Tem gente recriando do zero alternativas
+    ao Office, ao Photoshop e até ao AutoCAD. E de graça.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram nove mil e dezesseis estrelas.
+    Vou do décimo ao primeiro.
+  numero: '9.016'
+- etapa: repo
+  repo: openai/whisper
+  desc: Ouve um áudio em vários idiomas e transforma a fala em texto.
+  destaque: a fala em texto
+  numero: '204'
+  fala: Em décimo, Whisper, da OpenAI, a dona do ChatGPT. Ele ouve um áudio e escreve
+    tudo o que foi dito, em vários idiomas. Adeus, digitar reunião na mão. Duzentas
+    e quatro estrelas.
+- etapa: repo
+  repo: NVIDIA/warp
+  desc: Kit da NVIDIA para simular física e treinar robôs usando a placa de vídeo.
+  destaque: simular física
+  numero: '230'
+  fala: Número nove, Warp, da NVIDIA. É um kit que imita a física do mundo real dentro
+    do computador. Serve pra testar um robô antes de ele existir. Duzentas e trinta
+    estrelas.
+- etapa: repo
+  repo: google-gemini/demolab
+  desc: Receitas do time do Gemini, do Google, para a IA pesquisar a fundo e criar
+    sites bonitos.
+  destaque: do Google
+  numero: '504'
+  fala: Oitavo, DemoLab, do Google, que não sai do Top Dez. É o quarto dia seguido.
+    São receitas prontas do time do Gemini pra IA pesquisar a fundo e criar sites
+    bonitos. Quinhentas e quatro estrelas.
+- etapa: repo
+  repo: google/or-tools
+  desc: Ferramentas do Google que calculam a melhor rota, a melhor escala e o melhor
+    encaixe.
+  destaque: a melhor rota
+  numero: '649'
+  fala: Em sétimo, Google de novo, com o OR-Tools. Qual é a melhor rota pra vinte
+    entregas? Como encaixar tudo no caminhão? Ele faz essa conta por você. Seiscentas
+    e quarenta e nove estrelas.
+- etapa: repo
+  repo: sergebulaev/linkedin-skills
+  desc: Ensina a IA a escrever posts e comentários para o LinkedIn com o seu jeito.
+  destaque: com o seu jeito
+  numero: '675'
+  fala: Sexto lugar, LinkedIn Skills. A IA escreve posts e comentários com o seu jeito
+    de falar, e só publica depois que você aprova. Será que alguém vai notar? Seiscentas
+    e setenta e cinco estrelas.
+- etapa: repo
+  repo: 0x0funky/agent-sprite-forge
+  desc: Transforma um pedido em personagens, mapas e até jogos 2D que abrem no navegador.
+  destaque: até jogos 2D
+  numero: '770'
+  fala: Número cinco, Agent Sprite Forge, que ontem era o oitavo. Você descreve um
+    personagem, e a IA desenha, anima e monta até um jogo inteiro no navegador. Setecentas
+    e setenta estrelas.
+- etapa: repo
+  repo: opendatalab/MinerU
+  desc: Converte PDF, documento escaneado e arquivo do Office em texto que a IA entende.
+  destaque: que a IA entende
+  numero: '963'
+  fala: Em quarto, MinerU. Sabe aquele PDF torto, escaneado, cheio de tabela? Ele
+    endireita, lê e entrega tudo organizado pra IA trabalhar. Novecentas e sessenta
+    e três estrelas.
+- etapa: repo
+  repo: HeyPuter/everything
+  desc: Recria do zero, de graça e com código aberto, alternativas a programas famosos.
+  destaque: de graça
+  numero: '1.529'
+  fala: E agora o pódio. Bronze pro Everything, aquele do começo. Planilha, texto,
+    editor de foto, reunião por vídeo. Tudo refeito do zero, de graça, e dá pra testar
+    no navegador. Mil quinhentas e vinte e nove estrelas.
+- etapa: repo
+  repo: Thysrael/Horizon
+  desc: Radar de notícias com IA que junta suas fontes e entrega um resumo por dia.
+  destaque: um resumo por dia
+  numero: '1.579'
+  fala: Prata pro Horizon, que ontem era bronze. Cansou de tanta notícia? Ele junta
+    as suas fontes, corta as repetidas e entrega só o que vale a pena, num resumo
+    por dia. Mil quinhentas e setenta e nove estrelas.
+- etapa: repo
+  repo: Panniantong/Agent-Reach
+  desc: Deixa a sua IA ler YouTube, Reddit, Twitter e outras redes, sem taxa de acesso.
+  destaque: sem taxa de acesso
+  numero: '1.913'
+  fala: 'E o primeiro lugar já estreia com ouro: Agent Reach. Ele dá olhos pra sua
+    IA. Ela lê YouTube, Reddit, Twitter, e resume pra você sem pagar taxa de acesso.
+    Cuidado: respeite as regras de cada rede. Mil novecentas e treze estrelas. A IA
+    abriu os olhos.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  nove mil e dezesseis: '9.016'
+  Mil novecentas e treze: '1.913'
+  Mil quinhentas e setenta e nove: '1.579'
+  Mil quinhentas e vinte e nove: '1.529'
+  Novecentas e sessenta e três: '963'
+  Setecentas e setenta: '770'
+  Seiscentas e setenta e cinco: '675'
+  Seiscentas e quarenta e nove: '649'
+  Quinhentas e quatro: '504'
+  Duzentas e trinta: '230'
+  Duzentas e quatro: '204'
+  Top Dez: Top 10
+cores:
+  graça: '#FACC15'
+  pódio: '#FACC15'
+  ouro: '#FACC15'
+  olhos: '#FACC15'
+  Cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Office e Photoshop refeitos de graça? E o #1 do GitHub fez +1.913 estrelas
+    hoje'
+  contexto: O Top 10 do GitHub de 28/12/2026, do décimo ao primeiro, explicado sem
+    jargão. O Agent Reach, que deixa a IA ler YouTube, Reddit e Twitter, estreou em
+    primeiro lugar com 1.913 estrelas em um dia, e o Everything, que recria programas
+    famosos de graça, ficou com o bronze.
+  telegram: 'O que bombou hoje no GitHub: o Agent Reach, que deixa a sua IA ler YouTube,
+    Reddit e Twitter sem taxa de acesso, estreou em primeiro com 1.913 estrelas em
+    um dia. O Horizon, radar de notícias com IA, subiu do bronze para a prata. E o
+    Everything chegou ao pódio recriando do zero alternativas gratuitas ao Office
+    e ao Photoshop.'

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Você paga por programa de computador? Tem gente recriando do zero alternativas ao Office, ao Photoshop e até ao AutoCAD. E de graça.",
+  "legenda": "Você paga por programa de computador? Tem gente recriando do zero alternativas ao Office, ao Photoshop e até ao AutoCAD. E de graça."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram nove mil e dezesseis estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 9.016 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, Whisper, da OpenAI, a dona do ChatGPT. Ele ouve um áudio e escreve tudo o que foi dito, em vários idiomas. Adeus, digitar reunião na mão. Duzentas e quatro estrelas.",
+  "legenda": "Em décimo, Whisper, da OpenAI, a dona do ChatGPT. Ele ouve um áudio e escreve tudo o que foi dito, em vários idiomas. Adeus, digitar reunião na mão. 204 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Warp, da NVIDIA. É um kit que imita a física do mundo real dentro do computador. Serve pra testar um robô antes de ele existir. Duzentas e trinta estrelas.",
+  "legenda": "Número nove, Warp, da NVIDIA. É um kit que imita a física do mundo real dentro do computador. Serve pra testar um robô antes de ele existir. 230 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo, DemoLab, do Google, que não sai do Top Dez. É o quarto dia seguido. São receitas prontas do time do Gemini pra IA pesquisar a fundo e criar sites bonitos. Quinhentas e quatro estrelas.",
+  "legenda": "Oitavo, DemoLab, do Google, que não sai do Top 10. É o quarto dia seguido. São receitas prontas do time do Gemini pra IA pesquisar a fundo e criar sites bonitos. 504 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, Google de novo, com o OR-Tools. Qual é a melhor rota pra vinte entregas? Como encaixar tudo no caminhão? Ele faz essa conta por você. Seiscentas e quarenta e nove estrelas.",
+  "legenda": "Em sétimo, Google de novo, com o OR-Tools. Qual é a melhor rota pra vinte entregas? Como encaixar tudo no caminhão? Ele faz essa conta por você. 649 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto lugar, LinkedIn Skills. A IA escreve posts e comentários com o seu jeito de falar, e só publica depois que você aprova. Será que alguém vai notar? Seiscentas e setenta e cinco estrelas.",
+  "legenda": "Sexto lugar, LinkedIn Skills. A IA escreve posts e comentários com o seu jeito de falar, e só publica depois que você aprova. Será que alguém vai notar? 675 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Agent Sprite Forge, que ontem era o oitavo. Você descreve um personagem, e a IA desenha, anima e monta até um jogo inteiro no navegador. Setecentas e setenta estrelas.",
+  "legenda": "Número cinco, Agent Sprite Forge, que ontem era o oitavo. Você descreve um personagem, e a IA desenha, anima e monta até um jogo inteiro no navegador. 770 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, MinerU. Sabe aquele PDF torto, escaneado, cheio de tabela? Ele endireita, lê e entrega tudo organizado pra IA trabalhar. Novecentas e sessenta e três estrelas.",
+  "legenda": "Em quarto, MinerU. Sabe aquele PDF torto, escaneado, cheio de tabela? Ele endireita, lê e entrega tudo organizado pra IA trabalhar. 963 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pro Everything, aquele do começo. Planilha, texto, editor de foto, reunião por vídeo. Tudo refeito do zero, de graça, e dá pra testar no navegador. Mil quinhentas e vinte e nove estrelas.",
+  "legenda": "E agora o pódio. Bronze pro Everything, aquele do começo. Planilha, texto, editor de foto, reunião por vídeo. Tudo refeito do zero, de graça, e dá pra testar no navegador. 1.529 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro Horizon, que ontem era bronze. Cansou de tanta notícia? Ele junta as suas fontes, corta as repetidas e entrega só o que vale a pena, num resumo por dia. Mil quinhentas e setenta e nove estrelas.",
+  "legenda": "Prata pro Horizon, que ontem era bronze. Cansou de tanta notícia? Ele junta as suas fontes, corta as repetidas e entrega só o que vale a pena, num resumo por dia. 1.579 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro lugar já estreia com ouro: Agent Reach. Ele dá olhos pra sua IA. Ela lê YouTube, Reddit, Twitter, e resume pra você sem pagar taxa de acesso. Cuidado: respeite as regras de cada rede. Mil novecentas e treze estrelas. A IA abriu os olhos.",
+  "legenda": "E o primeiro lugar já estreia com ouro: Agent Reach. Ele dá olhos pra sua IA. Ela lê YouTube, Reddit, Twitter, e resume pra você sem pagar taxa de acesso. Cuidado: respeite as regras de cada rede. 1.913 estrelas. A IA abriu os olhos."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
