@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tech",
+ "data_br": "28/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+9.016",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "SUA IA AGORA LÊ A INTERNET",
+  "destaque": "INTERNET",
+  "fundo": [
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/1.png",
+   "prints/4.png",
+   "prints/7.png",
+   "prints/8.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Panniantong/Agent-Reach",
+   "repo": "Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "gancho": [
+    "SUA IA LÊ O REDDIT",
+    "E O YOUTUBE."
+   ],
+   "o_que_e": "Um programa gratuito que dá ao seu assistente de IA acesso a Reddit, YouTube, Twitter e GitHub, para ler e pesquisar o conteúdo por você.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Vai além do título",
+     "texto": "Lê legendas de vídeos do YouTube e discussões completas no GitHub."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no seu assistente",
+     "texto": "Instala no Claude Code, Codex e Cursor, sem taxa para acessar os sites."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "VOCÊ PERGUNTA",
+    "A IA PESQUISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.913",
+   "stat_rotulo": "hoje",
+   "total": "127.777",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Thysrael/Horizon",
+   "repo": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "gancho": [
+    "SÓ A NOTÍCIA",
+    "QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta fontes espalhadas, tira as repetidas e monta um resumo diário com o que vale a sua leitura.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Resumo com contexto",
+     "texto": "Cada notícia vem com resumo, contexto e o que a comunidade comentou."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chega até você",
+     "texto": "Entrega por e-mail, Feishu ou WeChat, com textos em inglês e chinês."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "A IA FILTRA",
+    "RESUMO DO DIA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.579",
+   "stat_rotulo": "hoje",
+   "total": "21.968",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "HeyPuter/everything",
+   "repo": "everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "gancho": [
+    "OFFICE E PHOTOSHOP",
+    "EM VERSÃO ABERTA?"
+   ],
+   "o_que_e": "Um projeto que recria do zero programas famosos, como Excel, Word e Photoshop, em versões gratuitas e de código aberto.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Escritório completo",
+     "texto": "Tem planilha, documentos, apresentações, PDF, notas e quadro branco."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Teste antes de instalar",
+     "texto": "Os aplicativos de escritório têm link para você experimentar."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "TESTA O LINK",
+    "RODA NO SEU PC"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+1.529",
+   "stat_rotulo": "hoje",
+   "total": "15.629",
+   "info2": "JavaScript · desde 10/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "opendatalab/MinerU",
+   "repo": "MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "gancho": [
+    "PDF COMPLICADO?",
+    "A IA ENTENDE."
+   ],
+   "o_que_e": "Uma ferramenta que transforma PDFs, imagens e arquivos do Office em texto organizado, pronto para um modelo de IA ler e usar.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Lê até escaneados",
+     "texto": "Reconhece o texto de digitalizações e corrige fotos tortas."
+    },
+    {
+     "icone": "chart",
+     "titulo": "Tabelas e fórmulas",
+     "texto": "Extrai texto, tabelas, fórmulas e figuras e cita a página original."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O PDF",
+    "ELE EXTRAI",
+    "TEXTO PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+963",
+   "stat_rotulo": "hoje",
+   "total": "87.696",
+   "info2": "Python · desde 02/2024"
+  },
+  {
+   "pos": 5,
+   "nome": "0x0funky/agent-sprite-forge",
+   "repo": "agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "gancho": [
+    "PEÇA O PERSONAGEM.",
+    "SAI O JOGO 2D."
+   ],
+   "o_que_e": "Um pacote de instruções para assistentes de IA que transforma seu pedido em arte de jogo 2D: personagens, golpes, mapas e até jogos.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Do desenho ao jogo",
+     "texto": "Cria personagens, movimentos, mapas e jogos que rodam no navegador."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Uma assinatura basta",
+     "texto": "Codex, Grok ou Antigravity fazem sozinhos; Claude Code precisa de um deles."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "A IA DESENHA",
+    "JOGA NA WEB"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+770",
+   "stat_rotulo": "hoje",
+   "total": "9.824",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "sergebulaev/linkedin-skills",
+   "repo": "linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "gancho": [
+    "POST NO LINKEDIN",
+    "COM A SUA VOZ."
+   ],
+   "o_que_e": "Um conjunto de 12 habilidades para o Claude Code e o Codex que escreve posts, comentários e respostas para o LinkedIn no seu jeito.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Você aprova antes",
+     "texto": "Nada é publicado sem o seu ok, e não precisa saber programar."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Texto menos robótico",
+     "texto": "Tira do rascunho os sinais de que foi uma IA que escreveu."
+    }
+   ],
+   "fluxo": [
+    "PEDE O POST",
+    "REVISA",
+    "APROVA"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+675",
+   "stat_rotulo": "hoje",
+   "total": "8.424",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "google/or-tools",
+   "repo": "or-tools",
+   "url": "https://github.com/google/or-tools",
+   "gancho": [
+    "A MELHOR ROTA?",
+    "O GOOGLE CALCULA."
+   ],
+   "o_que_e": "Um pacote de código aberto do Google que calcula a melhor combinação entre muitas opções, como rotas de entrega e distribuição de tarefas.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Rotas de veículos",
+     "texto": "Resolve a ordem das visitas e o caminho de cada veículo da frota."
+    },
+    {
+     "icone": "code",
+     "titulo": "Várias linguagens",
+     "texto": "Foi escrito em C++ e também funciona com Python, C# e Java."
+    }
+   ],
+   "fluxo": [
+    "DEFINE REGRAS",
+    "ELE CALCULA",
+    "MELHOR OPÇÃO"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "opengraph",
+   "stat": "+649",
+   "stat_rotulo": "hoje",
+   "total": "16.214",
+   "info2": "C++ · desde 02/2015"
+  },
+  {
+   "pos": 8,
+   "nome": "google-gemini/demolab",
+   "repo": "demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "gancho": [
+    "SITE COM CARA",
+    "DE PROFISSIONAL."
+   ],
+   "o_que_e": "Uma coleção de instruções prontas da equipe do Gemini que ensina seu assistente de IA a criar sites, demonstrações e pesquisas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Sites bem desenhados",
+     "texto": "Orienta layout, cores, letras, imagens e movimento da página."
+    },
+    {
+     "icone": "search",
+     "titulo": "Pesquisa com fontes",
+     "texto": "Vários agentes buscam ao mesmo tempo e entregam relatório com citações."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O GUIA",
+    "PEDE O SITE",
+    "A IA MONTA"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+504",
+   "stat_rotulo": "hoje",
+   "total": "11.544",
+   "info2": "JavaScript · desde 10/2026"
+  },
+  {
+   "pos": 9,
+   "nome": "NVIDIA/warp",
+   "repo": "warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "gancho": [
+    "SIMULAR FÍSICA",
+    "COM POUCO CÓDIGO."
+   ],
+   "o_que_e": "Uma ferramenta da NVIDIA para Python que usa a placa de vídeo para acelerar simulações de física, robótica e aprendizado de máquina.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Código curto",
+     "texto": "O exemplo simula um milhão de partículas com 20 linhas de código."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Com ou sem placa",
+     "texto": "O código roda na placa de vídeo ou no processador comum."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE PYTHON",
+    "O WARP ACELERA",
+    "VÊ A SIMULAÇÃO"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+230",
+   "stat_rotulo": "hoje",
+   "total": "8.383",
+   "info2": "Python · desde 03/2022"
+  },
+  {
+   "pos": 10,
+   "nome": "openai/whisper",
+   "repo": "whisper",
+   "url": "https://github.com/openai/whisper",
+   "gancho": [
+    "ÁUDIO VIRA TEXTO",
+    "EM VÁRIOS IDIOMAS."
+   ],
+   "o_que_e": "Um modelo de IA da OpenAI que ouve uma gravação, identifica o idioma, transcreve a fala e também consegue traduzir.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Transcreve e traduz",
+     "texto": "Um só modelo reconhece a fala, traduz e descobre o idioma."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Funciona com Python",
+     "texto": "Você instala e usa com Python, nas versões 3.8 a 3.11."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ENVIA O ÁUDIO",
+    "TEXTO PRONTO"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+204",
+   "stat_rotulo": "hoje",
+   "total": "116.581",
+   "info2": "Python · desde 09/2022"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
