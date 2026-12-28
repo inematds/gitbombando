@@ -1,0 +1,99 @@
+modo: semana
+gancho:
+  tipo: perda
+  manchete: +117% ASSUSTANDO QUEM EDITA VÍDEO
+  destaque: +117%
+  objeto: uma claquete de cinema gigante rachando ao meio e pegando fogo, com raios
+    de luz amarela escapando pelas rachaduras e pedaços de filme voando
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: Leonxlnx/cinetic · 8,024 stars this week (6.835 → 14.859, +117%)
+  - nome: github.com/Leonxlnx/cinetic
+    trecho: write the script, animate the artwork, cut to music and check the export
+abertura:
+  cena: estúdio de cinema escuro e vazio à noite, refletores apagados em silhueta,
+    só a luz amarela forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Quem vive de editar vídeo levou um susto. Você conta a ideia, e a inteligência
+    artificial escreve, anima e corta. Esse projeto mais que dobrou em uma semana.
+- etapa: panorama
+  fala: Ele está no Top cinco do GitHub. Juntos, os cinco projetos ganharam quarenta
+    e uma mil cento e noventa e oito estrelas na semana. Vou do quinto ao primeiro.
+  numero: '41.198'
+- etapa: repo
+  repo: google/GNM
+  desc: Modelo digital do corpo humano feito pelo Google, base para personagens em
+    3D.
+  destaque: corpo humano
+  numero: '6.797'
+  fala: 'Em quinto, um projeto do Google: GNM. Ele já tinha a cabeça humana digital,
+    com olhos, dentes e língua. Agora ganhou uma prévia do corpo inteiro. É base para
+    criar personagens em três dimensões. Foram seis mil setecentas e noventa e sete
+    estrelas.'
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Você diz o que quer de um site, e a IA cria um programa que busca pra você.
+  destaque: busca pra você
+  numero: '7.331'
+  fala: 'Número quatro: Reverse API Engineer. Você diz o que quer de um site, e a
+    inteligência artificial cria um programa que vai lá buscar. Adeus, copiar e colar.
+    Mas cuidado: respeite as regras de cada site. Ganhou sete mil trezentas e trinta
+    e uma estrelas.'
+- etapa: repo
+  repo: nextlevelbuilder/ui-ux-pro-max-skill
+  desc: Ensina a sua IA a criar sites e aplicativos com visual de profissional.
+  destaque: visual de profissional
+  numero: '7.935'
+  fala: E agora o pódio. Em terceiro, UI UX Pro Max. Sabe aquele site feito por inteligência
+    artificial, com cara de genérico? Ele ensina a sua a escolher estilo e organizar
+    a página como um designer. Mais sete mil novecentas e trinta e cinco estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você conta a ideia e a sua IA cria um vídeo animado, com roteiro, música e
+    corte.
+  destaque: vídeo animado
+  numero: '8.024'
+  fala: 'Em segundo, o susto dos editores: Cinetic. Você pede um vídeo de lançamento,
+    e a sua inteligência artificial faz o roteiro, anima e corta no ritmo da música.
+    Não gostou? Pede para mudar. Foram oito mil e vinte e quatro estrelas na semana.'
+- etapa: repo
+  repo: Ray-lea/Argus
+  desc: Gerenciador de tarefas grátis que mostra o que está pesando no seu Windows.
+  destaque: o que está pesando
+  numero: '11.111'
+  fala: 'E o número um continua no topo: Argus. Ele mostra o que está pesando no seu
+    Windows, até dias depois da travada. Nos testes do próprio autor, abre quatro
+    vezes mais rápido que o original. Levou onze mil cento e onze estrelas. A Microsoft
+    que se cuide.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto
+    club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é
+    direto na internet.
+trocas:
+  quarenta e uma mil cento e noventa e oito: '41.198'
+  seis mil setecentas e noventa e sete: '6.797'
+  sete mil trezentas e trinta e uma: '7.331'
+  sete mil novecentas e trinta e cinco: '7.935'
+  oito mil e vinte e quatro: '8.024'
+  onze mil cento e onze: '11.111'
+cores:
+  dobrou: '#FACC15'
+  pódio: '#FACC15'
+  susto: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 🎬'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: A IA que assusta quem edita vídeo e o líder com +11.111 estrelas na semana
+  contexto: O Top 5 do GitHub da semana de 28/12/2026, do quinto ao primeiro, sem
+    jargão. O destaque é o Cinetic, que cria vídeos animados com a ajuda da IA e mais
+    que dobrou de tamanho, e o líder é o Argus, gerenciador de tarefas gratuito para
+    Windows, com 11.111 estrelas na semana.
+  telegram: 'O Cinetic, que faz a sua IA criar vídeos animados do roteiro ao corte,
+    mais que dobrou de tamanho em uma semana. O Argus segue em primeiro, com 11.111
+    estrelas: ele mostra o que está pesando no seu Windows. E o Google liberou uma
+    prévia do corpo humano digital no GNM.'

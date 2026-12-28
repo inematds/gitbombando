@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas, números das pílulas e do ranking batem com o top10.json, avatar ok e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "2.2s e 4.0s: a legenda encosta na segunda linha da manchete (QUEM EDITA VÍDEO) quando a capa dá zoom; descer a legenda ou reduzir o zoom do título",
+  "0.05s a 4.0s: a manchete não diz o que cresceu 117%; citar a IA que faz vídeo (ex.: 'IA QUE EDITA VÍDEO: +117%') deixaria o gancho claro para quem não conhece o projeto",
+  "50.03s e 57.7s: no gráfico do ui-ux-pro-max-skill as barras parecem todas iguais e os rótulos se sobrepõem; começar o eixo perto do valor mínimo ou mostrar só o primeiro e o último número",
+  "73.04s e 88.39s: os rótulos sobre as barras do cinetic e do Argus são minúsculos e se encostam; mostrar menos rótulos e maiores",
+  "19.34s a 88.39s: os cartões têm só texto e ficam parados por cerca de 15 s cada; um print ou demo do projeto (principalmente do Cinetic e do Argus) seguraria mais a atenção"
+ ]
+}
