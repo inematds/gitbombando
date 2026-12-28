@@ -1,0 +1,123 @@
+{
+ "tipo": "top5",
+ "dia": "2026-12-28",
+ "itens": [
+  {
+   "pos": 1,
+   "nome": "Ray-lea/Argus",
+   "dono": "Ray-lea",
+   "repo": "Argus",
+   "descricao_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "linguagem": "Rust",
+   "estrelas_periodo": 11111,
+   "estrelas_total": 40937,
+   "criado_em": "2026-10-12T12:11:07Z",
+   "url": "https://github.com/Ray-lea/Argus",
+   "topicos": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows",
+    "windows-11"
+   ],
+   "readme": "# Argus\n**快速、现代、信息丰富的 Windows 任务管理器**\n[ ](https://github.com/Ray-lea/Argus/releases)\n[ ](https://github.com/Ray-lea/Argus/releases)\n[ -0078D4)](#-系统要求)\n[ ](LICENSE)\n   赞助商  ·  成为赞助商 \n[特性](#-特性) · [对比](#-与系统任务管理器对比) · [下载](#-下载) · [文档](#-文档) · [交流与反馈](#-交流与反馈)\nArgus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。\n## ⚡ 与系统任务管理器对比\n| | Argus | 系统任务管理器 |\n| --- | --- | --- |\n| 页面切换与排序 | 28–52 ms | 127–871 ms |\n| 冷启动 | 739 ms | 2970 ms |\n| 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 |\n| 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 |\n| 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 |\n表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见[与系统任务管理器对比](docs/start/comparison.md)。\n## ✨ 特性\n       进程 ：按应用、进程树、列表或分布查看，支持按多个字段组合搜索、按用户名等列排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 \n       性能 ：CPU 各核心负载、频率、温度与功耗，网络速率、NPU 利用率，以及内存、磁盘（SMART）与显卡详情 \n       历史回溯 ：选择时间范围后单击曲线上的任意时刻，查看当时最忙的进程 \n       文件占用 ：将文件或文件夹拖入窗口，列出占用它的进程 \n       右键调整 ：设置优先级或开启效率模式。可用 进程规则 在每次启动时自动设置 CPU 核心及 CPU、I/O 和内存优先级 \n       连接与端口 ：按端口查找连接及所属进程，可直接断开 \n       AI 访问 ：本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项，默认关闭（ 使用说明 ） \n  服务与启动项  启停、删除服务，修改启动类型；启用、禁用或删除启动项。启动页包含非系统计划任务，可按位置筛选。 \n  托盘与监控  托盘图标可显示 CPU、内存、GPU、显存、磁盘活动时间或 NPU。桌面监控支持磁贴与矩阵，任务栏监控支持紧凑布局。 Ctrl + Alt + Esc  随时显示或隐藏窗口 \n  替换任务管理器  可 替换系统任务管理器 并响应  Ctrl + Shift + Esc ；可运行新任务、重新启动资源管理器。运行新任务时可选择五种运行身份。 \n  外观与语言  Mica 材质跟随系统强调色与深浅主",
+   "desc_pt": ""
+  },
+  {
+   "pos": 2,
+   "nome": "Leonxlnx/cinetic",
+   "dono": "Leonxlnx",
+   "repo": "cinetic",
+   "descricao_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "linguagem": "TypeScript",
+   "estrelas_periodo": 8024,
+   "estrelas_total": 14859,
+   "criado_em": "2026-09-28T22:57:22Z",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "topicos": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "readme": "Watch with sound   · 40 seconds · 1080p60 ·\n   Captions  ·\n   Credits  ·\n   Film source \n**Cinetic Studio** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n**New in 3.1** · Put a moving shot inside a word, bend type along a path and [time each word to your voice](skills/cinetic-studio/assets/phrasing.html). The [motion design guide](skills/cinetic-studio/references/motion-design.md) shows how to build a scene around a single line.\n   Install Studio  ·\n   Try the edit  ·\n   Study the cut  ·\n   Field guide \n## Install Studio\nFor the version in this checkout, copy [`skills/cinetic-studio`](skills/cinetic-studio) into your agent’s skills directory. Keep the folder name and contents intact.\nFor the version on the default branch, run this in your terminal.\n```sh\nnpx skills add Leonxlnx/cinetic --skill cinetic-studio\n```\nThe [published downloads](https://github.com/Leonxlnx/cinetic/releases/latest) include a ZIP and a `.skill` file. Pick one installation method.\n### Codex and Claude Code plugins\nBoth plugins include Studio and the [Cinetic 2 Remotion kit](docs/setup.md). For new films, ask your agent to use Cinetic Studio. Existing projects can continue using `cinetic`.\n**Codex CLI** · Run these commands in your terminal.\n```sh\ncodex plugin marketplace add ",
+   "desc_pt": ""
+  },
+  {
+   "pos": 3,
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "dono": "nextlevelbuilder",
+   "repo": "ui-ux-pro-max-skill",
+   "descricao_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "linguagem": "Python",
+   "estrelas_periodo": 7935,
+   "estrelas_total": 174228,
+   "criado_em": "2025-11-30T11:36:31Z",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "topicos": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "qoder",
+    "react",
+    "tailwindcss",
+    "trae",
+    "ui-design",
+    "uikit",
+    "windsurf-ai"
+   ],
+   "readme": "# [UI UX Pro Max](https://uupm.cc)\n   🇦🇿 Azərbaycanca  |\n   🇸🇦 العربية  |\n   🇮🇩 Bahasa Indonesia  |\n   🇯🇵 日本語  |\n   🇰🇷 한국어  |\n   🇻🇳 Tiếng Việt  |\n   🇨🇳 简体中文  |\n   🇭🇰 繁體中文  |\n   🇺🇸 English  |\n   🇺🇦 Українська  |\n   🇫🇷 Français  |\n   🇮🇷 فارسی  |\n   🇹🇷 Türkçe \nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.\n   If you find this useful, consider supporting the project:   \n   Other projects  \n   NextLevelBuilder.io  |  GoClaw.sh  |  AgentKit.best  |  TOSE.sh \n---\n   Check Out Our New Skill: \n  Turn an idea into a 3D scene worth exploring.  \n    Visual inspiration, not a benchmark.  An author-supplied project recorded  before  this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see  media provenance . \n  🤌 Website:  https://3dviz.dev/ \n---\n## What's New in v2.0\n### Intelligent Design System Generation\nThe flagship feature of v2.0 is the **Design System Generator** - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds.\n```\n+----------------------------------------------------------------------------------------+\n|  TARGET: Serenity Spa - RECOMMENDED DESIGN SYSTEM                                      |\n+----------------------------------------------------------------------------------------+\n|                                                                             ",
+   "desc_pt": ""
+  },
+  {
+   "pos": 4,
+   "nome": "kalil0321/reverse-api-engineer",
+   "dono": "kalil0321",
+   "repo": "reverse-api-engineer",
+   "descricao_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "linguagem": "Python",
+   "estrelas_periodo": 7331,
+   "estrelas_total": 14295,
+   "criado_em": "2025-12-23T14:04:45Z",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "topicos": [],
+   "readme": "English ·  简体中文  ·  Türkçe  \n Say what you want from a website that has no API. Browse it yourself, or let an agent do it. rae reads the requests behind the pages, writes a client in your language and checks that it works. \n```bash\nuv tool install reverse-api-engineer\nreverse-api-engineer\n```\n Runs on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others. \n   Quick start   ·  Docs  ·  Changelog  ·  Contributing  ·  MIT license  \n Would you use a hosted version of rae?  Tell us what you need  \nrae [hides recognized credentials](https://reverseapi.dev/docs/configuration/agent/#hidden-credentials) from the model by default.\nUse [`purge`](https://reverseapi.dev/docs/configuration/output/) to remove saved recordings and conversations.",
+   "desc_pt": ""
+  },
+  {
+   "pos": 5,
+   "nome": "google/GNM",
+   "dono": "google",
+   "repo": "GNM",
+   "descricao_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "linguagem": "Python",
+   "estrelas_periodo": 6797,
+   "estrelas_total": 10866,
+   "criado_em": "2026-03-23T14:54:38Z",
+   "url": "https://github.com/google/GNM",
+   "topicos": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "readme": "GNM: Generative aNthropometric Model and Ecosystem \n  [  🌐 Project Webpage  ]\nWelcome to the **GNM Ecosystem** repository. GNM - pronounced as genome\n(/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most\naccurate and complete 3D parametric human model.\n3D Morphable Models (3DMMs) are widely used across computer vision, computer\ngraphics, and generative AI for representing human geometry and appearance. GNM\nintroduces a state-of-the-art family of parametric statistical human models and\nits associated perception stack.\nOur roadmap includes releasing a comprehensive suite of statistical models\ncomplemented by perception and analysis technology. Our open-source release\ncurrently includes **GNM Shape** (**GNM Head**, our high-fidelity statistical 3D\nmodel of the human head, and a preview of **GNM Body**, our unified 3D model of\nthe full human body, head, and hands) and **GNM Head Prediction**, our monocular\ninference and fitting suite.\nThe ecosystem is released under the Apache 2.0 permissive license suitable for\nboth non-commercial and commercial applications.\n## News\n  - [2026-12-21]: 🧍🏃🧘 We are proud to release a preview of the human body model! Check it out on our [webpage](https://google.github.io/GNM/body/index.html) and start building now with the [GNM Body guide](gnm/shape/README_BODY.md)!\n  - [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to [GNM Prediction](gnm/prediction/README.md), the very first release in",
+   "desc_pt": ""
+  }
+ ],
+ "soma": 41198,
+ "fonte": "github.com/trending"
+}

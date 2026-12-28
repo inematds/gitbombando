@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "O GERENCIADOR DO WINDOWS GANHOU RIVAL",
+  "destaque": "RIVAL"
+ },
+ "repos": {
+  "Ray-lea/Argus": {
+   "gancho": [
+    "SEU PC ESTÁ LENTO?",
+    "VEJA QUEM PESA."
+   ],
+   "o_que_e": "Um gerenciador de tarefas moderno para Windows, que mostra quais programas estão pesando no computador e guarda esse histórico por 30 dias.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Clique num ponto do gráfico e veja qual programa pesava naquela hora."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Arquivo preso?",
+     "texto": "Arraste o arquivo para a janela e veja qual programa está usando ele."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E ABRE",
+    "CLICA NA CURVA",
+    "ACHA O CULPADO"
+   ]
+  },
+  "Leonxlnx/cinetic": {
+   "gancho": [
+    "FILME DE LANÇAMENTO",
+    "FEITO PELA IA."
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu agente de IA a criar vídeos animados de lançamento, demonstração ou explicação, a partir de um pedido.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA ajuda no roteiro, anima a arte e corta no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o vídeo e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "FAZ O PEDIDO",
+    "RECEBE O VÍDEO"
+   ]
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "gancho": [
+    "SITE COM CARA DE",
+    "PROFISSIONAL."
+   ],
+   "o_que_e": "Um pacote de conhecimento de design que orienta a IA a criar telas de sites e aplicativos com aparência profissional, em várias plataformas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Design sob medida",
+     "texto": "Analisa seu projeto e monta um guia visual completo em segundos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Na IA que você já usa",
+     "texto": "Feito para assistentes como Claude Code, Codex, Cursor e Copilot."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "SAI O DESIGN"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "SITE SEM INTEGRAÇÃO?",
+    "A IA CRIA UMA."
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site troca dados e escreve um programa que conversa com ele, mesmo quando não existe integração oficial.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona com Claude Code, Codex, Cursor e outros agentes de IA."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Senhas escondidas",
+     "texto": "Por padrão, oculta da IA as senhas e chaves de acesso que reconhece."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "PROGRAMA PRONTO"
+   ]
+  },
+  "google/GNM": {
+   "gancho": [
+    "CABEÇA HUMANA EM 3D",
+    "ABERTA, DO GOOGLE."
+   ],
+   "o_que_e": "Um conjunto de modelos 3D do corpo humano feito pelo Google, que começa pela cabeça em alta fidelidade e já traz uma prévia do corpo inteiro.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Da imagem ao 3D",
+     "texto": "Ajusta o modelo 3D da cabeça a partir da imagem de uma só câmera."
+    },
+    {
+     "icone": "download",
+     "titulo": "Uso comercial liberado",
+     "texto": "A licença Apache 2.0 permite usar em projetos pessoais e comerciais."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "AJUSTA A CABEÇA",
+    "USA NO PROJETO"
+   ]
+  }
+ },
+ "legenda_abertura": "Seu computador trava e você não sabe qual programa é o culpado? O projeto que mais ganhou estrelas na semana no GitHub mostra isso, e o carrossel explica os outros quatro em português simples. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: um rival para o gerenciador de tarefas do Windows, vídeo de lançamento feito com IA, design de telas, integração com sites e modelos 3D do corpo humano. Passe o carrossel e veja para que serve cada um. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

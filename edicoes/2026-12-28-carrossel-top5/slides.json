@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "28/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+41.198",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "O GERENCIADOR DO WINDOWS GANHOU RIVAL",
+  "destaque": "RIVAL",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "Ray-lea/Argus",
+   "repo": "Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "gancho": [
+    "SEU PC ESTÁ LENTO?",
+    "VEJA QUEM PESA."
+   ],
+   "o_que_e": "Um gerenciador de tarefas moderno para Windows, que mostra quais programas estão pesando no computador e guarda esse histórico por 30 dias.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Volta no tempo",
+     "texto": "Clique num ponto do gráfico e veja qual programa pesava naquela hora."
+    },
+    {
+     "icone": "folder",
+     "titulo": "Arquivo preso?",
+     "texto": "Arraste o arquivo para a janela e veja qual programa está usando ele."
+    }
+   ],
+   "fluxo": [
+    "BAIXA E ABRE",
+    "CLICA NA CURVA",
+    "ACHA O CULPADO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+11.111",
+   "stat_rotulo": "na semana",
+   "total": "40.937",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "FILME DE LANÇAMENTO",
+    "FEITO PELA IA."
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu agente de IA a criar vídeos animados de lançamento, demonstração ou explicação, a partir de um pedido.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "A IA ajuda no roteiro, anima a arte e corta no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o vídeo e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "FAZ O PEDIDO",
+    "RECEBE O VÍDEO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+8.024",
+   "stat_rotulo": "na semana",
+   "total": "14.859",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "repo": "ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "gancho": [
+    "SITE COM CARA DE",
+    "PROFISSIONAL."
+   ],
+   "o_que_e": "Um pacote de conhecimento de design que orienta a IA a criar telas de sites e aplicativos com aparência profissional, em várias plataformas.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Design sob medida",
+     "texto": "Analisa seu projeto e monta um guia visual completo em segundos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Na IA que você já usa",
+     "texto": "Feito para assistentes como Claude Code, Codex, Cursor e Copilot."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "SAI O DESIGN"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+7.935",
+   "stat_rotulo": "na semana",
+   "total": "174.228",
+   "info2": "Python · desde 11/2025"
+  },
+  {
+   "pos": 4,
+   "nome": "kalil0321/reverse-api-engineer",
+   "repo": "reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "gancho": [
+    "SITE SEM INTEGRAÇÃO?",
+    "A IA CRIA UMA."
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site troca dados e escreve um programa que conversa com ele, mesmo quando não existe integração oficial.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona com Claude Code, Codex, Cursor e outros agentes de IA."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Senhas escondidas",
+     "texto": "Por padrão, oculta da IA as senhas e chaves de acesso que reconhece."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "PROGRAMA PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.331",
+   "stat_rotulo": "na semana",
+   "total": "14.295",
+   "info2": "Python · desde 12/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "google/GNM",
+   "repo": "GNM",
+   "url": "https://github.com/google/GNM",
+   "gancho": [
+    "CABEÇA HUMANA EM 3D",
+    "ABERTA, DO GOOGLE."
+   ],
+   "o_que_e": "Um conjunto de modelos 3D do corpo humano feito pelo Google, que começa pela cabeça em alta fidelidade e já traz uma prévia do corpo inteiro.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Da imagem ao 3D",
+     "texto": "Ajusta o modelo 3D da cabeça a partir da imagem de uma só câmera."
+    },
+    {
+     "icone": "download",
+     "titulo": "Uso comercial liberado",
+     "texto": "A licença Apache 2.0 permite usar em projetos pessoais e comerciais."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O MODELO",
+    "AJUSTA A CABEÇA",
+    "USA NO PROJETO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+6.797",
+   "stat_rotulo": "na semana",
+   "total": "10.866",
+   "info2": "Python · desde 03/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

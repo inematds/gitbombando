@@ -1,0 +1,42 @@
+{
+ "Ray-lea/Argus": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "Leonxlnx/cinetic": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif",
+  "tam": [
+   720,
+   405
+  ]
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "kalil0321/reverse-api-engineer": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+  "tam": [
+   1400,
+   701
+  ]
+ },
+ "google/GNM": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_head_teaser.gif",
+  "tam": [
+   600,
+   256
+  ]
+ }
+}
