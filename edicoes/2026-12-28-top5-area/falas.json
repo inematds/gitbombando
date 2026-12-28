@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "A internet acaba de ganhar um navegador que não é pra você. É pra robô. E ele já junta quase mil e quinhentas estrelas por dia.",
+  "legenda": "A internet acaba de ganhar um navegador que não é pra você. É pra robô. E ele já junta quase 1.500 estrelas por dia."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco de automação e produtividade no GitHub. Juntos, eles ganham em média duas mil trezentas e quinze estrelas por dia desde a criação. Vou do quinto ao primeiro, e um deles é suspeito.",
+  "legenda": "Esse é o Top 5 de automação e produtividade no GitHub. Juntos, eles ganham em média 2.315 estrelas por dia desde a criação. Vou do quinto ao primeiro, e um deles é suspeito."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, já com alerta. SuperAGI promete assistentes de IA que trabalham sozinhos. O nome é de um projeto conhecido, mas esta página é outra, criada há seis dias. Ganha oitenta e duas estrelas por dia, e ninguém fez uma cópia pra mexer. Eu não instalaria.",
+  "legenda": "Em quinto, já com alerta. SuperAGI promete assistentes de IA que trabalham sozinhos. O nome é de um projeto conhecido, mas esta página é outra, criada há seis dias. Ganha 82 estrelas por dia, e ninguém fez uma cópia pra mexer. Eu não instalaria."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, Bungee. Você fala a tarefa, e ele clica e digita nos seus programas enquanto você olha. Errou? Um botão tenta deixar tudo como estava. Antes de pagar ou apagar, ele pergunta. São noventa e quatro estrelas por dia, e ainda é a primeira versão.",
+  "legenda": "Número quatro, Bungee. Você fala a tarefa, e ele clica e digita nos seus programas enquanto você olha. Errou? Um botão tenta deixar tudo como estava. Antes de pagar ou apagar, ele pergunta. São 94 estrelas por dia, e ainda é a primeira versão."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio, com um aviso. T três OS transforma um computador parado em casa de robôs de IA. Só que a instalação apaga a máquina inteira, e o próprio autor pede cuidado, porque está no comecinho. Mesmo assim, ganha duzentas e quarenta estrelas por dia.",
+  "legenda": "E agora o pódio, com um aviso. T3 OS transforma um computador parado em casa de robôs de IA. Só que a instalação apaga a máquina inteira, e o próprio autor pede cuidado, porque está no comecinho. Mesmo assim, ganha 240 estrelas por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "A prata está na sua gaveta. PhoneBox pega aquele celular Android velho e transforma num painel pro computador, com música, atalhos e botões de toque. Sem criar conta e sem nuvem. São quatrocentas e quatro estrelas por dia, e já passou de vinte mil no total.",
+  "legenda": "A prata está na sua gaveta. PhoneBox pega aquele celular Android velho e transforma num painel pro computador, com música, atalhos e botões de toque. Sem criar conta e sem nuvem. São 404 estrelas por dia, e já passou de 20.000 no total."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar? Blood Browser. Um navegador inteiro num arquivo só, feito pra robô usar. Ele clica, preenche e tira foto das páginas sozinho. Nasceu no Natal e já faz mil quatrocentas e noventa e cinco estrelas por dia. A internet já não é só de gente.",
+  "legenda": "E o primeiro lugar? Blood Browser. Um navegador inteiro num arquivo só, feito pra robô usar. Ele clica, preenche e tira foto das páginas sozinho. Nasceu no Natal e já faz 1.495 estrelas por dia. A internet já não é só de gente."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro, o celular da gaveta ou o navegador de robô? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro, o celular da gaveta ou o navegador de robô? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

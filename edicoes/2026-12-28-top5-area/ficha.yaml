@@ -1,0 +1,106 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: 'NAVEGADOR DE ROBÔS: +1.495 POR DIA'
+  destaque: '+1.495'
+  objeto: uma janela de navegador dourada estourando ao meio, com a mão de metal de
+    um robô saindo de dentro entre faíscas e luz amarela
+  fontes:
+  - nome: github.com/topics
+    trecho: 'blood-browser: 3.823 estrelas desde 25/12/2026, média de 1.495 por dia'
+abertura:
+  cena: sala escura à noite, cheia de telas apagadas, só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: A internet acaba de ganhar um navegador que não é pra você. É pra robô. E
+    ele já junta quase mil e quinhentas estrelas por dia.
+- etapa: panorama
+  fala: Esse é o Top cinco de automação e produtividade no GitHub. Juntos, eles ganham
+    em média duas mil trezentas e quinze estrelas por dia desde a criação. Vou do
+    quinto ao primeiro, e um deles é suspeito.
+  numero: '2.315'
+- etapa: repo
+  repo: oldfast1998/superagi
+  desc: Promete assistentes de IA que trabalham sozinhos, mas tem sinais de página
+    falsa. Não baixe.
+  destaque: página falsa
+  numero: '82'
+  fala: Em quinto, já com alerta. SuperAGI promete assistentes de IA que trabalham
+    sozinhos. O nome é de um projeto conhecido, mas esta página é outra, criada há
+    seis dias. Ganha oitenta e duas estrelas por dia, e ninguém fez uma cópia pra
+    mexer. Eu não instalaria.
+- etapa: repo
+  repo: sherwinvishesh/bungee
+  desc: Assistente que faz a tarefa nos seus programas e depois consegue voltar atrás.
+  destaque: voltar atrás
+  numero: '94'
+  fala: Número quatro, Bungee. Você fala a tarefa, e ele clica e digita nos seus programas
+    enquanto você olha. Errou? Um botão tenta deixar tudo como estava. Antes de pagar
+    ou apagar, ele pergunta. São noventa e quatro estrelas por dia, e ainda é a primeira
+    versão.
+- etapa: repo
+  repo: pingdotgg/t3os
+  desc: Sistema que transforma um computador parado em máquina só para robôs de IA.
+  destaque: robôs de IA
+  numero: '240'
+  fala: E agora o pódio, com um aviso. T três OS transforma um computador parado em
+    casa de robôs de IA. Só que a instalação apaga a máquina inteira, e o próprio
+    autor pede cuidado, porque está no comecinho. Mesmo assim, ganha duzentas e quarenta
+    estrelas por dia.
+- etapa: repo
+  repo: ersinkoc/phonebox
+  desc: Transforma um celular Android velho em painel de controle do seu computador.
+  destaque: celular Android velho
+  numero: '404'
+  fala: A prata está na sua gaveta. PhoneBox pega aquele celular Android velho e transforma
+    num painel pro computador, com música, atalhos e botões de toque. Sem criar conta
+    e sem nuvem. São quatrocentas e quatro estrelas por dia, e já passou de vinte
+    mil no total.
+- etapa: repo
+  repo: context-dot-dev/blood-browser
+  desc: Navegador inteiro num arquivo só, feito para programas e IAs usarem sozinhos.
+  destaque: num arquivo só
+  numero: '1.495'
+  fala: E o primeiro lugar? Blood Browser. Um navegador inteiro num arquivo só, feito
+    pra robô usar. Ele clica, preenche e tira foto das páginas sozinho. Nasceu no
+    Natal e já faz mil quatrocentas e noventa e cinco estrelas por dia. A internet
+    já não é só de gente.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro, o celular da gaveta ou o navegador de
+    robô? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos
+    em vez de só copiar, e direto na internet.
+trocas:
+  Top cinco: Top 5
+  mil e quinhentas: '1.500'
+  duas mil trezentas e quinze: '2.315'
+  oitenta e duas: '82'
+  noventa e quatro: '94'
+  T três OS: T3 OS
+  duzentas e quarenta: '240'
+  quatrocentas e quatro: '404'
+  vinte mil: '20.000'
+  mil quatrocentas e noventa e cinco: '1.495'
+cores:
+  bombando: '#FACC15'
+  primeiro: '#FACC15'
+  robô: '#FACC15'
+  suspeito: '#ff2a1f'
+  alerta: '#ff2a1f'
+  aviso: '#ff2a1f'
+  apaga: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 no celular velho 📱'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: O navegador feito para robôs que ganha 1.495 estrelas por dia no GitHub
+  contexto: O Top 5 do GitHub em automação e produtividade, de 28/12/2026, medido
+    em estrelas por dia desde a criação. O destaque é o Blood Browser, um navegador
+    inteiro num arquivo só, feito para programas e IAs, com média de 1.495 estrelas
+    por dia.
+  telegram: 'O que mais cresce no GitHub em automação: o Blood Browser, navegador
+    num arquivo só, feito para robôs e IAs, com média de 1.495 estrelas por dia desde
+    a criação. Na prata, o PhoneBox transforma o celular Android velho em painel do
+    computador. Atenção: a página superagi (oldfast1998) usa o nome de um projeto
+    conhecido e tem sinais de página falsa, não baixe nem instale.'
