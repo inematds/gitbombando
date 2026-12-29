@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "SUA IA AGORA LÊ A INTERNET",
+  "destaque": "INTERNET"
+ },
+ "repos": {
+  "Panniantong/Agent-Reach": {
+   "gancho": [
+    "SUA IA LÊ REDDIT,",
+    "YOUTUBE E TWITTER"
+   ],
+   "o_que_e": "Um programa gratuito que dá ao seu assistente de IA acesso a sites como YouTube, Reddit, Twitter e GitHub, para buscar e ler o conteúdo.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Lê legendas de vídeo",
+     "texto": "Pega o texto de vídeos do YouTube e do Bilibili para a IA trabalhar."
+    },
+    {
+     "icone": "download",
+     "titulo": "Código aberto e grátis",
+     "texto": "Instala no seu computador e liga no Claude Code, no Codex e no Cursor."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PERGUNTA À IA",
+    "ELA BUSCA E LÊ"
+   ]
+  },
+  "Thysrael/Horizon": {
+   "gancho": [
+    "NOTÍCIA FILTRADA",
+    "POR IA, TODO DIA"
+   ],
+   "o_que_e": "Um radar de notícias pessoal que junta fontes espalhadas, tira as repetidas e usa IA para montar um resumo diário do que vale a leitura.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Menos repetição",
+     "texto": "Coleta, filtra e remove notícias duplicadas antes de chegar até você."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chega onde você lê",
+     "texto": "Entrega o resumo por e-mail, Feishu ou WeChat, em inglês e chinês."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "TESTE DE INVASÃO",
+    "FEITO POR IA"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que simula ataques por conta própria, no papel do time que testa a segurança de um sistema.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Age por conta própria",
+     "texto": "É um agente autônomo, feito para equipes que simulam ataques reais."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "A versão atual é um programa de terminal que funciona com o Docker."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ALVO AUTORIZADO",
+    "A IA TESTA"
+   ]
+  },
+  "0x0funky/agent-sprite-forge": {
+   "gancho": [
+    "DESCREVA O JOGO.",
+    "A IA DESENHA."
+   ],
+   "o_que_e": "Um pacote de habilidades para assistentes de IA que transforma um pedido em arte de jogo 2D: personagens, golpes, mapas e até jogos inteiros.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Joga no navegador",
+     "texto": "Além da arte, cria jogos completos que você abre direto no navegador."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Basta uma assinatura",
+     "texto": "Codex, Grok ou Antigravity fazem tudo, sem chave de acesso extra."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "A IA DESENHA",
+    "JOGO PRONTO"
+   ]
+  },
+  "opendatalab/MinerU": {
+   "gancho": [
+    "PDF COMPLICADO?",
+    "A IA ENTENDE."
+   ],
+   "o_que_e": "Uma ferramenta que converte PDFs, imagens e arquivos do Office em texto organizado, pronto para uma IA ler e usar.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Lê até documento torto",
+     "texto": "Corrige a inclinação e a perspectiva de páginas escaneadas e de fotos."
+    },
+    {
+     "icone": "search",
+     "titulo": "Extrai mais que texto",
+     "texto": "Separa tabelas, fórmulas e figuras, e cita a página de origem."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O PDF",
+    "ELE CONVERTE",
+    "A IA LÊ"
+   ]
+  },
+  "lusor-ai/lusor": {
+   "gancho": [
+    "SUA IA MEXENDO",
+    "NO CELULAR"
+   ],
+   "o_que_e": "Uma ferramenta que deixa assistentes como Claude e ChatGPT usarem aplicativos de verdade em iPhones e Androids, no seu aparelho ou na nuvem.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Aplicativos reais",
+     "texto": "Usa os aplicativos do dia a dia no aparelho, não só simuladores."
+    },
+    {
+     "icone": "link",
+     "titulo": "Android sem conta",
+     "texto": "No Android, roda no seu computador por Wi-Fi ou USB, sem criar conta."
+    }
+   ],
+   "fluxo": [
+    "LIGA O CELULAR",
+    "PEDE À IA",
+    "ELA USA O APP"
+   ]
+  },
+  "sergebulaev/linkedin-skills": {
+   "gancho": [
+    "POST NO LINKEDIN",
+    "COM A SUA VOZ"
+   ],
+   "o_que_e": "Um pacote de 12 habilidades para Claude Code e Codex que escreve posts, comentários e respostas para o LinkedIn no seu jeito de falar.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Você aprova antes",
+     "texto": "Nada é publicado sem o seu sim: o texto espera a sua aprovação."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Sem programar",
+     "texto": "Funciona também no Claude pela web e tira do texto os sinais de IA."
+    }
+   ],
+   "fluxo": [
+    "PEDE O POST",
+    "A IA ESCREVE",
+    "VOCÊ APROVA"
+   ]
+  },
+  "thisnick/agent-wechat": {
+   "gancho": [
+    "WECHAT SEM O",
+    "APP OFICIAL"
+   ],
+   "o_que_e": "Um programa de código aberto para usar o WeChat, o aplicativo de mensagens chinês, no computador ou por um agente de IA, sem o app oficial.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Conversa completa",
+     "texto": "Cobre mensagens, grupos, fotos, áudios e chamadas de voz e vídeo."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Ligado a agentes de IA",
+     "texto": "Tem um complemento para o OpenClaw usar a sua conta do WeChat."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ENTRA NA CONTA",
+    "USA COM A IA"
+   ]
+  },
+  "NVIDIA/warp": {
+   "gancho": [
+    "SIMULE A FÍSICA",
+    "EM PYTHON"
+   ],
+   "o_que_e": "Uma ferramenta da NVIDIA que acelera programas em Python na placa de vídeo, para simulação física, robótica e aprendizado de máquina.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Muito em pouco código",
+     "texto": "Um exemplo do projeto simula um milhão de partículas em 20 linhas."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Com ou sem placa",
+     "texto": "O mesmo código em Python roda no processador ou na placa de vídeo."
+    }
+   ],
+   "fluxo": [
+    "ESCREVE PYTHON",
+    "O WARP ACELERA",
+    "VÊ A SIMULAÇÃO"
+   ]
+  },
+  "google/or-tools": {
+   "gancho": [
+    "QUAL A MELHOR ROTA?",
+    "ELE CALCULA."
+   ],
+   "o_que_e": "Um conjunto de ferramentas do Google que procura a melhor solução entre muitas combinações, como rotas de veículos e encaixe de volumes.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Rotas e encaixes",
+     "texto": "Resolve rotas de veículos, caminhos mais curtos e divisão de volumes."
+    },
+    {
+     "icone": "code",
+     "titulo": "Várias linguagens",
+     "texto": "É feito em C++ e pode ser usado com Python, C# e Java, em código aberto."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE O CASO",
+    "ELE CALCULA",
+    "MELHOR SOLUÇÃO"
+   ]
+  }
+ },
+ "legenda_abertura": "Sua IA já consegue ler o Reddit, assistir ao YouTube pela legenda e até mexer no celular. Passe o carrossel e veja os 10 projetos que mais ganharam estrelas hoje no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje em carrossel: IA que lê a internet, usa o celular, desenha jogos e entende PDF complicado. Veja qual deles resolve um problema seu. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

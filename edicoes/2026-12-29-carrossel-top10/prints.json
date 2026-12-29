@@ -1,0 +1,91 @@
+{
+ "Panniantong/Agent-Reach": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Panniantong/Agent-Reach",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Thysrael/Horizon": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png",
+  "tam": [
+   1400,
+   1396
+  ],
+  "existente": true
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ],
+  "existente": true
+ },
+ "0x0funky/agent-sprite-forge": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp",
+  "tam": [
+   800,
+   450
+  ],
+  "existente": true
+ },
+ "opendatalab/MinerU": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "lusor-ai/lusor": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/9ab62e8a-730e-4e4d-b339-a67a0677f424",
+  "tam": [
+   540,
+   1172
+  ],
+  "existente": true
+ },
+ "sergebulaev/linkedin-skills": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/assets/linkedin-skills-hero.png",
+  "tam": [
+   1280,
+   640
+  ],
+  "existente": true
+ },
+ "thisnick/agent-wechat": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "NVIDIA/warp": {
+  "fonte": "readme",
+  "url": "https://github.com/NVIDIA/warp/raw/main/docs/img/header.jpg",
+  "tam": [
+   1200,
+   800
+  ],
+  "existente": true
+ },
+ "google/or-tools": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/google/or-tools",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ }
+}
