@@ -20,7 +20,7 @@ partes:
   - etapa: disfarce
     fala: "E olha só: o nome do comando vem picado em três pedaços. Quem não tem o que esconder não faz isso. A gente leu o código dessas páginas, uma por uma, e viu o mesmo truque em todas."
   - etapa: nomes
-    copias: ["Filmora", "Corel VideoStudio", "Unreal Engine", "Cinema 4D", "google-adk", "LocalAI", "unsloth", "plandex"]
+    copias: ["Filmora", "Corel VideoStudio", "Unreal Engine", "Cinema 4D", "google-adk", "LocalAI", "unsloth", "langgraph"]
     fala: "E elas usam nome que você conhece: Filmora, Corel, Unreal, e até ferramenta do Google. Cada página saiu de uma conta diferente, todas criadas agora em dezembro. Então vai sempre pelo site oficial. Estrela não garante nada."
   - etapa: sinais
     fala: "E como que você percebe? Primeiro: centenas de estrelas e nenhuma cópia do projeto lá no GitHub. Projeto bom, o povo copia pra mexer. Segundo: a conta de quem publicou tem poucos dias. Terceiro: o caminho pra instalar é só colar um comando, sem explicar o que ele faz."
