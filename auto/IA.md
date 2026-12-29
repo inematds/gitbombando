@@ -34,6 +34,7 @@ Os dois carrosséis compartilham as etapas carrossel_*. Os modos dia/semana/mês
 - `tipo`: `assinatura` ou `api`.
 - `motor`: `claude` ou `codex` na assinatura; `anthropic`, `openai` ou `openrouter` para API direta. As cinco opções estão documentadas com `#` no próprio `auto/ia.yaml`, prontas para consultar e copiar ao editar uma etapa.
 - `modelo`: ID completo escolhido para essa etapa.
+- `capacidade`: `texto` e `visao` acompanham a chave Claude/Codex do exb; `imagem` (capa) e `mcp` (Metricool) ficam no motor escolhido aqui.
 - `esforco`: `low`, `medium`, `high`, `xhigh`; Claude/Anthropic também aceitam `max`; OpenAI/OpenRouter aceitam ainda `none`, `minimal` e `max`, conforme o modelo. O provedor ainda precisa suportar esse nível no modelo escolhido.
 - `timeout`: limite em segundos, de 1 a 3600.
 - `max_tokens`: teto de saída na API. Não representa um teto de gasto em dólares. Roteiro e textos podem fazer até duas tentativas para corrigir validação; a consulta da agenda também tenta até duas vezes. Publicação não tem repetição automática pelo executor.

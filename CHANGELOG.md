@@ -1,5 +1,9 @@
 # CHANGELOG — gitbombando
 
+## 1.11.3 — 29/12/2026
+- `auto/ia.yaml` declara a `capacidade` de cada etapa (Nei: "começa pelos 4 da chave do exb"): as cinco de texto e revisão passam a acompanhar a chave Claude/Codex do exb; capa (imagem) e Metricool (MCP) ficam no motor de hoje. Nenhum motor mudou.
+- Teste real das duas revisões no Codex, em cópia e sem publicar: aprovou o vídeo e o carrossel de 28/12 e reprovou as versões com defeito plantado (6 quadros pretos; slide 3 preto).
+
 ## 1.11.2 — 22/11/2026
 - Todo reel vai também ao grupo INEMA.FREE (https://t.me/+Trl-P9FduY8zMjdh), pela conta do Nei: vídeo com legenda curta e, abaixo, os links dos tops e depois o link do YouTube (`bin/postar_free.py`, uma vez por edição em `free.log`).
 - Se o vídeo ainda está na fila do x3, um serviço à parte (`gb-free-<edição>`) espera o YouTube publicar (até 12 h) e posta já com o link.

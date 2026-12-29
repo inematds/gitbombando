@@ -57,6 +57,8 @@
 # 22/12/2026 (Nei): "passa essas 5 etapas para a assinatura" + "usa as variáveis de modelos".
 # NÍVEIS: modelo/esforco = SUPER|TOPO|EXECUTOR|MENOR leem ~/.config/inema/modelos.env.
 # Operação atual: texto/revisão no Claude por assinatura (níveis); capa no Codex; Metricool no Codex/MCP.
+# 29/12/2026 (Nei: "começa pelos 4 da chave do exb"): `capacidade` diz ao exb o que cada etapa precisa.
+# texto e visao podem trocar entre Claude e Codex; imagem (capa) e mcp (Metricool) ficam no motor de hoje.
 versao: 1
 api:
   autorizada: true
@@ -86,6 +88,7 @@ etapas:
   roteiro:
     tipo: "assinatura"
     motor: "claude"
+    capacidade: texto
     modelo: EXECUTOR
     esforco: EXECUTOR
     timeout: 1800
@@ -94,6 +97,7 @@ etapas:
   capa:
     tipo: assinatura
     motor: codex
+    capacidade: imagem
     modelo: EXECUTOR
     esforco: EXECUTOR
     timeout: 1800
@@ -101,6 +105,7 @@ etapas:
   revisao_video:
     tipo: "assinatura"
     motor: "claude"
+    capacidade: visao
     modelo: TOPO
     esforco: TOPO
     timeout: 900
@@ -109,6 +114,7 @@ etapas:
   carrossel_filtro:
     tipo: "assinatura"
     motor: "claude"
+    capacidade: texto
     modelo: EXECUTOR
     esforco: EXECUTOR
     timeout: 300
@@ -117,6 +123,7 @@ etapas:
   carrossel_textos:
     tipo: "assinatura"
     motor: "claude"
+    capacidade: texto
     modelo: EXECUTOR
     esforco: EXECUTOR
     timeout: 1800
@@ -125,6 +132,7 @@ etapas:
   carrossel_revisao:
     tipo: "assinatura"
     motor: "claude"
+    capacidade: visao
     modelo: TOPO
     esforco: TOPO
     timeout: 900
@@ -133,6 +141,7 @@ etapas:
   metricool_agenda:
     tipo: "assinatura"
     motor: "codex"
+    capacidade: mcp
     modelo: EXECUTOR
     esforco: EXECUTOR
     timeout: 600
@@ -142,6 +151,7 @@ etapas:
   metricool_publicacao:
     tipo: "assinatura"
     motor: "codex"
+    capacidade: mcp
     modelo: EXECUTOR
     esforco: EXECUTOR
     timeout: 900
