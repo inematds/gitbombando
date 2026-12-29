@@ -1,0 +1,104 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: SEU BOLSO NA MIRA DA IA
+  destaque: BOLSO
+  objeto: um celular dourado gigante rachando ao meio, com moedas de ouro explodindo
+    de dentro da tela entre faíscas e raios de luz amarela
+  fontes:
+  - nome: github.com/topics
+    trecho: 'paywall-expert: 1.266 estrelas desde 24/12/2026, média de 232 por dia'
+abertura:
+  cena: sala escura à noite, cheia de celulares apagados, só a luz amarela vindo do
+    centro
+partes:
+- etapa: gancho
+  fala: Sabe aquela tela que pede pra você assinar o aplicativo? Agora tem IA ajudando
+    a decidir quanto cobrar de você.
+- etapa: panorama
+  fala: Esse é o Top cinco de Claude Code, a IA que programa, e das habilidades que
+    o pessoal cria pra ela. Juntos, eles ganham em média novecentas e cinco estrelas
+    por dia desde a criação. Vou do quinto ao primeiro, e logo o quinto tem um golpe
+    no caminho.
+  numero: '905'
+- etapa: repo
+  repo: zheznanohana/nekodrop
+  desc: Troca arquivos pelo ar entre iPhone e Windows, em notebooks com placa compatível.
+  destaque: iPhone e Windows
+  numero: '143'
+  fala: 'Em quinto, uma briga antiga: iPhone e Windows. NekoDrop faz os dois trocarem
+    arquivos pelo ar, sem instalar nada no iPhone. São cento e quarenta e três estrelas
+    por dia. Mas cuidado: o autor avisa que existe um site falso espalhando vírus.'
+- etapa: repo
+  repo: vercel-labs/ui
+  desc: Kit de peças prontas para a IA montar telas de sites e aplicativos.
+  destaque: peças prontas
+  numero: '146'
+  fala: 'Número quatro, UI SDK, da Vercel, empresa famosa entre programadores. É um
+    kit de peças pra IA montar telas: menus, janelas, coisas de arrastar e soltar.
+    São cento e quarenta e seis estrelas por dia, e ainda está em fase de teste.'
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Ensina a IA a criar vídeos de lançamento, com roteiro, animação e música.
+  destaque: vídeos de lançamento
+  numero: '170'
+  fala: 'E agora o pódio. Cinetic transforma um pedido seu em vídeo de lançamento:
+    a IA ajuda no roteiro, anima e corta no ritmo da música. Você recebe o filme e
+    o código pra mudar tudo. Já passou de quinze mil estrelas, e ganha cento e setenta
+    por dia.'
+- etapa: repo
+  repo: TiElixir/blender-anything
+  desc: Você filma um lugar com o celular, e a IA refaz tudo em 3D no tamanho real.
+  destaque: tamanho real
+  numero: '214'
+  fala: 'A prata parece mágica. Você filma a sua sala com o celular, e o Blender Anything
+    faz a IA refazer tudo em três D, no tamanho real. E ele é honesto: avisa o que
+    mediu e o que chutou. São duzentas e quatorze estrelas por dia.'
+- etapa: repo
+  repo: adaptyteam/paywall-expert
+  desc: Ajuda donos de aplicativo a decidir o preço da assinatura com conta, não no
+    chute.
+  destaque: preço da assinatura
+  numero: '232'
+  fala: 'E o primeiro lugar mexe com dinheiro. Paywall Expert ajuda donos de aplicativo
+    a decidir o preço da assinatura: sobe, espera ou volta atrás. Nasceu há cinco
+    dias e já faz duzentas e trinta e duas estrelas por dia. E quem paga a conta é
+    você.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro, a sala em três D ou o iPhone conversando
+    com o Windows? Tá tudo no inema ponto club, mas lá você aprende a integrar esses
+    projetos em vez de só copiar, e direto na internet.
+trocas:
+  Top cinco: Top 5
+  novecentas e cinco: '905'
+  cento e quarenta e três: '143'
+  cento e quarenta e seis: '146'
+  quinze mil: '15.000'
+  cento e setenta: '170'
+  duzentas e quatorze: '214'
+  duzentas e trinta e duas: '232'
+  três D: 3D
+cores:
+  primeiro: '#FACC15'
+  mágica: '#FACC15'
+  dinheiro: '#FACC15'
+  golpe: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  falso: '#ff2a1f'
+  vírus: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 na minha sala 🏠'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: A IA que ajuda a decidir quanto você paga já ganha 232 estrelas por dia
+  contexto: O Top 5 do GitHub em Claude Code, MCP e skills, de 29/12/2026, medido
+    em estrelas por dia desde a criação. O destaque é o Paywall Expert, que ajuda
+    donos de aplicativo a decidir o preço da assinatura, com média de 232 estrelas
+    por dia.
+  telegram: 'O que mais cresce no GitHub em Claude Code, MCP e skills: o Paywall Expert,
+    que ajuda donos de aplicativo a decidir o preço da assinatura, com média de 232
+    estrelas por dia desde a criação. Na prata, o Blender Anything refaz em 3D um
+    lugar filmado com o celular. Atenção: o autor do NekoDrop avisa que existe um
+    site falso com vírus, baixe só pela página oficial do projeto.'

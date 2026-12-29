@@ -1,0 +1,14 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB grande e manchete igual à ficha, posições e números dos cartões batem com o top10.json, avatar presente em todos os quadros e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a legenda cai sobre as faíscas da capa e a parte ainda não falada, em cinza, quase some; pôr uma faixa escura atrás",
+  "0.05–4.0 s: a capa fica igual por pelo menos 4 s; um zoom ou a troca para a tela de assinatura do aplicativo seguraria melhor quem está rolando o feed",
+  "12.2–20.41 s: o ranking já mostra os cinco nomes e o primeiro lugar antes da contagem; esconder o #1 manteria o suspense",
+  "12.2–20.41 s: as barras ocupam só o alto do quadro e sobra um vazio escuro embaixo; aumentar as linhas do gráfico",
+  "28.61 s: o alerta do site falso do NekoDrop não aparece no cartão neste quadro; um selo vermelho 'cuidado: site falso' reforçaria o aviso",
+  "36.82–94.25 s: os cartões são só texto e ícone; um print ou demonstração do projeto, como a sala em 3D do Blender Anything, daria mais impacto",
+  "102.46–110.66 s: os textos pequenos do banner INEMA.CLUB ficam ilegíveis no celular; usar uma versão com menos itens"
+ ]
+}

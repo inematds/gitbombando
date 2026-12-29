@@ -1,0 +1,7 @@
+A IA que ajuda a decidir quanto você paga já ganha 232 estrelas por dia
+
+#1 adaptyteam/paywall-expert — https://github.com/adaptyteam/paywall-expert
+#2 TiElixir/blender-anything — https://github.com/TiElixir/blender-anything
+#3 Leonxlnx/cinetic — https://github.com/Leonxlnx/cinetic
+#4 vercel-labs/ui — https://github.com/vercel-labs/ui
+#5 zheznanohana/nekodrop — https://github.com/zheznanohana/nekodrop

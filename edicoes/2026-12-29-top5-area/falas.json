@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Sabe aquela tela que pede pra você assinar o aplicativo? Agora tem IA ajudando a decidir quanto cobrar de você.",
+  "legenda": "Sabe aquela tela que pede pra você assinar o aplicativo? Agora tem IA ajudando a decidir quanto cobrar de você."
+ },
+ {
+  "id": "f2",
+  "fala": "Esse é o Top cinco de Claude Code, a IA que programa, e das habilidades que o pessoal cria pra ela. Juntos, eles ganham em média novecentas e cinco estrelas por dia desde a criação. Vou do quinto ao primeiro, e logo o quinto tem um golpe no caminho.",
+  "legenda": "Esse é o Top 5 de Claude Code, a IA que programa, e das habilidades que o pessoal cria pra ela. Juntos, eles ganham em média 905 estrelas por dia desde a criação. Vou do quinto ao primeiro, e logo o quinto tem um golpe no caminho."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, uma briga antiga: iPhone e Windows. NekoDrop faz os dois trocarem arquivos pelo ar, sem instalar nada no iPhone. São cento e quarenta e três estrelas por dia. Mas cuidado: o autor avisa que existe um site falso espalhando vírus.",
+  "legenda": "Em quinto, uma briga antiga: iPhone e Windows. NekoDrop faz os dois trocarem arquivos pelo ar, sem instalar nada no iPhone. São 143 estrelas por dia. Mas cuidado: o autor avisa que existe um site falso espalhando vírus."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, UI SDK, da Vercel, empresa famosa entre programadores. É um kit de peças pra IA montar telas: menus, janelas, coisas de arrastar e soltar. São cento e quarenta e seis estrelas por dia, e ainda está em fase de teste.",
+  "legenda": "Número quatro, UI SDK, da Vercel, empresa famosa entre programadores. É um kit de peças pra IA montar telas: menus, janelas, coisas de arrastar e soltar. São 146 estrelas por dia, e ainda está em fase de teste."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Cinetic transforma um pedido seu em vídeo de lançamento: a IA ajuda no roteiro, anima e corta no ritmo da música. Você recebe o filme e o código pra mudar tudo. Já passou de quinze mil estrelas, e ganha cento e setenta por dia.",
+  "legenda": "E agora o pódio. Cinetic transforma um pedido seu em vídeo de lançamento: a IA ajuda no roteiro, anima e corta no ritmo da música. Você recebe o filme e o código pra mudar tudo. Já passou de 15.000 estrelas, e ganha 170 por dia."
+ },
+ {
+  "id": "f6",
+  "fala": "A prata parece mágica. Você filma a sua sala com o celular, e o Blender Anything faz a IA refazer tudo em três D, no tamanho real. E ele é honesto: avisa o que mediu e o que chutou. São duzentas e quatorze estrelas por dia.",
+  "legenda": "A prata parece mágica. Você filma a sua sala com o celular, e o Blender Anything faz a IA refazer tudo em 3D, no tamanho real. E ele é honesto: avisa o que mediu e o que chutou. São 214 estrelas por dia."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar mexe com dinheiro. Paywall Expert ajuda donos de aplicativo a decidir o preço da assinatura: sobe, espera ou volta atrás. Nasceu há cinco dias e já faz duzentas e trinta e duas estrelas por dia. E quem paga a conta é você.",
+  "legenda": "E o primeiro lugar mexe com dinheiro. Paywall Expert ajuda donos de aplicativo a decidir o preço da assinatura: sobe, espera ou volta atrás. Nasceu há cinco dias e já faz 232 estrelas por dia. E quem paga a conta é você."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro, a sala em três D ou o iPhone conversando com o Windows? Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro, a sala em 3D ou o iPhone conversando com o Windows? Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
