@@ -1,5 +1,10 @@
 # CHANGELOG — gitbombando
 
+## 1.11.4 — 29/12/2026
+- Coleta da área e de agentes deixa de fora repositório que parece falso: menos de 3 forks por mil estrelas (medido em 540 projetos do histórico: os 23 abaixo do corte eram cópia ou isca). Passa a respeitar também o `auto/bloqueados.txt`, antes lido só pela coleta do Trending.
+- A busca olha 100 repositórios por tópico (eram 30). Em agentes, sem os falsos, sobravam 6 candidatos; com 100 ficam 78. O filtro de tema passa a avaliar os 40 primeiros (eram 16).
+- Testes em `tests/test_area_falsos.py`.
+
 ## 1.11.3 — 29/12/2026
 - `auto/ia.yaml` declara a `capacidade` de cada etapa (Nei: "começa pelos 4 da chave do exb"): as cinco de texto e revisão passam a acompanhar a chave Claude/Codex do exb; capa (imagem) e Metricool (MCP) ficam no motor de hoje. Nenhum motor mudou.
 - Teste real das duas revisões no Codex, em cópia e sem publicar: aprovou o vídeo e o carrossel de 28/12 e reprovou as versões com defeito plantado (6 quadros pretos; slide 3 preto).

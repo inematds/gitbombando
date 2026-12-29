@@ -24,6 +24,9 @@ from auto.ia import executar as executar_ia
 HIST = R / "historico/carrossel-area.jsonl"
 QTD = 8
 # conteúdo adulto/sem filtro não entra (revisor reprovou em 04/11/2026)
+# Cópia falsa de projeto famoso (29/12/2026): estrelas compradas e quase nenhum fork. Em 540 projetos do histórico, os 23
+# abaixo de 3 forks por mil estrelas eram cópia ou isca; o primeiro acima do corte tem 5 por mil.
+FORKS_POR_MIL = 3
 IMPROPRIO = re.compile(r"nsfw|uncensor|adult|porn|hentai|nude|nudify|undress|18\+|xxx|deepnude|jailbreak|sex", re.I)
 
 # 1 = segunda … 7 = domingo (Nei, 04/11/2026: "um por dia, pegando assunto e vendo os melhores de cada um")
@@ -73,26 +76,44 @@ def usados(chave, dia):
     return out
 
 
+def parece_falso(it):
+    """Centenas de estrelas e quase nenhum fork. Sem o número de forks não dá para julgar: fica."""
+    forks, estrelas = it.get("forks_count"), it.get("stargazers_count") or 0
+    return forks is not None and forks * 1000 < FORKS_POR_MIL * estrelas
+
+
+def bloqueados():
+    """auto/bloqueados.txt: um dono/repo por linha (# comenta), a mesma lista da coleta do Trending."""
+    arq = R / "auto/bloqueados.txt"
+    linhas = arq.read_text().splitlines() if arq.exists() else []
+    return {l.split("#")[0].strip().lower() for l in linhas} - {""}
+
+
 def buscar(area, dia, dias_criado):
+    fora = bloqueados()
     desde = (dia - dt.timedelta(days=dias_criado)).isoformat()
     ativo = (dia - dt.timedelta(days=14)).isoformat()
     achados = {}
     for t in area["topicos"]:
         q = f"topic:{t} created:>={desde} pushed:>={ativo} stars:>=300 archived:false fork:false"
         try:
-            j = json.loads(gh(f"search/repositories?q={q.replace(' ', '+')}&sort=stars&order=desc&per_page=30"))
+            j = json.loads(gh(f"search/repositories?q={q.replace(' ', '+')}&sort=stars&order=desc&per_page=100"))
         except RuntimeError as e:
             log(e); continue
         for it in j.get("items", []):
             alvo = " ".join([it["full_name"], it.get("description") or "", " ".join(it.get("topics") or [])])
             if IMPROPRIO.search(alvo):
                 log(f"fora (impróprio): {it['full_name']}"); continue
+            if it["full_name"].lower() in fora:
+                log(f"fora (auto/bloqueados.txt): {it['full_name']}"); continue
+            if parece_falso(it):
+                log(f"fora (parece falso): {it['full_name']} · {it['stargazers_count']} estrelas e {it['forks_count']} forks"); continue
             achados.setdefault(it["full_name"], it)
         time.sleep(2.5)  # busca: 30 por minuto
     return achados
 
 
-def no_tema(area, itens, n=16, pasta=None, minimo=QTD):
+def no_tema(area, itens, n=40, pasta=None, minimo=QTD):
     """09/11/2026 (revisor + Nei): android-ad-cleaner (removedor de anúncios) entrou em "agentes" só porque se marcou
     ai-agent. O claude -p (assinatura) olha os n primeiros e diz quais fogem do tema. Falhou → lista intacta."""
     import os
