@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "A NVIDIA tem uma inteligência artificial que usa o computador no lugar de uma pessoa. Você dá a tarefa, e ela mexe nos programas. O projeto mais que dobrou de tamanho em uma semana.",
+  "legenda": "A NVIDIA tem uma inteligência artificial que usa o computador no lugar de uma pessoa. Você dá a tarefa, e ela mexe nos programas. O projeto mais que dobrou de tamanho em uma semana."
+ },
+ {
+  "id": "f2",
+  "fala": "Ele está no Top cinco do GitHub. Juntos, os cinco projetos ganharam trinta e seis mil quinhentas e trinta e duas estrelas na semana. Vou do quinto ao primeiro.",
+  "legenda": "Ele está no Top cinco do GitHub. Juntos, os cinco projetos ganharam 36.532 estrelas na semana. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Horizon. Cansou de tanta notícia repetida? Ele junta as suas fontes, dá nota para cada assunto e entrega um resumo do dia. Por enquanto, em inglês e chinês. Foram seis mil cento e sessenta e três estrelas.",
+  "legenda": "Em quinto, Horizon. Cansou de tanta notícia repetida? Ele junta as suas fontes, dá nota para cada assunto e entrega um resumo do dia. Por enquanto, em inglês e chinês. Foram 6.163 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro: Cinetic. Você descreve um produto, e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Dá para lançar uma ideia sem abrir um editor. Ganhou seis mil novecentas e sessenta e oito estrelas.",
+  "legenda": "Número quatro: Cinetic. Você descreve um produto, e a sua inteligência artificial escreve o roteiro, anima e corta no ritmo da música. Dá para lançar uma ideia sem abrir um editor. Ganhou 6.968 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, NOCA, a tal da NVIDIA. Ela usa programas, navegador e terminal para cumprir o que você pediu. Mas calma: ainda é experimental, e roda em uma máquina isolada, por segurança. Mais sete mil trezentas e quatro estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, NOCA, a tal da NVIDIA. Ela usa programas, navegador e terminal para cumprir o que você pediu. Mas calma: ainda é experimental, e roda em uma máquina isolada, por segurança. Mais 7.304 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em segundo, Reverse API Engineer. Sabe aquele site que obriga você a copiar tudo na mão? A inteligência artificial observa como ele funciona e cria um programa que busca os dados. Cuidado: respeite as regras do site. Foram sete mil oitocentas e vinte e cinco estrelas.",
+  "legenda": "Em segundo, Reverse API Engineer. Sabe aquele site que obriga você a copiar tudo na mão? A inteligência artificial observa como ele funciona e cria um programa que busca os dados. Cuidado: respeite as regras do site. Foram 7.825 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "E o número um da semana: UI UX Pro Max. Você conta qual é o seu negócio, e ele ensina a sua inteligência artificial a escolher o estilo e montar a página. Levou oito mil duzentas e setenta e duas estrelas. Site com cara de amador perdeu a desculpa.",
+  "legenda": "E o número um da semana: UI UX Pro Max. Você conta qual é o seu negócio, e ele ensina a sua inteligência artificial a escolher o estilo e montar a página. Levou 8.272 estrelas. Site com cara de amador perdeu a desculpa."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet."
+ }
+]

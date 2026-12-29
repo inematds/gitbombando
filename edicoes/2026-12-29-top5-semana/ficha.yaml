@@ -1,0 +1,98 @@
+modo: semana
+gancho:
+  tipo: noticia
+  manchete: A IA MEXE NO PC SOZINHA
+  destaque: SOZINHA
+  objeto: um mouse de computador gigante rachando ao meio, com raios de luz amarela
+    escapando pelas rachaduras e teclas de teclado voando em volta
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: NVIDIA/NOCA · 7,304 stars this week (6.894 → 14.198, +105,9%)
+  - nome: github.com/NVIDIA/NOCA
+    trecho: a computer-use agent and CLI for desktop, browser, and terminal workflows
+      on isolated target machines
+abertura:
+  cena: escritório vazio e escuro à noite, fileiras de monitores apagados em silhueta,
+    só a luz amarela forte vindo do centro
+partes:
+- etapa: gancho
+  fala: A NVIDIA tem uma inteligência artificial que usa o computador no lugar de
+    uma pessoa. Você dá a tarefa, e ela mexe nos programas. O projeto mais que dobrou
+    de tamanho em uma semana.
+- etapa: panorama
+  fala: Ele está no Top cinco do GitHub. Juntos, os cinco projetos ganharam trinta
+    e seis mil quinhentas e trinta e duas estrelas na semana. Vou do quinto ao primeiro.
+  numero: '36.532'
+- etapa: repo
+  repo: Thysrael/Horizon
+  desc: Radar de notícias com IA que junta suas fontes e separa o que vale a leitura.
+  destaque: o que vale a leitura
+  numero: '6.163'
+  fala: Em quinto, Horizon. Cansou de tanta notícia repetida? Ele junta as suas fontes,
+    dá nota para cada assunto e entrega um resumo do dia. Por enquanto, em inglês
+    e chinês. Foram seis mil cento e sessenta e três estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve a ideia e a sua IA monta um vídeo animado, com roteiro e música.
+  destaque: vídeo animado
+  numero: '6.968'
+  fala: 'Número quatro: Cinetic. Você descreve um produto, e a sua inteligência artificial
+    escreve o roteiro, anima e corta no ritmo da música. Dá para lançar uma ideia
+    sem abrir um editor. Ganhou seis mil novecentas e sessenta e oito estrelas.'
+- etapa: repo
+  repo: NVIDIA/NOCA
+  desc: Agente de IA da NVIDIA que faz tarefas no computador, em uma máquina isolada.
+  destaque: faz tarefas no computador
+  numero: '7.304'
+  fala: 'E agora o pódio. Em terceiro, NOCA, a tal da NVIDIA. Ela usa programas, navegador
+    e terminal para cumprir o que você pediu. Mas calma: ainda é experimental, e roda
+    em uma máquina isolada, por segurança. Mais sete mil trezentas e quatro estrelas.'
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Você diz o que quer de um site, e a IA cria um programa que busca pra você.
+  destaque: busca pra você
+  numero: '7.825'
+  fala: 'Em segundo, Reverse API Engineer. Sabe aquele site que obriga você a copiar
+    tudo na mão? A inteligência artificial observa como ele funciona e cria um programa
+    que busca os dados. Cuidado: respeite as regras do site. Foram sete mil oitocentas
+    e vinte e cinco estrelas.'
+- etapa: repo
+  repo: nextlevelbuilder/ui-ux-pro-max-skill
+  desc: Ensina a sua IA a criar sites e aplicativos com visual de profissional.
+  destaque: visual de profissional
+  numero: '8.272'
+  fala: 'E o número um da semana: UI UX Pro Max. Você conta qual é o seu negócio,
+    e ele ensina a sua inteligência artificial a escolher o estilo e montar a página.
+    Levou oito mil duzentas e setenta e duas estrelas. Site com cara de amador perdeu
+    a desculpa.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto
+    club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é
+    direto na internet.
+trocas:
+  trinta e seis mil quinhentas e trinta e duas: '36.532'
+  seis mil cento e sessenta e três: '6.163'
+  seis mil novecentas e sessenta e oito: '6.968'
+  sete mil trezentas e quatro: '7.304'
+  sete mil oitocentas e vinte e cinco: '7.825'
+  oito mil duzentas e setenta e duas: '8.272'
+cores:
+  dobrou: '#FACC15'
+  pódio: '#FACC15'
+  experimental: '#ff2a1f'
+  cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: A IA da NVIDIA que mexe no PC sozinha e o líder com +8.272 estrelas na semana
+  contexto: O Top 5 do GitHub da semana de 29/12/2026, do quinto ao primeiro, sem
+    jargão. O destaque é o NOCA, agente experimental da NVIDIA que usa o computador
+    e mais que dobrou de tamanho, e o líder é o UI UX Pro Max, que ensina a IA a criar
+    sites com visual profissional, com 8.272 estrelas na semana.
+  telegram: 'O NOCA, agente experimental da NVIDIA que faz tarefas no computador,
+    mais que dobrou de tamanho em uma semana. O UI UX Pro Max lidera com 8.272 estrelas:
+    ele ensina a sua IA a criar sites com cara de profissional. E o Horizon separa
+    as notícias que valem a sua leitura.'

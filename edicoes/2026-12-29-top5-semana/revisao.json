@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas, números das pílulas e do ranking batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "81.12s e 88.83s (#1): os rótulos das barras do ui-ux-pro-max-skill se encostam e viram uma linha ilegível; abreviar para 167k, 175k ou rotular só a primeira e a última barra",
+  "81.12s e 88.83s (#1): as barras parecem todas iguais porque o eixo começa do zero; mostrar o ganho por dia ou cortar o eixo deixaria o crescimento do líder visível",
+  "0.05s a 4.0s (capa): a legenda passa por cima do mouse e perde força, e a imagem fica pequena no rodapé; subir ou ampliar o mouse ajudaria a parar o feed",
+  "0.05s a 4.0s (capa): a manchete não cita a NVIDIA, que é o nome mais forte da notícia; incluir o nome aumentaria a curiosidade",
+  "50.27s e 57.98s (#3): o nome NVIDIA em preto some no fundo escuro do logo; usar fundo claro atrás da foto do dono",
+  "11.71s (panorama): sobra um vazio grande entre o ranking de 5 linhas e o rodapé; aumentar as linhas quando forem só 5 projetos"
+ ]
+}
