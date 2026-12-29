@@ -1,0 +1,42 @@
+{
+ "adaptyteam/paywall-expert": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/adaptyteam/paywall-expert",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "TiElixir/blender-anything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/TiElixir/blender-anything/main/docs/assets/hero.gif",
+  "tam": [
+   626,
+   626
+  ]
+ },
+ "Leonxlnx/cinetic": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif",
+  "tam": [
+   720,
+   405
+  ]
+ },
+ "vercel-labs/ui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/vercel-labs/ui",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "zheznanohana/nekodrop": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/app/assets/nekodrop.png",
+  "tam": [
+   512,
+   512
+  ]
+ }
+}

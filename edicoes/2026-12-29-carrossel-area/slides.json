@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · CLAUDE CODE E MCP",
+ "conta": "@inema.tds",
+ "data_br": "29/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "CLAUDE CODE E MCP",
+  "numero": "+905",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEU CLAUDE CODE GANHOU NOVAS HABILIDADES",
+  "destaque": "HABILIDADES",
+  "fundo": [
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "adaptyteam/paywall-expert",
+   "repo": "paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "gancho": [
+    "QUANTO COBRAR",
+    "NO SEU APP?"
+   ],
+   "o_que_e": "Uma habilidade para o Claude Code que analisa testes de preço em apps de assinatura e diz se você deve lançar, esperar ou voltar atrás.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Mostra o dinheiro",
+     "texto": "Compara a receita líquida por usuário, e não só quantos compraram."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Evita decidir cedo",
+     "texto": "Avisa quando o teste ainda não tem gente suficiente para decidir."
+    }
+   ],
+   "fluxo": [
+    "PASSA OS DADOS",
+    "A IA CALCULA",
+    "VOCÊ DECIDE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+232",
+   "stat_rotulo": "por dia",
+   "total": "1.266",
+   "info2": "Python · criado há 5 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "TiElixir/blender-anything",
+   "repo": "blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "gancho": [
+    "FILME UM LUGAR.",
+    "RECEBA EM 3D."
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que transforma o vídeo de um lugar real em uma cena 3D no Blender, com medidas em metros.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Separa medida de chute",
+     "texto": "Cada objeto vem marcado como medido, estimado ou adivinhado."
+    },
+    {
+     "icone": "video",
+     "titulo": "Repete a sua filmagem",
+     "texto": "Uma câmera na cena 3D segue o mesmo caminho do seu celular."
+    }
+   ],
+   "fluxo": [
+    "FILMA O LUGAR",
+    "A IA MEDE",
+    "ABRE NO BLENDER"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+214",
+   "stat_rotulo": "por dia",
+   "total": "2.774",
+   "info2": "Python · criado há 13 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA IA"
+   ],
+   "o_que_e": "Uma habilidade para agentes de IA que cria vídeos animados de lançamento, demonstração ou explicação a partir do seu pedido.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Do roteiro ao corte",
+     "texto": "Ajuda a escrever o roteiro, animar a arte e cortar no ritmo da música."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o filme pronto e também o código para alterar o vídeo."
+    }
+   ],
+   "fluxo": [
+    "FAZ O PEDIDO",
+    "A IA ANIMA",
+    "FILME PRONTO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+170",
+   "stat_rotulo": "por dia",
+   "total": "15.549",
+   "info2": "TypeScript · criado há 92 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "vercel-labs/ui",
+   "repo": "ui",
+   "url": "https://github.com/vercel-labs/ui",
+   "gancho": [
+    "A IA MONTA A TELA.",
+    "E ELA FUNCIONA."
+   ],
+   "o_que_e": "Uma coleção de comportamentos prontos, como menus e arrastar e soltar, que agentes de IA usam para montar telas de sites e aplicativos.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Detalhes já resolvidos",
+     "texto": "Traz navegação por teclado, seleção, janelas e arrastar e soltar."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com o que você usa",
+     "texto": "Tem versões para React, Vue, Svelte, Solid, Angular e Web Components."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TELA",
+    "A IA MONTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+146",
+   "stat_rotulo": "por dia",
+   "total": "9.336",
+   "info2": "TypeScript · criado há 64 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "zheznanohana/nekodrop",
+   "repo": "nekodrop",
+   "url": "https://github.com/zheznanohana/nekodrop",
+   "gancho": [
+    "AIRDROP NO WINDOWS",
+    "SEM TER UM MAC"
+   ],
+   "o_que_e": "Um programa para Windows que envia e recebe arquivos por AirDrop usando a placa de Wi-Fi do próprio notebook, sem cair da internet.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Sem aparelho extra",
+     "texto": "Dispensa adaptador USB, máquina virtual e Mac para funcionar."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Baixe só do oficial",
+     "texto": "O projeto alerta para um site falso com vírus. Use só o GitHub ou o site dele."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O OFICIAL",
+    "ABRE NO WINDOWS",
+    "TROCA ARQUIVOS"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+143",
+   "stat_rotulo": "por dia",
+   "total": "6.061",
+   "info2": "Rust · criado há 42 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
