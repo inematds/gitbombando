@@ -36,10 +36,10 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/gitbomband
 
 | Hora | Conteúdo | Reel (fila do x3) | Carrossel (fila do x3 + Telegram INEMA.FTD) |
 |---|---|---|---|
-| 07:00 | Top 10 do dia | lives4 | lives9 |
-| 08:00 | Top 5 da semana | lives8 | lives12 |
-| 09:30 | Top 5 da área do dia | lives3 | lives9 |
-| 10:00 | Top 5 de sistemas de agentes | lives7 | lives12 |
+| 07:00 | Top 10 do dia | lives4 | lives4 |
+| 08:00 | Top 5 da semana | lives8 | lives8 |
+| 09:30 | Top 5 da área do dia | lives4 | lives4 |
+| 10:00 | Top 5 de sistemas de agentes | lives7 | lives7 |
 | Domingo 09:00 | Top 10 da semana | lives4 | não tem |
 
 | # | Passo | Comando / o que acontece | Quem |

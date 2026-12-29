@@ -19,6 +19,7 @@ do #10 ao #1, cartão de cada projeto, gráficos e o avatar do Nei. Explicação
   é "antes × agora" (total − ganho no período → total).
 - **Top 10 = ordenado pelas estrelas ganhas no período** entre os projetos da página do Trending (a ordem da página mistura
   outros sinais e o gráfico ficava sem sentido). `pos_trending` guarda a ordem original.
+- **Desde 29/12/2026 (Nei): carrossel no mesmo canal do reel, e a área no lives4 (reel e carrossel). Vale sobre os canais abaixo.**
 - **Grade (Nei, 18/11/2026), `auto/grade.sh` + timers `gitbombando-grade-*`:** 07:00 Top 10 do dia (reel lives4, carrossel lives9) · 08:00 Top 5 da
   semana (lives8, carrossel lives12) · 09:30 Top 5 da área (lives3, carrossel lives9) · 10:00 Top 5 de agentes (lives7, carrossel lives12) ·
   domingo 09:00 Top 10 da semana (lives4). **Tudo entra pela fila do x3; o projeto não fala com o Metricool.** Carrossel também vai ao

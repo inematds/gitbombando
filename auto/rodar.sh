@@ -2,7 +2,7 @@
 # Reel do "Bombando no GitHub" (9:16, avatar do Nei). Quem chama é auto/grade.sh (grade do Nei, 18/11/2026).
 # coleta → roteiro → avatar (estúdio HeyGen) + cartões + capa (Codex) → render → revisor → fila do x3 → INEMA.TOOLS → git push.
 # uso: auto/rodar.sh [AAAA-MM-DD] [dia|semana|mes|top5|area|agentes]
-#   dia e semana/mes: Top 10 no lives4 · top5: Top 5 da semana no lives8 · area: Top 5 da área no lives3 · agentes: Top 5 no lives7.
+#   dia e semana/mes: Top 10 no lives4 · top5: Top 5 da semana no lives8 · area: Top 5 da área no lives4 · agentes: Top 5 no lives7.
 #   Publica ao ficar pronto. Tenta o HeyGen 3 vezes; revisor reprovou = capa nova e novo render, uma vez. O v3 só recebe erro.
 # Teste: ED=<pasta> AVATAR_DE=<mp4> SEM_YT=1 SEM_BOT=1 SEM_TG=1 SEM_GIT=1 GB_SEM_HISTORICO=1 · GB_SO_COLETA=1 · GB_PARAR_APOS_ROTEIRO=1
 # Pular: linha "AAAA-MM-DD" (tudo) ou "AAAA-MM-DD <modo>" em auto/pular.txt.
@@ -20,7 +20,7 @@ case "$MODO" in
   semana) SUF=top10-semana; NOME_MODO="da semana"; PERIODO="na semana" ;;
   mes) SUF=top10-mes; NOME_MODO="do mês"; PERIODO="no mês" ;;
   top5) SUF=top5-semana; NOME_MODO="da semana"; PERIODO="na semana"; MODO_F=semana; TOP=5; CANAL=lives8 ;;
-  area) SUF=top5-area; NOME_MODO="da área do dia"; PERIODO="por dia"; MODO_F=area; COLETA=area; CANAL=lives3 ;;
+  area) SUF=top5-area; NOME_MODO="da área do dia"; PERIODO="por dia"; MODO_F=area; COLETA=area; CANAL=lives4 ;;
   agentes) SUF=top5-agentes; NOME_MODO="de sistemas de agentes"; PERIODO="por dia"; MODO_F=area; COLETA=agentes; CANAL=lives7 ;;
   *) echo "modo inválido: $MODO"; exit 2 ;;
 esac
