@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.prompt",
+ "data_br": "29/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+36.532",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "A IA JÁ OPERA O COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "repo": "ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "gancho": [
+    "SUA IA FAZ TELAS",
+    "COM CARA DE DESIGNER"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina design ao seu assistente de IA, para ele criar telas de sites e aplicativos com aparência profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Visual sob medida",
+     "texto": "Analisa o que o seu projeto pede e monta um guia visual completo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Várias plataformas",
+     "texto": "Ajuda a criar interfaces para mais de um tipo de tela e de tecnologia."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A TELA",
+    "RECEBE O GUIA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+8.272",
+   "stat_rotulo": "na semana",
+   "total": "175.326",
+   "info2": "Python · desde 11/2025"
+  },
+  {
+   "pos": 2,
+   "nome": "kalil0321/reverse-api-engineer",
+   "repo": "reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "gancho": [
+    "PUXAR DADOS DE SITE",
+    "SEM PORTA OFICIAL?"
+   ],
+   "o_que_e": "Um programa de terminal que observa como um site troca dados e escreve um código para você acessar essas informações direto do seu programa.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Você ou a IA navega",
+     "texto": "Ele lê os pedidos por trás das páginas, escreve o código e testa."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Roda na sua máquina",
+     "texto": "Por padrão, esconde do modelo de IA as senhas e chaves que reconhece."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "CÓDIGO TESTADO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+7.825",
+   "stat_rotulo": "na semana",
+   "total": "15.030",
+   "info2": "Python · desde 12/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "NVIDIA/NOCA",
+   "repo": "NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "gancho": [
+    "A IA USA O PC",
+    "E VOCÊ CONFERE TUDO"
+   ],
+   "o_que_e": "Um kit experimental da NVIDIA para pesquisar agentes de IA que usam o computador: programas, navegador e terminal, em máquinas isoladas.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Ambiente isolado",
+     "texto": "O agente roda numa área fechada, com controle de arquivos e de rede."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Tarefas em paralelo",
+     "texto": "Comanda agentes em vários computadores a partir de um só terminal."
+    }
+   ],
+   "fluxo": [
+    "PREPARA O PC",
+    "PASSA A TAREFA",
+    "CONFERE AS AÇÕES"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+7.304",
+   "stat_rotulo": "na semana",
+   "total": "14.198",
+   "info2": "Python · desde 07/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "Leonxlnx/cinetic",
+   "repo": "cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "gancho": [
+    "VÍDEO DE LANÇAMENTO",
+    "FEITO PELA SUA IA"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina seu agente de IA a criar vídeos animados de lançamento, demonstração ou explicação a partir de um pedido.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Do roteiro ao corte",
+     "texto": "Ajuda a IA a escrever, animar, cortar na música e revisar o vídeo."
+    },
+    {
+     "icone": "code",
+     "titulo": "Dá para mudar depois",
+     "texto": "Você recebe o filme pronto e também o código para alterar o que quiser."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "FAZ O PEDIDO",
+    "VÍDEO PRONTO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+6.968",
+   "stat_rotulo": "na semana",
+   "total": "15.514",
+   "info2": "TypeScript · desde 09/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "Thysrael/Horizon",
+   "repo": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "gancho": [
+    "MENOS RUÍDO,",
+    "SÓ O QUE IMPORTA"
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta textos de várias fontes, filtra os repetidos e monta um resumo diário do que vale a sua leitura.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Resumo todo dia",
+     "texto": "Traz as notícias em ordem de importância, com contexto e discussão."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chega até você",
+     "texto": "Entrega por e-mail, WeChat e Feishu, com resumos em inglês e chinês."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+6.163",
+   "stat_rotulo": "na semana",
+   "total": "23.232",
+   "info2": "Python · desde 02/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
