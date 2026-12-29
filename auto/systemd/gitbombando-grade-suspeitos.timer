@@ -1,0 +1,10 @@
+[Unit]
+Description=gitbombando: grade suspeitos (sábado 14:00, projetos com cara de golpe)
+
+[Timer]
+OnCalendar=Sat *-*-* 14:00:00
+Persistent=true
+Unit=gitbombando-grade@suspeitos.service
+
+[Install]
+WantedBy=timers.target

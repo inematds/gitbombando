@@ -30,3 +30,7 @@ edicoes/**/*.mp4
 
 # anotações de sessão: só nesta máquina, o repositório é público (Nei, 22/12/2026)
 /handoffs/
+
+# suspeitos: dono e endereço nunca vão ao repositório público
+historico/suspeitos.jsonl
+edicoes/*/pesquisa/suspeitos-prova.json

@@ -1,5 +1,10 @@
 # CHANGELOG — gitbombando
 
+## 1.12.4 — 29/12/2026
+- Edição semanal **suspeitos** (sábado 14:00, lives4; pedido do Nei): `coleta/suspeitos.py` procura projetos com muita estrela e quase nenhum fork, lê o código pela API e só conta quem manda colar um comando que baixa e executa um programa. Roteiro, revisor, cartões e capa próprios; sai só com 3 ou mais novos.
+- Vídeos de área e de agentes ganham a parte `alerta` quando a coleta do dia acha uma cópia provada de projeto conhecido (não repete o mesmo nome por 8 semanas).
+- Dono e endereço do suspeito nunca vão a tela, fala, descrição ou Telegram; o portão reprova. `GB_QUANDO="AAAA-MM-DD HH:MM"` marca o horário na fila do x3.
+
 ## 1.11.4 — 29/12/2026
 - Coleta da área e de agentes deixa de fora repositório que parece falso: menos de 3 forks por mil estrelas (medido em 540 projetos do histórico: os 23 abaixo do corte eram cópia ou isca). Passa a respeitar também o `auto/bloqueados.txt`, antes lido só pela coleta do Trending.
 - A busca olha 100 repositórios por tópico (eram 30). Em agentes, sem os falsos, sobravam 6 candidatos; com 100 ficam 78. O filtro de tema passa a avaliar os 40 primeiros (eram 16).

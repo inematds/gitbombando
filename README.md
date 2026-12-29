@@ -40,16 +40,17 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/gitbomband
 | 08:00 | Top 5 da semana | lives8 | lives8 |
 | 09:30 | Top 5 da área do dia | lives4 | lives4 |
 | 10:00 | Top 5 de sistemas de agentes | lives7 | lives7 |
+| Sábado 14:00 | Projetos suspeitos (só com 3 ou mais novos provados) | lives4 | não tem |
 | Domingo 09:00 | Top 10 da semana | lives4 | não tem |
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 0 | Retrato das estrelas | timer `gitbombando-retrato` de hora em hora: `coleta/retrato.py` | ⚙️ |
-| 1 | Agenda | timers `gitbombando-grade-*` → `auto/grade.sh dia\|top5\|area\|agentes\|semana` | ⚙️ |
-| 2 | Coleta | `coleta/trending.py` (dia, semana, `GB_TOP=5`) ou `coleta/area_top.py` (área e agentes) | ⚙️ |
+| 1 | Agenda | timers `gitbombando-grade-*` → `auto/grade.sh dia\|top5\|area\|agentes\|suspeitos\|semana` | ⚙️ |
+| 2 | Coleta | `coleta/trending.py` (dia, semana, `GB_TOP=5`) ou `coleta/area_top.py` (área e agentes; tira projeto falso e, com prova no código, traz o `alerta` do dia) ou `coleta/suspeitos.py` (semanal) | ⚙️ |
 | 3 | Carrossel | `auto/carrossel.sh <dia> <tipo>`: textos, prints, slides, portão e revisor; roda sem esperar o reel | 🤖 |
 | 4 | Publicar carrossel | álbum no INEMA.FTD e `yt-pub-x3 enviar` no canal do horário | ⚙️ |
-| 5 | Roteiro | `auto/rodar.sh <dia> <modo>` escreve `ficha.yaml` com `auto/roteiro.md` | 🤖 |
+| 5 | Roteiro | `auto/rodar.sh <dia> <modo>` escreve `ficha.yaml` com `auto/roteiro.md` (suspeitos: `auto/roteiro-suspeitos.md`) | 🤖 |
 | 6 | Portão | `python3 gb.py checar <pasta>` | ⚙️ |
 | 7 | Avatar e imagens | `gb.py fazer`: estúdio HeyGen e capa pelo Codex | ⚙️ |
 | 8 | Montagem e revisão | cena, conferência das imagens (falta = refaz ou troca pela tela vizinha), render e revisor; reprovado = capa nova e novo render, uma vez | 🤖 |

@@ -9,6 +9,7 @@ Critério: estrelas por dia desde a criação. Quem saiu na mesma área nas últ
 """
 import datetime as dt
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -39,6 +40,13 @@ def main(a):
            "fonte": "https://github.com/topics", "top10": r["itens"], "soma_periodo": sum(x["por_dia"] for x in r["itens"])}
     (ed / "pesquisa").mkdir(parents=True, exist_ok=True)
     (ed / "pesquisa/top10.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (ed / "pesquisa/suspeitos-prova.json").unlink(missing_ok=True)   # prova de uma coleta anterior não vale para esta
+    try:   # alerta do dia (Nei, 29/12/2026: "quando acharmos suspeito, falamos"): depois do ranking gravado, à parte e com prazo;
+           # sem prova, demorando ou com erro, o vídeo e o carrossel seguem sem ele
+        if A.FALSOS:
+            subprocess.run([sys.executable, R / "coleta/suspeitos.py", "--alerta", ed, dia.isoformat(), *sorted(A.FALSOS)[:25]], timeout=240)
+    except Exception as e:  # noqa: BLE001
+        A.log(f"alerta não saiu ({e}); segue sem ele")
     A.log("ok", ed / "pesquisa/top10.json")
 
 

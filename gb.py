@@ -23,21 +23,23 @@ import yaml
 R = Path(__file__).resolve().parent
 sys.path.insert(0, str(R))
 from auto.ia import executar as executar_ia
-from nucleo import cartao, cena as CENA, pecas, retempo as RT, ritmo as RITMO  # noqa: E402
+from nucleo import cartao, cena as CENA, pecas, retempo as RT, ritmo as RITMO, suspeitos as SUSP  # noqa: E402
 
-VERSAO = "1.11.4"
+VERSAO = "1.12.4"
 CANAL = os.environ.get("GB_CANAL", "lives4")
 PERFIL = Path(os.environ.get("R7X_HEYGEN_PERFIL", Path.home() / ".cache/inemaccbot/perfil-heygen"))
 TEMPLATE_HEYGEN = os.environ.get("R7X_HEYGEN_TEMPLATE", "TEMPLATE-AVATAR16")
 HEYGEN_DIR = R / "heygen"
 TELA = ":99"
 TROCAS_PADRAO = {"inema ponto club": "inema.club", "dois mil e vinte e seis": "2026", "dois mil e vinte e sete": "2027"}
-PERIODO = {"dia": "HOJE", "semana": "NA SEMANA", "mes": "NO MÊS", "area": "POR DIA"}
+PERIODO = {"dia": "HOJE", "semana": "NA SEMANA", "mes": "NO MÊS", "area": "POR DIA", "suspeitos": "NA SEMANA"}
 UNID = {"dia": "⭐ HOJE", "semana": "⭐ NA SEMANA", "mes": "⭐ NO MÊS", "area": "⭐ POR DIA"}
 ANTES = {"dia": "ONTEM", "semana": "HÁ 7 DIAS", "mes": "HÁ 30 DIAS", "area": "ANTES"}
 DIAS_CURVA = {"semana": 7, "mes": 30}   # curva "total por dia" precisa de um ponto por dia do período inteiro
 NOME_P = {"dia": "do dia", "semana": "da semana", "mes": "do mês"}
 def nome(d):   # 09/11/2026: Top N (5 a 10) — o Trending às vezes traz menos de 10 projetos
+    if d["modo"] == "suspeitos":
+        return "Projetos suspeitos da semana"
     if d["modo"] == "area":
         return f"Top {len(d['top10'])} de {d['area']['curto']}"
     return f"Top {len(d['top10'])} {NOME_P[d['modo']]}"
@@ -92,11 +94,24 @@ def cmd_checar(pasta):
     modo = d["modo"]; erros = []
     P = f.get("partes") or []
     N = len(d["top10"])
-    if len(P) != N + 3:
-        erros.append(f"são {len(P)} partes; o formato é {N + 3} (gancho, panorama, os {N} projetos do #{N} ao #1, comentário)")
+    A = 1 if d.get("alerta") else 0                        # alerta de projeto suspeito entre o #1 e o comentário (29/12/2026)
+    if modo == "suspeitos":
+        erros += SUSP.checar_partes(P, d, lambda t: legenda(f, t), CENA.n)
+        for k in ("titulo", "contexto", "telegram"):
+            erros += SUSP.checar_texto(str((f.get("publicar") or {}).get(k) or ""), f"publicar.{k}")
+    elif len(P) != N + 3 + A:
+        erros.append(f"são {len(P)} partes; o formato é {N + 3 + A} (gancho, panorama, os {N} projetos do #{N} ao #1, {'alerta, ' if A else ''}comentário)")
     else:
         if P[0].get("etapa") != "gancho" or P[1].get("etapa") != "panorama" or P[-1].get("etapa") != "comentario":
             erros.append(f"ordem: parte 1 = gancho, 2 = panorama, 3–{N + 2} = repo, {N + 3} = comentario")
+        if A:
+            if P[-2].get("etapa") != "alerta":
+                erros.append(f"parte {N + 3} = alerta (top10.json, campo alerta)")
+            erros += SUSP.checar_texto(P[-2]["fala"], f"parte {N + 3}")
+            if CENA.n(d["alerta"]["copia_de"]) not in CENA.n(legenda(f, P[-2]["fala"])):
+                erros.append(f"o alerta tem de dizer o nome copiado: {d['alerta']['copia_de']}")
+            if len(P[-2]["fala"]) > 330:
+                erros.append(f"alerta com {len(P[-2]['fala'])} caracteres (máx. 330)")
         rp = repos(d)
         esperado = [x["nome"] for x in sorted(d["top10"], key=lambda x: -x["pos"])]   # contagem regressiva #10 → #1
         vistos = [x.get("repo") for x in P[2:N + 2]]
@@ -117,9 +132,13 @@ def cmd_checar(pasta):
                 erros.append(f"parte {i}: numero '{num}' não aparece na legenda da fala (use 'trocas' para o algarismo)")
             if x.get("repo") in rp and num and " " in str(num).strip():
                 erros.append(f"parte {i}: numero '{num}' tem de ser UMA palavra da legenda (ex.: '2.371')")
+    prova = p / "pesquisa/suspeitos-prova.json"
+    if prova.exists() and (A or modo == "suspeitos"):
+        erros += SUSP.checar_dono(f, json.loads(prova.read_text()))
     tot = fala_total(f) if P else ""
-    if not 1300 <= len(tot) <= 2500:
-        erros.append(f"fala total com {len(tot)} caracteres (1.300–2.500 ≈ 1 min 30 a 2 min 30 com o cartão final)")
+    teto = 2500 + (200 if A else 0)
+    if not 1300 <= len(tot) <= teto:
+        erros.append(f"fala total com {len(tot)} caracteres (1.300–{br(teto)} ≈ 1 min 30 a 2 min 30 com o cartão final)")
     g = f.get("gancho") or {}
     man = str(g.get("manchete") or "")
     if not man or len(man.split()) > 6 or man != man.upper():
@@ -163,6 +182,8 @@ def cmd_checar(pasta):
 def ficha_motor(p, f, d):
     """completa a ficha que o motor (nucleo/cena.py) entende: telas, painéis com contador e gráfico, fonte, selo, cta"""
     modo = d["modo"]; rp = repos(d); data_br = dt.date.fromisoformat(d["dia"]).strftime("%d/%m/%Y")
+    if modo == "suspeitos":
+        return SUSP.ficha_motor(f, d, data_br)
     por_area = modo == "area"
     M = {"marca": "INEMA · BOMBANDO NO GITHUB", "selo": f"TOP {len(d['top10'])} · {d['area']['nome']}" if por_area else f"TOP {len(d['top10'])} {PERIODO[modo]}",
          "fonte": f"<b>github.com</b> · estrelas por dia desde a criação · {data_br}" if por_area
@@ -195,6 +216,9 @@ def ficha_motor(p, f, d):
                 if cr.get("pct"):
                     pn["l"] = f"+{str(cr['pct']).replace('.', ',')}% em {'24 h' if modo == 'dia' else '7 dias' if modo == 'semana' else '30 dias'}"
             q["painel"] = pn
+        elif x["etapa"] == "alerta":
+            q["tela"] = "prints/alerta.png"
+            q["painel"] = {"k": "CARA DE GOLPE", "borda": "red", "titulo": "NÃO INSTALE", "cor": "#ff2a1f"}
         elif x["etapa"] == "comentario":
             q["print"] = {"url": "https://inema.club", "selo": "inema.club"}
         M["partes"].append(q)
@@ -206,6 +230,14 @@ def ficha_motor(p, f, d):
 
 
 # ------------------------------------------------------------------ imagens
+def cartao_alerta_seguro(a, prints):
+    """o cartão do alerta falhou → fundo preto, e o painel de baixo diz NÃO INSTALE: o alerta nunca derruba o vídeo do dia"""
+    try:
+        SUSP.cartao_alerta(a, prints / "alerta.png")
+    except (Exception, SystemExit) as e:  # noqa: BLE001
+        log(f"⚠ cartão do alerta falhou ({e}); vai o fundo preto"); pecas.preto(prints / "alerta.png")
+
+
 def cmd_imagens(pasta):
     p, f, d = ler(pasta)
     capa, prints = p / "capa", p / "prints"; capa.mkdir(exist_ok=True); prints.mkdir(exist_ok=True)
@@ -213,7 +245,13 @@ def cmd_imagens(pasta):
     rp = repos(d); modo = d["modo"]; data_br = dt.date.fromisoformat(d["dia"]).strftime("%d/%m/%Y")
     tarefas = []
     with cf.ThreadPoolExecutor(4) as ex:
-        tarefas.append(ex.submit(cartao.cartao_ranking, d["top10"], modo, data_br, prints / "ranking.png"))
+        if modo == "suspeitos":
+            tarefas.append(ex.submit(SUSP.cartao_nomes, f["partes"][3]["copias"], d, CENA.n, prints / "nomes.png"))
+            tarefas.append(ex.submit(SUSP.cartao_disfarce, prints / "disfarce.png"))
+        else:
+            tarefas.append(ex.submit(cartao.cartao_ranking, d["top10"], modo, data_br, prints / "ranking.png"))
+        if d.get("alerta"):
+            tarefas.append(ex.submit(cartao_alerta_seguro, d["alerta"], prints))
         for x in f["partes"]:
             if x.get("etapa") == "repo":
                 it = rp[x["repo"]]
@@ -223,19 +261,26 @@ def cmd_imagens(pasta):
     # fecho: imagem padrão do inema.club (Nei, 14/11/2026), no lugar do print do site (pequeno e escuro no celular)
     pecas.print_card(R / "assets/inema-hero.webp", prints / f"p{len(f['partes'])}-c.png", brilho=1.0)
     g, a = f["gancho"], f["abertura"]
+    if modo == "suspeitos":
+        blocos = (f"em UM bloco: \"{g['manchete']}\", a MAIOR coisa do quadro, ocupando quase toda a largura em 2 a 3 linhas, em branco, MENOS a palavra "
+                  f"\"{g['destaque']}\", em amarelo #FACC15. O bloco fica")
+        fim_blocos = "além dessa frase"
+    else:
+        blocos = (f"em dois blocos colados, um sobre o outro. "
+                  f"BLOCO 1 (a chamada principal, a MAIOR coisa do quadro, ocupa quase toda a largura): \"TOP {len(d['top10'])} DO GITHUB\" em 2 linhas "
+                  f"(\"TOP {len(d['top10'])}\" gigante em amarelo #FACC15; \"DO GITHUB\" logo abaixo, grande, em branco). "
+                  f"BLOCO 2 (a manchete, bem menor que o bloco 1, mas ainda grande e legível): \"{g['manchete']}\" — em branco, MENOS a palavra "
+                  f"\"{g['destaque']}\", em amarelo #FACC15, em 1 a 2 linhas. Os dois blocos ficam")
+        fim_blocos = "além desses dois blocos"
     if not (capa / "abertura.png").exists():
         pedido = (f"Gere 1 imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como abertura.png, em PNG, "
                   f"formato RETRATO 9:16 (o maior tamanho vertical disponível). {ESTILO}\n\n"
                   f"abertura.png — capa de impacto (é a capa do vídeo: tem de funcionar parada, num relance): {a['cena']}. "
                   f"No centro da cena, grande e nítido, o objeto-metáfora: {g['objeto']}. "
-                  f"Texto ESCRITO DENTRO da arte, em CAIXA ALTA, português, fonte bold sem serifa bem grossa, em dois blocos colados, um sobre o outro. "
-                  f"BLOCO 1 (a chamada principal, a MAIOR coisa do quadro, ocupa quase toda a largura): \"TOP {len(d['top10'])} DO GITHUB\" em 2 linhas "
-                  f"(\"TOP {len(d['top10'])}\" gigante em amarelo #FACC15; \"DO GITHUB\" logo abaixo, grande, em branco). "
-                  f"BLOCO 2 (a manchete, bem menor que o bloco 1, mas ainda grande e legível): \"{g['manchete']}\" — em branco, MENOS a palavra "
-                  f"\"{g['destaque']}\", em amarelo #FACC15, em 1 a 2 linhas. "
-                  "Os dois blocos ficam na METADE DE CIMA, entre 6% e 42% da altura (a manchete termina ACIMA de 42%), com margem de 7% nas laterais (nada encosta na borda); "
+                  f"Texto ESCRITO DENTRO da arte, em CAIXA ALTA, português, fonte bold sem serifa bem grossa, {blocos} "
+                  "na METADE DE CIMA, entre 6% e 42% da altura (a manchete termina ACIMA de 42%), com margem de 7% nas laterais (nada encosta na borda); "
                   "a metade de baixo sem texto (ali entra o rosto). Contraste alto: letra legível em tamanho de miniatura. "
-                  "Confira a grafia exata, com acentos; nenhuma outra palavra na imagem além desses dois blocos.\n\nNão mexa em nenhum outro arquivo. "
+                  f"Confira a grafia exata, com acentos; nenhuma outra palavra na imagem {fim_blocos}.\n\nNão mexa em nenhum outro arquivo. "
                   "Ao final, liste o arquivo salvo.\n")
         (capa / "pedido.txt").write_text(pedido)
         log("Codex: capa…")
@@ -252,7 +297,7 @@ def cmd_imagens(pasta):
             falha("o Codex não gerou capa/abertura.png (capa/codex.log)")
     pecas.vertical(capa / "abertura.png")
     pecas.abertura(capa / "abertura.png")
-    log(f"imagens OK (capa, ranking, {len(d['top10'])} cartões, imagem do inema.club)")
+    log(f"imagens OK (capa, {len(d['top10'])} cartões, imagem do inema.club)")
 
 
 # ------------------------------------------------------------------ avatar (estúdio HeyGen, assinatura)
@@ -411,7 +456,7 @@ def cmd_revisar(pasta):
     p = Path(pasta).resolve()
     cmd_folha(p)
     try:
-        res = executar_ia("revisao_video", (R / "auto/revisor.md").read_text(), p,
+        res = executar_ia("revisao_video", (R / ("auto/revisor-suspeitos.md" if ler(p)[2]["modo"] == "suspeitos" else "auto/revisor.md")).read_text(), p,
                           arquivos=[p / "ficha.yaml", p / "pesquisa/top10.json"],
                           imagens=[p / "build/folha.jpg"])
         v = json.loads(res[res.index("{"): res.rindex("}") + 1])
@@ -445,11 +490,15 @@ def cmd_publicar(pasta):
         ctx = (f"Short '{nome(d)}' do GitHub ({data_br}) do INEMA com Nei Maldaner: os {N} projetos {crit}, do #{N} ao #1. "
                f"{pub.get('contexto', '')} Fonte: {'github.com' if modo == 'area' else 'github.com/trending'}. "
                f"Links dos {N} projetos na descrição. Curso gratuito em https://inema.club.")
-        links = "\n".join(f"#{x['pos']} {x['nome']} — https://github.com/{x['nome']}" for x in sorted(d["top10"], key=lambda x: x["pos"]))
+        if modo == "suspeitos":
+            ctx = (f"Short de alerta ({data_br}) do INEMA com Nei Maldaner sobre páginas no GitHub que copiam o nome de projetos conhecidos e têm cara de golpe. "
+                   f"{pub.get('contexto', '')} Diga 'suspeitos' e 'pode ter vírus', nunca afirme que tem. Na descrição, só os endereços oficiais. "
+                   "Curso gratuito em https://inema.club.")
+        links = SUSP.links_youtube(d) if modo == "suspeitos" else "\n".join(f"#{x['pos']} {x['nome']} — https://github.com/{x['nome']}" for x in sorted(d["top10"], key=lambda x: x["pos"]))
         (p / "yt.txt").write_text(pub["titulo"] + "\n\n" + links + "\n")
         with open(p / "publicar.log", "w") as lg:
             subprocess.run([str(Path.home() / "projetos/yt-pub-x3/yt-pub-x3"), "enviar-arquivo", v, "--canal", CANAL, "--titulo", tit,
-                            "--contexto", ctx, "--contexto-arquivo", p / "yt.txt", "--quando", "agora",
+                            "--contexto", ctx, "--contexto-arquivo", p / "yt.txt", "--quando", (os.environ.get("GB_QUANDO") if modo == "suspeitos" else "") or "agora",
                             "--origem", f"gitbombando/{d['dia']}-{modo}", "--esperar", "2400"],
                            stdout=lg, stderr=subprocess.STDOUT, timeout=2600)
         m = re.findall(r"watch\?v=([A-Za-z0-9_-]{6,})", (p / "publicar.log").read_text())
@@ -478,6 +527,9 @@ def cmd_publicar(pasta):
     if not os.environ.get("SEM_TG"):
         telegram(p, f, d, url)
         free(p, url, fila)
+    if (url or fila) and (modo == "suspeitos" or d.get("alerta")) and (p / "pesquisa/suspeitos-prova.json").exists():   # este suspeito já saiu: não se repete
+        from coleta import suspeitos as COL
+        COL.marcar(p, "video" if modo == "suspeitos" else "alerta")
     log(st)
     return url
 
@@ -512,10 +564,13 @@ def telegram(p, f, d, url):
     for x in sorted(d["top10"], key=lambda x: x["pos"]):
         desc = next((q.get("desc") for q in f["partes"] if q.get("repo") == x["nome"]), "") or ""
         linhas.append(f"{x['pos']}. **{x['nome']}** · +{br(x['estrelas_periodo'])} ⭐ — {desc}\n   https://github.com/{x['nome']}")
+    if d.get("alerta"):
+        a = d["alerta"]
+        linhas += ["", f"⚠️ **Cuidado:** tem uma cópia de {a['copia_de']} com cara de golpe. O oficial é https://github.com/{a['oficial']['repo']}"]
     if url:
         linhas += ["", f"▶️ No YouTube: {url}"]
     linhas += ["", "Qual desses você vai testar primeiro? 👇"]
-    md = p / "telegram.md"; md.write_text("\n".join(linhas) + "\n")
+    md = p / "telegram.md"; md.write_text(SUSP.telegram(f, d, data_br, v, url) if modo == "suspeitos" else "\n".join(linhas) + "\n")
     cmd = [str(tg / "venv/bin/python"), "postar_topico.py", "--grupo", "INEMA.TOOLS", "--texto", str(md), "--sem-vip", "--enviar"]  # tops não vão ao INEMA.VIP 306 (Nei 09/12)
     if arq_top.exists():
         cmd += ["--topico", arq_top.read_text().strip(), "--titulo", f"{nome(d)} · {data_br}"]

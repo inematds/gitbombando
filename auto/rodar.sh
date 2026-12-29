@@ -22,6 +22,7 @@ case "$MODO" in
   top5) SUF=top5-semana; NOME_MODO="da semana"; PERIODO="na semana"; MODO_F=semana; TOP=5; CANAL=lives8 ;;
   area) SUF=top5-area; NOME_MODO="da área do dia"; PERIODO="por dia"; MODO_F=area; COLETA=area; CANAL=lives4 ;;
   agentes) SUF=top5-agentes; NOME_MODO="de sistemas de agentes"; PERIODO="por dia"; MODO_F=area; COLETA=agentes; CANAL=lives7 ;;
+  suspeitos) SUF=suspeitos; NOME_MODO="de suspeitos"; PERIODO="na semana"; COLETA=suspeitos; CANAL=lives4 ;;   # alerta semanal (Nei, 29/12/2026)
   *) echo "modo inválido: $MODO"; exit 2 ;;
 esac
 export GB_CANAL="${GB_CANAL:-$CANAL}"; CANAL="$GB_CANAL"
@@ -31,7 +32,8 @@ ED="${ED:-$RAIZ/edicoes/$DIA-$SUF}"; mkdir -p "$ED/pesquisa" "$ED/avatar"
 LOG="$ED/rodada.log"; exec >>"$LOG" 2>&1
 export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH" DISPLAY="${DISPLAY:-:99}"
 coletar() {
-  if [ "$COLETA" = trending ]; then
+  if [ "$COLETA" = suspeitos ]; then timeout 1800 python3 "$RAIZ/coleta/suspeitos.py" "$ED" "$DIA"
+  elif [ "$COLETA" = trending ]; then
     [ "$TOP" = 5 ] && export GB_SEM_HISTORICO=1
     GB_TOP=$TOP timeout 9000 python3 "$RAIZ/coleta/trending.py" "$ED" "$MODO_F"
   else timeout 1800 python3 "$RAIZ/coleta/area_top.py" "$ED" "$COLETA" "$DIA"; fi
@@ -64,18 +66,19 @@ python3 "$RAIZ/auto/ia.py" validar >/dev/null || avisar "configuração de IA in
 
 # 1. coleta (só GitHub)
 if [ -s "$ED/pesquisa/top10.json" ] && { [ "${REUSAR:-}" = 1 ] || [ "${GB_COLETA_PRONTA:-}" = 1 ]; }; then echo "reusando a coleta"
-else coletar > "$ED/pesquisa/coleta.log" 2>&1 || avisar "coleta falhou: $(tail -1 "$ED/pesquisa/coleta.log")"; fi
+else coletar > "$ED/pesquisa/coleta.log" 2>&1 || { grep -q "sem edição esta semana" "$ED/pesquisa/coleta.log" && { tail -1 "$ED/pesquisa/coleta.log"; exit 0; }; false; } || avisar "coleta falhou: $(tail -1 "$ED/pesquisa/coleta.log")"; fi
 
 # 2. motor/modelo/esforço em auto/ia.yaml; referência = ficha aprovada anterior
 PREV=$(ls -d "$RAIZ"/edicoes/*-"$SUF" 2>/dev/null | grep -vx "$ED" | sort | tail -1)
 [ -n "$PREV" ] && [ -f "$PREV/ficha.yaml" ] || PREV="$RAIZ/modelo"
+[ "$MODO" = suspeitos ] && [ ! -f "$PREV/ficha.yaml" -o "$PREV" = "$RAIZ/modelo" ] && PREV="$RAIZ/modelo/suspeitos"
 if [ -s "$ED/ficha.yaml" ] && [ "${REUSAR:-}" = 1 ] && python3 "$RAIZ/gb.py" checar "$ED" >/dev/null 2>&1; then echo "reusando ficha.yaml"
 else
   rm -f "$ED/ERRO.txt" "$ED/ficha.yaml"
   N=$(python3 -c "import json;print(len(json.load(open('$ED/pesquisa/top10.json'))['top10']))")   # 5 a 10 (09/11/2026)
   PROMPT=$(sed -e "s|{ED}|$ED|g" -e "s|{PREV}|$PREV|g" -e "s|{RAIZ}|$RAIZ|g" -e "s|{DATA_BR}|$DATA_BR|g" -e "s|{MODO}|$MODO_F|g" \
                -e "s|{NOME_MODO}|$NOME_MODO|g" -e "s|{PERIODO}|$PERIODO|g" -e "s|{CRITERIO}|$CRITERIO|g" \
-               -e "s|{N}|$N|g" -e "s|{N2}|$((N + 2))|g" -e "s|{N3}|$((N + 3))|g" "$RAIZ/auto/roteiro.md")
+               -e "s|{N}|$N|g" -e "s|{N2}|$((N + 2))|g" -e "s|{N3}|$((N + 3))|g" "$RAIZ/auto/$([ "$MODO" = suspeitos ] && echo roteiro-suspeitos || echo roteiro).md")
   printf '%s' "$PROMPT" | python3 "$RAIZ/auto/roteiro.py" "$ED" "$PREV" > "$ED/claude.log" 2>&1 \
     || avisar "roteirista falhou: $(tail -c 500 "$ED/claude.log")"
   [ -f "$ED/ERRO.txt" ] && avisar "o roteiro não saiu: $(head -c 400 "$ED/ERRO.txt")"

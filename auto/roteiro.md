@@ -48,6 +48,14 @@ ficar para trás, curiosidade), o número e a fonte ficam na tela. Nunca invente
   comentário, "inema ponto club" e a ideia de que lá se aprende a INTEGRAR (não só copiar os repositórios), direto na internet
   (Nei, 14/11/2026).
 
+## Alerta de projeto suspeito (só quando o top10.json traz `alerta`)
+
+Entra **uma parte a mais**, `etapa: alerta`, entre o #1 e o comentário (o total vira {N3} + 1). Até 330 caracteres, no jeito de quem
+avisa um amigo: diga que apareceu uma cópia do projeto `alerta.copia_de`, com cara de golpe; os sinais em palavras simples (muitas
+estrelas, ninguém fez cópia dele, conta com `conta_dias` dias, página que manda colar um comando que baixa e roda um programa); que
+**pode ter vírus**; e que o verdadeiro é o da conta oficial (`alerta.oficial.repo`, só o dono, falado). Nunca diga "tem vírus" nem "estrelas
+compradas", e nunca cite o dono ou o endereço da cópia. Sem `alerta` no json, não invente um. Formato: `- etapa: alerta` + `fala`.
+
 ## Regras de fala (o portão reprova)
 
 - Total de **1.300 a 2.500 caracteres** (≈ 1 min 30 a 2 min 30 com o cartão final). Cada projeto até 270 caracteres.

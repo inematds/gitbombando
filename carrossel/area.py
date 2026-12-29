@@ -76,6 +76,9 @@ def usados(chave, dia):
     return out
 
 
+FALSOS = set()   # nomes que a busca descartou nesta rodada: candidatos ao alerta (coleta/suspeitos.py confere a prova)
+
+
 def parece_falso(it):
     """Centenas de estrelas e quase nenhum fork. Sem o número de forks não dá para julgar: fica."""
     forks, estrelas = it.get("forks_count"), it.get("stargazers_count") or 0
@@ -107,6 +110,7 @@ def buscar(area, dia, dias_criado):
             if it["full_name"].lower() in fora:
                 log(f"fora (auto/bloqueados.txt): {it['full_name']}"); continue
             if parece_falso(it):
+                FALSOS.add(it["full_name"])
                 log(f"fora (parece falso): {it['full_name']} · {it['stargazers_count']} estrelas e {it['forks_count']} forks"); continue
             achados.setdefault(it["full_name"], it)
         time.sleep(2.5)  # busca: 30 por minuto

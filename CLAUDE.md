@@ -37,6 +37,12 @@ do #10 ao #1, cartão de cada projeto, gráficos e o avatar do Nei. Explicação
 - Reel nunca chega a 3 min (portão em 178 s); fala 1.300–2.500 caracteres; tom "você", CTA só inema.club, nunca "morte".
 - Falhou? Linha em `FALHAS.md` (data | o que quebrou | menor correção | prompt/infra).
 
+- **Projetos suspeitos (Nei, 29/12/2026: "quando acharmos suspeito, falamos… pode ter uma da semana"):** `carrossel/area.py` tira quem tem estrela e quase nenhum
+  fork; `coleta/suspeitos.py` só acusa com prova lida no código (comando que baixa e executa, com o executor picado, + conta nova). Vídeo de área e de
+  agentes ganha a parte `alerta`; sábado 14:00 sai a edição `suspeitos` (lives4). **Nunca** dono ou endereço do suspeito em tela, fala, descrição ou Telegram; dizer
+  "cara de golpe" e "pode ter vírus", nunca "tem vírus" nem "estrelas compradas". Só a API do GitHub: não abrir o site do suspeito nem baixar nada. A lista com
+  endereços fica em `historico/suspeitos.jsonl`, fora do git.
+
 ## Self-learning
 
 When I correct you, or you catch yourself making a mistake: before continuing, add the lesson as a one-line rule under
