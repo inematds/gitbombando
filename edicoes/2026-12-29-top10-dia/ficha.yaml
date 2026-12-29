@@ -1,0 +1,147 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: 'IA HACKER: +1.546 EM UM DIA'
+  destaque: '+1.546'
+  objeto: um cadeado de aço gigante sendo partido ao meio por uma garra robótica,
+    com raios de luz amarela e faíscas escapando pela rachadura
+  fontes:
+  - nome: github.com/trending
+    trecho: BitterSecurity/Decepticon · 1,546 stars today
+  - nome: github.com/BitterSecurity/Decepticon
+    trecho: Autonomous Hacking Agent for Red Team
+abertura:
+  cena: sala escura de servidores de madrugada, corredores na sombra, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Uma inteligência artificial que ataca sistemas sozinha. Não é filme. Ela está
+    aberta na internet, e hoje subiu no pódio do GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram doze mil cento e cinquenta
+    estrelas. Vou do décimo ao primeiro.
+  numero: '12.150'
+- etapa: repo
+  repo: google/or-tools
+  desc: Ferramentas do Google que calculam a melhor rota, a melhor escala e o melhor
+    encaixe.
+  destaque: a melhor rota
+  numero: '605'
+  fala: Em décimo, OR-Tools, do Google. Sabe montar a escala da equipe sem ninguém
+    brigar? Ou achar a rota que gasta menos? Ele calcula pra você. Seiscentas e cinco
+    estrelas.
+- etapa: repo
+  repo: NVIDIA/warp
+  desc: Kit da NVIDIA que simula o mundo físico na placa de vídeo, para robôs e IA.
+  destaque: simula o mundo físico
+  numero: '680'
+  fala: Número nove, Warp, da NVIDIA. Ele simula o mundo físico na placa de vídeo.
+    O robô pode cair mil vezes na tela antes de dar um passo de verdade. Seiscentas
+    e oitenta estrelas.
+- etapa: repo
+  repo: thisnick/agent-wechat
+  desc: Aplicativo alternativo e aberto para usar o WeChat no computador ou com uma
+    IA.
+  destaque: alternativo e aberto
+  numero: '841'
+  fala: 'Oitavo, estreando: Agent WeChat. O WeChat é o aplicativo de mensagens gigante
+    da China. Este projeto deixa a sua IA conversar por lá, sem o programa oficial.
+    Oitocentas e quarenta e uma estrelas.'
+- etapa: repo
+  repo: sergebulaev/linkedin-skills
+  desc: Doze habilidades para a IA escrever posts e comentários no LinkedIn com a
+    sua voz.
+  destaque: com a sua voz
+  numero: '910'
+  fala: Em sétimo, LinkedIn Skills. Travou na hora de escrever um post profissional?
+    A IA rascunha com a sua voz, e nada sai sem você aprovar. Novecentas e dez estrelas.
+- etapa: repo
+  repo: lusor-ai/lusor
+  desc: Deixa a IA usar aplicativos em celulares de verdade, tanto iPhone quanto Android.
+  destaque: celulares de verdade
+  numero: '920'
+  fala: 'Sexto lugar, outra estreia: Lusor. A IA pega um celular de verdade, iPhone
+    ou Android, e mexe nos aplicativos por você. Você entregaria o seu? Novecentas
+    e vinte estrelas.'
+- etapa: repo
+  repo: opendatalab/MinerU
+  desc: Lê PDF, foto de documento e arquivo do Office e entrega tudo pronto para a
+    IA.
+  destaque: pronto para a IA
+  numero: '1.071'
+  fala: Número cinco, MinerU. Tem uma pilha de PDF que ninguém aguenta ler? Ele tira
+    o texto, as tabelas e até as fórmulas, e deixa pronto pra IA. Mil e setenta e
+    uma estrelas.
+- etapa: repo
+  repo: 0x0funky/agent-sprite-forge
+  desc: Você descreve, e a IA cria personagens, mapas e jogos 2D que rodam no navegador.
+  destaque: jogos 2D
+  numero: '1.492'
+  fala: Em quarto, Agent Sprite Forge, que não sai do Top Dez e sobe todo dia. Você
+    pede uma lontra lenhadora com um machado, e a IA desenha, anima e põe num jogo.
+    Mil quatrocentas e noventa e duas estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: IA que simula ataques de hacker sozinha, para equipes de segurança acharem
+    falhas.
+  destaque: simula ataques
+  numero: '1.546'
+  fala: 'E agora o pódio. Bronze pro Decepticon, a IA hacker do começo. Ele não sai
+    do Top Dez. Foi feito pra equipes de segurança acharem falhas. Cuidado: usar em
+    sistema dos outros sem autorização é crime. Mil quinhentas e quarenta e seis estrelas.'
+- etapa: repo
+  repo: Thysrael/Horizon
+  desc: Radar de notícias com IA que junta suas fontes e escolhe o que vale a leitura.
+  destaque: o que vale a leitura
+  numero: '1.853'
+  fala: Prata pro Horizon, que também não sai do Top Dez. É um radar de notícias só
+    seu. A IA lê tudo, dá nota pra cada assunto e entrega o que merece o seu tempo.
+    Mil oitocentas e cinquenta e três estrelas.
+- etapa: repo
+  repo: Panniantong/Agent-Reach
+  desc: 'Abre a internet para a sua IA: ela lê YouTube, Reddit, Twitter e outras redes.'
+  destaque: Abre a internet
+  numero: '2.232'
+  fala: 'E o ouro, pelo segundo dia seguido: Agent Reach. Sua IA passa a ler YouTube,
+    Reddit e Twitter, sem taxa de acesso. Você pergunta o que o povo achou, e ela
+    vai lá ver. Duas mil duzentas e trinta e duas estrelas. Ninguém segurou.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  doze mil cento e cinquenta: '12.150'
+  Duas mil duzentas e trinta e duas: '2.232'
+  Mil oitocentas e cinquenta e três: '1.853'
+  Mil quinhentas e quarenta e seis: '1.546'
+  Mil quatrocentas e noventa e duas: '1.492'
+  Mil e setenta e uma: '1.071'
+  Novecentas e vinte: '920'
+  Novecentas e dez: '910'
+  Oitocentas e quarenta e uma: '841'
+  Seiscentas e oitenta: '680'
+  Seiscentas e cinco: '605'
+  Top Dez: Top 10
+cores:
+  pódio: '#FACC15'
+  ouro: '#FACC15'
+  Prata: '#FACC15'
+  hacker: '#ff2a1f'
+  Cuidado: '#ff2a1f'
+  crime: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'IA hacker que ataca sozinha no pódio! E o #1 do GitHub fez +2.232 estrelas
+    hoje'
+  contexto: O Top 10 do GitHub de 29/12/2026, do décimo ao primeiro, explicado sem
+    jargão. O Agent Reach, que deixa a IA ler YouTube, Reddit e Twitter, ficou em
+    primeiro pelo segundo dia seguido com 2.232 estrelas, e o Decepticon, IA que simula
+    ataques para equipes de segurança, levou o bronze.
+  telegram: 'O que bombou hoje no GitHub: o Agent Reach, que deixa a sua IA ler YouTube,
+    Reddit e Twitter sem taxa de acesso, segurou o primeiro lugar com 2.232 estrelas
+    em um dia. O Decepticon, IA que simula ataques de hacker para equipes de segurança,
+    voltou ao pódio. E o Lusor estreou colocando a IA para mexer em celulares de verdade.'

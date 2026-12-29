@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete legível igual à ficha, números das pílulas visíveis batem com o top10.json, avatar presente e fecho com caixa vermelha e inema.club; a sobreposição em 14.89s parece só a transição entre o ranking e o #10.",
+ "sugestoes": [
+  "14.89s: na troca do ranking para o #10 (OR-Tools) os dois textos aparecem misturados; encurtar a transição ou apagar o ranking antes de entrar o cartão",
+  "101.97s: a fala diz que o Decepticon 'não sai do Top Dez', mas o histórico mostra a última aparição em 18/12; o certo seria 'voltou ao Top Dez'",
+  "112.86s: o painel do gráfico já sumiu enquanto o Nei fala '1.546 estrelas'; segurar o número na tela até o fim da frase",
+  "25.77s a 134.63s: os rótulos das barras e dos horários no gráfico são pequenos demais para o celular; mostrar só o pico e aumentar a letra",
+  "0.05s a 4.0s: a capa fica igual nos 4 primeiros segundos e a legenda cai sobre a arte do cadeado; um movimento ou corte por volta de 2s seguraria mais quem está rolando o feed"
+ ]
+}

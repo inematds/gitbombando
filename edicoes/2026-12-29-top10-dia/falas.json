@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma inteligência artificial que ataca sistemas sozinha. Não é filme. Ela está aberta na internet, e hoje subiu no pódio do GitHub.",
+  "legenda": "Uma inteligência artificial que ataca sistemas sozinha. Não é filme. Ela está aberta na internet, e hoje subiu no pódio do GitHub."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram doze mil cento e cinquenta estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 12.150 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, OR-Tools, do Google. Sabe montar a escala da equipe sem ninguém brigar? Ou achar a rota que gasta menos? Ele calcula pra você. Seiscentas e cinco estrelas.",
+  "legenda": "Em décimo, OR-Tools, do Google. Sabe montar a escala da equipe sem ninguém brigar? Ou achar a rota que gasta menos? Ele calcula pra você. 605 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Warp, da NVIDIA. Ele simula o mundo físico na placa de vídeo. O robô pode cair mil vezes na tela antes de dar um passo de verdade. Seiscentas e oitenta estrelas.",
+  "legenda": "Número nove, Warp, da NVIDIA. Ele simula o mundo físico na placa de vídeo. O robô pode cair mil vezes na tela antes de dar um passo de verdade. 680 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo, estreando: Agent WeChat. O WeChat é o aplicativo de mensagens gigante da China. Este projeto deixa a sua IA conversar por lá, sem o programa oficial. Oitocentas e quarenta e uma estrelas.",
+  "legenda": "Oitavo, estreando: Agent WeChat. O WeChat é o aplicativo de mensagens gigante da China. Este projeto deixa a sua IA conversar por lá, sem o programa oficial. 841 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, LinkedIn Skills. Travou na hora de escrever um post profissional? A IA rascunha com a sua voz, e nada sai sem você aprovar. Novecentas e dez estrelas.",
+  "legenda": "Em sétimo, LinkedIn Skills. Travou na hora de escrever um post profissional? A IA rascunha com a sua voz, e nada sai sem você aprovar. 910 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto lugar, outra estreia: Lusor. A IA pega um celular de verdade, iPhone ou Android, e mexe nos aplicativos por você. Você entregaria o seu? Novecentas e vinte estrelas.",
+  "legenda": "Sexto lugar, outra estreia: Lusor. A IA pega um celular de verdade, iPhone ou Android, e mexe nos aplicativos por você. Você entregaria o seu? 920 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, MinerU. Tem uma pilha de PDF que ninguém aguenta ler? Ele tira o texto, as tabelas e até as fórmulas, e deixa pronto pra IA. Mil e setenta e uma estrelas.",
+  "legenda": "Número cinco, MinerU. Tem uma pilha de PDF que ninguém aguenta ler? Ele tira o texto, as tabelas e até as fórmulas, e deixa pronto pra IA. 1.071 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, Agent Sprite Forge, que não sai do Top Dez e sobe todo dia. Você pede uma lontra lenhadora com um machado, e a IA desenha, anima e põe num jogo. Mil quatrocentas e noventa e duas estrelas.",
+  "legenda": "Em quarto, Agent Sprite Forge, que não sai do Top 10 e sobe todo dia. Você pede uma lontra lenhadora com um machado, e a IA desenha, anima e põe num jogo. 1.492 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pro Decepticon, a IA hacker do começo. Ele não sai do Top Dez. Foi feito pra equipes de segurança acharem falhas. Cuidado: usar em sistema dos outros sem autorização é crime. Mil quinhentas e quarenta e seis estrelas.",
+  "legenda": "E agora o pódio. Bronze pro Decepticon, a IA hacker do começo. Ele não sai do Top 10. Foi feito pra equipes de segurança acharem falhas. Cuidado: usar em sistema dos outros sem autorização é crime. 1.546 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro Horizon, que também não sai do Top Dez. É um radar de notícias só seu. A IA lê tudo, dá nota pra cada assunto e entrega o que merece o seu tempo. Mil oitocentas e cinquenta e três estrelas.",
+  "legenda": "Prata pro Horizon, que também não sai do Top 10. É um radar de notícias só seu. A IA lê tudo, dá nota pra cada assunto e entrega o que merece o seu tempo. 1.853 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o ouro, pelo segundo dia seguido: Agent Reach. Sua IA passa a ler YouTube, Reddit e Twitter, sem taxa de acesso. Você pergunta o que o povo achou, e ela vai lá ver. Duas mil duzentas e trinta e duas estrelas. Ninguém segurou.",
+  "legenda": "E o ouro, pelo segundo dia seguido: Agent Reach. Sua IA passa a ler YouTube, Reddit e Twitter, sem taxa de acesso. Você pergunta o que o povo achou, e ela vai lá ver. 2.232 estrelas. Ninguém segurou."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]
