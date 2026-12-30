@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "A inteligência artificial que ataca sistemas sozinha acaba de virar o número um do GitHub. E o código dela está aberto pra qualquer pessoa baixar.",
+  "legenda": "A inteligência artificial que ataca sistemas sozinha acaba de virar o número um do GitHub. E o código dela está aberto pra qualquer pessoa baixar."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram hoje somaram doze mil quatrocentas e dezesseis estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram hoje somaram 12.416 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, estreando, Raea. Você pede um anúncio de quinze segundos com legenda, e a sua IA monta o vídeo no seu próprio computador. Duzentas e noventa e cinco estrelas.",
+  "legenda": "Em décimo, estreando, Raea. Você pede um anúncio de quinze segundos com legenda, e a sua IA monta o vídeo no seu próprio computador. 295 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Hermes Agent, de volta ao Top Dez. É um assistente que lembra das suas preferências, aprende com cada tarefa e responde até no WhatsApp. Trezentas e noventa estrelas.",
+  "legenda": "Número nove, Hermes Agent, de volta ao Top 10. É um assistente que lembra das suas preferências, aprende com cada tarefa e responde até no WhatsApp. 390 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo, Impeccable. Sabe aquele site que você bate o olho e já sabe que foi IA que fez? Ele aponta esses vícios e ajuda a corrigir. Quinhentas e sessenta e uma estrelas.",
+  "legenda": "Oitavo, Impeccable. Sabe aquele site que você bate o olho e já sabe que foi IA que fez? Ele aponta esses vícios e ajuda a corrigir. 561 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, Everything. A ousadia aqui é enorme. Eles estão refazendo do zero programas como Excel, Photoshop e Zoom, tudo aberto e de graça. Seiscentas e noventa e duas estrelas.",
+  "legenda": "Em sétimo, Everything. A ousadia aqui é enorme. Eles estão refazendo do zero programas como Excel, Photoshop e Zoom, tudo aberto e de graça. 692 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto lugar, Skills, do Matt Pocock, que não sai do Top Dez. São as instruções que ele usa todo dia pra IA programar com método, sem chute. Mil cento e trinta e quatro estrelas.",
+  "legenda": "Sexto lugar, Skills, do Matt Pocock, que não sai do Top 10. São as instruções que ele usa todo dia pra IA programar com método, sem chute. 1.134 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Horizon, a prata de ontem. Cansou de tanta notícia? Ele junta as suas fontes, corta o que é repetido e entrega um resumo por dia. Mil cento e noventa e sete estrelas.",
+  "legenda": "Número cinco, Horizon, a prata de ontem. Cansou de tanta notícia? Ele junta as suas fontes, corta o que é repetido e entrega um resumo por dia. 1.197 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, Agent Reach, que perdeu o ouro hoje. Com ele, a sua IA lê YouTube, Reddit e Twitter, e conta o que o povo anda dizendo. Mil seiscentas e setenta e seis estrelas.",
+  "legenda": "Em quarto, Agent Reach, que perdeu o ouro hoje. Com ele, a sua IA lê YouTube, Reddit e Twitter, e conta o que o povo anda dizendo. 1.676 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pro Agent WeChat, que cresceu quase cinquenta por cento em um dia. Ele liga a sua IA ao aplicativo de mensagens gigante da China, sem o programa oficial. Mil oitocentas e setenta e sete estrelas.",
+  "legenda": "E agora o pódio. Bronze pro Agent WeChat, que cresceu quase 50% em um dia. Ele liga a sua IA ao aplicativo de mensagens gigante da China, sem o programa oficial. 1.877 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro Agent Sprite Forge, que não sai do Top Dez e sobe todo dia. Você descreve um herói, e a IA desenha, dá os golpes e monta o jogo inteiro. Sem saber desenhar. Duas mil e oitenta e seis estrelas.",
+  "legenda": "Prata pro Agent Sprite Forge, que não sai do Top 10 e sobe todo dia. Você descreve um herói, e a IA desenha, dá os golpes e monta o jogo inteiro. Sem saber desenhar. 2.086 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o ouro é dele: Decepticon, a IA hacker. Ela simula ataques pra equipes de segurança acharem a falha antes do bandido. Isso é polêmico, cuidado: usar em sistema dos outros sem autorização é crime. Duas mil quinhentas e oito estrelas. O ataque agora é automático.",
+  "legenda": "E o ouro é dele: Decepticon, a IA hacker. Ela simula ataques pra equipes de segurança acharem a falha antes do bandido. Isso é polêmico, cuidado: usar em sistema dos outros sem autorização é crime. 2.508 estrelas. O ataque agora é automático."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

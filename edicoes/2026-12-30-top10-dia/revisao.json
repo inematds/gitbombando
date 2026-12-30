@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete corretas, números das pílulas iguais ao top10.json, avatar presente e fecho com caixa vermelha e inema.club; nenhum defeito visível nos 18 quadros.",
+ "sugestoes": [
+  "0.05–4.0 s: a manchete 'HACKER SEM HUMANO' é forte, mas não diz que é uma IA; 'IA HACKER ATACA SOZINHA' seria entendida mais rápido por quem não conhece o assunto",
+  "0.05–4.0 s: o escudo explodindo quase some atrás do texto; deixar o objeto mais visível daria mais impacto à capa",
+  "14.56 s: na passagem do ranking para o #10, a lista e o cartão do raea ficam sobrepostos por um instante; um corte seco ou uma transição mais curta ficaria mais limpo",
+  "25–131 s: as barras por hora e os rótulos do gráfico são pequenos para celular; aumentar o painel ou destacar só o pico",
+  "25–131 s: os dez cartões têm o mesmo layout e o meio fica repetitivo; mostrar um print ou uma demonstração do projeto, ao menos no pódio, ajudaria a segurar até o fim",
+  "120–131 s: o #1 tem o mesmo visual dos outros cartões; um destaque próprio (cor, selo de ouro ou alerta vermelho) reforçaria o clímax"
+ ]
+}

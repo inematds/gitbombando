@@ -1,0 +1,12 @@
+IA hacker que ataca sozinha vira #1 do GitHub: +2.508 estrelas em um dia
+
+#1 BitterSecurity/Decepticon — https://github.com/BitterSecurity/Decepticon
+#2 0x0funky/agent-sprite-forge — https://github.com/0x0funky/agent-sprite-forge
+#3 thisnick/agent-wechat — https://github.com/thisnick/agent-wechat
+#4 Panniantong/Agent-Reach — https://github.com/Panniantong/Agent-Reach
+#5 Thysrael/Horizon — https://github.com/Thysrael/Horizon
+#6 mattpocock/skills — https://github.com/mattpocock/skills
+#7 HeyPuter/everything — https://github.com/HeyPuter/everything
+#8 pbakaus/impeccable — https://github.com/pbakaus/impeccable
+#9 NousResearch/hermes-agent — https://github.com/NousResearch/hermes-agent
+#10 shinyobjectz/raea — https://github.com/shinyobjectz/raea

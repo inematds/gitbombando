@@ -1,0 +1,147 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: 'HACKER SEM HUMANO: +2.508 HOJE'
+  destaque: '+2.508'
+  objeto: um escudo de aço gigante explodindo em pedaços, atravessado por um raio
+    de luz amarela, com estilhaços e faíscas voando na direção de quem olha
+  fontes:
+  - nome: github.com/trending
+    trecho: BitterSecurity/Decepticon · 2,508 stars today
+  - nome: github.com/BitterSecurity/Decepticon
+    trecho: Autonomous Hacking Agent for Red Team
+abertura:
+  cena: central de segurança escura de madrugada, telas apagadas na sombra, só a luz
+    amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: A inteligência artificial que ataca sistemas sozinha acaba de virar o número
+    um do GitHub. E o código dela está aberto pra qualquer pessoa baixar.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram doze mil quatrocentas e dezesseis
+    estrelas. Vou do décimo ao primeiro.
+  numero: '12.416'
+- etapa: repo
+  repo: shinyobjectz/raea
+  desc: Você pede, e a IA monta vídeos, anúncios e jogos no seu próprio computador.
+  destaque: no seu próprio computador
+  numero: '295'
+  fala: Em décimo, estreando, Raea. Você pede um anúncio de quinze segundos com legenda,
+    e a sua IA monta o vídeo no seu próprio computador. Duzentas e noventa e cinco
+    estrelas.
+- etapa: repo
+  repo: NousResearch/hermes-agent
+  desc: Assistente de IA que lembra do que você gosta e atende até pelo WhatsApp.
+  destaque: lembra do que você gosta
+  numero: '390'
+  fala: Número nove, Hermes Agent, de volta ao Top Dez. É um assistente que lembra
+    das suas preferências, aprende com cada tarefa e responde até no WhatsApp. Trezentas
+    e noventa estrelas.
+- etapa: repo
+  repo: pbakaus/impeccable
+  desc: Ensina a IA a criar páginas bonitas e aponta o que ficou com cara de robô.
+  destaque: cara de robô
+  numero: '561'
+  fala: Oitavo, Impeccable. Sabe aquele site que você bate o olho e já sabe que foi
+    IA que fez? Ele aponta esses vícios e ajuda a corrigir. Quinhentas e sessenta
+    e uma estrelas.
+- etapa: repo
+  repo: HeyPuter/everything
+  desc: Versões abertas e gratuitas de programas como Word, Excel, Photoshop e Zoom.
+  destaque: abertas e gratuitas
+  numero: '692'
+  fala: Em sétimo, Everything. A ousadia aqui é enorme. Eles estão refazendo do zero
+    programas como Excel, Photoshop e Zoom, tudo aberto e de graça. Seiscentas e noventa
+    e duas estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Instruções prontas de um programador experiente para a IA trabalhar com método.
+  destaque: trabalhar com método
+  numero: '1.134'
+  fala: Sexto lugar, Skills, do Matt Pocock, que não sai do Top Dez. São as instruções
+    que ele usa todo dia pra IA programar com método, sem chute. Mil cento e trinta
+    e quatro estrelas.
+- etapa: repo
+  repo: Thysrael/Horizon
+  desc: Radar de notícias com IA que junta suas fontes e faz um resumo por dia.
+  destaque: um resumo por dia
+  numero: '1.197'
+  fala: Número cinco, Horizon, a prata de ontem. Cansou de tanta notícia? Ele junta
+    as suas fontes, corta o que é repetido e entrega um resumo por dia. Mil cento
+    e noventa e sete estrelas.
+- etapa: repo
+  repo: Panniantong/Agent-Reach
+  desc: Deixa a sua IA ler YouTube, Reddit, Twitter e outras redes para você.
+  destaque: ler YouTube
+  numero: '1.676'
+  fala: Em quarto, Agent Reach, que perdeu o ouro hoje. Com ele, a sua IA lê YouTube,
+    Reddit e Twitter, e conta o que o povo anda dizendo. Mil seiscentas e setenta
+    e seis estrelas.
+- etapa: repo
+  repo: thisnick/agent-wechat
+  desc: Aplicativo alternativo e aberto para usar o WeChat no computador ou com uma
+    IA.
+  destaque: alternativo e aberto
+  numero: '1.877'
+  fala: E agora o pódio. Bronze pro Agent WeChat, que cresceu quase cinquenta por
+    cento em um dia. Ele liga a sua IA ao aplicativo de mensagens gigante da China,
+    sem o programa oficial. Mil oitocentas e setenta e sete estrelas.
+- etapa: repo
+  repo: 0x0funky/agent-sprite-forge
+  desc: Você descreve, e a IA cria personagens, mapas e jogos 2D que rodam no navegador.
+  destaque: jogos 2D
+  numero: '2.086'
+  fala: Prata pro Agent Sprite Forge, que não sai do Top Dez e sobe todo dia. Você
+    descreve um herói, e a IA desenha, dá os golpes e monta o jogo inteiro. Sem saber
+    desenhar. Duas mil e oitenta e seis estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: IA que simula ataques de hacker sozinha, para equipes de segurança acharem
+    falhas.
+  destaque: simula ataques
+  numero: '2.508'
+  fala: 'E o ouro é dele: Decepticon, a IA hacker. Ela simula ataques pra equipes
+    de segurança acharem a falha antes do bandido. Isso é polêmico, cuidado: usar
+    em sistema dos outros sem autorização é crime. Duas mil quinhentas e oito estrelas.
+    O ataque agora é automático.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  doze mil quatrocentas e dezesseis: '12.416'
+  Duas mil quinhentas e oito: '2.508'
+  Duas mil e oitenta e seis: '2.086'
+  Mil oitocentas e setenta e sete: '1.877'
+  Mil seiscentas e setenta e seis: '1.676'
+  Mil cento e noventa e sete: '1.197'
+  Mil cento e trinta e quatro: '1.134'
+  Seiscentas e noventa e duas: '692'
+  Quinhentas e sessenta e uma: '561'
+  Trezentas e noventa: '390'
+  Duzentas e noventa e cinco: '295'
+  cinquenta por cento: 50%
+  Top Dez: Top 10
+cores:
+  pódio: '#FACC15'
+  ouro: '#FACC15'
+  Prata: '#FACC15'
+  hacker: '#ff2a1f'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  crime: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #2 🎮'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'IA hacker que ataca sozinha vira #1 do GitHub: +2.508 estrelas em um dia'
+  contexto: O Top 10 do GitHub de 30/12/2026, do décimo ao primeiro, explicado sem
+    jargão. O Decepticon, IA que simula ataques de hacker para equipes de segurança,
+    ficou em primeiro com 2.508 estrelas em um dia, seguido pelo Agent Sprite Forge,
+    que cria jogos 2D a partir de um pedido.
+  telegram: 'O que bombou hoje no GitHub: o Decepticon, IA que simula ataques de hacker
+    para equipes de segurança acharem falhas, tomou o primeiro lugar com 2.508 estrelas
+    em um dia. O Agent Sprite Forge, que cria jogos 2D a partir de um pedido, levou
+    a prata. E o Agent WeChat cresceu quase 50% em 24 horas.'
