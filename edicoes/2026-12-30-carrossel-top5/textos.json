@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA JÁ USA O COMPUTADOR",
+  "destaque": "COMPUTADOR"
+ },
+ "repos": {
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "gancho": [
+    "TELA BONITA",
+    "SEM SER DESIGNER?"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina a sua IA de programar a desenhar telas de site e aplicativo com cara profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Design sob medida",
+     "texto": "Analisa o que você quer criar e monta um guia visual completo em segundos."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga na IA que você usa",
+     "texto": "Feito para Claude Code, Codex, Cursor, Copilot e Windsurf."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NA IA",
+    "PEDE A TELA",
+    "DESIGN PRONTO"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "SITE SEM CONEXÃO?",
+    "A IA CRIA UMA."
+   ],
+   "o_que_e": "Um programa que observa o que um site faz por trás das páginas e cria o código para o seu sistema conversar com ele.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Você navega ou a IA vai",
+     "texto": "Abra o site você mesmo ou deixe um agente de IA navegar no seu lugar."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Usa a IA que você já tem, como Claude Code, Codex, Cursor ou Copilot."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "CÓDIGO TESTADO"
+   ]
+  },
+  "Thysrael/Horizon": {
+   "gancho": [
+    "MENOS BARULHO.",
+    "SÓ O QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta fontes espalhadas, tira as repetidas e entrega um resumo diário do que vale ler.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Resumo com contexto",
+     "texto": "Cada notícia vem com resumo, contexto e o que a comunidade está dizendo."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chega até você",
+     "texto": "Entrega por e-mail, WeChat ou Feishu, com resumos em inglês e chinês."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O GOSTO",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "UMA IA QUE ATACA",
+    "PARA DEFENDER?"
+   ],
+   "o_que_e": "Um agente de IA que simula ataques sozinho, feito para equipes de segurança que testam as defesas de um sistema.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Código aberto",
+     "texto": "A versão atual é aberta e funciona no terminal, a tela de comandos."
+    },
+    {
+     "icone": "download",
+     "titulo": "Instala com Docker",
+     "texto": "Usa o Docker, que roda programas em pacotes separados do resto."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE O ALVO",
+    "A IA TESTA"
+   ]
+  },
+  "NVIDIA/NOCA": {
+   "gancho": [
+    "A IA USA O PC",
+    "NO SEU LUGAR."
+   ],
+   "o_que_e": "Um kit experimental da NVIDIA em que agentes de IA usam programas, navegador e terminal em uma máquina isolada.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Várias máquinas juntas",
+     "texto": "De um só terminal, você comanda agentes em vários computadores."
+    },
+    {
+     "icone": "search",
+     "titulo": "Ações registradas",
+     "texto": "Você confere o que a IA fez, o que foi aprovado e qual foi o resultado."
+    }
+   ],
+   "fluxo": [
+    "PREPARA O PC",
+    "DÁ A TAREFA",
+    "CONFERE TUDO"
+   ]
+  }
+ },
+ "legenda_abertura": "Qual destes projetos resolveria um problema seu hoje? Passe o carrossel e veja os 5 que mais ganharam estrelas na semana no GitHub, explicados sem complicação. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: IA que usa o computador, que desenha telas, que filtra notícias e mais. Veja no carrossel o que cada projeto faz e como se usa. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

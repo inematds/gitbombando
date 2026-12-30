@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.prompt",
+ "data_br": "30/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+38.533",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "A IA JÁ USA O COMPUTADOR",
+  "destaque": "COMPUTADOR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "repo": "ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "gancho": [
+    "TELA BONITA",
+    "SEM SER DESIGNER?"
+   ],
+   "o_que_e": "Um pacote de instruções que ensina a sua IA de programar a desenhar telas de site e aplicativo com cara profissional.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Design sob medida",
+     "texto": "Analisa o que você quer criar e monta um guia visual completo em segundos."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga na IA que você usa",
+     "texto": "Feito para Claude Code, Codex, Cursor, Copilot e Windsurf."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NA IA",
+    "PEDE A TELA",
+    "DESIGN PRONTO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+8.920",
+   "stat_rotulo": "na semana",
+   "total": "176.203",
+   "info2": "Python · desde 11/2025"
+  },
+  {
+   "pos": 2,
+   "nome": "kalil0321/reverse-api-engineer",
+   "repo": "reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "gancho": [
+    "SITE SEM CONEXÃO?",
+    "A IA CRIA UMA."
+   ],
+   "o_que_e": "Um programa que observa o que um site faz por trás das páginas e cria o código para o seu sistema conversar com ele.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Você navega ou a IA vai",
+     "texto": "Abra o site você mesmo ou deixe um agente de IA navegar no seu lugar."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Usa a IA que você já tem, como Claude Code, Codex, Cursor ou Copilot."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "CÓDIGO TESTADO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+8.120",
+   "stat_rotulo": "na semana",
+   "total": "15.690",
+   "info2": "Python · desde 12/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "Thysrael/Horizon",
+   "repo": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "gancho": [
+    "MENOS BARULHO.",
+    "SÓ O QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta fontes espalhadas, tira as repetidas e entrega um resumo diário do que vale ler.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Resumo com contexto",
+     "texto": "Cada notícia vem com resumo, contexto e o que a comunidade está dizendo."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Chega até você",
+     "texto": "Entrega por e-mail, WeChat ou Feishu, com resumos em inglês e chinês."
+    }
+   ],
+   "fluxo": [
+    "DEFINE O GOSTO",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+7.285",
+   "stat_rotulo": "na semana",
+   "total": "24.338",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "UMA IA QUE ATACA",
+    "PARA DEFENDER?"
+   ],
+   "o_que_e": "Um agente de IA que simula ataques sozinho, feito para equipes de segurança que testam as defesas de um sistema.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Código aberto",
+     "texto": "A versão atual é aberta e funciona no terminal, a tela de comandos."
+    },
+    {
+     "icone": "download",
+     "titulo": "Instala com Docker",
+     "texto": "Usa o Docker, que roda programas em pacotes separados do resto."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DEFINE O ALVO",
+    "A IA TESTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.201",
+   "stat_rotulo": "na semana",
+   "total": "31.198",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 5,
+   "nome": "NVIDIA/NOCA",
+   "repo": "NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "gancho": [
+    "A IA USA O PC",
+    "NO SEU LUGAR."
+   ],
+   "o_que_e": "Um kit experimental da NVIDIA em que agentes de IA usam programas, navegador e terminal em uma máquina isolada.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Várias máquinas juntas",
+     "texto": "De um só terminal, você comanda agentes em vários computadores."
+    },
+    {
+     "icone": "search",
+     "titulo": "Ações registradas",
+     "texto": "Você confere o que a IA fez, o que foi aprovado e qual foi o resultado."
+    }
+   ],
+   "fluxo": [
+    "PREPARA O PC",
+    "DÁ A TAREFA",
+    "CONFERE TUDO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+7.007",
+   "stat_rotulo": "na semana",
+   "total": "14.763",
+   "info2": "Python · desde 07/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

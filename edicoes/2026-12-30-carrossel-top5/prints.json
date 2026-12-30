@@ -1,0 +1,42 @@
+{
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "kalil0321/reverse-api-engineer": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+  "tam": [
+   1400,
+   701
+  ]
+ },
+ "Thysrael/Horizon": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png",
+  "tam": [
+   1400,
+   1396
+  ]
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ]
+ },
+ "NVIDIA/NOCA": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/e2138b01-bcf1-4cb4-9120-080ea8edf0b7",
+  "tam": [
+   1400,
+   788
+  ]
+ }
+}
