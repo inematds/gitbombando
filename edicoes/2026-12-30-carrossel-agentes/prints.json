@@ -1,0 +1,42 @@
+{
+ "pingdotgg/t3os": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "NVlabs/nanolize": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/NVlabs/nanolize",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "erkamyaman/sleepytoken": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/erkamyaman/sleepytoken/main/docs/assets/logo.png",
+  "tam": [
+   640,
+   457
+  ]
+ },
+ "O2eg/prompt-and-agent-engineering": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/O2eg/prompt-and-agent-engineering/main/docs/screenshots/reader-ru.png",
+  "tam": [
+   1400,
+   717
+  ]
+ },
+ "JJordan0C/owlr-ai": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/JJordan0C/owlr-ai/main/docs/media/map-live.gif",
+  "tam": [
+   1400,
+   542
+  ]
+ }
+}

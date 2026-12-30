@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA TRABALHA ENQUANTO VOCÊ DORME",
+  "destaque": "DORME"
+ },
+ "repos": {
+  "pingdotgg/t3os": {
+   "gancho": [
+    "PC VELHO PARADO?",
+    "VIRA CASA DE AGENTES"
+   ],
+   "o_que_e": "Um sistema feito sobre o Ubuntu para deixar um computador só para agentes de IA, programas que fazem tarefas por você. Ainda é uma versão inicial.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Aproveita o PC parado",
+     "texto": "Você instala num computador antigo e ele passa a rodar seus agentes."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Feito sob medida",
+     "texto": "Cada instalação é montada de acordo com o que você precisa e espera."
+    }
+   ],
+   "fluxo": [
+    "SEPARA UM PC",
+    "GRAVA O SISTEMA",
+    "AGENTES RODAM"
+   ]
+  },
+  "NVlabs/nanolize": {
+   "gancho": [
+    "CRIAR FILME EM 3D",
+    "SÓ COM CÓDIGO?"
+   ],
+   "o_que_e": "Uma ferramenta da NVlabs em que agentes de IA escrevem código para criar vídeos em 3D, com cenas, movimento de câmera e som sincronizado.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Cena, câmera e som",
+     "texto": "Um agente escreve o código que monta a cena, move a câmera e encaixa o som."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Eles montam cenas no Blender, programa de 3D, e comparam as tomadas."
+    }
+   ],
+   "fluxo": [
+    "PEDE O VÍDEO",
+    "A IA PROGRAMA",
+    "FILME PRONTO"
+   ]
+  },
+  "erkamyaman/sleepytoken": {
+   "gancho": [
+    "VOCÊ DORME.",
+    "A IA CONSTRÓI."
+   ],
+   "o_que_e": "Um programa que usa a sobra da sua assinatura de IA durante a noite para transformar as ideias das suas notas em projetos.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha ideias esquecidas",
+     "texto": "Lê suas notas e conversas com a IA e escolhe o que vale a pena fazer."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Um agente cobre o outro",
+     "texto": "Quando um chega ao limite de uso, o próximo continua a tarefa."
+    }
+   ],
+   "fluxo": [
+    "LÊ SUAS NOTAS",
+    "ESCOLHE A IDEIA",
+    "CRIA À NOITE"
+   ]
+  },
+  "O2eg/prompt-and-agent-engineering": {
+   "gancho": [
+    "PEDIR MELHOR À IA",
+    "SE APRENDE AQUI."
+   ],
+   "o_que_e": "Um livro aberto na internet que ensina a escrever bons pedidos para a IA e a criar programas com agentes, do primeiro pedido até a revisão.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "16 habilidades prontas",
+     "texto": "São instruções que você copia para o agente, como a que revisa testes."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Leia em espanhol",
+     "texto": "O livro também sai em inglês, russo, chinês e coreano, com versão offline."
+    }
+   ],
+   "fluxo": [
+    "ABRE O LIVRO",
+    "COPIA A PASTA",
+    "O AGENTE SEGUE"
+   ]
+  },
+  "JJordan0C/owlr-ai": {
+   "gancho": [
+    "VEJA A IA PROGRAMAR",
+    "AO VIVO, NA SUA TELA"
+   ],
+   "o_que_e": "Uma extensão para o VS Code, programa de escrever código, que mostra ao vivo o que o agente de IA lê, escreve e muda no seu projeto.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Replay de cada edição",
+     "texto": "Você pausa, acelera ou pula direto para o resultado de cada mudança."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Mapa do projeto",
+     "texto": "Páginas, componentes e banco de dados aparecem ligados num desenho só."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE À IA",
+    "ASSISTE AO VIVO"
+   ]
+  }
+ },
+ "legenda_abertura": "E se a sua IA adiantasse aquele projeto parado enquanto você dorme? Passe o carrossel e veja os 5 projetos de agentes de IA que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Quer deixar a IA trabalhando enquanto você descansa? O carrossel de hoje mostra os 5 projetos de agentes de IA que mais crescem no GitHub. Está tudo no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

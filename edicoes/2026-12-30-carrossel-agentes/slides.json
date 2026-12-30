@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tia",
+ "data_br": "30/12/2026",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+659",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "A IA TRABALHA ENQUANTO VOCÊ DORME",
+  "destaque": "DORME",
+  "fundo": [
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/1.png",
+   "prints/2.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "pingdotgg/t3os",
+   "repo": "t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "gancho": [
+    "PC VELHO PARADO?",
+    "VIRA CASA DE AGENTES"
+   ],
+   "o_que_e": "Um sistema feito sobre o Ubuntu para deixar um computador só para agentes de IA, programas que fazem tarefas por você. Ainda é uma versão inicial.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Aproveita o PC parado",
+     "texto": "Você instala num computador antigo e ele passa a rodar seus agentes."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Feito sob medida",
+     "texto": "Cada instalação é montada de acordo com o que você precisa e espera."
+    }
+   ],
+   "fluxo": [
+    "SEPARA UM PC",
+    "GRAVA O SISTEMA",
+    "AGENTES RODAM"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+206",
+   "stat_rotulo": "por dia",
+   "total": "1.875",
+   "info2": "Python · criado há 9 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "NVlabs/nanolize",
+   "repo": "nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "gancho": [
+    "CRIAR FILME EM 3D",
+    "SÓ COM CÓDIGO?"
+   ],
+   "o_que_e": "Uma ferramenta da NVlabs em que agentes de IA escrevem código para criar vídeos em 3D, com cenas, movimento de câmera e som sincronizado.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Cena, câmera e som",
+     "texto": "Um agente escreve o código que monta a cena, move a câmera e encaixa o som."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Eles montam cenas no Blender, programa de 3D, e comparam as tomadas."
+    }
+   ],
+   "fluxo": [
+    "PEDE O VÍDEO",
+    "A IA PROGRAMA",
+    "FILME PRONTO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+177",
+   "stat_rotulo": "por dia",
+   "total": "4.578",
+   "info2": "Python · criado há 26 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "erkamyaman/sleepytoken",
+   "repo": "sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "gancho": [
+    "VOCÊ DORME.",
+    "A IA CONSTRÓI."
+   ],
+   "o_que_e": "Um programa que usa a sobra da sua assinatura de IA durante a noite para transformar as ideias das suas notas em projetos.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Acha ideias esquecidas",
+     "texto": "Lê suas notas e conversas com a IA e escolhe o que vale a pena fazer."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Um agente cobre o outro",
+     "texto": "Quando um chega ao limite de uso, o próximo continua a tarefa."
+    }
+   ],
+   "fluxo": [
+    "LÊ SUAS NOTAS",
+    "ESCOLHE A IDEIA",
+    "CRIA À NOITE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+135",
+   "stat_rotulo": "por dia",
+   "total": "2.971",
+   "info2": "Rust · criado há 22 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "O2eg/prompt-and-agent-engineering",
+   "repo": "prompt-and-agent-engineering",
+   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+   "gancho": [
+    "PEDIR MELHOR À IA",
+    "SE APRENDE AQUI."
+   ],
+   "o_que_e": "Um livro aberto na internet que ensina a escrever bons pedidos para a IA e a criar programas com agentes, do primeiro pedido até a revisão.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "16 habilidades prontas",
+     "texto": "São instruções que você copia para o agente, como a que revisa testes."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Leia em espanhol",
+     "texto": "O livro também sai em inglês, russo, chinês e coreano, com versão offline."
+    }
+   ],
+   "fluxo": [
+    "ABRE O LIVRO",
+    "COPIA A PASTA",
+    "O AGENTE SEGUE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+86",
+   "stat_rotulo": "por dia",
+   "total": "1.684",
+   "info2": "Python · criado há 20 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "JJordan0C/owlr-ai",
+   "repo": "owlr-ai",
+   "url": "https://github.com/JJordan0C/owlr-ai",
+   "gancho": [
+    "VEJA A IA PROGRAMAR",
+    "AO VIVO, NA SUA TELA"
+   ],
+   "o_que_e": "Uma extensão para o VS Code, programa de escrever código, que mostra ao vivo o que o agente de IA lê, escreve e muda no seu projeto.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Replay de cada edição",
+     "texto": "Você pausa, acelera ou pula direto para o resultado de cada mudança."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Mapa do projeto",
+     "texto": "Páginas, componentes e banco de dados aparecem ligados num desenho só."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE À IA",
+    "ASSISTE AO VIVO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+55",
+   "stat_rotulo": "por dia",
+   "total": "1.243",
+   "info2": "Rust · criado há 23 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
