@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA AGORA DIRIGE O VÍDEO",
+  "destaque": "DIRIGE"
+ },
+ "repos": {
+  "andrew-babo/gflow4ai": {
+   "gancho": [
+    "PEÇA AO CLAUDE.",
+    "SAI IMAGEM E VÍDEO."
+   ],
+   "o_que_e": "Um aplicativo gratuito para Windows em que você, o Claude ou o ChatGPT criam imagens e vídeos usando a sua própria conta do Google Flow.",
+   "beneficios": [
+    {
+     "icone": "clock",
+     "titulo": "Fila que não se perde",
+     "texto": "Os pedidos ficam numa fila que continua de pé mesmo se o app reiniciar."
+    },
+    {
+     "icone": "download",
+     "titulo": "Tudo salvo no seu PC",
+     "texto": "A imagem ou o vídeo pronto é baixado para uma biblioteca no computador."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE A CENA",
+    "ENTRA NA FILA",
+    "BAIXA PRONTO"
+   ]
+  },
+  "nexu-io/opentv": {
+   "gancho": [
+    "SUA SÉRIE CURTA,",
+    "FEITA COM IA."
+   ],
+   "o_que_e": "Um estúdio de código aberto para criar séries curtas e quadrinhos animados com IA, a partir de mais de 200 modelos prontos para adaptar.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Modelos prontos",
+     "texto": "Você escolhe um entre mais de 200 modelos e adapta à sua história."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Dá para usar online",
+     "texto": "Há uma versão na nuvem que abre no navegador, sem instalar nada."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE MODELO",
+    "ADAPTA COM A IA",
+    "VÍDEO PRONTO"
+   ]
+  },
+  "museaigen/awesome-muse-prompts": {
+   "gancho": [
+    "SEM IDEIA DE VÍDEO?",
+    "COPIE UM PROMPT."
+   ],
+   "o_que_e": "Uma coleção aberta de prompts, os textos que você escreve para a IA, feitos para criar imagens e vídeos no Muse, com prévia do resultado.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Separado por tema",
+     "texto": "São 9 coleções, como closes de moda e vídeos de selfie com cara de vlog."
+    },
+    {
+     "icone": "video",
+     "titulo": "Veja antes de usar",
+     "texto": "Clique na capa, assista ao resultado e abra o prompt no site."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O TEMA",
+    "VÊ O RESULTADO",
+    "USA O PROMPT"
+   ]
+  },
+  "sfumato-ai/tela": {
+   "gancho": [
+    "VÍDEO COM IA",
+    "NO SEU PRÓPRIO PC."
+   ],
+   "o_que_e": "Um programa que roda no seu computador modelos de IA para criar vídeo com áudio, editar imagens e aumentar a resolução, usando placa NVIDIA.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Feito para ser rápido",
+     "texto": "O projeto diz ser 81% mais rápido que o ComfyUI, outro programa do tipo."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Pouca memória de vídeo",
+     "texto": "Segundo o projeto, funciona com 3 GB de memória da placa de vídeo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "PEDE O VÍDEO",
+    "SUA PLACA CRIA"
+   ]
+  },
+  "lukaizj/prompt-gallery": {
+   "gancho": [
+    "VIU, GOSTOU,",
+    "COPIOU O PROMPT."
+   ],
+   "o_que_e": "Uma galeria online de imagens feitas com IA em que cada uma vem com o prompt, o texto usado para criar a imagem, pronto para copiar.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Mais de 27 mil prompts",
+     "texto": "As imagens estão divididas em 14 categorias, de retratos a pôsteres."
+    },
+    {
+     "icone": "search",
+     "titulo": "Busca sem login",
+     "texto": "Abre direto no navegador, com busca, filtro por modelo de IA e favoritos."
+    }
+   ],
+   "fluxo": [
+    "BUSCA UM TEMA",
+    "ABRE A IMAGEM",
+    "COPIA O PROMPT"
+   ]
+  }
+ },
+ "legenda_abertura": "Você quer criar vídeo e imagem com IA e não sabe por onde começar? Passe o carrossel e veja os 5 projetos da área que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os 5 projetos de vídeo e imagem com IA que mais crescem no GitHub: tem estúdio de séries curtas, galeria de prompts e programa que roda no seu PC. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet. Qual deles você testaria primeiro?"
+}

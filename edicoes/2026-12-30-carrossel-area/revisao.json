@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "Corrigir o singular em 'criado há 1 dias' para 'há 1 dia' (slide 2); no slide 6, o cartão do GitHub mostra 323 estrelas e o rodapé 524, então vale atualizar ou cortar os contadores do cartão; trocar o print do tela, escuro e com letra miúda, por um resultado gerado; e mover o selo de estrelas para não cobrir o print.",
+ "prints_ruins": []
+}

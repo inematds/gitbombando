@@ -1,0 +1,46 @@
+{
+ "andrew-babo/gflow4ai": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/andrew-babo/gflow4ai/main/docs/assets/demo-create.en.gif",
+  "tam": [
+   960,
+   656
+  ],
+  "existente": true
+ },
+ "nexu-io/opentv": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/nexu-io/opentv/main/docs/assets/readme/opentv-hero.webp",
+  "tam": [
+   1400,
+   933
+  ],
+  "existente": true
+ },
+ "museaigen/awesome-muse-prompts": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/museaigen/awesome-muse-prompts",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "sfumato-ai/tela": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/sfumato-ai/tela/main/docs/assets/cli-hud-live.gif",
+  "tam": [
+   1100,
+   730
+  ],
+  "existente": true
+ },
+ "lukaizj/prompt-gallery": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/lukaizj/prompt-gallery",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
