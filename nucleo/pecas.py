@@ -92,6 +92,19 @@ def manchete(im):
     return Image.fromarray((m * 255).astype("uint8")), (int(cols.min()), int(y0), int(cols.max()), int(y1))
 
 
+def alcance(im, caixa, busca=90):
+    """topo e fundo reais da manchete, com acento em cima e cedilha/vírgula embaixo: a linha do til tem pouca letra na
+    largura e fica fora da caixa de manchete()"""
+    import numpy as np
+    a = np.asarray(im.convert("RGB")).astype(int)
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    txt = (np.minimum(np.minimum(r, g), b) > 225) | ((r > 200) & (g > 170) & (b < 90))
+    n = txt[:, caixa[0]:caixa[2] + 1].sum(1) > 5
+    y0, y1 = caixa[1], caixa[3]
+    cima = np.where(n[max(0, y0 - busca):y0])[0]; baixo = np.where(n[y1 + 1:y1 + 1 + busca // 2])[0]
+    return (int(max(0, y0 - busca) + cima.min()) if len(cima) else y0), (int(y1 + 1 + baixo.max()) if len(baixo) else y1)
+
+
 def batidas(desce, ancora_y=480, margem=40, zoom_motor=1.03):
     """v1.2.0 (28/10/2026): a capa troca de quadro a cada ~1 s até os 3 s — dois cortes secos de aproximação na mesma arte,
     presos no meio da manchete. → abertura-desce-1.png, -2.png
@@ -108,7 +121,11 @@ def batidas(desce, ancora_y=480, margem=40, zoom_motor=1.03):
         if caixa and (caixa[2] - caixa[0]) * k * zoom_motor > W - 2 * margem:
             # faixa inteira da manchete (largura toda, folga de 30 px, 18 px de degradê): só as letras deixava "fantasma"
             # das letras aproximadas atrás das originais
-            fa, fb, fd = max(0, caixa[1] - 30), min(H, caixa[3] + 30), 18
+            # 29/12/2026: a faixa cobre também o acento e a letra JÁ ampliada; com 30 px fixos o til do "NÃO" aparecia duas vezes
+            topo, fundo = alcance(im, caixa)
+            fa = max(0, round(min(caixa[1] - 30, ancora_y - (ancora_y - topo) * k - 26)))
+            fb = min(H, round(max(caixa[3] + 30, ancora_y + (fundo - ancora_y) * k + 26)))
+            fd = 18
             faixa = Image.new("L", (W, H), 0); d = ImageDraw.Draw(faixa)
             d.rectangle((0, fa, W, fb), fill=255)
             for t in range(1, fd + 1):

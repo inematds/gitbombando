@@ -4,6 +4,7 @@ Uma linha por falha, mais recente no topo.
 
 | data | o que quebrou | menor correção | prompt \| infra |
 |---|---|---|---|
+| 2026-12-29 | 1º vídeo de suspeitos: til do "NÃO" duplicado na capa (1 s em diante) e selo do topo cortado na borda; o revisor aprovou e só sugeriu | Faixa da manchete medida com o acento e a ampliação (`pecas.alcance`), selo "ALERTA" | infra |
 | 2026-12-29 | Grade "agentes" sem reel e sem carrossel de 26 a 29/12: 3 do Top 5 eram cópias falsas (pydantic-ai, plandex, google-adk; ~490 estrelas, zero forks) e a IA se recusou a escrever. Edições da "area" com falsos chegaram a sair | `carrossel/area.py` tira quem tem menos de 3 forks por mil estrelas e quem está em `auto/bloqueados.txt`; busca olha 100 por tópico (era 30: sobravam só 6 candidatos) | infra |
 | 2026-12-21 | API Anthropic passou a responder HTTP 400 (invalid_request_error) no meio da manhã: 10 chamadas falharam; reels e carrosséis da área e de agentes não saíram e o Top 5 da semana ficou sem revisão. Causa provável, não confirmada: crédito esgotado (o log não guarda a mensagem) | as 5 etapas de texto/revisão passaram para o Claude pela assinatura, com níveis do modelos.env | infra |
 | 2026-11-26 | Revisor reprovou print vazio e o carrossel só parava e avisava: repetir dava o mesmo print (rodada determinística), e o fazer só repetia quando o revisor dava "erro" | revisor devolve prints_ruins; fazer troca só esses prints (README → cartão do GitHub → cartão INEMA) e revisa 1× de novo | infra |

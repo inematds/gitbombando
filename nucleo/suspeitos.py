@@ -121,7 +121,7 @@ def checar_partes(P, d, legenda, n):
 
 # ------------------------------------------------------------------ ficha do motor
 def ficha_motor(f, d, data_br):
-    M = {"marca": "INEMA · BOMBANDO NO GITHUB", "selo": "ALERTA · PROJETOS SUSPEITOS", "fonte": f"<b>código público no GitHub</b> · lido em {data_br}",
+    M = {"marca": "INEMA · BOMBANDO NO GITHUB", "selo": "ALERTA", "fonte": f"<b>código público no GitHub</b> · lido em {data_br}",
          "gancho": f["gancho"], "abertura": f["abertura"], "trocas": f.get("trocas") or {}, "cores": f.get("cores") or {},
          "cta": {**f["cta"], "de": f["cta"].get("de") or f["partes"][-1]["fala"].split()[0].strip(",.?!:;")},
          "club": f.get("club") or "aprenda pelo caminho certo", "partes": []}

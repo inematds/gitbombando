@@ -1,5 +1,9 @@
 # CHANGELOG — gitbombando
 
+## 1.12.5 — 29/12/2026
+- Capa: no corte de aproximação com manchete larga, o acento (til do "NÃO") aparecia duas vezes; a faixa colada agora cobre o acento e a letra ampliada (`pecas.alcance`). Teste em `tests/test_capa_acento.py`.
+- Suspeitos: selo do topo encurtado para "ALERTA" (o texto longo saía cortado na borda).
+
 ## 1.12.4 — 29/12/2026
 - Edição semanal **suspeitos** (sábado 14:00, lives4; pedido do Nei): `coleta/suspeitos.py` procura projetos com muita estrela e quase nenhum fork, lê o código pela API e só conta quem manda colar um comando que baixa e executa um programa. Roteiro, revisor, cartões e capa próprios; sai só com 3 ou mais novos.
 - Vídeos de área e de agentes ganham a parte `alerta` quando a coleta do dia acha uma cópia provada de projeto conhecido (não repete o mesmo nome por 8 semanas).
