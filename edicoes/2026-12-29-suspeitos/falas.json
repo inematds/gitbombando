@@ -1,0 +1,37 @@
+[
+ {
+  "id": "f1",
+  "fala": "Se uma página mandar você copiar um comando e colar no Windows, para tudo. A gente achou cento e quarenta e uma páginas com cara de golpe, e elas usam o nome de programa famoso.",
+  "legenda": "Se uma página mandar você copiar um comando e colar no Windows, para tudo. A gente achou 141 páginas com cara de golpe, e elas usam o nome de programa famoso."
+ },
+ {
+  "id": "f2",
+  "fala": "Então, o que que acontece? Você procura um programa de editar vídeo, ou de inteligência artificial, e cai numa página bonita, cheia de estrelas. Aí ela manda copiar uma linha e colar. Se você rodar, ela baixa um programa de outro lugar e executa na hora. Você nem vê o que veio, e pode ter vírus.",
+  "legenda": "Então, o que que acontece? Você procura um programa de editar vídeo, ou de inteligência artificial, e cai numa página bonita, cheia de estrelas. Aí ela manda copiar uma linha e colar. Se você rodar, ela baixa um programa de outro lugar e executa na hora. Você nem vê o que veio, e pode ter vírus."
+ },
+ {
+  "id": "f3",
+  "fala": "E olha só: o nome do comando vem picado em três pedaços. Quem não tem o que esconder não faz isso. A gente leu o código dessas páginas, uma por uma, e viu o mesmo truque em todas.",
+  "legenda": "E olha só: o nome do comando vem picado em três pedaços. Quem não tem o que esconder não faz isso. A gente leu o código dessas páginas, uma por uma, e viu o mesmo truque em todas."
+ },
+ {
+  "id": "f4",
+  "fala": "E elas usam nome que você conhece: Filmora, Corel, Unreal, e até ferramenta do Google. Cada página saiu de uma conta diferente, todas criadas agora em dezembro. Então vai sempre pelo site oficial. Estrela não garante nada.",
+  "legenda": "E elas usam nome que você conhece: Filmora, Corel, Unreal, e até ferramenta do Google. Cada página saiu de uma conta diferente, todas criadas agora em dezembro. Então vai sempre pelo site oficial. Estrela não garante nada."
+ },
+ {
+  "id": "f5",
+  "fala": "E como que você percebe? Primeiro: centenas de estrelas e nenhuma cópia do projeto lá no GitHub. Projeto bom, o povo copia pra mexer. Segundo: a conta de quem publicou tem poucos dias. Terceiro: o caminho pra instalar é só colar um comando, sem explicar o que ele faz.",
+  "legenda": "E como que você percebe? Primeiro: centenas de estrelas e nenhuma cópia do projeto lá no GitHub. Projeto bom, o povo copia pra mexer. Segundo: a conta de quem publicou tem poucos dias. Terceiro: o caminho pra instalar é só colar um comando, sem explicar o que ele faz."
+ },
+ {
+  "id": "f6",
+  "fala": "E se você já rodou? Tira o computador da internet e passa o antivírus. Aí, em outro aparelho, troca as senhas que você usava ali, começando pelo e-mail. Viu coisa estranha na conta, avisa o banco. Agora, se você só copiou e não rodou, deixa quieto.",
+  "legenda": "E se você já rodou? Tira o computador da internet e passa o antivírus. Aí, em outro aparelho, troca as senhas que você usava ali, começando pelo e-mail. Viu coisa estranha na conta, avisa o banco. Agora, se você só copiou e não rodou, deixa quieto."
+ },
+ {
+  "id": "f7",
+  "fala": "Lá no inema ponto club você aprende a usar essas ferramentas com segurança, de graça, direto na internet. E aí, você já rodou um comando desses sem saber o que ele fazia?",
+  "legenda": "Lá no inema.club você aprende a usar essas ferramentas com segurança, de graça, direto na internet. E aí, você já rodou um comando desses sem saber o que ele fazia?"
+ }
+]

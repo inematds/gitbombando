@@ -1,0 +1,48 @@
+modo: suspeitos
+gancho:
+  tipo: perda
+  manchete: "NÃO COLE ISSO NO SEU COMPUTADOR"
+  destaque: "NÃO"
+  objeto: "uma ratoeira de aço armada, enorme, com um botão dourado brilhante no lugar da isca, prestes a disparar"
+  fontes: [{nome: "github.com", trecho: "código público das páginas, lido em 29/12/2026"}]
+abertura:
+  cena: "fundo escuro e liso, só a ratoeira iluminada por um foco amarelo, com reflexo vermelho de perigo na mola"
+partes:
+  - etapa: gancho
+    fala: "Se uma página mandar você copiar um comando e colar no Windows, para tudo. A gente achou cento e quarenta e uma páginas com cara de golpe, e elas usam o nome de programa famoso."
+  - etapa: golpe
+    fala: "Então, o que que acontece? Você procura um programa de editar vídeo, ou de inteligência artificial, e cai numa página bonita, cheia de estrelas. Aí ela manda copiar uma linha e colar. Se você rodar, ela baixa um programa de outro lugar e executa na hora. Você nem vê o que veio, e pode ter vírus."
+    nos:
+      - {de: "página", ic: "🌟", txt: "Página bonita", sub: "nome famoso e muitas estrelas"}
+      - {de: "copiar", ic: "📋", txt: "Copie e cole a linha", sub: "no Windows"}
+      - {de: "baixa", ic: "📥", txt: "Baixa um programa", sub: "de um endereço que você não vê"}
+      - {de: "executa", ic: "⚠️", txt: "Executa na hora", sub: "pode ter vírus"}
+  - etapa: disfarce
+    fala: "E olha só: o nome do comando vem picado em três pedaços. Quem não tem o que esconder não faz isso. A gente leu o código dessas páginas, uma por uma, e viu o mesmo truque em todas."
+  - etapa: nomes
+    copias: ["Filmora", "Corel VideoStudio", "Unreal Engine", "Cinema 4D", "google-adk", "LocalAI", "unsloth", "langgraph"]
+    fala: "E elas usam nome que você conhece: Filmora, Corel, Unreal, e até ferramenta do Google. Cada página saiu de uma conta diferente, todas criadas agora em dezembro. Então vai sempre pelo site oficial. Estrela não garante nada."
+  - etapa: sinais
+    fala: "E como que você percebe? Primeiro: centenas de estrelas e nenhuma cópia do projeto lá no GitHub. Projeto bom, o povo copia pra mexer. Segundo: a conta de quem publicou tem poucos dias. Terceiro: o caminho pra instalar é só colar um comando, sem explicar o que ele faz."
+    nos:
+      - {de: "Primeiro", ic: "⭐", txt: "Muita estrela, zero cópias", sub: "projeto bom o povo copia pra mexer"}
+      - {de: "Segundo", ic: "🐣", txt: "Conta recém-criada", sub: "poucos dias de vida"}
+      - {de: "Terceiro", ic: "⌨️", txt: "Só colar um comando", sub: "sem explicar o que ele faz"}
+  - etapa: socorro
+    fala: "E se você já rodou? Tira o computador da internet e passa o antivírus. Aí, em outro aparelho, troca as senhas que você usava ali, começando pelo e-mail. Viu coisa estranha na conta, avisa o banco. Agora, se você só copiou e não rodou, deixa quieto."
+    nos:
+      - {de: "internet", ic: "🔌", txt: "Tire da internet", sub: "o computador onde rodou", cor: vd}
+      - {de: "antivírus", ic: "🛡️", txt: "Passe o antivírus", sub: "varredura completa", cor: vd}
+      - {de: "senhas", ic: "🔑", txt: "Troque as senhas", sub: "em outro aparelho, e-mail primeiro", cor: vd}
+      - {de: "banco", ic: "🏦", txt: "Avise o banco", sub: "se vir algo estranho na conta", cor: vd}
+  - etapa: comentario
+    fala: "Lá no inema ponto club você aprende a usar essas ferramentas com segurança, de graça, direto na internet. E aí, você já rodou um comando desses sem saber o que ele fazia?"
+trocas:
+  "cento e quarenta e uma": "141"
+cores: {golpe: "#ff2a1f", cópias: "#ff2a1f", zero: "#ff2a1f", esconder: "#ff2a1f", verdadeiros: "#22c55e"}
+cta: {de: "rodou", a: "VOCÊ JÁ RODOU UM DESSES? 👇", b: "conta aqui embaixo o que aconteceu", comentario: "já rodei e nem sabia 😳"}
+club: "aprenda pelo caminho certo"
+publicar:
+  titulo: "Não cole isso no seu computador: 141 páginas com cara de golpe"
+  contexto: "Páginas que copiam o nome de programas conhecidos mandam colar um comando que baixa e roda um programa. O vídeo mostra os três sinais e o que fazer se você já colou."
+  telegram: "A gente leu o código de 141 páginas que copiam programas conhecidos. Todas mandam colar um comando que baixa e roda um programa que você não vê: pode ter vírus. Veja os três sinais e o que fazer se você já colou."

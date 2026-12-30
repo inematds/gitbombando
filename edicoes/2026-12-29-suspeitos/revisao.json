@@ -1,0 +1,11 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa legível e igual à manchete, números batem com o top10.json (141, 449 a 717), nenhum dono ou endereço suspeito na tela, avatar certo e fecho com a caixa vermelha e a pílula inema.club; as sobreposições em 40,14 s e 54,6 s parecem só a troca entre cartões.",
+ "sugestoes": [
+  "Encurtar a transição entre cartões (40,14 s e 54,6 s): o texto do cartão antigo ainda aparece por baixo do novo",
+  "Preencher o espaço vazio ao lado do avatar entre 54 s e 84 s com um número ou selo, como '0 cópias' nos sinais e 'já rodou? faça isto' no socorro",
+  "Aumentar o texto secundário dos cartões e os '✔ conta …' em verde, pequenos para celular",
+  "Trazer o '141 páginas com cara de golpe' para a tela já nos primeiros 4 s, para reforçar o gancho"
+ ]
+}
