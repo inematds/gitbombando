@@ -27,11 +27,16 @@ if (mb > 49) throw new Error(`${mb.toFixed(1)} MB > 49 MB (limite do bot API)`);
 carregarEnv();
 const config = lerConfig();
 if (!dry && (!validarTokenTelegram(config.telegramToken).ok || !config.chatPermitido)) throw new Error('Invalid bot v3 configuration');
-const chat = String(config.chatPermitido || '');
+// 30/12/2026 (Nei: "todas as mensagens de erro que iam para o v3 vão para o v2"): aviso de erro segue INEMA_ERRO_BOT (painel, exb, bloco
+// Mensagens de erro). REPROVADO no QA é pergunta ("Publico assim?") e entrega é entrega: as duas ficam no v3.
+let rota = dry || reprovado ? null : await import('/home/nmaldaner/projetos/wifi/scripts/rota-erro.mjs').then((m) => m.rotaErro(caption, file)).catch(() => null);
+let chat = rota?.chat ?? String(config.chatPermitido || '');
 if (dry) { console.log(`[dry-run] ${file} (${mb.toFixed(1)} MB)\n${caption}`); process.exit(0); }
-const base = `https://api.telegram.org/bot${config.telegramToken}/`;
-const me = await (await fetch(base + 'getMe')).json();
-if (!me.ok || !['inemav3bot', 'inemav3xbot'].includes(me.result.username)) throw new Error('Unexpected bot identity');
+let base = `https://api.telegram.org/bot${rota?.token ?? config.telegramToken}/`;
+if (!rota) {   // o v2 já foi conferido no rota-erro.mjs
+  const me = await (await fetch(base + 'getMe')).json();
+  if (!me.ok || !['inemav3bot', 'inemav3xbot'].includes(me.result.username)) throw new Error('Unexpected bot identity');
+}
 const fd = new FormData();
 const ext = file.toLowerCase().split('.').pop();
 const [metodo, campo] = ext === 'mp4' ? ['sendVideo', 'video'] : ['jpg', 'jpeg', 'png'].includes(ext) ? ['sendPhoto', 'photo'] : ['sendDocument', 'document'];
@@ -46,16 +51,23 @@ if (campo === 'video') {
 }
 fd.set(campo, await openAsBlob(file), basename(file));
 if (reprovado) fd.set('reply_markup', JSON.stringify({ inline_keyboard: [[{ text: `🔴 REPROVADO: ${(qa.motivo || '').slice(0, 50)}`, callback_data: 'qa_reprovado', style: 'danger' }]] }));
-let r = await (await fetch(base + metodo, { method: 'POST', body: fd })).json();
+const envia = async () => (await fetch(base + metodo, { method: 'POST', body: fd })).json();
+let r = rota ? await envia().catch((e) => ({ ok: false, error_code: 'rede', description: e.message })) : await envia();
 if (!r.ok && reprovado && /button|style|markup/i.test(r.description || '')) {   // API sem botão colorido: manda sem o botão (o selo fica na legenda)
   fd.delete('reply_markup');
   r = await (await fetch(base + metodo, { method: 'POST', body: fd })).json();
 }
+if (!r.ok && rota) {   // o v2 recusou: o aviso de erro vai pelo v3, para não se perder
+  console.error(`v2 recusou (${r.error_code} ${r.description}); mandando pelo v3`);
+  rota = null; chat = String(config.chatPermitido); base = `https://api.telegram.org/bot${config.telegramToken}/`;
+  fd.set('chat_id', chat);
+  r = await (await fetch(base + metodo, { method: 'POST', body: fd })).json();
+}
 if (!r.ok) throw new Error(`Telegram ${r.error_code} ${r.description}`);
-writeFileSync(receipt, JSON.stringify({ message_id: r.result.message_id, at: new Date().toISOString(), bytes: statSync(file).size }, null, 2));
+writeFileSync(receipt, JSON.stringify({ message_id: r.result.message_id, at: new Date().toISOString(), bytes: statSync(file).size, ...(rota ? { bot: 'v2' } : {}) }, null, 2));
 console.log('enviado message_id', r.result.message_id, reprovado ? (fd.has('reply_markup') ? '· 🔴 com botão' : '· 🔴 sem botão (API recusou)') : '');
 // Aviso curto de fim, separado da legenda, para o Nei saber que acabou.
 const oQue = (legenda.split('\n')[0] || basename(file)).slice(0, 200);
 const fim = reprovado ? `🔴 Terminei, mas REPROVADO no QA: ${oQue} — ${qa.motivo}. Publico assim?` : `${qa?.aviso ? '🟡' : '✅'} Terminei: ${oQue}`;
-await fetch(base + 'sendMessage', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text: fim }) });
+if (!rota) await fetch(base + 'sendMessage', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text: fim }) });
 console.log(`Terminei: enviei ${basename(file)}`);
