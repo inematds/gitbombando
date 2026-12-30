@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete corretas, os cinco cartões com posição, total e ganho iguais ao top10.json, avatar presente em todos os quadros e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "77.81s e 85.19s (#1): as barras do gráfico ficam quase todas da mesma altura e os rótulos se encostam; começar o eixo perto do menor valor ou mostrar só o primeiro e o último número deixaria o crescimento visível",
+  "18.76s a 85.19s (gráficos dos cinco projetos): os números em cima das barras são pequenos demais para ler no celular; mostrar menos rótulos e maiores",
+  "0.05s a 4.0s: a capa fica praticamente parada nos primeiros 4 segundos e o cadeado some atrás do texto; um movimento ou o cadeado mais visível seguraria melhor quem está rolando o feed",
+  "0.05s a 4.0s: a legenda cai sobre a parte clara do cadeado e a palavra ainda não falada, em cinza, quase some; uma sombra ou faixa escura atrás ajudaria",
+  "33.52s e 40.9s (#4 Decepticon): o alerta de que usar sem permissão é crime está só na fala; um selo de cuidado no cartão reforçaria o aviso e o suspense"
+ ]
+}

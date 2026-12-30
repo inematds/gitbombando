@@ -1,0 +1,98 @@
+modo: semana
+gancho:
+  tipo: noticia
+  manchete: UM HACKER QUE TRABALHA SOZINHO
+  destaque: HACKER
+  objeto: um cadeado de aço gigante explodindo ao meio, com raios de luz amarela escapando
+    pelas rachaduras e estilhaços de metal voando
+  fontes:
+  - nome: github.com/trending?since=weekly
+    trecho: BitterSecurity/Decepticon · 7,201 stars this week (23.997 → 31.198, +30%)
+  - nome: github.com/BitterSecurity/Decepticon
+    trecho: Autonomous Hacking Agent for Red Team
+abertura:
+  cena: corredor escuro de um cofre de banco à noite, portas de aço em silhueta, só
+    a luz amarela forte vindo do centro
+partes:
+- etapa: gancho
+  fala: Existe uma inteligência artificial que ataca sistemas sozinha, como um hacker.
+    E ela está aberta na internet. Em uma semana, ganhou mais de sete mil estrelas.
+- etapa: panorama
+  fala: Ela está no Top cinco do GitHub. Juntos, os cinco projetos somaram trinta
+    e oito mil quinhentas e trinta e três estrelas na semana. Vou do quinto ao primeiro.
+  numero: '38.533'
+- etapa: repo
+  repo: NVIDIA/NOCA
+  desc: Agente de IA da NVIDIA que usa o computador e cumpre tarefas em uma máquina
+    isolada.
+  destaque: usa o computador
+  numero: '7.007'
+  fala: 'Em quinto, NOCA, da gigante NVIDIA. Você escreve a tarefa, e a inteligência
+    artificial usa os programas e o navegador para cumprir. Ainda é experimental,
+    para pesquisa. Mesmo assim, quase dobrou de tamanho: mais sete mil e sete estrelas.'
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: Agente de IA que simula ataques de hacker para testar a segurança de sistemas.
+  destaque: simula ataques de hacker
+  numero: '7.201'
+  fala: 'Número quatro, o tal hacker: Decepticon. Ele simula ataques para uma empresa
+    achar as falhas antes do criminoso. Isso é polêmico, cuidado: usar em sistema
+    dos outros, sem permissão, é crime. Foram sete mil duzentas e uma estrelas.'
+- etapa: repo
+  repo: Thysrael/Horizon
+  desc: Radar de notícias com IA que junta suas fontes e entrega um resumo do dia.
+  destaque: resumo do dia
+  numero: '7.285'
+  fala: E agora o pódio. Em terceiro, Horizon. Sabe quando você passa uma hora lendo
+    e não guarda nada? Ele lê as suas fontes, corta o repetido e resume o que importa.
+    Os resumos saem em inglês e chinês. Ganhou sete mil duzentas e oitenta e cinco
+    estrelas.
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Você diz o que quer de um site, e a IA cria um programa que busca pra você.
+  destaque: busca pra você
+  numero: '8.120'
+  fala: 'Em segundo, o que mais que dobrou de tamanho: Reverse API Engineer. Você
+    navega no site, ele aprende o caminho e cria um programa que busca os dados no
+    seu lugar. Só respeite as regras de cada site. Foram oito mil cento e vinte estrelas.'
+- etapa: repo
+  repo: nextlevelbuilder/ui-ux-pro-max-skill
+  desc: Ensina a sua IA a criar sites e aplicativos com cara de profissional.
+  destaque: cara de profissional
+  numero: '8.920'
+  fala: 'E o primeiro lugar da semana: UI UX Pro Max. Sua inteligência artificial
+    faz site feio? Ele ensina a escolher cores, letras e estilo para o seu tipo de
+    negócio. Levou oito mil novecentas e vinte estrelas. Bom gosto agora se instala.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto
+    club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é
+    direto na internet.
+trocas:
+  trinta e oito mil quinhentas e trinta e três: '38.533'
+  sete mil e sete: '7.007'
+  sete mil duzentas e uma: '7.201'
+  sete mil duzentas e oitenta e cinco: '7.285'
+  oito mil cento e vinte: '8.120'
+  oito mil novecentas e vinte: '8.920'
+cores:
+  dobrou: '#FACC15'
+  pódio: '#FACC15'
+  hacker: '#ff2a1f'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  crime: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: A IA hacker que ataca sozinha e o líder com +8.920 estrelas na semana
+  contexto: O Top 5 do GitHub da semana de 30/12/2026, do quinto ao primeiro, sem
+    jargão. O destaque é o Decepticon, agente de IA que simula ataques para testar
+    a segurança de sistemas, e o líder é o UI UX Pro Max, que ensina a IA a criar
+    sites com cara de profissional, com 8.920 estrelas na semana.
+  telegram: 'O Decepticon, uma IA que simula ataques de hacker para testar a segurança
+    de sistemas, ganhou 7.201 estrelas em uma semana. O UI UX Pro Max lidera com 8.920:
+    ele ensina a sua IA a criar sites com cara de profissional. E o Reverse API Engineer
+    mais que dobrou de tamanho.'

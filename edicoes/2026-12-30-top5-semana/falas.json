@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Existe uma inteligência artificial que ataca sistemas sozinha, como um hacker. E ela está aberta na internet. Em uma semana, ganhou mais de sete mil estrelas.",
+  "legenda": "Existe uma inteligência artificial que ataca sistemas sozinha, como um hacker. E ela está aberta na internet. Em uma semana, ganhou mais de sete mil estrelas."
+ },
+ {
+  "id": "f2",
+  "fala": "Ela está no Top cinco do GitHub. Juntos, os cinco projetos somaram trinta e oito mil quinhentas e trinta e três estrelas na semana. Vou do quinto ao primeiro.",
+  "legenda": "Ela está no Top cinco do GitHub. Juntos, os cinco projetos somaram 38.533 estrelas na semana. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, NOCA, da gigante NVIDIA. Você escreve a tarefa, e a inteligência artificial usa os programas e o navegador para cumprir. Ainda é experimental, para pesquisa. Mesmo assim, quase dobrou de tamanho: mais sete mil e sete estrelas.",
+  "legenda": "Em quinto, NOCA, da gigante NVIDIA. Você escreve a tarefa, e a inteligência artificial usa os programas e o navegador para cumprir. Ainda é experimental, para pesquisa. Mesmo assim, quase dobrou de tamanho: mais 7.007 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, o tal hacker: Decepticon. Ele simula ataques para uma empresa achar as falhas antes do criminoso. Isso é polêmico, cuidado: usar em sistema dos outros, sem permissão, é crime. Foram sete mil duzentas e uma estrelas.",
+  "legenda": "Número quatro, o tal hacker: Decepticon. Ele simula ataques para uma empresa achar as falhas antes do criminoso. Isso é polêmico, cuidado: usar em sistema dos outros, sem permissão, é crime. Foram 7.201 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, Horizon. Sabe quando você passa uma hora lendo e não guarda nada? Ele lê as suas fontes, corta o repetido e resume o que importa. Os resumos saem em inglês e chinês. Ganhou sete mil duzentas e oitenta e cinco estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, Horizon. Sabe quando você passa uma hora lendo e não guarda nada? Ele lê as suas fontes, corta o repetido e resume o que importa. Os resumos saem em inglês e chinês. Ganhou 7.285 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em segundo, o que mais que dobrou de tamanho: Reverse API Engineer. Você navega no site, ele aprende o caminho e cria um programa que busca os dados no seu lugar. Só respeite as regras de cada site. Foram oito mil cento e vinte estrelas.",
+  "legenda": "Em segundo, o que mais que dobrou de tamanho: Reverse API Engineer. Você navega no site, ele aprende o caminho e cria um programa que busca os dados no seu lugar. Só respeite as regras de cada site. Foram 8.120 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar da semana: UI UX Pro Max. Sua inteligência artificial faz site feio? Ele ensina a escolher cores, letras e estilo para o seu tipo de negócio. Levou oito mil novecentas e vinte estrelas. Bom gosto agora se instala.",
+  "legenda": "E o primeiro lugar da semana: UI UX Pro Max. Sua inteligência artificial faz site feio? Ele ensina a escolher cores, letras e estilo para o seu tipo de negócio. Levou 8.920 estrelas. Bom gosto agora se instala."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet."
+ }
+]
