@@ -27,13 +27,13 @@ if (mb > 49) throw new Error(`${mb.toFixed(1)} MB > 49 MB (limite do bot API)`);
 carregarEnv();
 const config = lerConfig();
 if (!dry && (!validarTokenTelegram(config.telegramToken).ok || !config.chatPermitido)) throw new Error('Invalid bot v3 configuration');
-// 30/12/2026 (Nei: "todas as mensagens de erro que iam para o v3 vão para o v2"): aviso de erro segue INEMA_ERRO_BOT (painel, exb, bloco
-// Mensagens de erro). REPROVADO no QA é pergunta ("Publico assim?") e entrega é entrega: as duas ficam no v3.
-let rota = dry || reprovado ? null : await import('/home/nmaldaner/projetos/wifi/scripts/rota-erro.mjs').then((m) => m.rotaErro(caption, file)).catch(() => null);
+// 30/12/2026 (Nei: erro no v2, "os vídeos prontos vão para o ytbot", v3 só com o que pede resposta, está escrito ou ele pediu): o bot vem das
+// escolhas do painel (exb, bloco Destino das mensagens). REPROVADO no QA é pergunta ("Publico assim?") e fica no v3. AVISO_PEDIDO=1 = v3.
+let rota = dry || reprovado ? null : await import('/home/nmaldaner/projetos/wifi/scripts/rota-bot.mjs').then((m) => m.rotaBot(caption, file)).catch(() => null);
 let chat = rota?.chat ?? String(config.chatPermitido || '');
 if (dry) { console.log(`[dry-run] ${file} (${mb.toFixed(1)} MB)\n${caption}`); process.exit(0); }
 let base = `https://api.telegram.org/bot${rota?.token ?? config.telegramToken}/`;
-if (!rota) {   // o v2 já foi conferido no rota-erro.mjs
+if (!rota) {   // o outro bot já foi conferido no rota-bot.mjs
   const me = await (await fetch(base + 'getMe')).json();
   if (!me.ok || !['inemav3bot', 'inemav3xbot'].includes(me.result.username)) throw new Error('Unexpected bot identity');
 }
@@ -57,15 +57,15 @@ if (!r.ok && reprovado && /button|style|markup/i.test(r.description || '')) {   
   fd.delete('reply_markup');
   r = await (await fetch(base + metodo, { method: 'POST', body: fd })).json();
 }
-if (!r.ok && rota) {   // o v2 recusou: o aviso de erro vai pelo v3, para não se perder
-  console.error(`v2 recusou (${r.error_code} ${r.description}); mandando pelo v3`);
+if (!r.ok && rota) {   // o outro bot recusou: vai pelo v3, para não se perder
+  console.error(`${rota.bot} recusou (${r.error_code} ${r.description}); mandando pelo v3`);
   rota = null; chat = String(config.chatPermitido); base = `https://api.telegram.org/bot${config.telegramToken}/`;
   fd.set('chat_id', chat);
   r = await (await fetch(base + metodo, { method: 'POST', body: fd })).json();
 }
 if (!r.ok) throw new Error(`Telegram ${r.error_code} ${r.description}`);
-writeFileSync(receipt, JSON.stringify({ message_id: r.result.message_id, at: new Date().toISOString(), bytes: statSync(file).size, ...(rota ? { bot: 'v2' } : {}) }, null, 2));
-console.log('enviado message_id', r.result.message_id, reprovado ? (fd.has('reply_markup') ? '· 🔴 com botão' : '· 🔴 sem botão (API recusou)') : '');
+writeFileSync(receipt, JSON.stringify({ message_id: r.result.message_id, at: new Date().toISOString(), bytes: statSync(file).size, ...(rota ? { bot: rota.bot } : {}) }, null, 2));
+console.log('enviado message_id', r.result.message_id, rota ? `no ${rota.bot}` : 'no v3', reprovado ? (fd.has('reply_markup') ? '· 🔴 com botão' : '· 🔴 sem botão (API recusou)') : '');
 // Aviso curto de fim, separado da legenda, para o Nei saber que acabou.
 const oQue = (legenda.split('\n')[0] || basename(file)).slice(0, 200);
 const fim = reprovado ? `🔴 Terminei, mas REPROVADO no QA: ${oQue} — ${qa.motivo}. Publico assim?` : `${qa?.aviso ? '🟡' : '✅'} Terminei: ${oQue}`;
