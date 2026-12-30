@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "30/12/2026",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+12.416",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "A IA JÁ TESTA INVASÕES SOZINHA",
+  "destaque": "SOZINHA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/8.png",
+   "prints/4.png",
+   "prints/9.png",
+   "prints/10.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "TESTAR A SEGURANÇA",
+    "COM UMA IA HACKER?"
+   ],
+   "o_que_e": "Um agente de IA de código aberto que age como um invasor, por conta própria, para equipes que testam a segurança de sistemas.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Ataque simulado",
+     "texto": "A IA faz o papel do invasor nos testes de segurança da equipe."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no terminal",
+     "texto": "Você usa por comandos de texto, com o Docker. O app de janela ainda não saiu."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ABRE O TERMINAL",
+    "A IA TESTA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+2.508",
+   "stat_rotulo": "hoje",
+   "total": "31.124",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 2,
+   "nome": "0x0funky/agent-sprite-forge",
+   "repo": "agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "gancho": [
+    "SEU JOGO 2D",
+    "SÓ COM UM PEDIDO?"
+   ],
+   "o_que_e": "Um pacote de habilidades para a sua IA criar arte de jogos 2D: personagens, movimentos, mapas e até jogos completos que rodam no navegador.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Arte com movimento",
+     "texto": "Você descreve o personagem e recebe o desenho já com os movimentos."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Usa a IA que você tem",
+     "texto": "Funciona com Claude Code, Codex, Grok e Antigravity. Basta uma assinatura."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA DESENHA",
+    "JOGA NA WEB"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+2.086",
+   "stat_rotulo": "hoje",
+   "total": "14.114",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "thisnick/agent-wechat",
+   "repo": "agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "gancho": [
+    "USAR O WECHAT",
+    "SEM O APP OFICIAL."
+   ],
+   "o_que_e": "Um programa de código aberto para usar o WeChat, o app de mensagens chinês, no computador, no terminal ou por meio de um assistente de IA.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Conversas completas",
+     "texto": "Cobre mensagens, grupos, fotos, vídeos, áudios e chamadas de voz e vídeo."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Liga com a sua IA",
+     "texto": "Um assistente como o OpenClaw pode usar a sua conta do WeChat por você."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "LIGA A CONTA",
+    "A IA CONVERSA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+1.877",
+   "stat_rotulo": "hoje",
+   "total": "5.657",
+   "info2": "Rust · desde 02/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "Panniantong/Agent-Reach",
+   "repo": "Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "gancho": [
+    "SUA IA LÊ REDES,",
+    "VÍDEOS E FÓRUNS."
+   ],
+   "o_que_e": "Uma ferramenta gratuita que dá à sua IA acesso a conteúdos do YouTube, Reddit, Twitter, GitHub e redes chinesas que a busca comum mal alcança.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Vídeo vira texto",
+     "texto": "Pega as legendas do YouTube e transforma a fala dos vídeos em texto."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Sem decorar comando",
+     "texto": "Você pergunta com as suas palavras no Claude Code, no Codex ou no Cursor."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PERGUNTA",
+    "A IA PESQUISA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+1.676",
+   "stat_rotulo": "hoje",
+   "total": "130.905",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "Thysrael/Horizon",
+   "repo": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "gancho": [
+    "MENOS BARULHO.",
+    "MAIS NOTÍCIA BOA."
+   ],
+   "o_que_e": "Um radar de notícias pessoal que usa IA para juntar, filtrar e resumir todo dia o que vale a sua leitura, em inglês e chinês.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Filtra as repetidas",
+     "texto": "Junta sites, fóruns e redes, tira o que se repete e destaca o que importa."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Resumo todo dia",
+     "texto": "O resumo chega por e-mail ou WeChat, com contexto e o que se discute."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O TEMA",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+1.197",
+   "stat_rotulo": "hoje",
+   "total": "24.301",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 6,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COMO ENGENHEIRO?"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas que ensina a sua IA de programação a trabalhar com método, criada por um desenvolvedor que as usa todo dia.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e adaptáveis",
+     "texto": "Você combina as instruções, muda o que quiser e mantém o controle."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Instala em 30 segundos",
+     "texto": "Tem instalação para Claude Code, Codex e GitHub Copilot."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "A IA SEGUE"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+1.134",
+   "stat_rotulo": "hoje",
+   "total": "361.535",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 7,
+   "nome": "HeyPuter/everything",
+   "repo": "everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "gancho": [
+    "OFFICE E PHOTOSHOP",
+    "EM VERSÃO ABERTA?"
+   ],
+   "o_que_e": "Um projeto que recria do zero programas conhecidos, como Office, Slack, Photoshop e AutoCAD, em versões gratuitas e de código aberto.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Escritório completo",
+     "texto": "Tem planilha, documentos, apresentação, quadro branco, PDF e notas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Teste antes de baixar",
+     "texto": "Os programas de escritório têm um link para você experimentar."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE O APP",
+    "ABRE O TESTE",
+    "BAIXA O CÓDIGO"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+692",
+   "stat_rotulo": "hoje",
+   "total": "18.412",
+   "info2": "JavaScript · desde 10/2026"
+  },
+  {
+   "pos": 8,
+   "nome": "pbakaus/impeccable",
+   "repo": "impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "gancho": [
+    "SITE FEITO POR IA",
+    "SEM CARA DE IA."
+   ],
+   "o_que_e": "Um pacote de comandos de design que ensina a sua IA de programação a fugir do visual genérico, melhorar páginas e revisar o resultado.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Tira o visual repetido",
+     "texto": "Combate os degradês roxos e os cartões empilhados que a IA sempre repete."
+    },
+    {
+     "icone": "search",
+     "titulo": "Revisa o resultado",
+     "texto": "Tem comandos para criticar e conferir a página antes de publicar."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A PÁGINA",
+    "A IA REVISA"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "readme",
+   "stat": "+561",
+   "stat_rotulo": "hoje",
+   "total": "133.421",
+   "info2": "Rust · desde 11/2025"
+  },
+  {
+   "pos": 9,
+   "nome": "NousResearch/hermes-agent",
+   "repo": "hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "gancho": [
+    "UMA IA QUE LEMBRA",
+    "DO QUE VOCÊ PEDIU."
+   ],
+   "o_que_e": "Um assistente de IA de código aberto que guarda suas preferências, busca em conversas antigas e aprende novas habilidades com o uso.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "No app que você usa",
+     "texto": "Atende por Telegram, WhatsApp, Discord, Slack e Signal, até do celular."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Tarefas com hora certa",
+     "texto": "Você agenda relatórios e cópias de segurança escrevendo o que quer."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE A IA",
+    "PEDE NO CHAT"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "opengraph",
+   "stat": "+390",
+   "stat_rotulo": "hoje",
+   "total": "277.824",
+   "info2": "Python · desde 07/2025"
+  },
+  {
+   "pos": 10,
+   "nome": "shinyobjectz/raea",
+   "repo": "raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "gancho": [
+    "PEÇA O VÍDEO.",
+    "SEU PC PRODUZ."
+   ],
+   "o_que_e": "Um programa gratuito que cria vídeos, anúncios, animações e jogos no seu computador: a sua IA faz a edição e você diz o que mudar.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Corta pela fala",
+     "texto": "A IA escolhe as frases do vídeo, e a legenda acompanha cada corte."
+    },
+    {
+     "icone": "download",
+     "titulo": "Grátis e sem conta",
+     "texto": "Roda em Mac, Linux e Windows, usando a placa de vídeo do seu computador."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE O VÍDEO",
+    "COMENTA E MUDA"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "opengraph",
+   "stat": "+295",
+   "stat_rotulo": "hoje",
+   "total": "8.561",
+   "info2": "TypeScript · desde 10/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ],
+  "existente": true
+ },
+ "0x0funky/agent-sprite-forge": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4",
+  "tam": [
+   960,
+   540
+  ],
+  "existente": true
+ },
+ "thisnick/agent-wechat": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "Panniantong/Agent-Reach": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Panniantong/Agent-Reach",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Thysrael/Horizon": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png",
+  "tam": [
+   1400,
+   1396
+  ],
+  "existente": true
+ },
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ],
+  "existente": true
+ },
+ "HeyPuter/everything": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/hero/variants/34-app-wall-intact.png",
+  "tam": [
+   1400,
+   714
+  ],
+  "existente": true
+ },
+ "pbakaus/impeccable": {
+  "fonte": "readme",
+  "url": "https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp",
+  "tam": [
+   1400,
+   1050
+  ],
+  "existente": true
+ },
+ "NousResearch/hermes-agent": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "shinyobjectz/raea": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ }
+}
