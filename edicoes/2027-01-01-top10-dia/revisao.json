@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete legível, posições e estrelas dos dez cartões batem com o top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a capa fica com a mesma arte e o mesmo enquadramento por pelo menos 4 s; uma troca visual por volta de 2 s seguraria melhor quem está rolando o feed.",
+  "0.05 s: a manchete 'TRAVA DA NVIDIA CAIU: +1.774' está pequena perto do TOP 10 e o número aparece sem unidade; aumentar a linha e mostrar que são estrelas.",
+  "15–114 s: nos gráficos ontem × agora as duas barras parecem iguais (ganhos de 0,4% a 8,5%) e os rótulos são minúsculos; destacar só o ganho do dia ou cortar o eixo com aviso.",
+  "15–136 s: sobra uma faixa preta vazia entre as pílulas do cartão e a legenda; um print ou uma demonstração do projeto ali deixaria o miolo menos repetitivo.",
+  "125–136 s: o cartão do #1 tem o mesmo visual dos outros, com uma foto de nuvem do dono; o campeão merece a arte da placa de vídeo da capa e um selo visível de 'cuidado: risco seu'."
+ ]
+}

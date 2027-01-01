@@ -1,0 +1,145 @@
+modo: dia
+gancho:
+  tipo: noticia
+  manchete: 'TRAVA DA NVIDIA CAIU: +1.774'
+  destaque: '+1.774'
+  objeto: uma placa de vídeo gigante arrebentando correntes de aço, com elos partidos
+    voando e raios de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/trending
+    trecho: physicsdolphin/nv-uefi-unlocker · 1,774 stars today
+  - nome: github.com/physicsdolphin/nv-uefi-unlocker
+    trecho: UEFI pre-driver NVIDIA GPU unlocker
+abertura:
+  cena: oficina de computadores escura de madrugada, peças na sombra, só a luz amarela
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Sua placa de vídeo pode estar rodando inteligência artificial com o freio
+    puxado. Alguém achou um jeito de soltar, e o projeto explodiu no GitHub.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram hoje somaram sete mil novecentas e quarenta
+    e seis estrelas. Vou do décimo ao primeiro.
+  numero: '7.946'
+- etapa: repo
+  repo: soxoj/maigret
+  desc: Procura em milhares de sites as contas abertas com um mesmo apelido.
+  destaque: um mesmo apelido
+  numero: '152'
+  fala: 'Em décimo, Maigret. Com um apelido só, ele procura as contas de uma pessoa
+    em milhares de sites. Isso é polêmico, cuidado: use pra ver o seu próprio rastro,
+    nunca pra perseguir alguém. Cento e cinquenta e duas estrelas.'
+- etapa: repo
+  repo: KeygraphHQ/shannon
+  desc: IA que testa a segurança do seu site e prova onde está a falha.
+  destaque: prova onde está a falha
+  numero: '207'
+  fala: Número nove, Shannon, que não sai do Top Dez. É uma IA que tenta invadir o
+    seu próprio site, pra achar a porta aberta antes do bandido. Só use no que é seu.
+    Duzentas e sete estrelas.
+- etapa: repo
+  repo: OpenBMB/MiniCPM-o
+  desc: IA aberta que vê, escuta e fala ao mesmo tempo, enquanto faz tarefas.
+  destaque: vê, escuta e fala
+  numero: '213'
+  fala: Oitavo, estreando, MiniCPM. É uma IA aberta que vê, escuta e fala ao mesmo
+    tempo. Você pode até interromper no meio, e ela se ajusta na hora. Duzentas e
+    treze estrelas.
+- etapa: repo
+  repo: shinyobjectz/raea
+  desc: Você pede, e a IA monta vídeos, anúncios e jogos no seu próprio computador.
+  destaque: no seu próprio computador
+  numero: '318'
+  fala: Em sétimo, Raea. Você diz o que quer mudar, e a sua IA edita o vídeo, o anúncio
+    ou o jogo no seu próprio computador, sem criar conta. Trezentas e dezoito estrelas.
+- etapa: repo
+  repo: bytedance/deer-flow
+  desc: Divide um trabalho grande entre várias IAs, que pesquisam e criam por você.
+  destaque: várias IAs
+  numero: '376'
+  fala: Sexto lugar, DeerFlow, e esse é da ByteDance, a dona do TikTok. Você passa
+    um trabalho grande, e ele reparte entre vários ajudantes de IA, que podem ficar
+    horas nisso. Trezentas e setenta e seis estrelas.
+- etapa: repo
+  repo: opendatalab/MinerU
+  desc: Transforma PDF, foto de documento e planilha em texto que a IA entende.
+  destaque: texto que a IA entende
+  numero: '968'
+  fala: Número cinco, MinerU, outro que não sai do Top Dez. Sabe aquele PDF torto,
+    cheio de tabela, que a IA lê errado? Ele arruma tudo em texto limpo. Novecentas
+    e sessenta e oito estrelas.
+- etapa: repo
+  repo: firecrawl/firecrawl
+  desc: Dá à sua IA o poder de pesquisar e ler páginas da internet.
+  destaque: ler páginas da internet
+  numero: '1.189'
+  fala: Em quarto, Firecrawl, figurinha carimbada do Top Dez. Ele abre a internet
+    pra sua IA, que passa a pesquisar, ler a página inteira e trazer só o que interessa.
+    Mil cento e oitenta e nove estrelas.
+- etapa: repo
+  repo: 0x0funky/agent-sprite-forge
+  desc: Você descreve, e a IA cria personagens, mapas e jogos 2D que rodam no navegador.
+  destaque: jogos 2D
+  numero: '1.260'
+  fala: E agora o pódio. Bronze pro Agent Sprite Forge, que não sai do Top Dez e quase
+    dobrou de tamanho em cinco dias. Você descreve um herói, e a IA desenha e monta
+    o jogo. Mil duzentas e sessenta estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Instruções prontas de um programador experiente para a IA trabalhar com método.
+  destaque: trabalhar com método
+  numero: '1.489'
+  fala: Prata pro Skills, do Matt Pocock, que também não sai do Top Dez. Ele abriu
+    as instruções que usa todo dia pra IA programar com método, e não no chute. É
+    copiar o jeito de um veterano. Mil quatrocentas e oitenta e nove estrelas.
+- etapa: repo
+  repo: physicsdolphin/nv-uefi-unlocker
+  desc: Destrava a potência para IA que vem limitada em muitas placas da NVIDIA.
+  destaque: Destrava a potência
+  numero: '1.774'
+  fala: 'E o ouro é dele: NV UEFI Unlocker. Ele solta a força pra IA que vem limitada
+    em muitas placas da NVIDIA. Isso é polêmico, cuidado: mexe fundo na máquina, e
+    o risco é seu. Mil setecentas e setenta e quatro estrelas. O freio foi solto.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  sete mil novecentas e quarenta e seis: '7.946'
+  Mil setecentas e setenta e quatro: '1.774'
+  Mil quatrocentas e oitenta e nove: '1.489'
+  Mil duzentas e sessenta: '1.260'
+  Mil cento e oitenta e nove: '1.189'
+  Novecentas e sessenta e oito: '968'
+  Trezentas e setenta e seis: '376'
+  Trezentas e dezoito: '318'
+  Duzentas e treze: '213'
+  Duzentas e sete: '207'
+  Cento e cinquenta e duas: '152'
+  Top Dez: Top 10
+cores:
+  pódio: '#FACC15'
+  ouro: '#FACC15'
+  Prata: '#FACC15'
+  Bronze: '#FACC15'
+  freio: '#ff2a1f'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  risco: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #3 🎮'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Placa NVIDIA destravada: projeto ganha +1.774 estrelas em um dia e vira
+    #1 do GitHub'
+  contexto: O Top 10 do GitHub de 01/01/2027, do décimo ao primeiro, explicado sem
+    jargão. O nv-uefi-unlocker, que promete destravar a potência para IA limitada
+    em muitas placas da NVIDIA, ficou em primeiro com 1.774 estrelas em um dia, seguido
+    pelo Skills, do Matt Pocock.
+  telegram: 'O que bombou hoje no GitHub: o nv-uefi-unlocker, que promete destravar
+    a potência para IA em muitas placas da NVIDIA, estreou em primeiro com 1.774 estrelas
+    em um dia. É polêmico e mexe fundo na máquina, então cuidado. O Skills, do Matt
+    Pocock, levou a prata, e o Agent Sprite Forge, que cria jogos 2D a partir de um
+    pedido, ficou com o bronze.'

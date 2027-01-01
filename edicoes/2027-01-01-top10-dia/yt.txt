@@ -1,0 +1,12 @@
+Placa NVIDIA destravada: projeto ganha +1.774 estrelas em um dia e vira #1 do GitHub
+
+#1 physicsdolphin/nv-uefi-unlocker — https://github.com/physicsdolphin/nv-uefi-unlocker
+#2 mattpocock/skills — https://github.com/mattpocock/skills
+#3 0x0funky/agent-sprite-forge — https://github.com/0x0funky/agent-sprite-forge
+#4 firecrawl/firecrawl — https://github.com/firecrawl/firecrawl
+#5 opendatalab/MinerU — https://github.com/opendatalab/MinerU
+#6 bytedance/deer-flow — https://github.com/bytedance/deer-flow
+#7 shinyobjectz/raea — https://github.com/shinyobjectz/raea
+#8 OpenBMB/MiniCPM-o — https://github.com/OpenBMB/MiniCPM-o
+#9 KeygraphHQ/shannon — https://github.com/KeygraphHQ/shannon
+#10 soxoj/maigret — https://github.com/soxoj/maigret

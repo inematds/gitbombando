@@ -1,0 +1,625 @@
+{
+ "modo": "dia",
+ "periodo": "today",
+ "coletado_em": "2027-01-01T04:19:29.266712+00:00",
+ "dia": "2027-01-01",
+ "fonte": "https://github.com/trending?since=daily",
+ "top10": [
+  {
+   "pos": 1,
+   "nome": "physicsdolphin/nv-uefi-unlocker",
+   "dono": "physicsdolphin",
+   "repo": "nv-uefi-unlocker",
+   "descricao_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "linguagem": "Rust",
+   "estrelas_total_trending": 7967,
+   "forks_trending": 560,
+   "estrelas_periodo": 1774,
+   "pos_trending": 10,
+   "estrelas_total": 7967,
+   "forks": 560,
+   "criado_em": "2026-10-26T06:22:24Z",
+   "atualizado_em": "2027-01-01T04:17:00Z",
+   "topicos": [
+    "ad10x",
+    "ada",
+    "ampere",
+    "ga10x",
+    "gpc",
+    "gpu-unlock",
+    "linux",
+    "nv-uefi-unlocker",
+    "nvidia-gpu",
+    "rebar",
+    "tensor",
+    "tpc",
+    "tu10x",
+    "tu11x",
+    "turing",
+    "uefi",
+    "uefi-boot",
+    "windows"
+   ],
+   "site": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+   "licenca": "GPL-2.0",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/93106514?v=4",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "readme": "# nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md)\n## UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（[#449](https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449)）\n## UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）\n## UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！\n## UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了\n[中文](README.md) | [English](README.en.md) | [Türkçe](README.tr.md)\n**你的 GeForce 正以半速跑 AI——这个工具在驱动加载前把它修复。**\n## **[“震惊！老黄刀法还能被回退？？？”](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)**\n[ ](https://github.com/physicsdolphin/nv-uefi-unlocker/releases/tag/v2.3.0-rc7)\n[ ](docs/compatibility.md)\n[ ](docs/faq.md)\n[ ](LICENSE)\n[ ](https://github.com/physicsdolphin/nv-uefi-unlocker/stargazers)\n## GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ##\n解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。\n**先看 → [常见问题](docs/faq.md)**（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 [什么是 UEFI / DXE / 链式引导](docs/faq.md#uefi-primer)）\n[观看项目宣传片 ↗](https://www.bilibili.com/video/BV1d6xN66ECM/)\n[官方视频：工具概览 ↗](https://www.youtube.com/watch?v=y11Pluqoqhg) · [完整实操走录 ↗](https://www.youtube.com/watch?v=hrw1KBTM1EQ)\n**实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% · DirectML 推理算子最高 +94% · LLM 推理 prefill 最高 +19%（decode +5%）· 无 VBIOS 刷写，断电即复原**（逐卡数据见[兼容性矩阵](docs/compatibility.md)；增益受功耗墙与精度路径制约——LLM 行为双卡 MoE 实测，非微基准外推）\n[ ](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html?page=unlock)\n*开核能力表——[打开可交互版](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html?page=unlock)：汇总 Issue / Discussion 开核实录与同构工作站卡，按 TPC 粒度枚举可能开出的 SM 数（粗体为实测），条形表示标称 → 可能开出上限。*\n[ ](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)\n*理论解锁上限天梯图（FP16 · 桌面卡）——[打开可交互版](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)：FP32/TF32/FP16/BF16/FP8 五个精度页签、含 GTX 9 – RTX 50 桌面/笔记本/专业卡/移动工作站/矿卡/数据中心全量、可切换显示出厂现值；[`?k=fp8`](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html?k=fp8) 直达指定精度。理论标尺与上方实测数字口径不同，见[理论提升分析](docs/theoretical-uplift.md)。*\n## 兼容性速览\n> 开核兼容性表：各代能开什么、边界在哪（四系均支持笔记本与台式）。逐卡实测与已知限制以[完整兼容性矩阵](docs/compatibility.md)为准。\n| 系列 · 家族 | 算力速率（SM / Tensor） | 开核（SM / TPC / GPC） | Quadro 硬",
+   "crescimento": {
+    "antes": 6193,
+    "agora": 7967,
+    "ganho": 1774,
+    "pct": 28.6
+   },
+   "vezes_antes": 0,
+   "historico": []
+  },
+  {
+   "pos": 2,
+   "nome": "mattpocock/skills",
+   "dono": "mattpocock",
+   "repo": "skills",
+   "descricao_en": "Skills for Real Engineers. Straight from my .agents directory.",
+   "linguagem": "Shell",
+   "estrelas_total_trending": 363721,
+   "forks_trending": 30755,
+   "estrelas_periodo": 1489,
+   "pos_trending": 2,
+   "estrelas_total": 363721,
+   "forks": 30755,
+   "criado_em": "2026-02-03T11:15:53Z",
+   "atualizado_em": "2026-12-28T16:13:44Z",
+   "topicos": [],
+   "site": "https://aihero.dev/skills",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/28293365?v=4",
+   "url": "https://github.com/mattpocock/skills",
+   "readme": "# Skills For Real Engineers\n[ ](https://skills.sh/mattpocock/skills)\nMy agent skills that I use every day to do real engineering - not vibe coding.\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)\n## Installation (30-second setup)\nA plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n### 1. Get the skills\n  Claude Code  \n```bash\nclaude plugin install mattpocock-skills@claude-plugins-official\n```\nUpdates itself by default.\n  Codex  \n```bash\ncodex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock\n```\nUpdates itself at startup.\n  GitHub Copilot  (CLI and VS Code) \n```bash\ncopilot plugin marketplace add mattpocock/skills\ncopilot plugin install mattpocock-skills@mattpocock\n```\nThen, once, add to `~/.copilot/settings.json`:\n```json\n{\n  \"extraKnownMarketplaces\": {\n    \"mattpocock\": { \"source\": { \"source\": \"github\", \"repo\": \"mattpocock/skills\" }, \"autoUpdate\": true }\n  }\n}\n```\nIn VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/mattpocock/skills`. It updates daily.\n  Gemini CLI  (manual updates) \n```bash\ngemini skills install https://github.com/mattpocock/skills.git --path skills/engineering\ngemini skills install https://github.com/mattpocock/skills.git --path skills/productivity\n```\nRe-run both commands to update.\n  Any other agent, or editable files  (manual updates) \n```bash\nnpx skills@latest add mattpocock/skills -a    # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose\n```\nWhen the installer asks which skills to take, include `setup-matt-pocock-skills`. To update, run `npx skills@latest update`, and re-run `add` to pick up new skills.\nTo install one skill exactly as it was at a commit, pin the installer and use the full SHA:\n```bash\nnpx skills@1.10.1 add https://github.com/",
+   "crescimento": {
+    "antes": 362232,
+    "agora": 363721,
+    "ganho": 1489,
+    "pct": 0.4
+   },
+   "vezes_antes": 16,
+   "historico": [
+    {
+     "dia": "2026-11-08",
+     "pos": 5,
+     "estrelas_total": 318079
+    },
+    {
+     "dia": "2026-11-10",
+     "pos": 4,
+     "estrelas_total": 320308
+    },
+    {
+     "dia": "2026-12-05",
+     "pos": 1,
+     "estrelas_total": 339923
+    },
+    {
+     "dia": "2026-12-06",
+     "pos": 2,
+     "estrelas_total": 340809
+    },
+    {
+     "dia": "2026-12-16",
+     "pos": 5,
+     "estrelas_total": 348862
+    },
+    {
+     "dia": "2026-12-17",
+     "pos": 3,
+     "estrelas_total": 350154
+    },
+    {
+     "dia": "2026-12-18",
+     "pos": 2,
+     "estrelas_total": 351367
+    },
+    {
+     "dia": "2026-12-19",
+     "pos": 1,
+     "estrelas_total": 352461
+    },
+    {
+     "dia": "2026-12-20",
+     "pos": 2,
+     "estrelas_total": 353369
+    },
+    {
+     "dia": "2026-12-30",
+     "pos": 6,
+     "estrelas_total": 361535
+    }
+   ]
+  },
+  {
+   "pos": 3,
+   "nome": "0x0funky/agent-sprite-forge",
+   "dono": "0x0funky",
+   "repo": "agent-sprite-forge",
+   "descricao_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 16071,
+   "forks_trending": 1305,
+   "estrelas_periodo": 1260,
+   "pos_trending": 1,
+   "estrelas_total": 16071,
+   "forks": 1305,
+   "criado_em": "2026-04-23T20:52:52Z",
+   "atualizado_em": "2026-12-31T19:33:36Z",
+   "topicos": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+   ],
+   "site": null,
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/148287731?v=4",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "readme": "# Agent Sprite Forge\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Français](./README.fr.md) | [Tiếng Việt](./README.vi.md) | [Türkçe](./README.tr.md)\n   Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser. \n  For Claude Code, Codex, Grok and Antigravity.  One AI subscription is enough , and you need no API key.\n   Eight styles  ·\n   See it move  ·\n   Which AI?  ·\n   Quickstart  ·\n   What it makes  ·\n   Prompts  ·\n   Games  ·\n   All pages  ·\n   Changelog \nhttps://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4\n  The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound).\n  Claude directs, Codex paints, some moves follow a Grok clip.\n    ▶ Play the game in the film: HUNDRED BONES, in your browser  \n  A free trial with two bosses, in English and Chinese. It is our own game in the making: its code and art are not part of this repository or its licence.\n   Want it without the setup?  We're thinking about a browser version: describe a character, get it back with all its moves.   Would you use it? 3 questions →  \n   Using ASF in your product?  We can adapt and maintain it for you.   Talk to us on X   or write to   hello@suixu.ai  .\n## One fight, eight styles\nSay which style your game should have, or show a picture of it. Here the same hunter meets the same beast in eight of them, and each style has its own figures, place, moves and effects.\n   Every blow opens the next style \n  Claude directs and mends single pixels, Codex paints. No video model.\n   8-bit and 16-bit \n  The 8-bit hunter is 29 pixels tall and has 8 colours. The 16-bit one is 48 pixels tall and has 44.\n   Cute handheld, and hi-bit \n  A big head and fresh colours, easy to read on a small screen. Then big, quiet pixels in firelight that moves.\n   HD-2D, and a mobile RPG \n  Pixel figures on a stage with real depth. Then small pixels, where every strap and tuft of fur is drawn.\n   Black and white, and ink \n  Two colours and nothing between them. Then brush strokes made of pixels, with a single red.\nThese are eight we tried, not a list to choose from: ASF has [no look of its own](./docs/playable-games.md#your-world-not-ours). Your agent first paints one small place from your game in three or four styles; you pick one, and everything after that f",
+   "crescimento": {
+    "antes": 14811,
+    "agora": 16071,
+    "ganho": 1260,
+    "pct": 8.5
+   },
+   "vezes_antes": 4,
+   "historico": [
+    {
+     "dia": "2026-12-27",
+     "pos": 8,
+     "estrelas_total": 8383
+    },
+    {
+     "dia": "2026-12-28",
+     "pos": 5,
+     "estrelas_total": 9824
+    },
+    {
+     "dia": "2026-12-29",
+     "pos": 4,
+     "estrelas_total": 11823
+    },
+    {
+     "dia": "2026-12-30",
+     "pos": 2,
+     "estrelas_total": 14114
+    }
+   ]
+  },
+  {
+   "pos": 4,
+   "nome": "firecrawl/firecrawl",
+   "dono": "firecrawl",
+   "repo": "firecrawl",
+   "descricao_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 227479,
+   "forks_trending": 11862,
+   "estrelas_periodo": 1189,
+   "pos_trending": 6,
+   "estrelas_total": 227479,
+   "forks": 11862,
+   "criado_em": "2024-04-15T21:02:29Z",
+   "atualizado_em": "2026-12-31T20:42:32Z",
+   "topicos": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler",
+    "data-extraction",
+    "html-to-markdown",
+    "llm",
+    "markdown",
+    "scraper",
+    "scraping",
+    "web-crawler",
+    "web-data",
+    "web-data-extraction",
+    "web-scraper",
+    "web-scraping",
+    "web-search",
+    "webscraping"
+   ],
+   "site": "https://firecrawl.dev",
+   "licenca": "AGPL-3.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/135057108?v=4",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "readme": "---\n# **🔥 Firecrawl**\n**Knowledge infrastructure to make your agents smarter.**\nFirecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.\nYou can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.\n- **[Firecrawl Local](#firecrawl-local).** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.\n- **[Firecrawl Cloud](#firecrawl-cloud).** Everything Local does, at scale, with nothing to run. Cloud adds search and [Alexandria](https://alexandria.firecrawl.dev).\n- **[Self-hosting](#self-hosting).** Deploy the full Firecrawl server from `apps/api` on your own infrastructure.\nTry it now, with no signup or API key:\n```bash\nnpx -y firecrawl-cli@latest scrape https://firecrawl.dev\n```\n_Pst. Hey, you, join our stargazers :)_\n---\n## Firecrawl Cloud\nFirecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, [Alexandria](#alexandria), Interact and Agent, all through a single API.\n- **Works on the real web.** Handles JavaScript-heavy pages and dynamic apps.\n- **Fast.** Built for real-time AI agents.\n- **From the source.** With [Alexandria](#alexandria), your agent calls data providers for company filings, court records, research papers and more.\n- **Clean Markdown or structured data.** Plus screenshots and more, so your AI agents spend fewer tokens.\n[Firecrawl Keyless](https://www.firecrawl.dev/blog/firecrawl-keyless-launch) works with no API key or signup across MCP, the CLI and the API, capped per IP address per day. A free account adds 1,000 credits a month. For an API key, sign up at [firecrawl.dev](https://firecrawl.dev) and try it in the [playground](https://firecrawl.dev/playground).\n### Search\nSearch the web and get full content from results.\n```python\nfrom firecrawl import Firecrawl\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\nsearch_result = app.search(\"firecrawl\", limit=5)\n```\n  Node.js / cURL / CLI  \n**Node.js**\n```javascript\nimport { Firecrawl } from 'firecrawl';\nconst app = new Firecrawl({apiKey: \"fc-YOUR_API_KEY\"});\napp.se",
+   "crescimento": {
+    "antes": 226290,
+    "agora": 227479,
+    "ganho": 1189,
+    "pct": 0.5
+   },
+   "vezes_antes": 15,
+   "historico": [
+    {
+     "dia": "2026-11-25",
+     "pos": 5,
+     "estrelas_total": 209389
+    },
+    {
+     "dia": "2026-11-26",
+     "pos": 3,
+     "estrelas_total": 210428
+    },
+    {
+     "dia": "2026-11-27",
+     "pos": 2,
+     "estrelas_total": 211241
+    },
+    {
+     "dia": "2026-11-28",
+     "pos": 4,
+     "estrelas_total": 211924
+    },
+    {
+     "dia": "2026-11-29",
+     "pos": 4,
+     "estrelas_total": 212552
+    },
+    {
+     "dia": "2026-11-30",
+     "pos": 4,
+     "estrelas_total": 213299
+    },
+    {
+     "dia": "2026-12-01",
+     "pos": 4,
+     "estrelas_total": 214059
+    },
+    {
+     "dia": "2026-12-02",
+     "pos": 5,
+     "estrelas_total": 214871
+    },
+    {
+     "dia": "2026-12-03",
+     "pos": 3,
+     "estrelas_total": 215790
+    },
+    {
+     "dia": "2026-12-04",
+     "pos": 2,
+     "estrelas_total": 216582
+    }
+   ]
+  },
+  {
+   "pos": 5,
+   "nome": "opendatalab/MinerU",
+   "dono": "opendatalab",
+   "repo": "MinerU",
+   "descricao_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 90681,
+   "forks_trending": 7276,
+   "estrelas_periodo": 968,
+   "pos_trending": 4,
+   "estrelas_total": 90681,
+   "forks": 7276,
+   "criado_em": "2024-02-29T08:52:34Z",
+   "atualizado_em": "2027-01-01T03:23:47Z",
+   "topicos": [
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "iwork",
+    "layout-analysis",
+    "ocr",
+    "parser",
+    "pdf",
+    "pdf-converter",
+    "pdf-extractor-llm",
+    "pdf-extractor-pretrain",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "pptx",
+    "python",
+    "wps",
+    "xlsx"
+   ],
+   "site": "https://opendatalab.github.io/MinerU/",
+   "licenca": "NOASSERTION",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/97503431?v=4",
+   "url": "https://github.com/opendatalab/MinerU",
+   "readme": "---\nname: mineru\ndescription: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.\n---\n  Make complex documents AI-ready  \n   English  ·  简体中文 \n  &nbsp;&nbsp;|&nbsp;&nbsp;\n   Docs  ·  Quick Start \n        &nbsp;&nbsp;      \n     Papers  &nbsp;\n     MinerU  ·\n     MinerU&nbsp;2.5  ·\n     MinerU&nbsp;2.5&nbsp;Pro \n    &nbsp;&nbsp;|&nbsp;&nbsp;\n     Community  &nbsp;\n     Discord  ·\n     WeChat \n# Overview\nTurn complex PDF/OFD files, images, and office documents into **AI-ready Markdown and structured data**. [Try the web demo](https://opendatalab.github.io/MinerU/demo/) or [run MinerU locally](https://opendatalab.github.io/MinerU/quick_start/).\nParse Microsoft Office, WPS Office (`.wps`, `.et`, `.dps`), OpenDocument, and Apple iWork files without converting them to PDF first. MinerU also supports RTF, CSV/TSV, LaTeX sources, EPUB e-books, and web documents. [See supported formats and limitations](https://opendatalab.github.io/MinerU/usage/tiers/#supported-formats).\n## MinerU 4.5\n- **Broader real-world coverage with stable accuracy**: Supports ultra-tall, ultra-wide, and foldout documents, and automatically rectifies skew and perspective distortion in scans and photos. Standard scores 95.71 on OmniDocBench 1.6 while holding 95.07 on Real5-OmniDocBench (-0.64 pts / -0.67%, with all five degradation splits above 94) and 91.85 on Wild-OmniDocBench (-4.03%), all evaluated with the OmniDocBench 1.6 scorer (using 1.5 GT for Real5/Wild; not directly comparable to v1.5-scored leaderboards).\n- **Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup**: Basic reaches 93.07 on OmniDocBench 1.6 with much stronger table parsing, while keeping the full small-model bundle around 400 MB. With the default base package, Windows/Linux ONNX GPU parsing runs ~3× faster than 4.4, Mac Torch GPU runs ~2× faster, and ONNX CPU runs ~1.3×+ faster.\n- **Parse more formats locally.** Convert Apple iWork documents (Pages, Numbers, and Keynote), LaTeX source files, and WPS Office files (`.wps`, `.et`, `.dps`) to Markdown or structured data.\n- **Leaner core package, offline previews, and multilingual search.** Splitting the WebUI into the optional `mineru-webui` package reduced the core whe",
+   "crescimento": {
+    "antes": 89713,
+    "agora": 90681,
+    "ganho": 968,
+    "pct": 1.1
+   },
+   "vezes_antes": 2,
+   "historico": [
+    {
+     "dia": "2026-12-28",
+     "pos": 4,
+     "estrelas_total": 87696
+    },
+    {
+     "dia": "2026-12-29",
+     "pos": 5,
+     "estrelas_total": 88827
+    }
+   ]
+  },
+  {
+   "pos": 6,
+   "nome": "bytedance/deer-flow",
+   "dono": "bytedance",
+   "repo": "deer-flow",
+   "descricao_en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 88369,
+   "forks_trending": 12658,
+   "estrelas_periodo": 376,
+   "pos_trending": 9,
+   "estrelas_total": 88369,
+   "forks": 12658,
+   "criado_em": "2025-05-07T02:50:19Z",
+   "atualizado_em": "2027-01-01T03:54:54Z",
+   "topicos": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "harness",
+    "langchain",
+    "langgraph",
+    "langmanus",
+    "llm",
+    "multi-agent",
+    "nodejs",
+    "podcast",
+    "python",
+    "superagent",
+    "typescript"
+   ],
+   "site": "https://deerflow.tech",
+   "licenca": "MIT",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/4158466?v=4",
+   "url": "https://github.com/bytedance/deer-flow",
+   "readme": "English | [中文](README_zh.md) | [日本語](README_ja.md) | [Français](README_fr.md) | [Русский](README_ru.md) | [Português](README_pt.md) | [한국어](README_ko.md)\n[ ](backend/pyproject.toml)\n[ ](Makefile)\n[ ](LICENSE)\n> On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥\nDeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything — powered by **extensible skills**.\nhttps://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18\n> [!NOTE]\n> **DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's maintained on the [`1.x` branch](https://github.com/bytedance/deer-flow/tree/main-1.x) — contributions there are still welcome. Active development has moved to 2.0.\n## Official Website\nLearn more and see **real demos** on our [**official website**](https://deerflow.tech).\nThe landing-page case studies open as allowlisted, read-only showcases without requiring a sign-in.\n## Sister Projects\n- [**LLM Space**](https://github.com/deer-flow/llm-space) - Meet our secret weapon behind DeerFlow — one desktop tool to prototype agent ideas, inspect each harness step, replay failures, and benchmark performance.\n## BytePlus Agent Plan\n- One key for LLMs, Seedream images/slides & Seedance 2.5 video\n- [BytePlus Agent Plan](https://www.byteplus.com/en/activity/agentplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)\n- [中国大陆地区请点击这里](https://www.volcengine.com/activity/codingplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)\n## InfoQuest\nDeerFlow has newly integrated the intelligent search and crawling toolset independently developed by BytePlus — [InfoQuest (supports free online experience)](https://docs.byteplus.com/en/docs/InfoQuest/What_is_Info_Quest)\n---\n## One-Line Agent Setup\nIf you use Claude Code, Codex, Cursor, Windsurf, or another coding agent, you can hand it the setup instructions in one sentence:\n```text\nHelp me clone DeerFlow if needed, then bootstrap it for local development by following https://raw.githubusercontent.com/bytedance/deer-flow/main/Install.md\n```\nThat prompt is intended for coding agents. It tells the a",
+   "crescimento": {
+    "antes": 87993,
+    "agora": 88369,
+    "ganho": 376,
+    "pct": 0.4
+   },
+   "vezes_antes": 0,
+   "historico": []
+  },
+  {
+   "pos": 7,
+   "nome": "shinyobjectz/raea",
+   "dono": "shinyobjectz",
+   "repo": "raea",
+   "descricao_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 9717,
+   "forks_trending": 694,
+   "estrelas_periodo": 318,
+   "pos_trending": 7,
+   "estrelas_total": 9717,
+   "forks": 694,
+   "criado_em": "2026-10-18T18:08:48Z",
+   "atualizado_em": "2026-12-31T22:55:41Z",
+   "topicos": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "linux",
+    "macos",
+    "motion-design",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "video-rendering",
+    "wgpu",
+    "windows"
+   ],
+   "site": "https://renderanything.ai",
+   "licenca": "NOASSERTION",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/198368214?v=4",
+   "url": "https://github.com/shinyobjectz/raea",
+   "readme": "Install   ·\n   Website  ·\n   Guide  ·\n   Benchmark  ·\n   Releases \n**Render Anything makes videos, ads, motion graphics and games on your own computer.** Your AI agent does the editing, and you say what to change. The engine and its command are called `raea`.\nThe picture above is a film it drew: 180 frames in 0.8 seconds, from [one file of code](.github/readme/banner.tsx).\n## Get it\nMac (Apple silicon) and Linux (x86_64):\n```sh\ncurl -fsSL https://raea.io/install | sh\n```\nWindows 10 and 11, in PowerShell:\n```powershell\nirm https://raea.io/install.ps1 | iex\n```\nIt's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:\n> Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.\nLinux uses the system's FFmpeg, and its sound for music: `sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0`. Used raea before? [See what changed](#coming-from-02).\n## Every version, in one place\n`raea serve` opens your work in the browser.\n- **Cut by the words.** raea hears who says what. Your agent picks lines, not timecodes, and captions follow when the cut changes.\n- **One cut, every version.** Openings, offers, lengths and sizes share it, so one change reaches them all.\n- **Comment on the picture.** Pause, point and write. Your agent answers with what it was and what it is now.\n- **See what works.** Find what the best posts in your field have in common, and put it in the next brief.\n## Fast where campaigns are slow\nCampaigns repeat themselves: the same footage under a different opening or price. Render Anything makes each part once and uses it in every ad that has it, so it draws 2,062 of the campaign's 12,084 frames. You don't set anything up.\nThese are each tool's own render command on an M5 Pro. A script made for one campaign could have the others share parts too. [The benchmark](https://renderanything.ai/4k-render-benchmark) says how it was measured and where it won't help.\n## A film is code\nPip gives you a wink. Now watch the wingtips. As the plane rolls, the camera pulls back to keep them in frame. Both moves follow the same number, `progress`, which goes from 0 to 1 between frames 14 and 82.\n```tsx\nconst progress = roll === \"off\" ? 0 : ramp(frame, 14, 82);\nconst wide = sin(PI * progress) ** 2;\ncamera.position.set(0, 2.3, 12.8 + 10 * wide);\nplane.rotateX(-2 * PI * easeInOut(progress));\n```\n**Try it yourself.** Save [flight.tsx](.",
+   "crescimento": {
+    "antes": 9399,
+    "agora": 9717,
+    "ganho": 318,
+    "pct": 3.4
+   },
+   "vezes_antes": 1,
+   "historico": [
+    {
+     "dia": "2026-12-30",
+     "pos": 10,
+     "estrelas_total": 8561
+    }
+   ]
+  },
+  {
+   "pos": 8,
+   "nome": "OpenBMB/MiniCPM-o",
+   "dono": "OpenBMB",
+   "repo": "MiniCPM-o",
+   "descricao_en": "See, listen, and speak while thinking and acting.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 28102,
+   "forks_trending": 2214,
+   "estrelas_periodo": 213,
+   "pos_trending": 11,
+   "estrelas_total": 28102,
+   "forks": 2214,
+   "criado_em": "2024-01-29T05:30:33Z",
+   "atualizado_em": "2026-12-31T01:27:37Z",
+   "topicos": [
+    "minicpm",
+    "minicpm-o",
+    "minicpm-v",
+    "multi-modal"
+   ],
+   "site": null,
+   "licenca": "Apache-2.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/89920203?v=4",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "readme": "MiniCPM-o 5.5  &ensp;     &ensp;     \n  &emsp;\n    MiniCPM-V 4.7  &ensp;     &ensp;     \n   Blog  &ensp;·&ensp;\n   Try It Live  &ensp;·&ensp;\n   API  &ensp;·&ensp;\n   SKILL  &ensp;·&ensp;\n   Desktop APP  &ensp;|&ensp;  中文 \n## News\n- **2026-12-29** 🔥🔥🔥 We open source **MiniCPM-o 5.5**. The blog, model weights, and deployment guides are now available! [See released resources](#quick-start).\n- **2026-12-23** 📢📢📢 We release **MiniCPM-o 5.5 API**, the world's first native full-duplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the **[Official Platform](https://platform.modelbest.ai/playground/duplex)** or follow the **[API Guide](https://platform.modelbest.ai/console/docs/api/o5_5)** to integrate it into your application.\n## MiniCPM-o 5.5\nMiniCPM-o 5.5 is the world's first **native full-duplex omni-modal agent model**. Built on a **35B-A3B MoE** architecture, it extends full-duplex interaction from conversation to autonomous action. It continuously processes live video and audio while speaking, reasoning, and calling tools.\n### Highlights\n- **🛠️ Native full-duplex omni-modal tool calling:** With **OmniAgent-Flow**, MiniCPM-o 5.5 uses time-division multiplexing (TDM) to interleave live video, audio, speech, reasoning, and tool calls on one timeline. It **keeps watching and conversing while tools run**, adapting immediately to user barge-in or intent changes.\n- **🏆 Open-source full-duplex omni-modal SOTA:** MiniCPM-o 5.5 achieves **SOTA among sub-100B omni-modal models**. It scores **76.6** on **Omni-StreamingEval**, **86.4** on **FDB v1.5**, and **60.0** on **FDB v3**, surpassing Doubao-Seed-Realtime-1.0 (61.5), GPT-Live-1 (80.1), and Gemini 4 Live (59.0). It also delivers the strongest sub-100B audio and omni-modal understanding while keeping general vision-language and reasoning capabilities intact.\n- **🧩 Customizable full-duplex interaction:** MiniCPM-o 5.5 natively supports **[DuFlex](./docs/DuFlex_en.md)**, enabling flexible customization of full-duplex interactions through **lightweight harness adjustments**. With simple configurations to multimodal context, prompts, and tools, the model adapts what it monitors, when it speaks or acts silently, and whether it outputs **speech or structured UI**.\n- **🖥️ Parallel foreground and background execution:** MiniCPM-o 5.5 acts as a real-time full-duplex front-end while **delegating computer use (CUA)** and long-horizon tasks to **background models and agen",
+   "crescimento": {
+    "antes": 27889,
+    "agora": 28102,
+    "ganho": 213,
+    "pct": 0.8
+   },
+   "vezes_antes": 0,
+   "historico": []
+  },
+  {
+   "pos": 9,
+   "nome": "KeygraphHQ/shannon",
+   "dono": "KeygraphHQ",
+   "repo": "shannon",
+   "descricao_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "linguagem": "TypeScript",
+   "estrelas_total_trending": 56064,
+   "forks_trending": 6619,
+   "estrelas_periodo": 207,
+   "pos_trending": 3,
+   "estrelas_total": 56064,
+   "forks": 6619,
+   "criado_em": "2025-09-27T01:51:47Z",
+   "atualizado_em": "2026-12-30T20:22:47Z",
+   "topicos": [
+    "ai-penetration-testing",
+    "ai-security",
+    "api-security",
+    "appsec",
+    "ci-cd",
+    "cybersecurity",
+    "devsecops",
+    "ethical-hacking",
+    "offensive-security",
+    "owasp",
+    "penetration-testing",
+    "pentesting",
+    "pentesting-tools",
+    "red-teaming",
+    "sarif",
+    "security",
+    "security-audit",
+    "security-automation",
+    "security-testing",
+    "security-tools"
+   ],
+   "site": "https://keygraph.io/",
+   "licenca": "AGPL-3.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/182008209?v=4",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "readme": "> [!NOTE]\n> **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.\n### Shannon is an autonomous, AI pentester for web applications and APIs.\nIt analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**\n**This repository is Shannon: the full open-source agent, run locally from your command line.**\n  Launch Shannon  \n```bash\nnpx @keygraph/shannon@latest\n```\n The interactive launcher will guide you through setup and your first pentest. \n---\n---\n> [!TIP]\n> **AI agents and LLMs:** start with [llms.txt](llms.txt) for a concise map of this repository, or use [llms-full.txt](llms-full.txt) for the README and docs combined into one file.\n## Table of Contents\n- [Table of Contents](#table-of-contents)\n- [What is Shannon?](#what-is-shannon)\n  - [Why Shannon Exists](#why-shannon-exists)\n  - [Why \"Shannon\"?](#why-shannon)\n  - [Not a replacement for human pentesters](#not-a-replacement-for-human-pentesters)\n- [Shannon in Action](#shannon-in-action)\n- [Quick Start](#quick-start)\n  - [Prerequisites](#prerequisites)\n  - [Run Shannon](#run-shannon)\n- [Key Capabilities](#key-capabilities)\n- [CI/CD Integrations](#cicd-integrations)\n  - [GitHub Actions](#github-actions)\n- [Editions](#editions)\n- [Architecture](#architecture)\n- [Documentation](#documentation)\n- [Safety, Scope, and Limitations](#safety-scope-and-limitations)\n- [License](#license)\n- [Acknowledgements](#acknowledgements)\n- [About Keygraph](#about-keygraph)\n- [Community and Support](#community-and-support)\n- [Common Questions](#common-questions)\n  - [Can I self-host Shannon?](#can-i-self-host-shannon)\n  - [Does Shannon support bring your own key (BYOK)?](#does-shannon-support-bring-your-own-key-byok)\n  - [Does Shannon output SARIF?](#does-shannon-output-sarif)\n  - [Which AI providers does Shannon support?](#which-ai-providers-does-shannon-support)\n  - [Can I run Shannon on a local or self-hosted model?](#can-i-run-shannon-on-a-local-or-self-hosted-model)\n  - [Does Shannon actually exploit vulnerabilities, or just scan?](#does-shannon-actually-exploit-vulnerabilities-or-just-scan)\n## What is Shannon?\nShannon is an autonomous AI pentester developed by [Keygraph](https://keygraph.io/?utm_source=github&utm_medium=referral&utm_campaign=shanno",
+   "crescimento": {
+    "antes": 55857,
+    "agora": 56064,
+    "ganho": 207,
+    "pct": 0.4
+   },
+   "vezes_antes": 2,
+   "historico": [
+    {
+     "dia": "2026-12-14",
+     "pos": 9,
+     "estrelas_total": 53728
+    },
+    {
+     "dia": "2026-12-15",
+     "pos": 5,
+     "estrelas_total": 54332
+    }
+   ]
+  },
+  {
+   "pos": 10,
+   "nome": "soxoj/maigret",
+   "dono": "soxoj",
+   "repo": "maigret",
+   "descricao_en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "linguagem": "Python",
+   "estrelas_total_trending": 43038,
+   "forks_trending": 3581,
+   "estrelas_periodo": 152,
+   "pos_trending": 5,
+   "estrelas_total": 43038,
+   "forks": 3581,
+   "criado_em": "2020-06-27T14:16:42Z",
+   "atualizado_em": "2026-12-31T11:01:45Z",
+   "topicos": [
+    "cli",
+    "cybersecurity",
+    "identification",
+    "information-gathering",
+    "infosec",
+    "investigation",
+    "open-source",
+    "osint",
+    "osint-framework",
+    "osint-python",
+    "pentesting",
+    "python",
+    "python3",
+    "reconnaissance",
+    "redteam",
+    "scraping",
+    "sherlock",
+    "social-network",
+    "socmint",
+    "username"
+   ],
+   "site": "https://maigret.app/gh",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/31013580?v=4",
+   "url": "https://github.com/soxoj/maigret",
+   "readme": "# Maigret\n     English  ·  简体中文  ·  Français \n    📖   Documentation  \n**Maigret** collects a dossier on a person **by username only**, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. **[AI profiling (demo)](#ai-analysis)**. \n## Sponsors\n  Go beyond account enumeration.  WebVetted turns an email or username into a complete identity investigation with deep OSINT enrichment, breach intel, AI analysis, and an interactive identity graph.  \n  Start an Investigation →  \n    RapidProxy   provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smart rotation • Anti-block • Non-expiring traffic.  \n Special Offer : Try it free — Plans from $0.65/GB. Use code  RAPID10  for 10% off.\n    Swiftproxy   provides 90M+ clean residential IPs across 220+ locations, with rotating and static proxies for cross-region OSINT research and multi-site username searches. Free testing available, with 10% off using code  PROXY90 .\n   User Scanner:  Email & phone carrier lookups, data breach intel, and Google Maps activity.  Get Started Free → \n## Contents\n- [In one minute](#in-one-minute)\n- [Main features](#main-features)\n- [Demo](#demo)\n- [Installation](#installation)\n- [Usage](#usage)\n- [Contributing](#contributing)\n- [Commercial Use](#commercial-use)\n- [About](#about)\n## In one minute\nEnsure you have Python 3.10 or higher.\n```bash\npip install maigret\nmaigret YOUR_USERNAME\n```\nNo install? Try the [community Telegram bot](https://maigret.app/readme-en) or a [Cloud Shell](#cloud-shells). \nWant a web UI? See [how to launch it](#web-interface).\nSee also: [Quick start](https://maigret.readthedocs.io/en/latest/quick-start.html). \n## Main features\n- Supports 30,000+ sites ([see full list](https://github.com/soxoj/maigret/blob/main/sites.md)). A default run checks the 500 highest-ranked sites by traffic; pass `-a` to scan everything, or `--tags` to narrow by category/country.\n- Embeddable in Python projects — import `maigret` and run searches programmatically (see [library usage](https://maigret.readthedocs.io/en/latest/library-usage.html)).\n- [Extracts](https://github.com/soxoj/socid_extractor) all available information about the account owner from profile pages and site APIs, including links to other accounts.\n- Performs recursive search using discovered usernames and other IDs.\n- Allows filtering by tags (site categories, countries).\n- Detect",
+   "crescimento": {
+    "antes": 42886,
+    "agora": 43038,
+    "ganho": 152,
+    "pct": 0.4
+   },
+   "vezes_antes": 0,
+   "historico": []
+  }
+ ],
+ "soma_periodo": 7946
+}
