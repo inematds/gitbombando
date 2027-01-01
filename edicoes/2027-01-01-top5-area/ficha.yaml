@@ -1,0 +1,117 @@
+modo: area
+gancho:
+  tipo: contrario
+  manchete: 21.542 ESTRELAS POR UM CELULAR VELHO
+  destaque: '21.542'
+  objeto: um celular velho de tela trincada explodindo em luz dourada, com raios amarelos
+    e estilhaços de vidro voando pelas rachaduras
+  fontes:
+  - nome: github.com/topics
+    trecho: 'ersinkoc/phonebox: 21.542 estrelas desde 07/11/2026, média de 393 por
+      dia'
+abertura:
+  cena: quarto escuro à noite, gaveta aberta cheia de cabos e aparelhos antigos nas
+    sombras, só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Não jogue fora aquele celular velho da gaveta. Um programa gratuito dá uma
+    vida nova pra ele, bem do lado do seu computador.
+- etapa: panorama
+  fala: Esse é o Top cinco de automação e produtividade. Juntos, eles ganham em média
+    duas mil duzentas e setenta e cinco estrelas por dia desde a criação. Vou do quinto
+    ao primeiro, e no fim tem um alerta de golpe.
+  numero: '2.275'
+- etapa: repo
+  repo: pingdotgg/t3os
+  desc: Sistema que transforma um computador parado em máquina só para agentes de
+    IA.
+  destaque: computador parado
+  numero: '197'
+  fala: 'Em quinto, T três O S. Ele transforma um computador parado numa máquina só
+    pra inteligência artificial trabalhar. O próprio criador avisa que não é pra você,
+    é pros seus robôs. Ganha cento e noventa e sete estrelas por dia. Atenção: ele
+    apaga tudo que tem no computador.'
+- etapa: repo
+  repo: KinGao294/voicedive
+  desc: 'Controle o seu Mac só com a voz: abre programas, escreve textos e responde
+    falando.'
+  destaque: só com a voz
+  numero: '240'
+  fala: 'Número quatro, VoiceDive. Você fala, e o Mac obedece: abre programa, escreve
+    texto e ainda responde em voz alta. É a versão aberta de uma ferramenta da OpenAI,
+    e você paga só o uso da IA. São duzentas e quarenta estrelas por dia, e ele acabou
+    de nascer.'
+- etapa: repo
+  repo: ersinkoc/phonebox
+  desc: Transforma um celular Android antigo em painel de toque para o seu computador.
+  destaque: celular Android antigo
+  numero: '393'
+  fala: 'E agora o pódio. O bronze é o do celular velho: PhoneBox. Seu Android antigo
+    vira um painel na mesa, com música, clima, agenda e botões que comandam o computador.
+    Sem criar conta. Ganha trezentas e noventa e três por dia, e já passou de vinte
+    e uma mil estrelas.'
+- etapa: repo
+  repo: AffPapa/Kaban
+  desc: Navegador para Mac em que cada janela é um perfil separado, com senhas e contas
+    próprias.
+  destaque: perfil separado
+  numero: '537'
+  fala: 'A prata é o Kaban, um navegador pra Mac. Cada janela é um perfil separado,
+    então dá pra usar várias contas do mesmo site lado a lado. Vem até com planilha
+    e e-mail. São quinhentas e trinta e sete estrelas por dia. Só que é novinho: espere
+    antes de pôr suas senhas.'
+- etapa: repo
+  repo: context-dot-dev/blood-browser
+  desc: Navegador sem janela, feito do zero, para robôs e IA usarem sites sozinhos.
+  destaque: feito do zero
+  numero: '908'
+  fala: 'E o primeiro lugar é um navegador que você nem vê. Blood Browser não abre
+    janela: quem usa é o robô. Ele entra no site, clica, preenche e copia os dados
+    sozinho. Foi feito do zero, sem o motor do Chrome. São novecentas e oito estrelas
+    por dia. E só tem uma semana.'
+- etapa: alerta
+  fala: 'Agora, um aviso de amigo. Apareceu uma cópia do GPT Pilot com cara de golpe:
+    mais de seiscentas estrelas, ninguém fez cópia dela, conta com onze dias e uma
+    página que manda colar um comando que baixa e roda um programa. Cuidado, pode
+    ter vírus. O verdadeiro é o da conta oficial, Pythagora.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro, o celular velho na mesa ou o Mac que
+    obedece a sua voz? Tá tudo no inema ponto club, mas lá você aprende a integrar
+    esses projetos em vez de só copiar, e direto na internet.
+trocas:
+  Top cinco: Top 5
+  duas mil duzentas e setenta e cinco: '2.275'
+  T três O S: t3os
+  cento e noventa e sete: '197'
+  duzentas e quarenta: '240'
+  trezentas e noventa e três: '393'
+  vinte e uma mil: '21.000'
+  quinhentas e trinta e sete: '537'
+  novecentas e oito: '908'
+  seiscentas: '600'
+cores:
+  gratuito: '#FACC15'
+  pódio: '#FACC15'
+  prata: '#FACC15'
+  primeiro: '#FACC15'
+  apaga: '#ff2a1f'
+  golpe: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  vírus: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #3 com meu celular velho 📱'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: Não jogue fora seu celular velho! E o navegador de robôs que ganha 908 estrelas
+    por dia
+  contexto: O Top 5 do GitHub em automação e produtividade, de 01/01/2027, medido
+    em estrelas por dia desde a criação. Os destaques são o Blood Browser, navegador
+    sem janela feito para robôs e IA, com média de 908 estrelas por dia, e o PhoneBox,
+    que transforma um celular Android antigo em painel para o computador.
+  telegram: 'O que mais cresce no GitHub em automação e produtividade: o Blood Browser,
+    um navegador sem janela feito para robôs e IA, ganha em média 908 estrelas por
+    dia com só uma semana de vida. No bronze, o PhoneBox transforma aquele celular
+    Android velho em painel para o seu computador. Atenção: apareceu uma cópia do
+    GPT Pilot com cara de golpe, use só o projeto da conta oficial, Pythagora-io.'

@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete igual à ficha, números das pílulas batem com o top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "q00–q03 (0–4 s): a legenda branca cai sobre o brilho do celular e a parte ainda não falada quase some; uma faixa escura atrás ajudaria a ler sem som",
+  "q00 (0 s): a manchete '21.542 estrelas por um celular velho' não diz o que você ganha; algo como 'seu celular velho vira painel do PC' prenderia mais",
+  "q05–q12 (23–92 s): os cinco cartões têm o mesmo layout e só texto; um print ou demo de cada projeto, principalmente do PhoneBox, seguraria mais a atenção",
+  "q04 (13,8 s): gráfico com nomes e barras pequenos e um vazio grande embaixo; dá para aumentar as linhas",
+  "q17 (141,2 s): o emoji de celular do comentário cai sozinho na segunda linha e quase some no fundo escuro; encurtar o texto ou tirar o emoji"
+ ]
+}
