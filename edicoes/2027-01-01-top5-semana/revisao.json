@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 5 DO GITHUB e manchete legíveis e iguais à ficha, posições e pílulas de estrelas batem com o top10.json, avatar presente e fecho com a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0–4 s: as palavras ainda não faladas da legenda ficam em cinza escuro sobre a arte do celular e quase somem; clarear ou pôr uma faixa escura atrás",
+  "0–4 s: a manchete e a legenda cobrem quase toda a arte do celular puxando o PC; abrir mais espaço para ela reforçaria o gancho",
+  "11 s: sobra um vazio grande entre a lista dos cinco e a legenda; aumentar as linhas do ranking para ler melhor no celular",
+  "18–83 s: os rótulos e valores dos gráficos de barras estão minúsculos; aumentar a fonte dos números de antes e agora",
+  "33–40 s: no Agent-Reach as duas barras parecem quase iguais (+6,9%) e o gráfico não mostra o crescimento; destacar só o ganho de +8.475",
+  "18–83 s: os cinco cartões têm o mesmo layout parado por cerca de 14 s cada; um print ou demonstração do projeto, principalmente no #1, seguraria mais quem está rolando o feed"
+ ]
+}

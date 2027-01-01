@@ -1,0 +1,42 @@
+[
+ {
+  "id": "f1",
+  "fala": "Seu computador trabalhando sozinho em casa, e você mandando nele pelo celular, de qualquer lugar. Isso já existe, e ganhou mais de treze mil estrelas em uma semana.",
+  "legenda": "Seu computador trabalhando sozinho em casa, e você mandando nele pelo celular, de qualquer lugar. Isso já existe, e ganhou mais de treze mil estrelas em uma semana."
+ },
+ {
+  "id": "f2",
+  "fala": "É o líder do Top cinco do GitHub. Juntos, os cinco projetos somaram quarenta e oito mil duzentas e uma estrelas na semana. Vou do quinto ao primeiro.",
+  "legenda": "É o líder do Top cinco do GitHub. Juntos, os cinco projetos somaram 48.201 estrelas na semana. Vou do quinto ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em quinto, Horizon, que voltou ao ranking. Cansou de tanta notícia? Ele lê as fontes que você escolhe, dá nota para cada assunto e entrega só o que vale o seu tempo. Ganhou oito mil quatrocentas e duas estrelas.",
+  "legenda": "Em quinto, Horizon, que voltou ao ranking. Cansou de tanta notícia? Ele lê as fontes que você escolhe, dá nota para cada assunto e entrega só o que vale o seu tempo. Ganhou 8.402 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número quatro, Agent Reach. Sua inteligência artificial trava quando você pede algo de uma rede social? Com ele, ela lê vídeos, comentários e fóruns, e resume para você. Foram mais oito mil quatrocentas e setenta e cinco estrelas.",
+  "legenda": "Número quatro, Agent Reach. Sua inteligência artificial trava quando você pede algo de uma rede social? Com ele, ela lê vídeos, comentários e fóruns, e resume para você. Foram mais 8.475 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "E agora o pódio. Em terceiro, o que mais que dobrou de tamanho: Agent Sprite Forge. Você descreve o personagem, e a inteligência artificial desenha, anima e monta até o jogo inteiro. Levou oito mil quinhentas e trinta e uma estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, o que mais que dobrou de tamanho: Agent Sprite Forge. Você descreve o personagem, e a inteligência artificial desenha, anima e monta até o jogo inteiro. Levou 8.531 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em segundo, Decepticon, o hacker que trabalha sozinho. Ele ataca de mentira, para a empresa achar a falha antes do criminoso. É polêmico, cuidado: só com autorização do dono do sistema. Foram nove mil quatrocentas e noventa e nove estrelas.",
+  "legenda": "Em segundo, Decepticon, o hacker que trabalha sozinho. Ele ataca de mentira, para a empresa achar a falha antes do criminoso. É polêmico, cuidado: só com autorização do dono do sistema. Foram 9.499 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "E o primeiro lugar: D S H Go. Ele junta no celular vários assistentes de inteligência artificial, e de lá você comanda o computador. É feito pela comunidade. Ganhou treze mil duzentas e noventa e quatro estrelas. O escritório agora cabe no bolso.",
+  "legenda": "E o primeiro lugar: D S H Go. Ele junta no celular vários assistentes de inteligência artificial, e de lá você comanda o computador. É feito pela comunidade. Ganhou 13.294 estrelas. O escritório agora cabe no bolso."
+ },
+ {
+  "id": "f8",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos, em vez de só copiar. E é direto na internet."
+ }
+]

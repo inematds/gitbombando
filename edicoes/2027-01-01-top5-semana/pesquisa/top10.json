@@ -1,0 +1,324 @@
+{
+ "modo": "semana",
+ "periodo": "this week",
+ "coletado_em": "2027-01-01T04:19:29.256335+00:00",
+ "dia": "2027-01-01",
+ "fonte": "https://github.com/trending?since=weekly",
+ "top10": [
+  {
+   "pos": 1,
+   "nome": "ccch1mneyyy/dsh-Go",
+   "dono": "ccch1mneyyy",
+   "repo": "dsh-Go",
+   "descricao_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "linguagem": "Dart",
+   "estrelas_total_trending": 87545,
+   "forks_trending": 3607,
+   "estrelas_periodo": 13294,
+   "pos_trending": 13,
+   "estrelas_total": 87545,
+   "forks": 3607,
+   "criado_em": "2026-10-25T08:09:52Z",
+   "atualizado_em": "2027-01-01T04:06:20Z",
+   "topicos": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-tui",
+    "flutter",
+    "llm"
+   ],
+   "site": "go.chimneys.ai",
+   "licenca": "AGPL-3.0",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/268149062?v=4",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "readme": "English  ·  简体中文  ·  日本語  ·  Русский  ·  한국어  ·  Español \n  A community client for DeepSeek Harness and other coding agents, on  Android · iOS · HarmonyOS · Windows · macOS · Linux  ( user guide  ·  architecture ).\n     &emsp;   &emsp;   \n   Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. \n DSH and your other agents, in one app \n  Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. \n  Enter an API key once under  Model Channels  to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed.\n Agent Hive \n  Put the agents on your phone, Windows PC, Mac, and Linux servers onto one honeycomb map. There is no fixed boss — every agent talks on equal footing. \n  Start a room to  Split work  on a shared task board or let everyone  Think independently , with per-seat permissions and one queue for commands waiting on you.\n Companion Room, Porch, and Whale Island \n  A full-screen Live2D room whose memory stays on your phone. Chat casually, or ask her to open a Hive room on your computer and let you know when it wraps up. \n  Visit friends' companions and trade postcards on the  Porch , claim a 3D  Whale Island  diorama, or hide any extra module anytime in  Simple mode .\n Themes and pets \n  Six color accents, wallpaper tinting, four app icons, and three icon styles. Deepy and Whale girl code, flip, and nap alongside your runs, and can follow you onto the home screen.\n    Animations:  淡定吃糖  \n## What else is inside\n- **Local or remote:** Bundles DSH `0.3.0-rc.2` locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optional Linux), plus Windows / macOS / Linux Desktop (bundled Node 22 and an encrypted LAN gateway). Switch to SSH or [DSHarness Remote](https://github.com/liguobao/ds-harness-remote) anytime.\n- **Native chat:** Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards and HTML mini-apps, or use voice input and live voice calls.\n- **Plugins and MCP:** Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with import from Codex and Claude Code).\n- **Phone control:** Optional on-device automation (Android Access",
+   "crescimento": {
+    "antes": 74251,
+    "agora": 87545,
+    "ganho": 13294,
+    "pct": 17.9
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "25/12",
+     "26/12",
+     "27/12",
+     "28/12",
+     "29/12",
+     "30/12"
+    ],
+    "v": [
+     77778,
+     80069,
+     81913,
+     83489,
+     84832,
+     85906
+    ],
+    "tipo": "total",
+    "pontos": 129
+   }
+  },
+  {
+   "pos": 2,
+   "nome": "BitterSecurity/Decepticon",
+   "dono": "BitterSecurity",
+   "repo": "Decepticon",
+   "descricao_en": "Autonomous Hacking Agent for Red Team",
+   "linguagem": "Python",
+   "estrelas_total_trending": 33291,
+   "forks_trending": 5880,
+   "estrelas_periodo": 9499,
+   "pos_trending": 6,
+   "estrelas_total": 33291,
+   "forks": 5880,
+   "criado_em": "2025-06-06T12:55:02Z",
+   "atualizado_em": "2027-01-01T04:19:00Z",
+   "topicos": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+   ],
+   "site": "https://decepticon.red",
+   "licenca": "Apache-2.0",
+   "dono_tipo": "Organization",
+   "dono_foto": "https://avatars.githubusercontent.com/u/211282590?v=4",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "readme": "\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"  \n  Join the Decepticon Desktop waitlist →   \n Early access for macOS, Windows and Linux \n Install  ·  Claude Code &amp; Codex  ·  Python SDK  ·  Benchmark  ·  Why Decepticon?  ·  Documentation \n## Demo\n[Explore the interactive preview](https://decepticon.red/#workspace-preview)\n## Install\n**Required:** [Docker](https://docs.docker.com/get-docker/) with Compose v2 must be running before installation.\n**macOS, Linux or WSL2**\n```bash\ncurl -fsSL https://decepticon.red/install | bash\ndecepticon onboard\ndecepticon\n```\n**Windows (PowerShell)**\n```powershell\nirm https://decepticon.red/install.ps1 | iex\ndecepticon onboard\ndecepticon\n```\n`decepticon onboard` sets up your model and API key. See the [setup guide](docs/setup-guide.md) for manual installation. [Latest release](https://github.com/BitterSecurity/Decepticon/releases/latest) · [CLI reference](docs/cli-reference.md)\n> Use Decepticon only with explicit written authorization from the system owner.\n## Use from Claude Code or Codex\nAfter starting Decepticon, register its MCP server in your coding agent:\n```bash\nclaude mcp add --scope user decepticon -- decepticon mcp serve\ncodex mcp add decepticon -- decepticon mcp serve\n```\nUse the command for the coding agent you have installed, then run\n`decepticon skill install` to add the operator guide to both agents. See the\n[external agent guide](docs/integrations/external-agents.md) for the Agent Skill,\ntool workflow, and source installation path.\n## Use as a library (pip)\nBuilding on top of the agents — a product, a research integration, or a custom orchestrator? Install the SDK from PyPI:\n```bash\npip install decepticon              # core SDK\npip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools\n```\nThe `decepticon` **client SDK** requires separate runtime services. See [Using Decepticon as a library](docs/library-usage.md) for the SDK contract. The Compose configuration on `main` no longer includes the legacy sandbox service.\n## Benchmark\nDecepticon solved **102 of 104 XBOW validation challenges (98.08%)** in [Bitter Security’s published evaluation](benchmark/results/README.md). The test covered 23 web attack classes. The agent received vulnerability tags as hints for each challenge and had no access to the application source code.\n| Benchmark | Difficulty | Pass Rate |\n|-----------|------------|-----------|\n| [XBOW validation-benchmarks](https://github.com/BitterSecurity",
+   "crescimento": {
+    "antes": 23792,
+    "agora": 33291,
+    "ganho": 9499,
+    "pct": 39.9
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "25/12",
+     "26/12",
+     "27/12",
+     "28/12",
+     "29/12",
+     "30/12"
+    ],
+    "v": [
+     23988,
+     24549,
+     26288,
+     28367,
+     30498,
+     31790
+    ],
+    "tipo": "total",
+    "pontos": 134
+   }
+  },
+  {
+   "pos": 3,
+   "nome": "0x0funky/agent-sprite-forge",
+   "dono": "0x0funky",
+   "repo": "agent-sprite-forge",
+   "descricao_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 16071,
+   "forks_trending": 1305,
+   "estrelas_periodo": 8531,
+   "pos_trending": 2,
+   "estrelas_total": 16071,
+   "forks": 1305,
+   "criado_em": "2026-04-23T20:52:52Z",
+   "atualizado_em": "2026-12-31T19:33:36Z",
+   "topicos": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+   ],
+   "site": null,
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/148287731?v=4",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "readme": "# Agent Sprite Forge\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Français](./README.fr.md) | [Tiếng Việt](./README.vi.md) | [Türkçe](./README.tr.md)\n   Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser. \n  For Claude Code, Codex, Grok and Antigravity.  One AI subscription is enough , and you need no API key.\n   Eight styles  ·\n   See it move  ·\n   Which AI?  ·\n   Quickstart  ·\n   What it makes  ·\n   Prompts  ·\n   Games  ·\n   All pages  ·\n   Changelog \nhttps://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4\n  The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound).\n  Claude directs, Codex paints, some moves follow a Grok clip.\n    ▶ Play the game in the film: HUNDRED BONES, in your browser  \n  A free trial with two bosses, in English and Chinese. It is our own game in the making: its code and art are not part of this repository or its licence.\n   Want it without the setup?  We're thinking about a browser version: describe a character, get it back with all its moves.   Would you use it? 3 questions →  \n   Using ASF in your product?  We can adapt and maintain it for you.   Talk to us on X   or write to   hello@suixu.ai  .\n## One fight, eight styles\nSay which style your game should have, or show a picture of it. Here the same hunter meets the same beast in eight of them, and each style has its own figures, place, moves and effects.\n   Every blow opens the next style \n  Claude directs and mends single pixels, Codex paints. No video model.\n   8-bit and 16-bit \n  The 8-bit hunter is 29 pixels tall and has 8 colours. The 16-bit one is 48 pixels tall and has 44.\n   Cute handheld, and hi-bit \n  A big head and fresh colours, easy to read on a small screen. Then big, quiet pixels in firelight that moves.\n   HD-2D, and a mobile RPG \n  Pixel figures on a stage with real depth. Then small pixels, where every strap and tuft of fur is drawn.\n   Black and white, and ink \n  Two colours and nothing between them. Then brush strokes made of pixels, with a single red.\nThese are eight we tried, not a list to choose from: ASF has [no look of its own](./docs/playable-games.md#your-world-not-ours). Your agent first paints one small place from your game in three or four styles; you pick one, and everything after that f",
+   "crescimento": {
+    "antes": 7540,
+    "agora": 16071,
+    "ganho": 8531,
+    "pct": 113.1
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "25/12",
+     "26/12",
+     "27/12",
+     "28/12",
+     "29/12",
+     "30/12"
+    ],
+    "v": [
+     7442,
+     8077,
+     9132,
+     10921,
+     13169,
+     14616
+    ],
+    "tipo": "total",
+    "pontos": 127
+   }
+  },
+  {
+   "pos": 4,
+   "nome": "Panniantong/Agent-Reach",
+   "dono": "Panniantong",
+   "repo": "Agent-Reach",
+   "descricao_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "linguagem": "Python",
+   "estrelas_total_trending": 131825,
+   "forks_trending": 11832,
+   "estrelas_periodo": 8475,
+   "pos_trending": 5,
+   "estrelas_total": 131825,
+   "forks": 11832,
+   "criado_em": "2026-02-24T02:10:24Z",
+   "atualizado_em": "2026-12-28T09:25:09Z",
+   "topicos": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+   ],
+   "site": "https://agent-reach.ai",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/73925474?v=4",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "readme": "👁️ Agent Reach \n   让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 \n  免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent \n  用 ChatGPT、Claude App 等网页/手机端？也可以直接用  云端版 （免安装）\n   免费本地安装  ·  云端版 \n   简体中文  &ensp;\n   English  &ensp;\n   日本語  &ensp;\n   한국어  &ensp;\n   Español  &ensp;\n   Português&nbsp;(Brasil)  &ensp;\n   العربية \n  💬 有问题、想要新平台、或者想看看别人怎么用？来  Discord 社区  聊聊。\n---\n## ❤️赞助商\n> [想出现在这里？](mailto:neo@agent-reach.ai)\n 点击展开 \n  Bright Data 亮数据  | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 \n  RapidProxy  是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB， 支持免费测试 。 \n  BrowserAct  支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分， 立即免费试用 。 \n 在腾讯云 Lighthouse 秒级部署 OpenClaw 全能助手，可通过对话丝滑接入 Agent Reach，给你的 OpenClaw 一键装上互联网能力。 \n---\n## 为什么需要 Agent Reach？\n现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎：\n- **要登录才看得全的内容**：小红书笔记与评论、职场招聘 JD、社交平台动态。\n- **视频和播客里的干货**：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。\n- **中文社区和垂直站点**：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。\n- **干净的结构化信息**：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。\n接上 Agent Reach 之后，你不用记任何命令，直接用大白话问 AI：\n- 「帮我搜一下小红书上大家对 XX 产品的真实避坑评价，顺便看看高赞评论怎么说。」\n- 「把这个 B站 / YouTube 视频的字幕拉出来，按要点总结给我。」\n- 「去 Reddit 和 V2EX 看看大家最近怎么评价 XX 工具，整理成优缺点对比。」\n---\n## 两种用法，任选其一\n| | 免费开源版（本仓库） | 官方云端版 [Agent Reach Cloud](https://agent-reach.ai/?lang=zh&utm_source=github&utm_medium=readme&utm_content=two_ways) |\n|---|---|---|\n| **适合谁** | 用本机 Agent、不介意自己登录平台账号 | 想免安装、免维护小号，或用网页/手机/云端 Agent |\n| **怎么跑** | 装在你自己电脑上 | 由 Agent Reach 作者团队托管运行 |\n| **平台覆盖** | 14 个渠道（见下表） | 包含主流平台，另支持抖音、TikTok、微信公众号/视频号等 60+ 数据源（[完整清单](https://agent-reach.ai/zh/guide?utm_source=github&utm_medium=readme&utm_content=two_ways#tools)） |\n| **账号与隐私** | 只读不发帖；登录态只留本机，不上传、不读密码库 | **完全不碰你的任何平台账号** |\n| **费用** | 完全免费（MIT 开源） | 按量计费、无订阅，按需充值且余额长期有效；只在调用成功时扣费，空结果、报错及 24 小时缓存复用均免费（[计费说明](https://agent-reach.ai/zh/guide?utm_source=github&utm_medium=readme&utm_content=two_ways#billing)） |\n### 1. 用免费开源版（推荐本机 Agent）\n把这句话直接发给你的 Agent（安装和升级都是这一句话）：\n```\n帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md\n```\n详细步骤见下方 [免费本地安",
+   "crescimento": {
+    "antes": 123350,
+    "agora": 131825,
+    "ganho": 8475,
+    "pct": 6.9
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "25/12",
+     "26/12",
+     "27/12",
+     "28/12",
+     "29/12",
+     "30/12"
+    ],
+    "v": [
+     123658,
+     125234,
+     126873,
+     128733,
+     130355,
+     131163
+    ],
+    "tipo": "total",
+    "pontos": 134
+   }
+  },
+  {
+   "pos": 5,
+   "nome": "Thysrael/Horizon",
+   "dono": "Thysrael",
+   "repo": "Horizon",
+   "descricao_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "linguagem": "Python",
+   "estrelas_total_trending": 25017,
+   "forks_trending": 3203,
+   "estrelas_periodo": 8402,
+   "pos_trending": 1,
+   "estrelas_total": 25017,
+   "forks": 3203,
+   "criado_em": "2026-02-20T08:22:45Z",
+   "atualizado_em": "2027-01-01T02:28:31Z",
+   "topicos": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python",
+    "webhook"
+   ],
+   "site": "https://www.horizon1123.top",
+   "licenca": "MIT",
+   "dono_tipo": "User",
+   "dono_foto": "https://avatars.githubusercontent.com/u/72613958?v=4",
+   "url": "https://github.com/Thysrael/Horizon",
+   "readme": "🌅 Horizon \n  Enjoy the News itself. Leave others to Horizon  \n[ ](https://github.com/Thysrael/Horizon/releases/latest)\n[ ](LICENSE)\n[ ](https://github.com/astral-sh/uv)\n[ ](https://www.horizon1123.top/)\n[ ](https://thysrael.github.io/Horizon/)\n[ ](https://github.com/Thysrael/Horizon/commits/main)\n[ ](https://github.com/Thysrael/Horizon/pulls)\n📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达\n[📖 Live Demo](https://thysrael.github.io/Horizon/) · [✨ What's New](#whats-new) · [📋 Configuration Guide](https://thysrael.github.io/Horizon/configuration) · [💬 QQ Groups](#community)\n**English** · [简体中文](docs/i18n/README.zh.md) · [繁體中文](docs/i18n/README.zh-TW.md) · [日本語](docs/i18n/README.ja.md) · [Français](docs/i18n/README.fr.md) · [한국어](docs/i18n/README.ko.md) · [Türkçe](docs/i18n/README.tr.md)\n## Screenshots\n  Ranked Daily Briefing  \n  Context, Summary & Discussion  \n  More Screenshots  \n  Terminal Output  \n  Feishu Notification  \n  Email Delivery  \n  WeChat Delivery  \n## What's New\n- **[v2.1.0: Bluesky, GitHub Trending & WeCom Delivery](https://github.com/Thysrael/Horizon/releases/tag/v2.1.0)**\n- **[v2.0.0: Custom Profiles](https://github.com/Thysrael/Horizon/releases/tag/v2.0.0)**\n[All releases →](https://github.com/Thysrael/Horizon/releases) · [Changelog](CHANGELOG.md)\n## Why Horizon?\nGood reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.\nYour taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's **Processing Profiles** give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you.\n- **📡 Bring Your Sources Together** — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place.\n- **🎯 Decide What's Worth Reading** — Define custom 0–10 rubrics with profiles, set individual score cutoffs, and merge repeated coverage per profile.\n- **🧩 Give Every Read the Right Treatment** — Customize summaries, background, solutions, or takeaways with plain Markdown prompts and JSON block definitions.\n- **💬 Go Beyond the Headline** — Pull in past-briefing context (`history_search`), web background, and community discussion where they add clarity.\n- **⚖️ Make R",
+   "crescimento": {
+    "antes": 16615,
+    "agora": 25017,
+    "ganho": 8402,
+    "pct": 50.6
+   },
+   "curva": {
+    "unidade": "dia",
+    "rotulos": [
+     "25/12",
+     "26/12",
+     "27/12",
+     "28/12",
+     "29/12",
+     "30/12"
+    ],
+    "v": [
+     18163,
+     19684,
+     21171,
+     22739,
+     23862,
+     24489
+    ],
+    "tipo": "total",
+    "pontos": 134
+   }
+  }
+ ],
+ "soma_periodo": 48201
+}
