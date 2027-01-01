@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "SUA PLACA DE VÍDEO ESTAVA TRAVADA?",
+  "destaque": "TRAVADA"
+ },
+ "repos": {
+  "physicsdolphin/nv-uefi-unlocker": {
+   "gancho": [
+    "DESTRAVE A PLACA",
+    "ANTES DE LIGAR O PC"
+   ],
+   "o_que_e": "Uma ferramenta que remove limites de cálculo de IA em placas NVIDIA antes de o sistema abrir. Ela roda de um pen drive.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Várias gerações",
+     "texto": "Feita para as linhas GTX 16 e RTX 20, 30 e 40, no Windows ou no Linux."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Nada permanente",
+     "texto": "Não regrava o chip da placa: ao cortar a energia, tudo volta ao original."
+    }
+   ],
+   "fluxo": [
+    "PREPARA O USB",
+    "LIGA POR ELE",
+    "ABRE O SISTEMA"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "SUA IA PROGRAMA",
+    "COM MAIS MÉTODO"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas que ensinam agentes de IA a programar com método, criada por um engenheiro para o próprio dia a dia.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Pequenas e adaptáveis",
+     "texto": "Você combina as instruções, muda o que quiser e mantém o controle."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com seu agente",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot em poucos comandos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "A IA SEGUE"
+   ]
+  },
+  "0x0funky/agent-sprite-forge": {
+   "gancho": [
+    "DESCREVA O JOGO.",
+    "A IA DESENHA."
+   ],
+   "o_que_e": "Um conjunto de instruções para agentes de IA que transforma o seu pedido em arte de jogo 2D: personagens, golpes, mapas e até jogos inteiros.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "Você escolhe o estilo",
+     "texto": "Diga qual visual o jogo deve ter ou mostre uma imagem de referência."
+    },
+    {
+     "icone": "bot",
+     "titulo": "Uma assinatura basta",
+     "texto": "Funciona com Claude Code, Codex, Grok e Antigravity, sem chave paga à parte."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA DESENHA",
+    "JOGA NO SITE"
+   ]
+  },
+  "firecrawl/firecrawl": {
+   "gancho": [
+    "SUA IA LÊ A WEB",
+    "E TRAZ TUDO LIMPO"
+   ],
+   "o_que_e": "Uma ferramenta que conecta agentes de IA à internet: ela abre páginas, lê o conteúdo e entrega o texto limpo para a IA usar.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Roda na sua máquina",
+     "texto": "A versão local é um único programa e devolve o texto das páginas já limpo."
+    },
+    {
+     "icone": "search",
+     "titulo": "Busca na nuvem",
+     "texto": "A versão em nuvem soma busca, registros de empresas e artigos científicos."
+    }
+   ],
+   "fluxo": [
+    "PASSA O LINK",
+    "ELE LÊ A PÁGINA",
+    "TEXTO LIMPO"
+   ]
+  },
+  "opendatalab/MinerU": {
+   "gancho": [
+    "PDF COMPLICADO?",
+    "A IA CONSEGUE LER"
+   ],
+   "o_que_e": "Um conversor que transforma PDFs, arquivos do Office e documentos escaneados em texto organizado, pronto para uma IA ler e usar.",
+   "beneficios": [
+    {
+     "icone": "database",
+     "titulo": "Tabelas e fórmulas",
+     "texto": "Extrai texto, tabelas, fórmulas e figuras, até de páginas escaneadas."
+    },
+    {
+     "icone": "globe",
+     "titulo": "No site ou no seu PC",
+     "texto": "Teste a demonstração pelo navegador ou rode tudo no seu computador."
+    }
+   ],
+   "fluxo": [
+    "ENVIA O PDF",
+    "ELE EXTRAI",
+    "TEXTO PRONTO"
+   ]
+  },
+  "bytedance/deer-flow": {
+   "gancho": [
+    "PASSE A TAREFA.",
+    "A IA VAI ATÉ O FIM."
+   ],
+   "o_que_e": "Um sistema de código aberto em que agentes de IA pesquisam, programam e criam, em tarefas que podem levar de minutos a horas.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Agentes em equipe",
+     "texto": "Um agente principal coordena outros menores para cumprir o seu pedido."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Memória e área isolada",
+     "texto": "Tem memória, trabalha em ambiente separado e aceita novas habilidades."
+    }
+   ],
+   "fluxo": [
+    "DÁ A TAREFA",
+    "AGENTES AGEM",
+    "VÊ O RESULTADO"
+   ]
+  },
+  "shinyobjectz/raea": {
+   "gancho": [
+    "PEÇA O VÍDEO.",
+    "A IA EDITA NO PC."
+   ],
+   "o_que_e": "Um motor que cria vídeos, anúncios, animações e jogos no seu computador: a IA faz a edição e você diz o que quer mudar.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Corte pelas palavras",
+     "texto": "Ele reconhece quem fala o quê, e a legenda acompanha quando o corte muda."
+    },
+    {
+     "icone": "download",
+     "titulo": "Grátis e sem conta",
+     "texto": "Roda no Mac, no Linux e no Windows, usando a sua própria placa de vídeo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE O VÍDEO",
+    "COMENTA E MUDA"
+   ]
+  },
+  "OpenBMB/MiniCPM-o": {
+   "gancho": [
+    "UMA IA QUE VÊ,",
+    "OUVE E CONVERSA"
+   ],
+   "o_que_e": "Um modelo de IA aberto que acompanha vídeo e áudio ao vivo, conversa por voz e executa tarefas, tudo ao mesmo tempo.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Pode interromper",
+     "texto": "Você corta a fala ou muda de ideia, e ele se adapta na mesma hora."
+    },
+    {
+     "icone": "zap",
+     "titulo": "Age enquanto fala",
+     "texto": "Continua vendo e conversando enquanto usa outras ferramentas por você."
+    }
+   ],
+   "fluxo": [
+    "ABRE A CÂMERA",
+    "FALA COM ELE",
+    "ELE RESPONDE"
+   ]
+  },
+  "KeygraphHQ/shannon": {
+   "gancho": [
+    "SEU SITE TEM FALHA?",
+    "A IA TENTA PROVAR"
+   ],
+   "o_que_e": "Um testador de segurança com IA que lê o código do seu site, procura falhas e tenta explorá-las para provar que existem.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Só falha comprovada",
+     "texto": "Se ele não consegue explorar a falha de verdade, ela não entra no relatório."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu PC",
+     "texto": "Abre com um comando, e um assistente guia você até o primeiro teste."
+    }
+   ],
+   "fluxo": [
+    "ABRE O GUIA",
+    "A IA TESTA",
+    "LÊ O RELATÓRIO"
+   ]
+  },
+  "soxoj/maigret": {
+   "gancho": [
+    "SEU APELIDO ONLINE",
+    "REVELA O QUÊ?"
+   ],
+   "o_que_e": "Um programa de terminal que procura contas públicas ligadas a um nome de usuário em milhares de sites e reúne o que encontra.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Só o nome de usuário",
+     "texto": "Basta um apelido para buscar contas e juntar os dados das páginas."
+    },
+    {
+     "icone": "code",
+     "titulo": "Instalação simples",
+     "texto": "Roda em Python e não pede chave de acesso de nenhum serviço."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DIGITA O NOME",
+    "VÊ AS CONTAS"
+   ]
+  }
+ },
+ "legenda_abertura": "Uma ferramenta que destrava placas de vídeo para IA lidera os projetos que mais ganharam estrelas hoje no GitHub. Passe o carrossel e veja o que cada um faz por você. Está tudo lá no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub: tem placa de vídeo destravada, arte de jogo feita por IA e vídeo editado por conversa. Veja o carrossel e escolha qual testar primeiro. Está tudo lá no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

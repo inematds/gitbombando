@@ -1,0 +1,90 @@
+{
+ "physicsdolphin/nv-uefi-unlocker": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/docs/tools/unlock-capability.png",
+  "tam": [
+   1280,
+   720
+  ],
+  "existente": true
+ },
+ "mattpocock/skills": {
+  "fonte": "readme",
+  "url": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png",
+  "tam": [
+   738,
+   388
+  ],
+  "existente": true
+ },
+ "0x0funky/agent-sprite-forge": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4",
+  "tam": [
+   960,
+   540
+  ],
+  "existente": true
+ },
+ "firecrawl/firecrawl": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png",
+  "tam": [
+   1400,
+   427
+  ],
+  "existente": true
+ },
+ "opendatalab/MinerU": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "bytedance/deer-flow": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18",
+  "tam": [
+   1280,
+   720
+  ],
+  "existente": true
+ },
+ "shinyobjectz/raea": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
+  "tam": [
+   1200,
+   600
+  ],
+  "existente": true
+ },
+ "OpenBMB/MiniCPM-o": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/video_cover.png",
+  "tam": [
+   1400,
+   788
+  ],
+  "existente": true
+ },
+ "KeygraphHQ/shannon": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "soxoj/maigret": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/soxoj/maigret",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
