@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa traz TOP 5 DO GITHUB e a manchete certa, os números das pílulas e do alerta batem com o top10.json, e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "sugestoes": [
+  "0.05–4.0 s: a legenda passa por cima da mão dourada e o celular da arte quase não aparece; subir a imagem ou baixar a legenda para o objeto do gancho ser entendido de cara",
+  "0.05–4.0 s: a capa fica igual por pelo menos 4 s; um corte ou movimento forte antes dos 3 s seguraria mais quem está rolando o feed",
+  "13.36 s: as barras do ranking são quase do mesmo tamanho (51 a 60) e sobra um vazio grande embaixo; linhas maiores deixariam o gráfico mais legível",
+  "22.71–97.57 s: os cinco cartões têm o mesmo layout e ficam parados por muito tempo; mostrar um print ou demonstração do projeto, principalmente Poki e DroidPod, daria mais ritmo",
+  "106.93 s: 'cópias feitas por outros' pode confundir com a própria cópia golpista; trocar por 'ninguém usou como base' ou 'forks'",
+  "116.29 s: a pergunta falada é se a pessoa deixaria uma IA mexer no celular, mas a caixa vermelha pergunta só qual vai testar; usar a pergunta do celular na tela tende a render mais comentários"
+ ]
+}

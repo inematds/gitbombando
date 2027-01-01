@@ -1,0 +1,112 @@
+modo: area
+gancho:
+  tipo: noticia
+  manchete: A IA TOMOU CONTA DO CELULAR
+  destaque: CELULAR
+  objeto: um celular gigante com a tela rachando e uma mão robótica dourada saindo
+    de dentro dela, com raios de luz amarela e estilhaços voando
+  fontes:
+  - nome: github.com/JosssphZhou/poki
+    trecho: reads the screen, and taps, types and swipes in real apps
+  - nome: github.com/HyunSeob/droidpod
+    trecho: Give your AI agent a real phone
+abertura:
+  cena: quarto escuro à noite, mesa vazia, só a luz amarela da tela de um celular
+    vindo do centro
+partes:
+- etapa: gancho
+  fala: Tem inteligência artificial mexendo no celular sozinha. Ela lê a tela, toca
+    nos botões e escreve. E quem deixou ela entrar foi o próprio dono.
+- etapa: panorama
+  fala: Este é o Top cinco dos sistemas de agentes de IA, aqueles que fazem a tarefa
+    por você. Juntos, eles ganham duzentas e setenta e três estrelas por dia desde
+    que nasceram. Vou do quinto ao primeiro.
+  numero: '273'
+- etapa: repo
+  repo: andrew-babo/muse4ai
+  desc: Programa que transforma suas contas do Muse em funcionários de IA com nome
+    e memória.
+  destaque: funcionários de IA
+  numero: '51'
+  fala: Em quinto, Muse for AI. Ele transforma a sua conta do Muse, a IA da Meta,
+    em funcionários virtuais com nome, memória e função. Você passa a tarefa e recebe
+    o arquivo pronto. Não é um projeto oficial da Meta. São cinquenta e uma estrelas
+    por dia.
+- etapa: repo
+  repo: JosssphZhou/poki
+  desc: 'Agente de IA que usa o seu iPhone por você: lê a tela, toca e digita nos
+    aplicativos.'
+  destaque: usa o seu iPhone por você
+  numero: '52'
+  fala: Número quatro, Poki. Esse mora dentro do seu iPhone. Você pede, e ele abre
+    o aplicativo, toca, digita e rola a tela no seu lugar. Na hora de pagar ou apagar
+    algo, ele para e pede o seu sim. Cinquenta e duas estrelas por dia.
+- etapa: repo
+  repo: HyunSeob/droidpod
+  desc: Transforma um Android parado na gaveta em um celular de verdade para a sua
+    IA usar.
+  destaque: parado na gaveta
+  numero: '55'
+  fala: E agora o pódio. Bronze pro DroidPod. Sabe aquele Android velho na gaveta?
+    Ele vira o celular da sua IA. Ela lê as notificações, resume o que você perdeu
+    e até responde mensagem. Cinquenta e cinco estrelas por dia. Cuidado com o que
+    você libera pra ela.
+- etapa: repo
+  repo: KettuAI/Kettu
+  desc: Uma janela só para usar lado a lado mais de 40 agentes de IA que programam.
+  destaque: Uma janela só
+  numero: '55'
+  fala: A prata é do Kettu, quase empatado. Ele junta mais de quarenta agentes que
+    programam, como Claude Code e Codex, lado a lado numa janela só. E dá pra acompanhar
+    pelo celular. É gratuito, e ganha cinquenta e cinco estrelas por dia.
+- etapa: repo
+  repo: LeoBernazzoli/co-op
+  desc: Avisa a sua IA antes que ela atropele o trabalho da IA do seu colega de equipe.
+  destaque: antes que ela atropele
+  numero: '60'
+  fala: E o primeiro lugar é o co-op. Quando duas pessoas usam IA no mesmo projeto,
+    uma atropela o trabalho da outra. O co-op avisa antes do estrago. Tem só dezessete
+    dias de vida e já ganha sessenta estrelas por dia. Até as máquinas precisam aprender
+    a trabalhar em equipe.
+- etapa: alerta
+  fala: Agora um aviso de amigo. Apareceu uma cópia do MetaGPT com cara de golpe.
+    Tem centenas de estrelas, mas ninguém fez cópia dela. A conta tem onze dias, e
+    a página manda colar um comando que baixa e roda um programa. Pode ter vírus.
+    O verdadeiro é o da conta Foundation Agents.
+- etapa: comentario
+  fala: Você deixaria uma IA mexer no seu celular? Qual desses vai testar primeiro?
+    Me conta aqui embaixo. Tá tudo no inema ponto club, e lá você aprende a integrar
+    esses projetos em vez de só copiar, direto na internet.
+trocas:
+  Top cinco: Top 5
+  duzentas e setenta e três: '273'
+  cinquenta e uma: '51'
+  Cinquenta e duas: '52'
+  Cinquenta e cinco: '55'
+  cinquenta e cinco: '55'
+  mais de quarenta: mais de 40
+  dezessete dias: 17 dias
+  sessenta: '60'
+  onze dias: 11 dias
+  Muse for AI: Muse4AI
+cores:
+  sozinha: '#FACC15'
+  golpe: '#ff2a1f'
+  vírus: '#ff2a1f'
+  Cuidado: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'A IA já mexe no celular sozinha: o Top 5 de agentes que ganha até 60 estrelas
+    por dia'
+  contexto: O Top 5 do GitHub em sistemas de agentes de IA, do quinto ao primeiro,
+    medido em estrelas por dia desde a criação e explicado sem jargão. O co-op lidera
+    com 60 estrelas por dia, dois projetos colocam a IA para usar um celular de verdade,
+    e há um alerta sobre uma cópia suspeita do MetaGPT.
+  telegram: 'O que está bombando em agentes de IA no GitHub: o co-op lidera com 60
+    estrelas por dia e evita que a IA de um colega atropele a do outro. Poki e DroidPod
+    colocam a IA para usar um celular de verdade. E um alerta: apareceu uma cópia
+    do MetaGPT com cara de golpe, então use só o projeto da conta oficial.'
