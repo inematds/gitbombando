@@ -1,0 +1,12 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete igual à ficha, números das pílulas batem com o top10.json, avatar presente e fecho com caixa vermelha e pílula inema.club.",
+ "sugestoes": [
+  "q05 (25.36s) e q07 (46.71s): gráfico com cerca de 30 barras diárias tem rótulos minúsculos e sobrepostos; mostrar só o primeiro e o último valor ou usar antes × agora",
+  "q12 e q13 (100.11s e 110.79s): a foto do dono do ARTEX aparece como um quadrado preto vazio; usar a inicial do projeto quando a imagem for toda escura",
+  "q00 a q03 (0.05s a 4.0s): a legenda passa por cima da orca e a parte ainda não falada quase some no dourado; pôr uma faixa escura atrás",
+  "q06 a q15 (36s a 132s): dez cartões seguidos com o mesmo layout e um vazio entre as pílulas e a legenda; pôr um print do projeto nesse espaço para segurar quem assiste",
+  "q00 (0.05s): a manchete fala em estrelas antes do benefício; algo como 'ROBÔS TRABALHAM ENQUANTO VOCÊ DORME' pararia mais gente que não conhece o GitHub"
+ ]
+}

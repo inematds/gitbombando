@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Uma equipe inteira de robôs trabalhando enquanto o seu notebook dorme. Esse projeto ganhou mais de oitenta mil estrelas em um mês.",
+  "legenda": "Uma equipe inteira de robôs trabalhando enquanto o seu notebook dorme. Esse projeto ganhou mais de oitenta mil estrelas em um mês."
+ },
+ {
+  "id": "f2",
+  "fala": "Os dez projetos que mais cresceram este mês somaram duzentas e oitenta e três mil e vinte e duas estrelas. Vou do décimo ao primeiro.",
+  "legenda": "Os dez projetos que mais cresceram este mês somaram 283.022 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, Context Mode. Sabe quando a conversa fica longa e a IA se perde? Ele guarda o excesso no seu computador e entrega só o que importa. Ganhou onze mil cento e sete estrelas.",
+  "legenda": "Em décimo, Context Mode. Sabe quando a conversa fica longa e a IA se perde? Ele guarda o excesso no seu computador e entrega só o que importa. Ganhou 11.107 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Reverse API Engineer. Você navega num site, ele observa e cria um programa que busca os dados sozinho. Cuidado: respeite as regras de cada site. Foram doze mil e cinquenta e quatro estrelas.",
+  "legenda": "Número nove, Reverse API Engineer. Você navega num site, ele observa e cria um programa que busca os dados sozinho. Cuidado: respeite as regras de cada site. Foram 12.054 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo lugar, os complementos oficiais do Cursor, o famoso editor que programa com IA. Tem até um que monta plano de estudo pra você. Somou treze mil trezentas e vinte e sete estrelas.",
+  "legenda": "Oitavo lugar, os complementos oficiais do Cursor, o famoso editor que programa com IA. Tem até um que monta plano de estudo pra você. Somou 13.327 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, Open UI. Cansou de resposta que é só um textão? Com ele, a IA responde com gráfico, tabela e botão, na hora. Levou treze mil quinhentas e quarenta e quatro estrelas.",
+  "legenda": "Em sétimo, OpenUI. Cansou de resposta que é só um textão? Com ele, a IA responde com gráfico, tabela e botão, na hora. Levou 13.544 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto lugar, Cinetic. Você descreve a ideia, e a IA escreve o roteiro, anima e corta o vídeo no ritmo da música. Cresceu quase oitocentos por cento, com quinze mil duzentas e seis estrelas.",
+  "legenda": "Sexto lugar, Cinetic. Você descreve a ideia, e a IA escreve o roteiro, anima e corta o vídeo no ritmo da música. Cresceu quase 800%, com 15.206 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Awesome Design. São receitas de visual tiradas de sites de marcas famosas. Você entrega uma pra IA, e ela cria a sua página naquele estilo. Subiu vinte mil trezentas e sessenta e sete estrelas.",
+  "legenda": "Número cinco, Awesome Design. São receitas de visual tiradas de sites de marcas famosas. Você entrega uma pra IA, e ela cria a sua página naquele estilo. Subiu 20.367 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, Decepticon, um robô hacker que testa invasões sozinho. Isso é polêmico, cuidado: só vale com autorização por escrito. Mais que quadruplicou de tamanho, com vinte e seis mil e vinte e cinco estrelas.",
+  "legenda": "Em quarto, Decepticon, um robô hacker que testa invasões sozinho. Isso é polêmico, cuidado: só vale com autorização por escrito. Mais que quadruplicou de tamanho, com 26.025 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pra outro caçador de falhas, o Artex. A IA planeja o teste, executa e guarda a prova de tudo que achou. De novo: só com autorização. Foram trinta e quatro mil quinhentas e trinta e nove estrelas.",
+  "legenda": "E agora o pódio. Bronze pra outro caçador de falhas, o ARTEX. A IA planeja o teste, executa e guarda a prova de tudo que achou. De novo: só com autorização. Foram 34.539 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro D S H Go. Ele põe várias inteligências artificiais no seu bolso, num aplicativo só, e ainda comanda o computador a distância. Ganhou cinquenta e quatro mil quatrocentas e trinta e três estrelas.",
+  "legenda": "Prata pro dsh-Go. Ele põe várias inteligências artificiais no seu bolso, num aplicativo só, e ainda comanda o computador a distância. Ganhou 54.433 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o primeiro lugar é o Orca. Você passa uma tarefa grande, um robô divide o trabalho, chama os outros e te avisa no celular. Foram oitenta e duas mil quatrocentas e vinte estrelas. O chefe agora é você.",
+  "legenda": "E o primeiro lugar é o Orca. Você passa uma tarefa grande, um robô divide o trabalho, chama os outros e te avisa no celular. Foram 82.420 estrelas. O chefe agora é você."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Tá tudo no inema ponto club, e lá você aprende a integrar esses projetos, em vez de só copiar, direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Tá tudo no inema.club, e lá você aprende a integrar esses projetos, em vez de só copiar, direto na internet."
+ }
+]

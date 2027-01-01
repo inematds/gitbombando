@@ -1,0 +1,137 @@
+modo: mes
+gancho:
+  tipo: estatistica
+  manchete: +82.420 ESTRELAS PRA ROBÔS TRABALHAREM SOZINHOS
+  destaque: '+82.420'
+  objeto: uma orca mecânica dourada explodindo para fora da tela de um notebook, com
+    estilhaços de vidro e raios de luz amarela
+  fontes:
+  - nome: github.com/trending?since=monthly
+    trecho: stablyai/orca · 82,420 stars this month
+abertura:
+  cena: escritório vazio e escuro de madrugada, cadeiras sem ninguém e só a luz amarela
+    de um notebook no centro
+partes:
+- etapa: gancho
+  fala: Uma equipe inteira de robôs trabalhando enquanto o seu notebook dorme. Esse
+    projeto ganhou mais de oitenta mil estrelas em um mês.
+- etapa: panorama
+  fala: Os dez projetos que mais cresceram este mês somaram duzentas e oitenta e três
+    mil e vinte e duas estrelas. Vou do décimo ao primeiro.
+  numero: '283.022'
+- etapa: repo
+  repo: mksglu/context-mode
+  desc: Complemento gratuito que evita que a IA se afogue em informação inútil.
+  destaque: se afogue
+  numero: '11.107'
+  fala: Em décimo, Context Mode. Sabe quando a conversa fica longa e a IA se perde?
+    Ele guarda o excesso no seu computador e entrega só o que importa. Ganhou onze
+    mil cento e sete estrelas.
+- etapa: repo
+  repo: kalil0321/reverse-api-engineer
+  desc: Observa como um site funciona e cria um programa que conversa com ele.
+  destaque: conversa com ele
+  numero: '12.054'
+  fala: 'Número nove, Reverse API Engineer. Você navega num site, ele observa e cria
+    um programa que busca os dados sozinho. Cuidado: respeite as regras de cada site.
+    Foram doze mil e cinquenta e quatro estrelas.'
+- etapa: repo
+  repo: cursor/plugins
+  desc: Complementos oficiais do Cursor, o editor que programa com IA.
+  destaque: Complementos oficiais
+  numero: '13.327'
+  fala: Oitavo lugar, os complementos oficiais do Cursor, o famoso editor que programa
+    com IA. Tem até um que monta plano de estudo pra você. Somou treze mil trezentas
+    e vinte e sete estrelas.
+- etapa: repo
+  repo: thesysdev/openui
+  desc: Faz a IA responder com gráficos, formulários e botões, não só com texto.
+  destaque: gráficos, formulários e botões
+  numero: '13.544'
+  fala: Em sétimo, Open UI. Cansou de resposta que é só um textão? Com ele, a IA responde
+    com gráfico, tabela e botão, na hora. Levou treze mil quinhentas e quarenta e
+    quatro estrelas.
+- etapa: repo
+  repo: Leonxlnx/cinetic
+  desc: Você descreve a ideia e a IA monta um vídeo de lançamento animado.
+  destaque: vídeo de lançamento
+  numero: '15.206'
+  fala: Sexto lugar, Cinetic. Você descreve a ideia, e a IA escreve o roteiro, anima
+    e corta o vídeo no ritmo da música. Cresceu quase oitocentos por cento, com quinze
+    mil duzentas e seis estrelas.
+- etapa: repo
+  repo: VoltAgent/awesome-design-md
+  desc: Coleção de receitas de visual inspiradas em sites de marcas famosas.
+  destaque: marcas famosas
+  numero: '20.367'
+  fala: Número cinco, Awesome Design. São receitas de visual tiradas de sites de marcas
+    famosas. Você entrega uma pra IA, e ela cria a sua página naquele estilo. Subiu
+    vinte mil trezentas e sessenta e sete estrelas.
+- etapa: repo
+  repo: BitterSecurity/Decepticon
+  desc: Robô de IA que testa invasões para achar falhas antes dos criminosos.
+  destaque: testa invasões
+  numero: '26.025'
+  fala: 'Em quarto, Decepticon, um robô hacker que testa invasões sozinho. Isso é
+    polêmico, cuidado: só vale com autorização por escrito. Mais que quadruplicou
+    de tamanho, com vinte e seis mil e vinte e cinco estrelas.'
+- etapa: repo
+  repo: BaaRai/ARTEX
+  desc: Sistema de IA que procura falhas de segurança e guarda a prova de cada uma.
+  destaque: guarda a prova
+  numero: '34.539'
+  fala: 'E agora o pódio. Bronze pra outro caçador de falhas, o Artex. A IA planeja
+    o teste, executa e guarda a prova de tudo que achou. De novo: só com autorização.
+    Foram trinta e quatro mil quinhentas e trinta e nove estrelas.'
+- etapa: repo
+  repo: ccch1mneyyy/dsh-Go
+  desc: Várias IAs num só aplicativo de celular, que também comanda seu computador.
+  destaque: comanda seu computador
+  numero: '54.433'
+  fala: Prata pro D S H Go. Ele põe várias inteligências artificiais no seu bolso,
+    num aplicativo só, e ainda comanda o computador a distância. Ganhou cinquenta
+    e quatro mil quatrocentas e trinta e três estrelas.
+- etapa: repo
+  repo: stablyai/orca
+  desc: Comanda uma equipe de robôs de IA pelo computador ou pelo celular.
+  destaque: equipe de robôs
+  numero: '82.420'
+  fala: E o primeiro lugar é o Orca. Você passa uma tarefa grande, um robô divide
+    o trabalho, chama os outros e te avisa no celular. Foram oitenta e duas mil quatrocentas
+    e vinte estrelas. O chefe agora é você.
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Tá tudo no inema ponto club, e lá você
+    aprende a integrar esses projetos, em vez de só copiar, direto na internet.
+trocas:
+  duzentas e oitenta e três mil e vinte e duas: '283.022'
+  onze mil cento e sete: '11.107'
+  doze mil e cinquenta e quatro: '12.054'
+  treze mil trezentas e vinte e sete: '13.327'
+  treze mil quinhentas e quarenta e quatro: '13.544'
+  quinze mil duzentas e seis: '15.206'
+  vinte mil trezentas e sessenta e sete: '20.367'
+  vinte e seis mil e vinte e cinco: '26.025'
+  trinta e quatro mil quinhentas e trinta e nove: '34.539'
+  cinquenta e quatro mil quatrocentas e trinta e três: '54.433'
+  oitenta e duas mil quatrocentas e vinte: '82.420'
+  oitocentos por cento: 800%
+  D S H Go: dsh-Go
+  Open UI: OpenUI
+  Artex: ARTEX
+cores:
+  bombando: '#FACC15'
+  polemico: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #1 🚀'
+club: aprenda a integrar essas IAs de verdade
+publicar:
+  titulo: 'Robôs que trabalham por você: 82.420 estrelas em um mês no GitHub'
+  contexto: O Top 10 do GitHub do mês (01/01/2027), do décimo ao primeiro, explicado
+    sem jargão. O Orca, que comanda uma equipe de robôs de IA pelo computador ou pelo
+    celular, liderou com 82.420 estrelas.
+  telegram: 'O que bombou no GitHub este mês: o Orca, que põe uma equipe de robôs
+    de IA pra trabalhar por você, ganhou 82.420 estrelas. Logo atrás, o dsh-Go junta
+    várias IAs num aplicativo de celular. E um alerta: dois robôs que testam invasões
+    subiram forte, e só valem com autorização.'
