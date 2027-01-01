@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA AGORA CABE NO BOLSO",
+  "destaque": "BOLSO"
+ },
+ "repos": {
+  "ccch1mneyyy/dsh-Go": {
+   "gancho": [
+    "SEUS AGENTES DE IA",
+    "NO CELULAR"
+   ],
+   "o_que_e": "Um aplicativo que reúne vários agentes de IA, como DeepSeek Harness, Claude Code e Codex, numa só tela do celular, e ainda comanda o seu computador de longe.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Você troca entre Claude Code, Codex e Gemini CLI sem sair do aplicativo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Trabalho dividido",
+     "texto": "Agentes do celular, do PC e do servidor dividem tarefas num quadro comum."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "LIGA O AGENTE",
+    "PEDE A TAREFA"
+   ]
+  },
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "TESTE SUA DEFESA",
+    "COM UM HACKER DE IA"
+   ],
+   "o_que_e": "Um agente de IA que faz testes de invasão sozinho, para equipes de segurança acharem falhas em sistemas que têm autorização por escrito para testar.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona em macOS, Linux e Windows, com o Docker aberto antes de instalar."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no Claude Code",
+     "texto": "Você também pode usar a ferramenta de dentro do Claude Code ou do Codex."
+    }
+   ],
+   "fluxo": [
+    "TEM PERMISSÃO",
+    "INSTALA",
+    "A IA TESTA"
+   ]
+  },
+  "0x0funky/agent-sprite-forge": {
+   "gancho": [
+    "PEÇA UM JOGO 2D",
+    "E JOGUE NO NAVEGADOR"
+   ],
+   "o_que_e": "Um pacote de habilidades para agentes de IA que transforma o seu pedido em arte de jogo 2D: personagens, movimentos, mapas e até jogos inteiros.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "No estilo que você quer",
+     "texto": "Você diz o estilo do jogo ou mostra uma imagem dele como referência."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Basta uma assinatura",
+     "texto": "Funciona com Claude Code, Codex, Grok ou Antigravity, sem chave extra."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA DESENHA",
+    "VOCÊ JOGA"
+   ]
+  },
+  "Panniantong/Agent-Reach": {
+   "gancho": [
+    "SUA IA LENDO",
+    "A INTERNET TODA"
+   ],
+   "o_que_e": "Uma ferramenta gratuita que deixa o seu agente de IA pesquisar e ler conteúdo de sites como YouTube, Reddit, Twitter e GitHub, e não só o título.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Lê o que está no vídeo",
+     "texto": "Pega as legendas do YouTube e passa a fala dos vídeos para texto."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Sem decorar comando",
+     "texto": "Depois de instalar, você pergunta à IA com as suas próprias palavras."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PERGUNTA À IA",
+    "ELA LÊ O SITE"
+   ]
+  },
+  "Thysrael/Horizon": {
+   "gancho": [
+    "MENOS RUÍDO.",
+    "SÓ O QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta o que sai em sites, fóruns e redes, filtra, tira os repetidos e monta um resumo diário em inglês e chinês.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Notícias em ordem",
+     "texto": "O resumo do dia chega classificado, com contexto e a discussão do assunto."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Chega até você",
+     "texto": "Você pode receber o resumo por e-mail, WeChat ou Feishu."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ]
+  }
+ },
+ "legenda_abertura": "Agentes de IA no celular, jogo 2D feito a partir de um pedido e um radar que filtra as notícias para você: passe o carrossel e veja os 5 projetos que mais ganharam estrelas na semana no GitHub. Está tudo lá no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios. É grátis, direto na internet.",
+ "telegram": "Saiu o Top 5 da semana no GitHub: veja no carrossel o que cada projeto faz e como se usa, em português simples. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet."
+}

@@ -1,0 +1,46 @@
+{
+ "ccch1mneyyy/dsh-Go": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-dark.webp",
+  "tam": [
+   1400,
+   700
+  ],
+  "existente": true
+ },
+ "BitterSecurity/Decepticon": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96",
+  "tam": [
+   1280,
+   720
+  ],
+  "existente": true
+ },
+ "0x0funky/agent-sprite-forge": {
+  "fonte": "readme",
+  "url": "https://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4",
+  "tam": [
+   960,
+   540
+  ],
+  "existente": true
+ },
+ "Panniantong/Agent-Reach": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/Panniantong/Agent-Reach",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "Thysrael/Horizon": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png",
+  "tam": [
+   1400,
+   1396
+  ],
+  "existente": true
+ }
+}

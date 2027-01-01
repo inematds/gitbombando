@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.prompt",
+ "data_br": "01/01/2027",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+48.201",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "A IA AGORA CABE NO BOLSO",
+  "destaque": "BOLSO",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/5.png",
+   "prints/4.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "ccch1mneyyy/dsh-Go",
+   "repo": "dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "gancho": [
+    "SEUS AGENTES DE IA",
+    "NO CELULAR"
+   ],
+   "o_que_e": "Um aplicativo que reúne vários agentes de IA, como DeepSeek Harness, Claude Code e Codex, numa só tela do celular, e ainda comanda o seu computador de longe.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Vários agentes juntos",
+     "texto": "Você troca entre Claude Code, Codex e Gemini CLI sem sair do aplicativo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Trabalho dividido",
+     "texto": "Agentes do celular, do PC e do servidor dividem tarefas num quadro comum."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "LIGA O AGENTE",
+    "PEDE A TAREFA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+13.294",
+   "stat_rotulo": "na semana",
+   "total": "87.545",
+   "info2": "Dart · desde 10/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "TESTE SUA DEFESA",
+    "COM UM HACKER DE IA"
+   ],
+   "o_que_e": "Um agente de IA que faz testes de invasão sozinho, para equipes de segurança acharem falhas em sistemas que têm autorização por escrito para testar.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona em macOS, Linux e Windows, com o Docker aberto antes de instalar."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga no Claude Code",
+     "texto": "Você também pode usar a ferramenta de dentro do Claude Code ou do Codex."
+    }
+   ],
+   "fluxo": [
+    "TEM PERMISSÃO",
+    "INSTALA",
+    "A IA TESTA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+9.499",
+   "stat_rotulo": "na semana",
+   "total": "33.291",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 3,
+   "nome": "0x0funky/agent-sprite-forge",
+   "repo": "agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "gancho": [
+    "PEÇA UM JOGO 2D",
+    "E JOGUE NO NAVEGADOR"
+   ],
+   "o_que_e": "Um pacote de habilidades para agentes de IA que transforma o seu pedido em arte de jogo 2D: personagens, movimentos, mapas e até jogos inteiros.",
+   "beneficios": [
+    {
+     "icone": "image",
+     "titulo": "No estilo que você quer",
+     "texto": "Você diz o estilo do jogo ou mostra uma imagem dele como referência."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Basta uma assinatura",
+     "texto": "Funciona com Claude Code, Codex, Grok ou Antigravity, sem chave extra."
+    }
+   ],
+   "fluxo": [
+    "DESCREVE",
+    "A IA DESENHA",
+    "VOCÊ JOGA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+8.531",
+   "stat_rotulo": "na semana",
+   "total": "16.071",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "Panniantong/Agent-Reach",
+   "repo": "Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "gancho": [
+    "SUA IA LENDO",
+    "A INTERNET TODA"
+   ],
+   "o_que_e": "Uma ferramenta gratuita que deixa o seu agente de IA pesquisar e ler conteúdo de sites como YouTube, Reddit, Twitter e GitHub, e não só o título.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Lê o que está no vídeo",
+     "texto": "Pega as legendas do YouTube e passa a fala dos vídeos para texto."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Sem decorar comando",
+     "texto": "Depois de instalar, você pergunta à IA com as suas próprias palavras."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PERGUNTA À IA",
+    "ELA LÊ O SITE"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+8.475",
+   "stat_rotulo": "na semana",
+   "total": "131.825",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "Thysrael/Horizon",
+   "repo": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "gancho": [
+    "MENOS RUÍDO.",
+    "SÓ O QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias com IA que junta o que sai em sites, fóruns e redes, filtra, tira os repetidos e monta um resumo diário em inglês e chinês.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Notícias em ordem",
+     "texto": "O resumo do dia chega classificado, com contexto e a discussão do assunto."
+    },
+    {
+     "icone": "globe",
+     "titulo": "Chega até você",
+     "texto": "Você pode receber o resumo por e-mail, WeChat ou Feishu."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE FONTES",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+8.402",
+   "stat_rotulo": "na semana",
+   "total": "25.017",
+   "info2": "Python · desde 02/2026"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
