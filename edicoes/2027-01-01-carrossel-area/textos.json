@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEU CELULAR VELHO VIROU PAINEL",
+  "destaque": "PAINEL"
+ },
+ "repos": {
+  "context-dot-dev/blood-browser": {
+   "gancho": [
+    "UM NAVEGADOR",
+    "EM UM SÓ ARQUIVO"
+   ],
+   "o_que_e": "Um navegador sem janela, feito para robôs: ele abre páginas da internet, copia o conteúdo e tira fotos da tela de forma automática.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Leve e sem Chromium",
+     "texto": "É um arquivo de 26 MB, escrito do zero, sem o Chromium dentro."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com o que existe",
+     "texto": "Funciona com Playwright, Puppeteer e Selenium, que automatizam sites."
+    }
+   ],
+   "fluxo": [
+    "PASSA O SITE",
+    "ELE ABRE",
+    "SAI O CONTEÚDO"
+   ]
+  },
+  "AffPapa/Kaban": {
+   "gancho": [
+    "VÁRIAS CONTAS",
+    "LADO A LADO"
+   ],
+   "o_que_e": "Um navegador para Mac em que cada janela é um perfil separado, com documentos, planilhas, notas e e-mail no mesmo programa.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Um perfil por janela",
+     "texto": "Cada perfil guarda seus próprios acessos, histórico e senhas."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Tudo no seu Mac",
+     "texto": "Perfis, senhas e arquivos de trabalho ficam guardados no seu Mac."
+    }
+   ],
+   "fluxo": [
+    "CRIA O PERFIL",
+    "ABRE A JANELA",
+    "USA AS CONTAS"
+   ]
+  },
+  "ersinkoc/phonebox": {
+   "gancho": [
+    "CELULAR PARADO?",
+    "VIROU PAINEL DO PC"
+   ],
+   "o_que_e": "Um aplicativo que transforma um celular Android antigo em painel de mesa com toque para o seu computador Windows, Linux ou Mac.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "O PC à vista",
+     "texto": "Mostra processador, memória, discos e rede na tela do celular."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Você monta o painel",
+     "texto": "Um editor visual no navegador traz mais de 160 blocos prontos."
+    }
+   ],
+   "fluxo": [
+    "LIGA O CELULAR",
+    "MONTA O PAINEL",
+    "TOCA E CONTROLA"
+   ]
+  },
+  "KinGao294/voicedive": {
+   "gancho": [
+    "LARGUE O MOUSE.",
+    "MANDE NO MAC FALANDO"
+   ],
+   "o_que_e": "Um assistente de voz de código aberto para Mac: você fala o que quer e ele abre programas, escreve textos e envia mensagens.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Responde em voz alta",
+     "texto": "Ele fala com você e guarda na memória o que você pede para lembrar."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Paga só o que usar",
+     "texto": "Dispensa o ChatGPT pago: você usa sua conta OpenRouter, sem mensalidade."
+    }
+   ],
+   "fluxo": [
+    "APERTA O ATALHO",
+    "FALA O PEDIDO",
+    "O MAC EXECUTA"
+   ]
+  },
+  "pingdotgg/t3os": {
+   "gancho": [
+    "UM PC SÓ PARA",
+    "SEUS AGENTES DE IA"
+   ],
+   "o_que_e": "Um sistema baseado no Ubuntu para deixar um computador sobrando só para agentes de IA, os programas que fazem tarefas por você.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa o PC encostado",
+     "texto": "Aquele computador velho parado pode virar a máquina dos agentes."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Ainda é um teste",
+     "texto": "O autor avisa que é versão inicial e pede cuidado ao usar."
+    }
+   ],
+   "fluxo": [
+    "SEPARA UM PC",
+    "INSTALA NELE",
+    "AGENTES RODAM"
+   ]
+  }
+ },
+ "legenda_abertura": "Tem um celular velho na gaveta ou um computador encostado? Passe o carrossel e veja cinco projetos abertos de automação e produtividade que estão crescendo no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os projetos de automação e produtividade que mais crescem no GitHub: de um painel feito com celular antigo a um Mac comandado por voz. Veja qual deles resolve algo no seu dia. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

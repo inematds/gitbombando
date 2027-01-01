@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · AUTOMAÇÃO",
+ "conta": "@inema.tds",
+ "data_br": "01/01/2027",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "AUTOMAÇÃO",
+  "numero": "+2.275",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEU CELULAR VELHO VIROU PAINEL",
+  "destaque": "PAINEL",
+  "fundo": [
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/1.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "context-dot-dev/blood-browser",
+   "repo": "blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "gancho": [
+    "UM NAVEGADOR",
+    "EM UM SÓ ARQUIVO"
+   ],
+   "o_que_e": "Um navegador sem janela, feito para robôs: ele abre páginas da internet, copia o conteúdo e tira fotos da tela de forma automática.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Leve e sem Chromium",
+     "texto": "É um arquivo de 26 MB, escrito do zero, sem o Chromium dentro."
+    },
+    {
+     "icone": "link",
+     "titulo": "Liga com o que existe",
+     "texto": "Funciona com Playwright, Puppeteer e Selenium, que automatizam sites."
+    }
+   ],
+   "fluxo": [
+    "PASSA O SITE",
+    "ELE ABRE",
+    "SAI O CONTEÚDO"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "opengraph",
+   "stat": "+908",
+   "stat_rotulo": "por dia",
+   "total": "5.957",
+   "info2": "JavaScript · criado há 7 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "AffPapa/Kaban",
+   "repo": "Kaban",
+   "url": "https://github.com/AffPapa/Kaban",
+   "gancho": [
+    "VÁRIAS CONTAS",
+    "LADO A LADO"
+   ],
+   "o_que_e": "Um navegador para Mac em que cada janela é um perfil separado, com documentos, planilhas, notas e e-mail no mesmo programa.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "Um perfil por janela",
+     "texto": "Cada perfil guarda seus próprios acessos, histórico e senhas."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Tudo no seu Mac",
+     "texto": "Perfis, senhas e arquivos de trabalho ficam guardados no seu Mac."
+    }
+   ],
+   "fluxo": [
+    "CRIA O PERFIL",
+    "ABRE A JANELA",
+    "USA AS CONTAS"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+537",
+   "stat_rotulo": "por dia",
+   "total": "1.109",
+   "info2": "Swift · criado há 2 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "ersinkoc/phonebox",
+   "repo": "phonebox",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "gancho": [
+    "CELULAR PARADO?",
+    "VIROU PAINEL DO PC"
+   ],
+   "o_que_e": "Um aplicativo que transforma um celular Android antigo em painel de mesa com toque para o seu computador Windows, Linux ou Mac.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "O PC à vista",
+     "texto": "Mostra processador, memória, discos e rede na tela do celular."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Você monta o painel",
+     "texto": "Um editor visual no navegador traz mais de 160 blocos prontos."
+    }
+   ],
+   "fluxo": [
+    "LIGA O CELULAR",
+    "MONTA O PAINEL",
+    "TOCA E CONTROLA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+393",
+   "stat_rotulo": "por dia",
+   "total": "21.542",
+   "info2": "JavaScript · criado há 55 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "KinGao294/voicedive",
+   "repo": "voicedive",
+   "url": "https://github.com/KinGao294/voicedive",
+   "gancho": [
+    "LARGUE O MOUSE.",
+    "MANDE NO MAC FALANDO"
+   ],
+   "o_que_e": "Um assistente de voz de código aberto para Mac: você fala o que quer e ele abre programas, escreve textos e envia mensagens.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Responde em voz alta",
+     "texto": "Ele fala com você e guarda na memória o que você pede para lembrar."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Paga só o que usar",
+     "texto": "Dispensa o ChatGPT pago: você usa sua conta OpenRouter, sem mensalidade."
+    }
+   ],
+   "fluxo": [
+    "APERTA O ATALHO",
+    "FALA O PEDIDO",
+    "O MAC EXECUTA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+240",
+   "stat_rotulo": "por dia",
+   "total": "315",
+   "info2": "Swift · criado há 1 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "pingdotgg/t3os",
+   "repo": "t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "gancho": [
+    "UM PC SÓ PARA",
+    "SEUS AGENTES DE IA"
+   ],
+   "o_que_e": "Um sistema baseado no Ubuntu para deixar um computador sobrando só para agentes de IA, os programas que fazem tarefas por você.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Usa o PC encostado",
+     "texto": "Aquele computador velho parado pode virar a máquina dos agentes."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Ainda é um teste",
+     "texto": "O autor avisa que é versão inicial e pede cuidado ao usar."
+    }
+   ],
+   "fluxo": [
+    "SEPARA UM PC",
+    "INSTALA NELE",
+    "AGENTES RODAM"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+197",
+   "stat_rotulo": "por dia",
+   "total": "2.190",
+   "info2": "Python · criado há 11 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

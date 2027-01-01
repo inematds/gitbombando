@@ -1,0 +1,42 @@
+{
+ "context-dot-dev/blood-browser": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "AffPapa/Kaban": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/AffPapa/Kaban/main/docs/assets/01-main-en.jpg",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "ersinkoc/phonebox": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/ersinkoc/phonebox/main/docs/hero-0.6.png",
+  "tam": [
+   1400,
+   591
+  ]
+ },
+ "KinGao294/voicedive": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/KinGao294/voicedive/main/docs/poster.png",
+  "tam": [
+   1400,
+   724
+  ]
+ },
+ "pingdotgg/t3os": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
