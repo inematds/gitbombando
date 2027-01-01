@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA JÁ USA SEU CELULAR",
+  "destaque": "CELULAR"
+ },
+ "repos": {
+  "LeoBernazzoli/co-op": {
+   "gancho": [
+    "VEJA O CONFLITO",
+    "ANTES DO CÓDIGO."
+   ],
+   "o_que_e": "Um complemento gratuito do Claude Code para times de duas a cinco pessoas que avisa quando dois agentes de IA vão mexer na mesma linha do código.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Avisa antes de editar",
+     "texto": "O agente para uma vez e vê as linhas que o colega ainda não terminou."
+    },
+    {
+     "icone": "code",
+     "titulo": "Nada fica travado",
+     "texto": "Se a mudança ainda for necessária, o agente repete e ela passa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO TIME",
+    "O AGENTE EDITA",
+    "AVISO NA HORA"
+   ]
+  },
+  "KettuAI/Kettu": {
+   "gancho": [
+    "SEUS AGENTES DE IA",
+    "EM UMA SÓ JANELA."
+   ],
+   "o_que_e": "Um aplicativo gratuito e de código aberto que reúne Claude Code, Codex, OpenCode e dezenas de outros agentes de programação lado a lado na mesma tela.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Funciona sem conta",
+     "texto": "No seu computador e na sua rede local, você usa tudo sem criar cadastro."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Do desktop ao bolso",
+     "texto": "Tem versão para Mac e Windows, e você leva os agentes no celular."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ABRE OS AGENTES",
+    "USA LADO A LADO"
+   ]
+  },
+  "HyunSeob/droidpod": {
+   "gancho": [
+    "UM CELULAR PARADO",
+    "NAS MÃOS DA IA."
+   ],
+   "o_que_e": "Um aplicativo que transforma um Android sobrando em um celular que seu agente de IA controla à distância: abre apps, lê a tela e responde notificações.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Dispensa o computador",
+     "texto": "Basta instalar um aplicativo no Android, sem desbloquear o sistema."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Cuida das notificações",
+     "texto": "O agente resume o que você perdeu e responde pela própria notificação."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "CONECTA A IA",
+    "FAZ O PEDIDO"
+   ]
+  },
+  "JosssphZhou/poki": {
+   "gancho": [
+    "A IA TOCA NA TELA",
+    "DO SEU IPHONE."
+   ],
+   "o_que_e": "Um agente de código aberto que roda no próprio iPhone, lê a tela e toca, digita e rola dentro dos aplicativos, usando a sua conta de um modelo de IA.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede sua confirmação",
+     "texto": "Pagamentos, exclusões e ações na Carteira sempre param e esperam você."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Aceita pedido por voz",
+     "texto": "Você chama pela Siri ou conversa com ele, sem usar as mãos."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO CABO",
+    "INSTALA O POKI",
+    "FAZ O PEDIDO"
+   ]
+  },
+  "andrew-babo/muse4ai": {
+   "gancho": [
+    "UMA PESSOA SÓ.",
+    "UM TIME DE IA."
+   ],
+   "o_que_e": "Um aplicativo gratuito, sem uso comercial, que transforma cada conta sua do Muse, a IA da Meta, em um funcionário virtual com nome, memória e habilidades.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com outras IAs",
+     "texto": "Claude, ChatGPT e Cursor podem passar tarefas para os seus funcionários."
+    },
+    {
+     "icone": "video",
+     "titulo": "Cria vídeo e imagem",
+     "texto": "Usa o Muse Video e o Muse Image, quando liberados na sua conta."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "LIGA SUA CONTA",
+    "PASSA A TAREFA"
+   ]
+  }
+ },
+ "legenda_abertura": "Você já pensou em deixar a IA abrir os aplicativos do seu celular e responder por você? Passe o carrossel e conheça os projetos de agentes de IA que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis, direto na internet.",
+ "telegram": "Tem agente de IA usando iPhone, controlando Android parado e evitando conflito entre colegas de código. Veja no carrossel os projetos de agentes que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis, direto na internet."
+}

@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tia",
+ "data_br": "01/01/2027",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+273",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "A IA JÁ USA SEU CELULAR",
+  "destaque": "CELULAR",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "LeoBernazzoli/co-op",
+   "repo": "co-op",
+   "url": "https://github.com/LeoBernazzoli/co-op",
+   "gancho": [
+    "VEJA O CONFLITO",
+    "ANTES DO CÓDIGO."
+   ],
+   "o_que_e": "Um complemento gratuito do Claude Code para times de duas a cinco pessoas que avisa quando dois agentes de IA vão mexer na mesma linha do código.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Avisa antes de editar",
+     "texto": "O agente para uma vez e vê as linhas que o colega ainda não terminou."
+    },
+    {
+     "icone": "code",
+     "titulo": "Nada fica travado",
+     "texto": "Se a mudança ainda for necessária, o agente repete e ela passa."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO TIME",
+    "O AGENTE EDITA",
+    "AVISO NA HORA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+60",
+   "stat_rotulo": "por dia",
+   "total": "1.012",
+   "info2": "JavaScript · criado há 17 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "KettuAI/Kettu",
+   "repo": "Kettu",
+   "url": "https://github.com/KettuAI/Kettu",
+   "gancho": [
+    "SEUS AGENTES DE IA",
+    "EM UMA SÓ JANELA."
+   ],
+   "o_que_e": "Um aplicativo gratuito e de código aberto que reúne Claude Code, Codex, OpenCode e dezenas de outros agentes de programação lado a lado na mesma tela.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Funciona sem conta",
+     "texto": "No seu computador e na sua rede local, você usa tudo sem criar cadastro."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Do desktop ao bolso",
+     "texto": "Tem versão para Mac e Windows, e você leva os agentes no celular."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ABRE OS AGENTES",
+    "USA LADO A LADO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+55",
+   "stat_rotulo": "por dia",
+   "total": "4.029",
+   "info2": "TypeScript · criado há 73 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "HyunSeob/droidpod",
+   "repo": "droidpod",
+   "url": "https://github.com/HyunSeob/droidpod",
+   "gancho": [
+    "UM CELULAR PARADO",
+    "NAS MÃOS DA IA."
+   ],
+   "o_que_e": "Um aplicativo que transforma um Android sobrando em um celular que seu agente de IA controla à distância: abre apps, lê a tela e responde notificações.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Dispensa o computador",
+     "texto": "Basta instalar um aplicativo no Android, sem desbloquear o sistema."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Cuida das notificações",
+     "texto": "O agente resume o que você perdeu e responde pela própria notificação."
+    }
+   ],
+   "fluxo": [
+    "INSTALA O APP",
+    "CONECTA A IA",
+    "FAZ O PEDIDO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+55",
+   "stat_rotulo": "por dia",
+   "total": "1.224",
+   "info2": "Java · criado há 22 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "JosssphZhou/poki",
+   "repo": "poki",
+   "url": "https://github.com/JosssphZhou/poki",
+   "gancho": [
+    "A IA TOCA NA TELA",
+    "DO SEU IPHONE."
+   ],
+   "o_que_e": "Um agente de código aberto que roda no próprio iPhone, lê a tela e toca, digita e rola dentro dos aplicativos, usando a sua conta de um modelo de IA.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Pede sua confirmação",
+     "texto": "Pagamentos, exclusões e ações na Carteira sempre param e esperam você."
+    },
+    {
+     "icone": "mic",
+     "titulo": "Aceita pedido por voz",
+     "texto": "Você chama pela Siri ou conversa com ele, sem usar as mãos."
+    }
+   ],
+   "fluxo": [
+    "LIGA NO CABO",
+    "INSTALA O POKI",
+    "FAZ O PEDIDO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+52",
+   "stat_rotulo": "por dia",
+   "total": "2.983",
+   "info2": "Swift · criado há 57 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "andrew-babo/muse4ai",
+   "repo": "muse4ai",
+   "url": "https://github.com/andrew-babo/muse4ai",
+   "gancho": [
+    "UMA PESSOA SÓ.",
+    "UM TIME DE IA."
+   ],
+   "o_que_e": "Um aplicativo gratuito, sem uso comercial, que transforma cada conta sua do Muse, a IA da Meta, em um funcionário virtual com nome, memória e habilidades.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga com outras IAs",
+     "texto": "Claude, ChatGPT e Cursor podem passar tarefas para os seus funcionários."
+    },
+    {
+     "icone": "video",
+     "titulo": "Cria vídeo e imagem",
+     "texto": "Usa o Muse Video e o Muse Image, quando liberados na sua conta."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "LIGA SUA CONTA",
+    "PASSA A TAREFA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+51",
+   "stat_rotulo": "por dia",
+   "total": "2.981",
+   "info2": "TypeScript · criado há 59 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

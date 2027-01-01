@@ -1,0 +1,42 @@
+{
+ "LeoBernazzoli/co-op": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/LeoBernazzoli/co-op/main/docs/images/story-still.webp",
+  "tam": [
+   1400,
+   700
+  ]
+ },
+ "KettuAI/Kettu": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/KettuAI/Kettu/main/assets/hero-dark.webp",
+  "tam": [
+   1400,
+   851
+  ]
+ },
+ "HyunSeob/droidpod": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/HyunSeob/droidpod/main/docs/assets/booking-demo.gif",
+  "tam": [
+   704,
+   667
+  ]
+ },
+ "JosssphZhou/poki": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-hero.gif",
+  "tam": [
+   1400,
+   788
+  ]
+ },
+ "andrew-babo/muse4ai": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/andrew-babo/muse4ai/main/docs/assets/2.0/demo-assign-task.en.gif",
+  "tam": [
+   1000,
+   625
+  ]
+ }
+}
