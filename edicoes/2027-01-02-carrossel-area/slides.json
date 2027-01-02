@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · DEV WEB E APPS",
+ "conta": "@inema.tds",
+ "data_br": "02/01/2027",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DEV WEB E APPS",
+  "numero": "+146",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEU SITE COM IA SEM PAGAR",
+  "destaque": "IA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "madewithcue/cuedesign",
+   "repo": "cuedesign",
+   "url": "https://github.com/madewithcue/cuedesign",
+   "gancho": [
+    "VISUAL DE SITE PAGO",
+    "SEM GASTAR NADA?"
+   ],
+   "o_que_e": "Uma coleção grátis de peças prontas para montar telas de sites feitos em React. Cada peça vem com o código e com o pedido para a IA recriar.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Um arquivo por peça",
+     "texto": "Você copia o arquivo para o seu projeto e a peça já funciona."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Pedido pronto para a IA",
+     "texto": "Cole o texto no Cursor ou no Claude Code e recrie a peça do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "COPIA O CÓDIGO",
+    "PÕE NO SITE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+41",
+   "stat_rotulo": "por dia",
+   "total": "317",
+   "info2": "TypeScript · criado há 8 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "tensorpass/aiconnect",
+   "repo": "aiconnect",
+   "url": "https://github.com/tensorpass/aiconnect",
+   "gancho": [
+    "CHAT COM IA NO SITE",
+    "SEM PAGAR RESPOSTA"
+   ],
+   "o_que_e": "Um kit de código aberto que põe um chat de IA no seu site. Cada visitante usa a própria conta do ChatGPT, do Claude ou do Gemini.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Custo zero por resposta",
+     "texto": "A resposta sai do plano do visitante, e o seu site não paga por ela."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem chave guardada",
+     "texto": "O seu site não precisa guardar nenhuma chave de acesso das IAs."
+    }
+   ],
+   "fluxo": [
+    "PÕE NO SITE",
+    "VISITA CONECTA",
+    "A IA RESPONDE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "opengraph",
+   "stat": "+35",
+   "stat_rotulo": "por dia",
+   "total": "1.765",
+   "info2": "TypeScript · criado há 51 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "meowsora/bloub",
+   "repo": "bloub",
+   "url": "https://github.com/meowsora/bloub",
+   "gancho": [
+    "DÊ UM ROSTO",
+    "AO SEU AGENTE DE IA"
+   ],
+   "o_que_e": "Um pacote de avatares animados para agentes de IA. O personagem mostra na tela quando o agente está ouvindo, pensando ou falando.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Um visual por agente",
+     "texto": "Você muda a forma, a cor e o material para cada agente ter a sua cara."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Encaixa no seu projeto",
+     "texto": "Tem versões para React, Vue, Svelte, Solid e JavaScript puro."
+    }
+   ],
+   "fluxo": [
+    "CRIA O AVATAR",
+    "LIGA AO AGENTE",
+    "ELE REAGE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+27",
+   "stat_rotulo": "por dia",
+   "total": "485",
+   "info2": "TypeScript · criado há 18 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "AnaArsonist/ruido",
+   "repo": "ruido",
+   "url": "https://github.com/AnaArsonist/ruido",
+   "gancho": [
+    "SEU SITE COM SOM",
+    "SEM ARQUIVO DE ÁUDIO"
+   ],
+   "o_que_e": "Uma biblioteca de código aberto que cria os sons do seu site, como o aviso de que deu certo. O navegador gera cada som na hora.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Nada de áudio para baixar",
+     "texto": "Os sons são escritos em código e o navegador toca tudo ao vivo."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Temas prontos",
+     "texto": "Comece por um tema ou pacote de sons e depois crie os seus próprios."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O TEMA",
+    "O SITE TOCA"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+22",
+   "stat_rotulo": "por dia",
+   "total": "324",
+   "info2": "TypeScript · criado há 15 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "TIGER-AI-Lab/WebsiteBench",
+   "repo": "WebsiteBench",
+   "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+   "gancho": [
+    "A IA CONSEGUE",
+    "REFAZER UM SITE?"
+   ],
+   "o_que_e": "Um teste que mede se agentes de IA conseguem reconstruir sites completos. O agente explora o original no navegador e tenta refazer tudo.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Visual e funcionamento",
+     "texto": "A cópia precisa ter a aparência e o comportamento do site original."
+    },
+    {
+     "icone": "globe",
+     "titulo": "70 sites para testar",
+     "texto": "As tarefas estão abertas no Hugging Face e você baixa pelo terminal."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O TESTE",
+    "RODA O AGENTE",
+    "VÊ O RESULTADO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+21",
+   "stat_rotulo": "por dia",
+   "total": "1.261",
+   "info2": "Python · criado há 59 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

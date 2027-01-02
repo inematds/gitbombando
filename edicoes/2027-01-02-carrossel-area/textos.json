@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "SEU SITE COM IA SEM PAGAR",
+  "destaque": "IA"
+ },
+ "repos": {
+  "madewithcue/cuedesign": {
+   "gancho": [
+    "VISUAL DE SITE PAGO",
+    "SEM GASTAR NADA?"
+   ],
+   "o_que_e": "Uma coleção grátis de peças prontas para montar telas de sites feitos em React. Cada peça vem com o código e com o pedido para a IA recriar.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Um arquivo por peça",
+     "texto": "Você copia o arquivo para o seu projeto e a peça já funciona."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Pedido pronto para a IA",
+     "texto": "Cole o texto no Cursor ou no Claude Code e recrie a peça do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "COPIA O CÓDIGO",
+    "PÕE NO SITE"
+   ]
+  },
+  "tensorpass/aiconnect": {
+   "gancho": [
+    "CHAT COM IA NO SITE",
+    "SEM PAGAR RESPOSTA"
+   ],
+   "o_que_e": "Um kit de código aberto que põe um chat de IA no seu site. Cada visitante usa a própria conta do ChatGPT, do Claude ou do Gemini.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Custo zero por resposta",
+     "texto": "A resposta sai do plano do visitante, e o seu site não paga por ela."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Sem chave guardada",
+     "texto": "O seu site não precisa guardar nenhuma chave de acesso das IAs."
+    }
+   ],
+   "fluxo": [
+    "PÕE NO SITE",
+    "VISITA CONECTA",
+    "A IA RESPONDE"
+   ]
+  },
+  "meowsora/bloub": {
+   "gancho": [
+    "DÊ UM ROSTO",
+    "AO SEU AGENTE DE IA"
+   ],
+   "o_que_e": "Um pacote de avatares animados para agentes de IA. O personagem mostra na tela quando o agente está ouvindo, pensando ou falando.",
+   "beneficios": [
+    {
+     "icone": "bot",
+     "titulo": "Um visual por agente",
+     "texto": "Você muda a forma, a cor e o material para cada agente ter a sua cara."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Encaixa no seu projeto",
+     "texto": "Tem versões para React, Vue, Svelte, Solid e JavaScript puro."
+    }
+   ],
+   "fluxo": [
+    "CRIA O AVATAR",
+    "LIGA AO AGENTE",
+    "ELE REAGE"
+   ]
+  },
+  "AnaArsonist/ruido": {
+   "gancho": [
+    "SEU SITE COM SOM",
+    "SEM ARQUIVO DE ÁUDIO"
+   ],
+   "o_que_e": "Uma biblioteca de código aberto que cria os sons do seu site, como o aviso de que deu certo. O navegador gera cada som na hora.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Nada de áudio para baixar",
+     "texto": "Os sons são escritos em código e o navegador toca tudo ao vivo."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Temas prontos",
+     "texto": "Comece por um tema ou pacote de sons e depois crie os seus próprios."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "ESCOLHE O TEMA",
+    "O SITE TOCA"
+   ]
+  },
+  "TIGER-AI-Lab/WebsiteBench": {
+   "gancho": [
+    "A IA CONSEGUE",
+    "REFAZER UM SITE?"
+   ],
+   "o_que_e": "Um teste que mede se agentes de IA conseguem reconstruir sites completos. O agente explora o original no navegador e tenta refazer tudo.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Visual e funcionamento",
+     "texto": "A cópia precisa ter a aparência e o comportamento do site original."
+    },
+    {
+     "icone": "globe",
+     "titulo": "70 sites para testar",
+     "texto": "As tarefas estão abertas no Hugging Face e você baixa pelo terminal."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O TESTE",
+    "RODA O AGENTE",
+    "VÊ O RESULTADO"
+   ]
+  }
+ },
+ "legenda_abertura": "Quer um site com visual caprichado, chat de IA e até som próprio? Passe o carrossel e conheça os projetos de desenvolvimento web e apps que mais crescem no GitHub. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com os projetos de desenvolvimento web e apps que mais crescem no GitHub: peças de tela prontas, chat de IA na conta do visitante, avatares animados, sons para o site e um teste de agentes. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

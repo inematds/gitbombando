@@ -1,0 +1,42 @@
+{
+ "madewithcue/cuedesign": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/madewithcue/cuedesign/main/assets/preview.jpg",
+  "tam": [
+   1400,
+   670
+  ]
+ },
+ "tensorpass/aiconnect": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/tensorpass/aiconnect",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "meowsora/bloub": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/meowsora/bloub",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "AnaArsonist/ruido": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/AnaArsonist/ruido",
+  "tam": [
+   1200,
+   600
+  ]
+ },
+ "TIGER-AI-Lab/WebsiteBench": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/TIGER-AI-Lab/WebsiteBench",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}
