@@ -1,0 +1,42 @@
+{
+ "sherwinvishesh/clara": {
+  "fonte": "readme",
+  "url": "https://sherwinvishesh.github.io/clara/docs/media/demo.gif",
+  "tam": [
+   800,
+   500
+  ]
+ },
+ "bubugx/lumo": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/bubugx/lumo/0faeb629fb4c755aea41ce002de1606accdfe33a/docs/assets/readme-20261216/lumo-lockup-dark.png",
+  "tam": [
+   760,
+   296
+  ]
+ },
+ "corpdock-ai/corpdock": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/corpdock-ai/corpdock/main/docs/images/readme/spotlight-home.webp",
+  "tam": [
+   1400,
+   875
+  ]
+ },
+ "jazzenchen/agent-hud-open": {
+  "fonte": "readme",
+  "url": "https://raw.githubusercontent.com/jazzenchen/agent-hud-open/main/docs/art/workbench.png",
+  "tam": [
+   1400,
+   1025
+  ]
+ },
+ "flohoeller/affectui": {
+  "fonte": "opengraph",
+  "url": "https://opengraph.githubassets.com/1/flohoeller/affectui",
+  "tam": [
+   1200,
+   600
+  ]
+ }
+}

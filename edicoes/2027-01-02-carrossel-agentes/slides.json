@@ -1,0 +1,199 @@
+{
+ "tipo": "area",
+ "serie": "TOP 5 · SISTEMAS DE AGENTES",
+ "conta": "@inema.tia",
+ "data_br": "02/01/2027",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "SISTEMAS DE AGENTES",
+  "numero": "+210",
+  "numero_rotulo": "estrelas por dia, somando os 5 (criados nos últimos meses)",
+  "manchete": "SEUS AGENTES DE IA SOB CONTROLE",
+  "destaque": "CONTROLE",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/4.png",
+   "prints/5.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "sherwinvishesh/clara",
+   "repo": "clara",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "gancho": [
+    "A IA PROGRAMA.",
+    "VOCÊ REVISA."
+   ],
+   "o_que_e": "Um quadro de tarefas para equipes que programam com agentes de IA. Tudo fica em arquivos de texto dentro do próprio projeto.",
+   "beneficios": [
+    {
+     "icone": "folder",
+     "titulo": "Sem servidor nem conta",
+     "texto": "O quadro é uma pasta do projeto, sem banco de dados para manter."
+    },
+    {
+     "icone": "brain",
+     "titulo": "Memória do projeto",
+     "texto": "Os agentes mantêm uma wiki ligada às tarefas, documentos e código."
+    }
+   ],
+   "fluxo": [
+    "CRIA A TAREFA",
+    "O AGENTE PEGA",
+    "VOCÊ REVISA"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+49",
+   "stat_rotulo": "por dia",
+   "total": "1.805",
+   "info2": "TypeScript · criado há 37 dias"
+  },
+  {
+   "pos": 2,
+   "nome": "bubugx/lumo",
+   "repo": "lumo",
+   "url": "https://github.com/bubugx/lumo",
+   "gancho": [
+    "DÊ O PROJETO À IA.",
+    "SIGA PELO CELULAR."
+   ],
+   "o_que_e": "Um aplicativo de computador para trabalhar com agentes de IA que programam: você passa o projeto, acompanha e revisa os arquivos.",
+   "beneficios": [
+    {
+     "icone": "chat",
+     "titulo": "Aprove de longe",
+     "texto": "Responda perguntas e libere etapas por um celular ou computador pareado."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Um papel para cada um",
+     "texto": "Um agente faz, outro revisa, e você confere o que cada um entregou."
+    }
+   ],
+   "fluxo": [
+    "ABRE O PROJETO",
+    "A IA TRABALHA",
+    "VOCÊ APROVA"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+43",
+   "stat_rotulo": "por dia",
+   "total": "1.062",
+   "info2": "TypeScript · criado há 25 dias"
+  },
+  {
+   "pos": 3,
+   "nome": "corpdock-ai/corpdock",
+   "repo": "corpdock",
+   "url": "https://github.com/corpdock-ai/corpdock",
+   "gancho": [
+    "IA NA EMPRESA",
+    "SEM VAZAR DADOS?"
+   ],
+   "o_que_e": "Uma central de agentes de IA para pequenas e médias empresas, instalada em máquina própria para manter os dados na rede interna.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Roda em máquina simples",
+     "texto": "O projeto pede 2 núcleos e 4 GB de memória e instala com o Docker."
+    },
+    {
+     "icone": "search",
+     "titulo": "Pergunte aos PDFs",
+     "texto": "Lê documentos PDF complexos e responde perguntas sobre o conteúdo."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "LIGA O CHAT",
+    "A EQUIPE USA"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+43",
+   "stat_rotulo": "por dia",
+   "total": "1.033",
+   "info2": "TypeScript · criado há 24 dias"
+  },
+  {
+   "pos": 4,
+   "nome": "jazzenchen/agent-hud-open",
+   "repo": "agent-hud-open",
+   "url": "https://github.com/jazzenchen/agent-hud-open",
+   "gancho": [
+    "VÁRIOS AGENTES.",
+    "UM SÓ PAINEL."
+   ],
+   "o_que_e": "Um painel que reúne Claude Code, Codex e outros agentes de programação. Mostra sessões, pedidos de aprovação e quanto você já usou.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Veja o seu limite",
+     "texto": "Mostra a cota, o consumo e as sessões de cada agente num só lugar."
+    },
+    {
+     "icone": "bot",
+     "titulo": "No PC, celular e relógio",
+     "texto": "Tem versão para Mac, Windows, Linux, iPhone, Android e Apple Watch."
+    }
+   ],
+   "fluxo": [
+    "INSTALA NO PC",
+    "PAREIA O CELULAR",
+    "ACOMPANHA TUDO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+38",
+   "stat_rotulo": "por dia",
+   "total": "2.718",
+   "info2": "Rust · criado há 72 dias"
+  },
+  {
+   "pos": 5,
+   "nome": "flohoeller/affectui",
+   "repo": "affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "gancho": [
+    "MOSTRE NA TELA",
+    "O QUE A IA FAZ."
+   ],
+   "o_que_e": "Uma coleção de peças de tela prontas para aplicativos com agentes de IA, feitas em React, uma ferramenta para criar interfaces.",
+   "beneficios": [
+    {
+     "icone": "code",
+     "titulo": "Um arquivo por peça",
+     "texto": "Cada peça já vem com o visual dentro, e o código fica com você."
+    },
+    {
+     "icone": "wand",
+     "titulo": "A IA instala",
+     "texto": "Claude Code, Cursor ou Codex podem colocar as peças no seu projeto."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "A IA INSTALA",
+    "VOCÊ ADAPTA"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+37",
+   "stat_rotulo": "por dia",
+   "total": "3.313",
+   "info2": "TypeScript · criado há 91 dias"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

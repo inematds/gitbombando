@@ -67,3 +67,4 @@
 {"dia": "2027-01-01", "area": "automacao", "repos": ["context-dot-dev/blood-browser", "AffPapa/Kaban", "ersinkoc/phonebox", "KinGao294/voicedive", "pingdotgg/t3os"]}
 {"dia": "2027-01-01", "area": "sistemas-agentes", "repos": ["LeoBernazzoli/co-op", "KettuAI/Kettu", "HyunSeob/droidpod", "JosssphZhou/poki", "andrew-babo/muse4ai"]}
 {"dia": "2027-01-02", "area": "dev-web", "repos": ["madewithcue/cuedesign", "tensorpass/aiconnect", "meowsora/bloub", "AnaArsonist/ruido", "TIGER-AI-Lab/WebsiteBench"]}
+{"dia": "2027-01-02", "area": "sistemas-agentes", "repos": ["sherwinvishesh/clara", "bubugx/lumo", "corpdock-ai/corpdock", "jazzenchen/agent-hud-open", "flohoeller/affectui"]}
