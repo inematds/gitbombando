@@ -1,0 +1,13 @@
+{
+ "veredito": "aprovado",
+ "impacto": 7,
+ "motivo": "Capa com TOP 10 DO GITHUB e manchete corretas, pílulas 🔥 dos dez cartões batem com o top10.json, avatar presente e fecho com a caixa vermelha e inema.club.",
+ "sugestoes": [
+  "0.05–4.0s: a legenda cai sobre a arte dourada da digital e as palavras ainda não faladas quase somem (pior em 2.2s, 'CONTAR MUITO DA'); pôr uma faixa escura atrás ou subir o contraste do cinza",
+  "0.05–4.0s: a digital rachando, que é o objeto do gancho, fica quase toda coberta pela manchete e pela legenda; deixar mais área da arte visível",
+  "14.51–130.14s: os dez cartões usam o mesmo layout e há um vazio entre as pílulas e a legenda; usar esse espaço para um print ou demonstração do projeto e variar o ritmo",
+  "25.02–130.14s: os rótulos de hora e os valores das barras do gráfico são pequenos demais para ler no celular; mostrar só o pico e menos horas",
+  "151.17s: o comentário de exemplo 'vou testar o #4' aponta para o Maigret, que a fala trata como polêmico; trocar por um projeto neutro, como o #10 ou o #6",
+  "IMPACTO 7: o gancho do apelido é forte e pessoal, mas o Maigret só volta aos 88s; prometer na abertura em que posição ele aparece ajudaria a segurar até lá"
+ ]
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1",
+  "fala": "Aquele apelido que você usa em todo lugar pode contar muito da sua vida. Um programa gratuito segue esse rastro em até trinta mil sites.",
+  "legenda": "Aquele apelido que você usa em todo lugar pode contar muito da sua vida. Um programa gratuito segue esse rastro em até 30.000 sites."
+ },
+ {
+  "id": "f2",
+  "fala": "E ele nem é o primeiro da lista. Os dez projetos que mais cresceram hoje somaram seis mil cento e quinze estrelas. Vou do décimo ao primeiro.",
+  "legenda": "E ele nem é o primeiro da lista. Os dez projetos que mais cresceram hoje somaram 6.115 estrelas. Vou do décimo ao primeiro."
+ },
+ {
+  "id": "f3",
+  "fala": "Em décimo, estreando, Speech to Speech, da Hugging Face. Você fala, e a inteligência artificial responde em voz alta, rodando inteira no seu computador. Cento e noventa e cinco estrelas.",
+  "legenda": "Em décimo, estreando, Speech to Speech, da Hugging Face. Você fala, e a inteligência artificial responde em voz alta, rodando inteira no seu computador. 195 estrelas."
+ },
+ {
+  "id": "f4",
+  "fala": "Número nove, Unsloth, que não sai do Top Dez. É um aplicativo pra usar e até treinar uma inteligência artificial em casa, com os seus próprios exemplos. Duzentas estrelas.",
+  "legenda": "Número nove, Unsloth, que não sai do Top 10. É um aplicativo pra usar e até treinar uma inteligência artificial em casa, com os seus próprios exemplos. 200 estrelas."
+ },
+ {
+  "id": "f5",
+  "fala": "Oitavo lugar, outro estreante, Hatchet. Ele cuida das tarefas que um sistema faz por trás da tela. Se uma falha no meio, ele tenta de novo sozinho. Trezentas e nove estrelas.",
+  "legenda": "Oitavo lugar, outro estreante, Hatchet. Ele cuida das tarefas que um sistema faz por trás da tela. Se uma falha no meio, ele tenta de novo sozinho. 309 estrelas."
+ },
+ {
+  "id": "f6",
+  "fala": "Em sétimo, MiniCPM. Essa inteligência artificial vê, escuta e continua conversando com você enquanto trabalha. Mudou de ideia no meio? Ela se ajusta. Trezentas e sessenta e duas estrelas.",
+  "legenda": "Em sétimo, MiniCPM. Essa inteligência artificial vê, escuta e continua conversando com você enquanto trabalha. Mudou de ideia no meio? Ela se ajusta. 362 estrelas."
+ },
+ {
+  "id": "f7",
+  "fala": "Sexto, React Bits, também pela primeira vez aqui. Sabe aquele site com texto que dança e fundo que se mexe? Os efeitos estão prontos, e tem muita coisa de graça. Trezentas e noventa e sete estrelas.",
+  "legenda": "Sexto, React Bits, também pela primeira vez aqui. Sabe aquele site com texto que dança e fundo que se mexe? Os efeitos estão prontos, e tem muita coisa de graça. 397 estrelas."
+ },
+ {
+  "id": "f8",
+  "fala": "Número cinco, Shannon, mais um que não sai do Top Dez. A IA ataca o seu próprio site e só avisa quando prova a falha. Cuidado, use apenas no que é seu. Quatrocentas e quarenta e quatro estrelas.",
+  "legenda": "Número cinco, Shannon, mais um que não sai do Top 10. A IA ataca o seu próprio site e só avisa quando prova a falha. Cuidado, use apenas no que é seu. 444 estrelas."
+ },
+ {
+  "id": "f9",
+  "fala": "Em quarto, o caçador de apelidos, Maigret. Ontem ele era o décimo. Ele junta o que está público sobre uma conta. Isso é polêmico, cuidado: veja o seu rastro, nunca persiga ninguém. Seiscentas e oitenta e quatro estrelas.",
+  "legenda": "Em quarto, o caçador de apelidos, Maigret. Ontem ele era o décimo. Ele junta o que está público sobre uma conta. Isso é polêmico, cuidado: veja o seu rastro, nunca persiga ninguém. 684 estrelas."
+ },
+ {
+  "id": "f10",
+  "fala": "E agora o pódio. Bronze pro Firecrawl, que não sai do Top Dez. Sua IA responde coisa velha? Ele abre a internet pra ela, que lê a página e traz o texto limpo. Novecentas e nove estrelas.",
+  "legenda": "E agora o pódio. Bronze pro Firecrawl, que não sai do Top 10. Sua IA responde coisa velha? Ele abre a internet pra ela, que lê a página e traz o texto limpo. 909 estrelas."
+ },
+ {
+  "id": "f11",
+  "fala": "Prata pro Skills, do Matt Pocock, presença constante no Top Dez. São as instruções que ele usa todo dia com a IA. Você pega pronto o método de quem tem anos de estrada. Mil e cinquenta e uma estrelas.",
+  "legenda": "Prata pro Skills, do Matt Pocock, presença constante no Top 10. São as instruções que ele usa todo dia com a IA. Você pega pronto o método de quem tem anos de estrada. 1.051 estrelas."
+ },
+ {
+  "id": "f12",
+  "fala": "E o ouro, pelo segundo dia seguido: NV UEFI Unlocker. Ele destrava a força pra IA que vem limitada em muitas placas da NVIDIA. É polêmico, e o risco é seu. Mil quinhentas e sessenta e quatro estrelas. Ninguém segurou.",
+  "legenda": "E o ouro, pelo segundo dia seguido: NV UEFI Unlocker. Ele destrava a força pra IA que vem limitada em muitas placas da NVIDIA. É polêmico, e o risco é seu. 1.564 estrelas. Ninguém segurou."
+ },
+ {
+  "id": "f13",
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar, e direto na internet."
+ }
+]

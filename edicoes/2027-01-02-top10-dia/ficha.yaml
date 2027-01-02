@@ -1,0 +1,146 @@
+modo: dia
+gancho:
+  tipo: perda
+  manchete: SEU APELIDO CAÇADO EM 30.000 SITES
+  destaque: '30.000'
+  objeto: uma impressão digital dourada gigante rachando no meio de uma lupa estilhaçada,
+    com cacos de vidro voando e raios de luz amarela escapando pelas rachaduras
+  fontes:
+  - nome: github.com/soxoj/maigret
+    trecho: Collect a dossier on a person by username from 30K websites
+  - nome: github.com/trending
+    trecho: soxoj/maigret · 684 stars today
+abertura:
+  cena: sala de investigação escura de madrugada, paredes cobertas de telas apagadas,
+    só a luz amarela vindo do centro
+partes:
+- etapa: gancho
+  fala: Aquele apelido que você usa em todo lugar pode contar muito da sua vida. Um
+    programa gratuito segue esse rastro em até trinta mil sites.
+- etapa: panorama
+  fala: E ele nem é o primeiro da lista. Os dez projetos que mais cresceram hoje somaram
+    seis mil cento e quinze estrelas. Vou do décimo ao primeiro.
+  numero: '6.115'
+- etapa: repo
+  repo: huggingface/speech-to-speech
+  desc: Converse por voz com uma IA que roda inteira no seu computador.
+  destaque: no seu computador
+  numero: '195'
+  fala: Em décimo, estreando, Speech to Speech, da Hugging Face. Você fala, e a inteligência
+    artificial responde em voz alta, rodando inteira no seu computador. Cento e noventa
+    e cinco estrelas.
+- etapa: repo
+  repo: unslothai/unsloth
+  desc: Aplicativo para usar e treinar IAs na sua própria máquina.
+  destaque: treinar IAs
+  numero: '200'
+  fala: Número nove, Unsloth, que não sai do Top Dez. É um aplicativo pra usar e até
+    treinar uma inteligência artificial em casa, com os seus próprios exemplos. Duzentas
+    estrelas.
+- etapa: repo
+  repo: hatchet-dev/hatchet
+  desc: Organiza a fila de tarefas dos sistemas e tenta de novo quando algo falha.
+  destaque: tenta de novo
+  numero: '309'
+  fala: Oitavo lugar, outro estreante, Hatchet. Ele cuida das tarefas que um sistema
+    faz por trás da tela. Se uma falha no meio, ele tenta de novo sozinho. Trezentas
+    e nove estrelas.
+- etapa: repo
+  repo: OpenBMB/MiniCPM-o
+  desc: IA aberta que vê, escuta e fala enquanto executa tarefas.
+  destaque: vê, escuta e fala
+  numero: '362'
+  fala: Em sétimo, MiniCPM. Essa inteligência artificial vê, escuta e continua conversando
+    com você enquanto trabalha. Mudou de ideia no meio? Ela se ajusta. Trezentas e
+    sessenta e duas estrelas.
+- etapa: repo
+  repo: DavidHDev/react-bits
+  desc: Coleção gratuita de efeitos animados prontos para deixar sites mais bonitos.
+  destaque: efeitos animados prontos
+  numero: '397'
+  fala: Sexto, React Bits, também pela primeira vez aqui. Sabe aquele site com texto
+    que dança e fundo que se mexe? Os efeitos estão prontos, e tem muita coisa de
+    graça. Trezentas e noventa e sete estrelas.
+- etapa: repo
+  repo: KeygraphHQ/shannon
+  desc: IA que ataca o seu próprio site para provar onde está a falha.
+  destaque: provar onde está a falha
+  numero: '444'
+  fala: Número cinco, Shannon, mais um que não sai do Top Dez. A IA ataca o seu próprio
+    site e só avisa quando prova a falha. Cuidado, use apenas no que é seu. Quatrocentas
+    e quarenta e quatro estrelas.
+- etapa: repo
+  repo: soxoj/maigret
+  desc: Procura as contas abertas com um mesmo apelido em até 30 mil sites.
+  destaque: um mesmo apelido
+  numero: '684'
+  fala: 'Em quarto, o caçador de apelidos, Maigret. Ontem ele era o décimo. Ele junta
+    o que está público sobre uma conta. Isso é polêmico, cuidado: veja o seu rastro,
+    nunca persiga ninguém. Seiscentas e oitenta e quatro estrelas.'
+- etapa: repo
+  repo: firecrawl/firecrawl
+  desc: Dá à sua IA o poder de pesquisar e ler páginas da internet.
+  destaque: ler páginas da internet
+  numero: '909'
+  fala: E agora o pódio. Bronze pro Firecrawl, que não sai do Top Dez. Sua IA responde
+    coisa velha? Ele abre a internet pra ela, que lê a página e traz o texto limpo.
+    Novecentas e nove estrelas.
+- etapa: repo
+  repo: mattpocock/skills
+  desc: Instruções prontas de um programador experiente para a IA trabalhar com método.
+  destaque: trabalhar com método
+  numero: '1.051'
+  fala: Prata pro Skills, do Matt Pocock, presença constante no Top Dez. São as instruções
+    que ele usa todo dia com a IA. Você pega pronto o método de quem tem anos de estrada.
+    Mil e cinquenta e uma estrelas.
+- etapa: repo
+  repo: physicsdolphin/nv-uefi-unlocker
+  desc: Destrava a potência para IA que vem limitada em muitas placas da NVIDIA.
+  destaque: Destrava a potência
+  numero: '1.564'
+  fala: 'E o ouro, pelo segundo dia seguido: NV UEFI Unlocker. Ele destrava a força
+    pra IA que vem limitada em muitas placas da NVIDIA. É polêmico, e o risco é seu.
+    Mil quinhentas e sessenta e quatro estrelas. Ninguém segurou.'
+- etapa: comentario
+  fala: Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no inema
+    ponto club, mas lá você aprende a integrar esses projetos em vez de só copiar,
+    e direto na internet.
+trocas:
+  trinta mil: '30.000'
+  seis mil cento e quinze: '6.115'
+  Mil quinhentas e sessenta e quatro: '1.564'
+  Mil e cinquenta e uma: '1.051'
+  Novecentas e nove: '909'
+  Seiscentas e oitenta e quatro: '684'
+  Quatrocentas e quarenta e quatro: '444'
+  Trezentas e noventa e sete: '397'
+  Trezentas e sessenta e duas: '362'
+  Trezentas e nove: '309'
+  Duzentas: '200'
+  Cento e noventa e cinco: '195'
+  Top Dez: Top 10
+cores:
+  pódio: '#FACC15'
+  ouro: '#FACC15'
+  Prata: '#FACC15'
+  Bronze: '#FACC15'
+  rastro: '#ff2a1f'
+  polêmico: '#ff2a1f'
+  cuidado: '#ff2a1f'
+  risco: '#ff2a1f'
+cta:
+  a: QUAL VOCÊ VAI TESTAR? 👇
+  b: comenta o número aqui embaixo
+  comentario: 'vou testar o #4 🔎'
+club: aprenda a usar essas IAs de verdade
+publicar:
+  titulo: 'Seu apelido caçado em 30 mil sites, e o #1 do GitHub ganhou +1.564 estrelas'
+  contexto: O Top 10 do GitHub de 02/01/2027, do décimo ao primeiro, explicado sem
+    jargão. O nv-uefi-unlocker, que promete destravar a potência para IA limitada
+    em muitas placas da NVIDIA, ficou em primeiro pelo segundo dia seguido, com 1.564
+    estrelas em um dia, e o Maigret, que procura um apelido em até 30 mil sites, subiu
+    do décimo para o quarto lugar.
+  telegram: 'O que bombou hoje no GitHub: o nv-uefi-unlocker, que promete destravar
+    a potência para IA em muitas placas da NVIDIA, segurou o primeiro lugar com 1.564
+    estrelas em um dia. O Maigret, que procura as contas de um apelido em até 30 mil
+    sites, saltou do décimo para o quarto. Os dois são polêmicos, então use com cuidado.'
