@@ -1,0 +1,199 @@
+{
+ "tipo": "top5",
+ "serie": "TOP 5 DO GITHUB",
+ "conta": "@inema.prompt",
+ "data_br": "02/01/2027",
+ "capa": {
+  "linha1": "TOP 5",
+  "linha2": "DO GITHUB NA SEMANA",
+  "numero": "+42.656",
+  "numero_rotulo": "estrelas ganhas pelos 5 em 7 dias",
+  "manchete": "A IA AGORA TESTA INVASÕES SOZINHA",
+  "destaque": "INVASÕES",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/3.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "BitterSecurity/Decepticon",
+   "repo": "Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "gancho": [
+    "A IA ATACA PRIMEIRO.",
+    "VOCÊ ACHA A FALHA."
+   ],
+   "o_que_e": "Um agente de IA que faz testes de invasão por conta própria, para equipes de segurança que simulam ataques em sistemas com autorização.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona no terminal do macOS, Linux e Windows, com o Docker aberto."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Versão 3 mais leve",
+     "texto": "O agente parado passou a usar bem menos memória que na versão 2."
+    }
+   ],
+   "fluxo": [
+    "ABRE O DOCKER",
+    "ESCOLHE A IA",
+    "RODA O AGENTE"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+9.949",
+   "stat_rotulo": "na semana",
+   "total": "34.681",
+   "info2": "Python · desde 06/2025"
+  },
+  {
+   "pos": 2,
+   "nome": "0x0funky/agent-sprite-forge",
+   "repo": "agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "gancho": [
+    "CRIAR JOGO 2D",
+    "SÓ DESCREVENDO?"
+   ],
+   "o_que_e": "Um pacote de habilidades para agentes de IA que transforma o seu pedido em arte de jogo 2D: personagens, movimentos, mapas e até jogos jogáveis.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Uma assinatura basta",
+     "texto": "Usa a IA que você já assina, como Claude Code ou Codex, sem chave extra."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Leva para o seu jogo",
+     "texto": "Exporta a arte para Godot, Unity e Tiled, programas de criar jogos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A ARTE",
+    "USA NO JOGO"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+9.273",
+   "stat_rotulo": "na semana",
+   "total": "16.918",
+   "info2": "Python · desde 04/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "Panniantong/Agent-Reach",
+   "repo": "Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "gancho": [
+    "SUA IA LENDO",
+    "AS REDES SOCIAIS"
+   ],
+   "o_que_e": "Uma ferramenta gratuita e de código aberto que deixa o seu agente de IA ler e pesquisar em sites como YouTube, Reddit, Twitter e GitHub.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Lê o que há no vídeo",
+     "texto": "Pega legendas do YouTube e passa a fala de vídeos e podcasts para texto."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Sem decorar comandos",
+     "texto": "Você pergunta com suas palavras no Claude Code, Codex ou Cursor."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PERGUNTA À IA",
+    "ELA LÊ O SITE"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "opengraph",
+   "stat": "+8.655",
+   "stat_rotulo": "na semana",
+   "total": "132.421",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 4,
+   "nome": "Thysrael/Horizon",
+   "repo": "Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "gancho": [
+    "MENOS RUÍDO.",
+    "SÓ O QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias pessoal com IA que junta o que saiu em várias fontes, filtra o conteúdo e monta um resumo diário em inglês e chinês.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Junta várias fontes",
+     "texto": "Acompanha Reddit, Mastodon, Bluesky e os projetos em alta no GitHub."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Resumo todo dia",
+     "texto": "Entrega as notícias em ordem de relevância, até por e-mail ou WeChat."
+    }
+   ],
+   "fluxo": [
+    "CONFIGURA",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "readme",
+   "stat": "+7.767",
+   "stat_rotulo": "na semana",
+   "total": "25.390",
+   "info2": "Python · desde 02/2026"
+  },
+  {
+   "pos": 5,
+   "nome": "kalil0321/reverse-api-engineer",
+   "repo": "reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "gancho": [
+    "SITE SEM INTEGRAÇÃO?",
+    "A IA CRIA UMA."
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site troca dados por trás das páginas e escreve um código para você buscar essas informações direto.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Você ou a IA navega",
+     "texto": "Você usa o site, ou deixa um agente navegar, e ela lê os pedidos de dados."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Esconde suas senhas",
+     "texto": "Por padrão, oculta do modelo de IA as credenciais que reconhece."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "CÓDIGO PRONTO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "readme",
+   "stat": "+7.012",
+   "stat_rotulo": "na semana",
+   "total": "18.698",
+   "info2": "Python · desde 12/2025"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 5 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}

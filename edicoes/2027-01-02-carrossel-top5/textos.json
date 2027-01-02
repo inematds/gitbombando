@@ -1,0 +1,130 @@
+{
+ "capa": {
+  "manchete": "A IA AGORA TESTA INVASÕES SOZINHA",
+  "destaque": "INVASÕES"
+ },
+ "repos": {
+  "BitterSecurity/Decepticon": {
+   "gancho": [
+    "A IA ATACA PRIMEIRO.",
+    "VOCÊ ACHA A FALHA."
+   ],
+   "o_que_e": "Um agente de IA que faz testes de invasão por conta própria, para equipes de segurança que simulam ataques em sistemas com autorização.",
+   "beneficios": [
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "Funciona no terminal do macOS, Linux e Windows, com o Docker aberto."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Versão 3 mais leve",
+     "texto": "O agente parado passou a usar bem menos memória que na versão 2."
+    }
+   ],
+   "fluxo": [
+    "ABRE O DOCKER",
+    "ESCOLHE A IA",
+    "RODA O AGENTE"
+   ]
+  },
+  "0x0funky/agent-sprite-forge": {
+   "gancho": [
+    "CRIAR JOGO 2D",
+    "SÓ DESCREVENDO?"
+   ],
+   "o_que_e": "Um pacote de habilidades para agentes de IA que transforma o seu pedido em arte de jogo 2D: personagens, movimentos, mapas e até jogos jogáveis.",
+   "beneficios": [
+    {
+     "icone": "wand",
+     "titulo": "Uma assinatura basta",
+     "texto": "Usa a IA que você já assina, como Claude Code ou Codex, sem chave extra."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Leva para o seu jogo",
+     "texto": "Exporta a arte para Godot, Unity e Tiled, programas de criar jogos."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DESCREVE A ARTE",
+    "USA NO JOGO"
+   ]
+  },
+  "Panniantong/Agent-Reach": {
+   "gancho": [
+    "SUA IA LENDO",
+    "AS REDES SOCIAIS"
+   ],
+   "o_que_e": "Uma ferramenta gratuita e de código aberto que deixa o seu agente de IA ler e pesquisar em sites como YouTube, Reddit, Twitter e GitHub.",
+   "beneficios": [
+    {
+     "icone": "video",
+     "titulo": "Lê o que há no vídeo",
+     "texto": "Pega legendas do YouTube e passa a fala de vídeos e podcasts para texto."
+    },
+    {
+     "icone": "chat",
+     "titulo": "Sem decorar comandos",
+     "texto": "Você pergunta com suas palavras no Claude Code, Codex ou Cursor."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PERGUNTA À IA",
+    "ELA LÊ O SITE"
+   ]
+  },
+  "Thysrael/Horizon": {
+   "gancho": [
+    "MENOS RUÍDO.",
+    "SÓ O QUE IMPORTA."
+   ],
+   "o_que_e": "Um radar de notícias pessoal com IA que junta o que saiu em várias fontes, filtra o conteúdo e monta um resumo diário em inglês e chinês.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Junta várias fontes",
+     "texto": "Acompanha Reddit, Mastodon, Bluesky e os projetos em alta no GitHub."
+    },
+    {
+     "icone": "clock",
+     "titulo": "Resumo todo dia",
+     "texto": "Entrega as notícias em ordem de relevância, até por e-mail ou WeChat."
+    }
+   ],
+   "fluxo": [
+    "CONFIGURA",
+    "A IA FILTRA",
+    "LÊ O RESUMO"
+   ]
+  },
+  "kalil0321/reverse-api-engineer": {
+   "gancho": [
+    "SITE SEM INTEGRAÇÃO?",
+    "A IA CRIA UMA."
+   ],
+   "o_que_e": "Uma ferramenta que observa como um site troca dados por trás das páginas e escreve um código para você buscar essas informações direto.",
+   "beneficios": [
+    {
+     "icone": "globe",
+     "titulo": "Você ou a IA navega",
+     "texto": "Você usa o site, ou deixa um agente navegar, e ela lê os pedidos de dados."
+    },
+    {
+     "icone": "lock",
+     "titulo": "Esconde suas senhas",
+     "texto": "Por padrão, oculta do modelo de IA as credenciais que reconhece."
+    }
+   ],
+   "fluxo": [
+    "DIZ O QUE QUER",
+    "NAVEGA NO SITE",
+    "CÓDIGO PRONTO"
+   ]
+  }
+ },
+ "legenda_abertura": "Uma IA que testa invasões, outra que desenha jogos e um radar que resume as notícias para você: estes são os 5 projetos que mais ganharam estrelas na semana no GitHub. Passe o carrossel e veja o que cada um faz. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, grátis e direto na internet.",
+ "telegram": "Saiu o carrossel com o Top 5 da semana no GitHub: teste de invasão com IA, arte para jogos 2D, leitura de redes sociais, radar de notícias e código que busca dados de sites. Veja qual deles resolve um problema seu. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}
