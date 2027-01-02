@@ -1,0 +1,250 @@
+{
+ "capa": {
+  "manchete": "A PLACA DE VÍDEO FOI DESTRAVADA",
+  "destaque": "DESTRAVADA"
+ },
+ "repos": {
+  "physicsdolphin/nv-uefi-unlocker": {
+   "gancho": [
+    "SUA PLACA NVIDIA",
+    "DESTRAVADA?"
+   ],
+   "o_que_e": "Um programa que roda antes do driver da NVIDIA e reativa núcleos que vieram desligados em várias placas de vídeo GeForce.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Várias gerações",
+     "texto": "Testado na maioria das RTX 20, 30 e 40 e das GTX 10 e 16."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Windows e Linux",
+     "texto": "Funciona também em Hackintosh, o macOS instalado em PC comum."
+    }
+   ],
+   "fluxo": [
+    "CONFERE A PLACA",
+    "INSTALA",
+    "LIGA O PC"
+   ]
+  },
+  "mattpocock/skills": {
+   "gancho": [
+    "SUA IA PROGRAMANDO",
+    "COMO ENGENHEIRO"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas que ensinam a IA a programar com método, tirada do trabalho diário do próprio autor.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga no que você usa",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Fácil de adaptar",
+     "texto": "As instruções são pequenas e você pode mudar e combinar do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "A IA SEGUE"
+   ]
+  },
+  "firecrawl/firecrawl": {
+   "gancho": [
+    "A WEB INTEIRA",
+    "PARA A SUA IA"
+   ],
+   "o_que_e": "Um serviço de código aberto que lê páginas da internet e entrega o texto limpo para a sua IA usar nas respostas.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Teste sem cadastro",
+     "texto": "Dá para ler a primeira página sem criar conta e sem chave de acesso."
+    },
+    {
+     "icone": "download",
+     "titulo": "Roda na sua máquina",
+     "texto": "A versão local é um único arquivo; a da nuvem acrescenta a busca."
+    }
+   ],
+   "fluxo": [
+    "PASSA O LINK",
+    "ELE LÊ A PÁGINA",
+    "TEXTO LIMPO"
+   ]
+  },
+  "soxoj/maigret": {
+   "gancho": [
+    "SEU APELIDO",
+    "DEIXA RASTROS?"
+   ],
+   "o_que_e": "Uma ferramenta que procura um nome de usuário em milhares de sites e junta as informações que encontra nas páginas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Só o nome de usuário",
+     "texto": "Não precisa de chave de acesso: basta o apelido para começar a busca."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Veja a sua exposição",
+     "texto": "Busque o seu próprio apelido e descubra onde ele aparece."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DIGITA O NOME",
+    "VÊ AS CONTAS"
+   ]
+  },
+  "KeygraphHQ/shannon": {
+   "gancho": [
+    "SEU SITE AGUENTA",
+    "UM ATAQUE?"
+   ],
+   "o_que_e": "Uma IA que testa a segurança do seu site: lê o código, procura brechas e faz ataques reais para provar quais falhas existem.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Só falha comprovada",
+     "texto": "Se o ataque não funciona, a falha não entra no relatório."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "O código é aberto e um assistente guia você no primeiro teste."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SHANNON",
+    "A IA ATACA",
+    "SAI O RELATÓRIO"
+   ]
+  },
+  "DavidHDev/react-bits": {
+   "gancho": [
+    "SITE ANIMADO",
+    "SEM COMEÇAR DO ZERO"
+   ],
+   "o_que_e": "Uma biblioteca de peças animadas prontas para sites feitos em React, a ferramenta de criar páginas em JavaScript.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "220+ peças grátis",
+     "texto": "Textos animados, botões, cartões, galerias e fundos para o seu site."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Teste antes de usar",
+     "texto": "Cada peça tem demonstração ao vivo com controles para você ajustar."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "AJUSTA",
+    "COLOCA NO SITE"
+   ]
+  },
+  "OpenBMB/MiniCPM-o": {
+   "gancho": [
+    "A IA QUE VÊ, OUVE",
+    "E FALA COM VOCÊ"
+   ],
+   "o_que_e": "Um modelo de IA aberto que acompanha vídeo e áudio ao vivo, conversa com você e executa tarefas ao mesmo tempo.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Aceita interrupção",
+     "texto": "Você corta a fala ou muda de ideia e ele se ajusta na hora."
+    },
+    {
+     "icone": "download",
+     "titulo": "Aberto para baixar",
+     "texto": "O modelo e os guias de instalação da versão 5.5 já estão disponíveis."
+    }
+   ],
+   "fluxo": [
+    "LIGA A CÂMERA",
+    "CONVERSA",
+    "A IA AGE"
+   ]
+  },
+  "hatchet-dev/hatchet": {
+   "gancho": [
+    "TAREFA FALHOU?",
+    "ELE TENTA DE NOVO"
+   ],
+   "o_que_e": "Uma plataforma que organiza tarefas demoradas de sistemas e agentes de IA: põe em fila, repete se falhar e mostra o andamento.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Acompanha ao vivo",
+     "texto": "Mostra as tarefas em tempo real, com alertas e registro do que houve."
+    },
+    {
+     "icone": "code",
+     "titulo": "Quatro linguagens",
+     "texto": "Aceita programas feitos em Python, TypeScript, Go e Ruby."
+    }
+   ],
+   "fluxo": [
+    "CRIA A TAREFA",
+    "ENTRA NA FILA",
+    "ACOMPANHA"
+   ]
+  },
+  "unslothai/unsloth": {
+   "gancho": [
+    "TREINE SUA IA",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo de computador para rodar e treinar modelos de IA na sua própria máquina, incluindo os que geram texto e imagem.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Windows, Mac e Linux",
+     "texto": "É só baixar o aplicativo para o seu sistema e instalar."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Várias placas de vídeo",
+     "texto": "Funciona com NVIDIA, AMD e Intel, e também só com o processador."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE A IA",
+    "RODA OU TREINA"
+   ]
+  },
+  "huggingface/speech-to-speech": {
+   "gancho": [
+    "CONVERSE COM A IA",
+    "SEM USAR A NUVEM"
+   ],
+   "o_que_e": "Um assistente de voz feito com modelos abertos que roda inteiro no seu computador: você fala e ele responde em voz alta.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Sem chave nem nuvem",
+     "texto": "Um comando inicia a conversa, sem depender de serviço externo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Peças trocáveis",
+     "texto": "Dá para trocar o modelo que ouve, o que pensa e o que fala."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "VOCÊ FALA",
+    "ELE RESPONDE"
+   ]
+  }
+ },
+ "legenda_abertura": "Sua placa de vídeo pode ter núcleos desligados de fábrica, e um projeto aberto que reativa essas peças liderou o GitHub hoje. Passe o carrossel e veja os 10 projetos que mais ganharam estrelas no dia. Está tudo no inema.club, e lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o Top 10 do dia no GitHub: tem placa NVIDIA destravada, IA que testa a segurança do seu site e assistente de voz que roda sem nuvem. Veja o carrossel e escolha qual você testaria primeiro. Está tudo no inema.club, onde você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+}

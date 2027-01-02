@@ -1,0 +1,7 @@
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+🔵 CARROSSEL · Top 10 do GitHub · 02/01/2027
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦
+Telegram INEMA.FTD: ok (tópico 1921)
+Fila do x3: ok · lives4 item 6216
+12 slides · revisor: aprovado
+🟥 SUGESTÃO: Encurtar o gancho do react-bits para caber em duas linhas (a terceira empurrou o rodapé até a borda do slide 7) e, no speech-to-speech, usar um print que mostre a versão local, porque o atual exibe 'Hosted OpenAI realtime' e destoa do 'sem usar a nuvem'.

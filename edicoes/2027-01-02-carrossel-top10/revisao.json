@@ -1,0 +1,7 @@
+{
+ "veredito": "aprovado",
+ "motivo": "",
+ "slides_ruins": [],
+ "sugestao": "Encurtar o gancho do react-bits para caber em duas linhas (a terceira empurrou o rodapé até a borda do slide 7) e, no speech-to-speech, usar um print que mostre a versão local, porque o atual exibe 'Hosted OpenAI realtime' e destoa do 'sem usar a nuvem'.",
+ "prints_ruins": []
+}

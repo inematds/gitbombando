@@ -1,0 +1,374 @@
+{
+ "tipo": "top10",
+ "serie": "TOP 10 DO GITHUB",
+ "conta": "@inema.tds",
+ "data_br": "02/01/2027",
+ "capa": {
+  "linha1": "TOP 10",
+  "linha2": "DO GITHUB HOJE",
+  "numero": "+6.115",
+  "numero_rotulo": "estrelas ganhas pelos 10 em 24 horas",
+  "manchete": "A PLACA DE VÍDEO FOI DESTRAVADA",
+  "destaque": "DESTRAVADA",
+  "fundo": [
+   "prints/1.png",
+   "prints/2.png",
+   "prints/3.png",
+   "prints/6.png",
+   "prints/7.png",
+   "prints/9.png",
+   "prints/10.png",
+   "prints/4.png",
+   "prints/5.png",
+   "prints/8.png"
+  ]
+ },
+ "slides": [
+  {
+   "pos": 1,
+   "nome": "physicsdolphin/nv-uefi-unlocker",
+   "repo": "nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "gancho": [
+    "SUA PLACA NVIDIA",
+    "DESTRAVADA?"
+   ],
+   "o_que_e": "Um programa que roda antes do driver da NVIDIA e reativa núcleos que vieram desligados em várias placas de vídeo GeForce.",
+   "beneficios": [
+    {
+     "icone": "cpu",
+     "titulo": "Várias gerações",
+     "texto": "Testado na maioria das RTX 20, 30 e 40 e das GTX 10 e 16."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Windows e Linux",
+     "texto": "Funciona também em Hackintosh, o macOS instalado em PC comum."
+    }
+   ],
+   "fluxo": [
+    "CONFERE A PLACA",
+    "INSTALA",
+    "LIGA O PC"
+   ],
+   "print": "prints/1.png",
+   "print_fonte": "readme",
+   "stat": "+1.564",
+   "stat_rotulo": "hoje",
+   "total": "10.211",
+   "info2": "Rust · desde 10/2026"
+  },
+  {
+   "pos": 2,
+   "nome": "mattpocock/skills",
+   "repo": "skills",
+   "url": "https://github.com/mattpocock/skills",
+   "gancho": [
+    "SUA IA PROGRAMANDO",
+    "COMO ENGENHEIRO"
+   ],
+   "o_que_e": "Uma coleção de instruções prontas que ensinam a IA a programar com método, tirada do trabalho diário do próprio autor.",
+   "beneficios": [
+    {
+     "icone": "link",
+     "titulo": "Liga no que você usa",
+     "texto": "Instala no Claude Code, no Codex e no GitHub Copilot."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Fácil de adaptar",
+     "texto": "As instruções são pequenas e você pode mudar e combinar do seu jeito."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "PEDE A TAREFA",
+    "A IA SEGUE"
+   ],
+   "print": "prints/2.png",
+   "print_fonte": "readme",
+   "stat": "+1.051",
+   "stat_rotulo": "hoje",
+   "total": "365.422",
+   "info2": "Shell · desde 02/2026"
+  },
+  {
+   "pos": 3,
+   "nome": "firecrawl/firecrawl",
+   "repo": "firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "gancho": [
+    "A WEB INTEIRA",
+    "PARA A SUA IA"
+   ],
+   "o_que_e": "Um serviço de código aberto que lê páginas da internet e entrega o texto limpo para a sua IA usar nas respostas.",
+   "beneficios": [
+    {
+     "icone": "zap",
+     "titulo": "Teste sem cadastro",
+     "texto": "Dá para ler a primeira página sem criar conta e sem chave de acesso."
+    },
+    {
+     "icone": "download",
+     "titulo": "Roda na sua máquina",
+     "texto": "A versão local é um único arquivo; a da nuvem acrescenta a busca."
+    }
+   ],
+   "fluxo": [
+    "PASSA O LINK",
+    "ELE LÊ A PÁGINA",
+    "TEXTO LIMPO"
+   ],
+   "print": "prints/3.png",
+   "print_fonte": "readme",
+   "stat": "+909",
+   "stat_rotulo": "hoje",
+   "total": "228.748",
+   "info2": "TypeScript · desde 04/2024"
+  },
+  {
+   "pos": 4,
+   "nome": "soxoj/maigret",
+   "repo": "maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "gancho": [
+    "SEU APELIDO",
+    "DEIXA RASTROS?"
+   ],
+   "o_que_e": "Uma ferramenta que procura um nome de usuário em milhares de sites e junta as informações que encontra nas páginas.",
+   "beneficios": [
+    {
+     "icone": "search",
+     "titulo": "Só o nome de usuário",
+     "texto": "Não precisa de chave de acesso: basta o apelido para começar a busca."
+    },
+    {
+     "icone": "shield",
+     "titulo": "Veja a sua exposição",
+     "texto": "Busque o seu próprio apelido e descubra onde ele aparece."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "DIGITA O NOME",
+    "VÊ AS CONTAS"
+   ],
+   "print": "prints/4.png",
+   "print_fonte": "opengraph",
+   "stat": "+684",
+   "stat_rotulo": "hoje",
+   "total": "44.029",
+   "info2": "Python · desde 06/2020"
+  },
+  {
+   "pos": 5,
+   "nome": "KeygraphHQ/shannon",
+   "repo": "shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "gancho": [
+    "SEU SITE AGUENTA",
+    "UM ATAQUE?"
+   ],
+   "o_que_e": "Uma IA que testa a segurança do seu site: lê o código, procura brechas e faz ataques reais para provar quais falhas existem.",
+   "beneficios": [
+    {
+     "icone": "shield",
+     "titulo": "Só falha comprovada",
+     "texto": "Se o ataque não funciona, a falha não entra no relatório."
+    },
+    {
+     "icone": "terminal",
+     "titulo": "Roda no seu computador",
+     "texto": "O código é aberto e um assistente guia você no primeiro teste."
+    }
+   ],
+   "fluxo": [
+    "ABRE O SHANNON",
+    "A IA ATACA",
+    "SAI O RELATÓRIO"
+   ],
+   "print": "prints/5.png",
+   "print_fonte": "opengraph",
+   "stat": "+444",
+   "stat_rotulo": "hoje",
+   "total": "56.612",
+   "info2": "TypeScript · desde 09/2025"
+  },
+  {
+   "pos": 6,
+   "nome": "DavidHDev/react-bits",
+   "repo": "react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "gancho": [
+    "SITE ANIMADO",
+    "SEM COMEÇAR DO ZERO"
+   ],
+   "o_que_e": "Uma biblioteca de peças animadas prontas para sites feitos em React, a ferramenta de criar páginas em JavaScript.",
+   "beneficios": [
+    {
+     "icone": "layers",
+     "titulo": "220+ peças grátis",
+     "texto": "Textos animados, botões, cartões, galerias e fundos para o seu site."
+    },
+    {
+     "icone": "wand",
+     "titulo": "Teste antes de usar",
+     "texto": "Cada peça tem demonstração ao vivo com controles para você ajustar."
+    }
+   ],
+   "fluxo": [
+    "ESCOLHE A PEÇA",
+    "AJUSTA",
+    "COLOCA NO SITE"
+   ],
+   "print": "prints/6.png",
+   "print_fonte": "readme",
+   "stat": "+397",
+   "stat_rotulo": "hoje",
+   "total": "57.036",
+   "info2": "JavaScript · desde 08/2024"
+  },
+  {
+   "pos": 7,
+   "nome": "OpenBMB/MiniCPM-o",
+   "repo": "MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "gancho": [
+    "A IA QUE VÊ, OUVE",
+    "E FALA COM VOCÊ"
+   ],
+   "o_que_e": "Um modelo de IA aberto que acompanha vídeo e áudio ao vivo, conversa com você e executa tarefas ao mesmo tempo.",
+   "beneficios": [
+    {
+     "icone": "mic",
+     "titulo": "Aceita interrupção",
+     "texto": "Você corta a fala ou muda de ideia e ele se ajusta na hora."
+    },
+    {
+     "icone": "download",
+     "titulo": "Aberto para baixar",
+     "texto": "O modelo e os guias de instalação da versão 5.5 já estão disponíveis."
+    }
+   ],
+   "fluxo": [
+    "LIGA A CÂMERA",
+    "CONVERSA",
+    "A IA AGE"
+   ],
+   "print": "prints/7.png",
+   "print_fonte": "readme",
+   "stat": "+362",
+   "stat_rotulo": "hoje",
+   "total": "28.468",
+   "info2": "Python · desde 01/2024"
+  },
+  {
+   "pos": 8,
+   "nome": "hatchet-dev/hatchet",
+   "repo": "hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "gancho": [
+    "TAREFA FALHOU?",
+    "ELE TENTA DE NOVO"
+   ],
+   "o_que_e": "Uma plataforma que organiza tarefas demoradas de sistemas e agentes de IA: põe em fila, repete se falhar e mostra o andamento.",
+   "beneficios": [
+    {
+     "icone": "chart",
+     "titulo": "Acompanha ao vivo",
+     "texto": "Mostra as tarefas em tempo real, com alertas e registro do que houve."
+    },
+    {
+     "icone": "code",
+     "titulo": "Quatro linguagens",
+     "texto": "Aceita programas feitos em Python, TypeScript, Go e Ruby."
+    }
+   ],
+   "fluxo": [
+    "CRIA A TAREFA",
+    "ENTRA NA FILA",
+    "ACOMPANHA"
+   ],
+   "print": "prints/8.png",
+   "print_fonte": "opengraph",
+   "stat": "+309",
+   "stat_rotulo": "hoje",
+   "total": "9.260",
+   "info2": "Go · desde 12/2023"
+  },
+  {
+   "pos": 9,
+   "nome": "unslothai/unsloth",
+   "repo": "unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "gancho": [
+    "TREINE SUA IA",
+    "NO SEU COMPUTADOR"
+   ],
+   "o_que_e": "Um aplicativo de computador para rodar e treinar modelos de IA na sua própria máquina, incluindo os que geram texto e imagem.",
+   "beneficios": [
+    {
+     "icone": "download",
+     "titulo": "Windows, Mac e Linux",
+     "texto": "É só baixar o aplicativo para o seu sistema e instalar."
+    },
+    {
+     "icone": "cpu",
+     "titulo": "Várias placas de vídeo",
+     "texto": "Funciona com NVIDIA, AMD e Intel, e também só com o processador."
+    }
+   ],
+   "fluxo": [
+    "BAIXA O APP",
+    "ESCOLHE A IA",
+    "RODA OU TREINA"
+   ],
+   "print": "prints/9.png",
+   "print_fonte": "readme",
+   "stat": "+200",
+   "stat_rotulo": "hoje",
+   "total": "86.748",
+   "info2": "Python · desde 11/2023"
+  },
+  {
+   "pos": 10,
+   "nome": "huggingface/speech-to-speech",
+   "repo": "speech-to-speech",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "gancho": [
+    "CONVERSE COM A IA",
+    "SEM USAR A NUVEM"
+   ],
+   "o_que_e": "Um assistente de voz feito com modelos abertos que roda inteiro no seu computador: você fala e ele responde em voz alta.",
+   "beneficios": [
+    {
+     "icone": "lock",
+     "titulo": "Sem chave nem nuvem",
+     "texto": "Um comando inicia a conversa, sem depender de serviço externo."
+    },
+    {
+     "icone": "layers",
+     "titulo": "Peças trocáveis",
+     "texto": "Dá para trocar o modelo que ouve, o que pensa e o que fala."
+    }
+   ],
+   "fluxo": [
+    "INSTALA",
+    "VOCÊ FALA",
+    "ELE RESPONDE"
+   ],
+   "print": "prints/10.png",
+   "print_fonte": "readme",
+   "stat": "+195",
+   "stat_rotulo": "hoje",
+   "total": "14.939",
+   "info2": "Python · desde 08/2024"
+  }
+ ],
+ "fecho": {
+  "titulo_a": "Os 10 nomes estão",
+  "titulo_b": "na legenda.",
+  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
+  "agenda": "Todo dia tem <b>Top do GitHub</b> novo"
+ }
+}
